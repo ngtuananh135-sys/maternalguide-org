@@ -4,6 +4,7 @@ import path from 'node:path';
 export const SITE = {
   name: 'MaternalGuide.org',
   url: 'https://maternalguide.org',
+  email: 'contact@maternalguide.org',
   tagline: 'Independent, non-profit, source-verified guides for US families — from planning a pregnancy to age 3.',
 };
 

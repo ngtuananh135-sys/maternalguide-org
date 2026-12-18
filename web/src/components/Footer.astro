@@ -1,5 +1,6 @@
 ---
 import Disclaimer from './Disclaimer.astro';
+import { SITE } from '../lib/site';
 import { type Locale, localeFromPath, localizePath, useTranslations } from '../lib/i18n';
 
 interface Props { locale?: Locale }
@@ -19,6 +20,7 @@ const L = (p: string) => localizePath(p, locale);
           <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href={L('/about/')}>{tr('footer.about')}</a></li>
           <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href={L('/sources/')}>{tr('footer.sources')}</a></li>
           <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href={L('/privacy/')}>{tr('footer.privacy')}</a></li>
+          <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
           <li>
             <button
               type="button"
