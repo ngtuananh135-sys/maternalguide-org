@@ -14,7 +14,7 @@ const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 
 const guides = defineCollection({
   // Articles live outside web/ in d:\SucKhoe\content\ (owned by the editor).
-  loader: glob({ pattern: '**/*.mdx', base: '../content' }),
+  loader: glob({ pattern: 'stage-*/*.mdx', base: '../content' }),
   schema: z.object({
     title: z.string().min(10).max(90),
     description: z.string().min(50).max(170),
@@ -34,4 +34,25 @@ const guides = defineCollection({
   }),
 });
 
-export const collections = { guides };
+const updates = defineCollection({
+  // Daily US maternal/family news, safety recalls & practical parenting updates.
+  loader: glob({ pattern: 'updates/*.mdx', base: '../content' }),
+  schema: z.object({
+    title: z.string().min(10).max(100),
+    description: z.string().min(50).max(180),
+    slug: z.string().regex(/^[a-z0-9-]+$/),
+    category: z.enum(['safety-recall', 'health-policy', 'news', 'practical']),
+    published_date: date,
+    last_verified: date,
+    country: z.literal('US'),
+    brief_id: z.string().regex(/^ub-[a-z0-9-]+$/),
+    disclaimer_version: z.string(),
+    audit_status: z.enum(['draft', 'cross_audited', 'verified']),
+    related_stage: z.enum(['stage-1', 'stage-2', 'stage-3', 'stage-4']).optional(),
+    cover_image: z.string().regex(/^\/images\/[a-z0-9-]+\.(jpg|jpeg|png|webp)$/).optional(),
+    cover_alt: z.string().min(10).max(160).optional(),
+    sources: z.array(source).min(1),
+  }),
+});
+
+export const collections = { guides, updates };

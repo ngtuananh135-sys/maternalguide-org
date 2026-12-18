@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "country": "US",
+  "updated": "2026-12-18",
+  "description": "Extended allowlist for /updates/ (News, Safety Recalls, and Practical Parenting Experience). Used ONLY for content/updates/ and evidence/updates/ in addition to data/allowlist.json. Core Stage 1-4 medical guides remain strictly limited to data/allowlist.json.",
+  "domains": [
+    {
+      "domain": "cpsc.gov",
+      "organization": "U.S. Consumer Product Safety Commission (CPSC)",
+      "tier": 1,
+      "category": "safety_recall"
+    },
+    {
+      "domain": "npr.org",
+      "organization": "NPR",
+      "tier": 2,
+      "category": "reputable_news"
+    },
+    {
+      "domain": "reuters.com",
+      "organization": "Reuters",
+      "tier": 2,
+      "category": "reputable_news"
+    },
+    {
+      "domain": "apnews.com",
+      "organization": "Associated Press (AP News)",
+      "tier": 2,
+      "category": "reputable_news"
+    },
+    {
+      "domain": "statnews.com",
+      "organization": "STAT News",
+      "tier": 2,
+      "category": "reputable_news"
+    },
+    {
+      "domain": "kffhealthnews.org",
+      "organization": "KFF Health News",
+      "tier": 2,
+      "category": "reputable_news"
+    },
+    {
+      "domain": "mayoclinic.org",
+      "organization": "Mayo Clinic",
+      "tier": 2,
+      "category": "clinical_practical"
+    },
+    {
+      "domain": "clevelandclinic.org",
+      "organization": "Cleveland Clinic",
+      "tier": 2,
+      "category": "clinical_practical"
+    },
+    {
+      "domain": "parents.com",
+      "organization": "Parents",
+      "tier": 3,
+      "category": "practical_parenting"
+    },
+    {
+      "domain": "whattoexpect.com",
+      "organization": "What to Expect",
+      "tier": 3,
+      "category": "practical_parenting"
+    }
+  ]
+}

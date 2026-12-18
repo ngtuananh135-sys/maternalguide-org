@@ -54,8 +54,11 @@ def check_html(dist):
             parser.close()
             if parser.script is not None:
                 raise ValueError(f"Unclosed JSON-LD at line {parser.script}")
-            if parser.article and not any(b.get("@type") == "MedicalWebPage" for b in parser.blocks):
-                raise ValueError("Missing MedicalWebPage on a guide")
+            rel = file.relative_to(dist).as_posix()
+            if parser.article:
+                allowed = ("NewsArticle", "Article", "MedicalWebPage") if rel.startswith("updates/") else ("MedicalWebPage",)
+                if not any(b.get("@type") in allowed for b in parser.blocks):
+                    raise ValueError(f"Missing {'/'.join(allowed)} on article page")
         except ValueError as exc:
             raise ValueError(f"{file.relative_to(dist)}: {exc}") from exc
         blocks += len(parser.blocks)
