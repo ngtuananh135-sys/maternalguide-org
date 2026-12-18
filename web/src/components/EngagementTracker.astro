@@ -1,0 +1,111 @@
+---
+/**
+ * Privacy-respecting engagement & conversion event tracker for GA4 / Google Ads.
+ * Fires only when user has accepted analytics cookies via CookieConsent.astro.
+ * Never collects PII or health personal data (YMYL / Google Ads Healthcare compliant).
+ *
+ * Events emitted:
+ *  - engaged_guide_read : Active >= 45s AND scroll >= 60% on a verified guide page (Primary Key Event)
+ *  - guide_print        : User clicks "Print this guide" or triggers browser print on a guide
+ *  - tool_engaged       : First meaningful interaction inside any /tools/ page
+ */
+---
+<script is:inline>
+  (function () {
+    function send(name, params) {
+      if (typeof window.mgTrackEvent === 'function') {
+        window.mgTrackEvent(name, params);
+      }
+    }
+
+    var guideEl = document.querySelector('article[data-mg-guide="true"]');
+    if (guideEl) {
+      var stage = guideEl.getAttribute('data-mg-stage') || 'unknown';
+      var slug = guideEl.getAttribute('data-mg-slug') || location.pathname;
+      var readSent = false;
+      var printSent = false;
+      var activeSeconds = 0;
+      var maxScrollPct = 0;
+
+      function computeScrollPct() {
+        var doc = document.documentElement;
+        var scrollTop = window.scrollY || doc.scrollTop || 0;
+        var maxScrollable = Math.max(1, doc.scrollHeight - window.innerHeight);
+        return Math.min(100, Math.round((scrollTop / maxScrollable) * 100));
+      }
+
+      function maybeFireEngagedRead() {
+        if (readSent) return;
+        if (activeSeconds >= 45 && maxScrollPct >= 60) {
+          readSent = true;
+          send('engaged_guide_read', {
+            guide_stage: stage,
+            guide_slug: slug,
+            scroll_percent: maxScrollPct,
+            active_seconds: activeSeconds,
+          });
+        }
+      }
+
+      window.addEventListener(
+        'scroll',
+        function () {
+          var pct = computeScrollPct();
+          if (pct > maxScrollPct) {
+            maxScrollPct = pct;
+            maybeFireEngagedRead();
+          }
+        },
+        { passive: true }
+      );
+
+      var timer = window.setInterval(function () {
+        if (readSent) {
+          window.clearInterval(timer);
+          return;
+        }
+        if (document.visibilityState === 'visible') {
+          activeSeconds += 5;
+          maybeFireEngagedRead();
+        }
+      }, 5000);
+
+      function firePrint(method) {
+        if (printSent) return;
+        printSent = true;
+        send('guide_print', {
+          guide_stage: stage,
+          guide_slug: slug,
+          print_method: method,
+        });
+      }
+
+      document.addEventListener('click', function (ev) {
+        var target = ev.target;
+        if (target && target.closest && target.closest('[data-mg-print]')) {
+          firePrint('button');
+        }
+      });
+
+      window.addEventListener('beforeprint', function () {
+        firePrint('browser');
+      });
+    }
+
+    if (location.pathname.indexOf('/tools/') !== -1) {
+      var toolSent = false;
+      var mainEl = document.getElementById('main');
+      if (mainEl) {
+        var onToolInteract = function () {
+          if (toolSent) return;
+          toolSent = true;
+          send('tool_engaged', {
+            tool_path: location.pathname,
+          });
+        };
+        mainEl.addEventListener('change', onToolInteract, { once: true });
+        mainEl.addEventListener('submit', onToolInteract, { once: true });
+      }
+    }
+  })();
+</script>

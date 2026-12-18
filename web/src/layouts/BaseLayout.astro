@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookieConsent from '../components/CookieConsent.astro';
+import EngagementTracker from '../components/EngagementTracker.astro';
 import { ANALYTICS, SITE } from '../lib/site';
 
 interface Props {
@@ -84,5 +85,6 @@ const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
     </main>
     <Footer />
     <CookieConsent />
+    <EngagementTracker />
   </body>
 </html>

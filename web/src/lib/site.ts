@@ -10,6 +10,8 @@ export const SITE = {
 export const ANALYTICS = {
   /** GA4 Measurement ID for MaternalGuide.org (overridable via PUBLIC_GA_MEASUREMENT_ID). */
   gaMeasurementId: (import.meta.env.PUBLIC_GA_MEASUREMENT_ID ?? 'G-81PEN3RMYV').trim(),
+  /** Optional Google Ads Conversion ID (e.g. AW-1234567890 via PUBLIC_GOOGLE_ADS_ID). */
+  googleAdsId: (import.meta.env.PUBLIC_GOOGLE_ADS_ID ?? '').trim(),
   /** Optional Cloudflare Web Analytics token (left empty when Cloudflare Pages auto-inject is enabled). */
   cfBeaconToken: (import.meta.env.PUBLIC_CF_BEACON_TOKEN ?? '').trim(),
 };

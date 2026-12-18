@@ -1,6 +1,7 @@
 ---
 import { ANALYTICS } from '../lib/site';
 const gaId = ANALYTICS.gaMeasurementId;
+const googleAdsId = ANALYTICS.googleAdsId;
 ---
 <div
   id="cookie-consent-banner"
@@ -42,7 +43,7 @@ const gaId = ANALYTICS.gaMeasurementId;
   </div>
 </div>
 
-<script is:inline define:vars={{ gaId }}>
+<script is:inline define:vars={{ gaId, googleAdsId }}>
   (function () {
     var STORAGE_KEY = 'mg_cookie_consent_v1';
     var banner = document.getElementById('cookie-consent-banner');
@@ -84,7 +85,28 @@ const gaId = ANALYTICS.gaMeasurementId;
         allow_google_signals: false,
         allow_ad_personalization_signals: false,
       });
+      if (googleAdsId) {
+        window.gtag('config', googleAdsId, {
+          allow_enhanced_conversions: false,
+        });
+      }
+      if (Array.isArray(window.__mgPendingEvents)) {
+        window.__mgPendingEvents.forEach(function (item) {
+          window.gtag('event', item.name, item.params || {});
+        });
+        window.__mgPendingEvents = [];
+      }
     }
+
+    window.mgTrackEvent = function (name, params) {
+      if (!name) return;
+      if (window.__mgGaLoaded && typeof window.gtag === 'function') {
+        window.gtag('event', name, params || {});
+      } else if (getStoredConsent() === 'accepted') {
+        window.__mgPendingEvents = window.__mgPendingEvents || [];
+        window.__mgPendingEvents.push({ name: name, params: params || {} });
+      }
+    };
 
     function clearGaCookies() {
       try {
