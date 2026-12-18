@@ -1,0 +1,28 @@
+---
+// Verbatim notice from docs/CHARTER-YMYL.md §1 (disclaimer_version 1.0).
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+---
+<aside
+  role="note"
+  aria-label="Medical disclaimer"
+  data-pagefind-ignore
+  class:list={[
+    'rounded-xl border border-amber-300 bg-amber-50 text-amber-950 dark:border-amber-700/60 dark:bg-amber-950/40 dark:text-amber-100',
+    compact ? 'p-4 text-sm' : 'p-5 text-[0.95rem]',
+  ]}
+>
+  <p class="font-semibold">
+    <span aria-hidden="true">⚕️ </span>Educational Reference Only — Not Medical Advice
+  </p>
+  <p class="mt-2 leading-relaxed">
+    MaternalGuide.org is an independent, non-profit educational resource synthesized strictly from publicly
+    available official US clinical and government guidelines (such as CDC, ACOG, AAP, USPSTF, NIH, FDA, and
+    HealthCare.gov). It is not reviewed by a private physician board and does not replace individualized care
+    from a licensed healthcare provider. If you are experiencing a medical emergency, call
+    <a class="font-bold underline" href="tel:911">911</a> (or go to the nearest emergency room). For urgent
+    mental health support in the US, call or text <a class="font-bold underline" href="tel:988">988</a>, or call
+    the National Maternal Mental Health Hotline at
+    <a class="font-bold underline" href="tel:18338526262">1-833-TLC-MAMA (1-833-852-6262)</a>.
+  </p>
+</aside>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maternalguide.org/sitemap-index.xml

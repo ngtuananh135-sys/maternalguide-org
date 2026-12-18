@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-18T05:32:04.838641+00:00",
+  "scope": "evidence/stage-1/01-vaccines-before-pregnancy.json",
+  "status": "PASS",
+  "summary": {
+    "files": 1,
+    "unique_urls": 5,
+    "errors": 0,
+    "warnings": 0
+  },
+  "files": {
+    "evidence/stage-1/01-vaccines-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-vaccines-before-pregnancy",
+      "sources": 5,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 6,
+      "red_flags": 2
+    }
+  },
+  "errors": [],
+  "warnings": [],
+  "check_links": true,
+  "links": {
+    "https://www.cdc.gov/vaccine-safety/about/pregnancy.html": {
+      "status": 200,
+      "cached": false
+    },
+    "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html": {
+      "status": 200,
+      "cached": false
+    },
+    "https://www.cdc.gov/vaccines-pregnancy/media/files/immunizations-preg-chart.pdf": {
+      "status": 200,
+      "cached": false
+    },
+    "https://www.cdc.gov/vaccines-pregnancy/moms-to-be/index.html": {
+      "status": 200,
+      "cached": false
+    },
+    "https://www.ncbi.nlm.nih.gov/books/NBK583013/": {
+      "status": 200,
+      "cached": false
+    }
+  }
+}

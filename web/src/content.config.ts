@@ -1,0 +1,34 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+// Mirrors data/schema/article-frontmatter.schema.json (the source of truth).
+const source = z.object({
+  id: z.string().regex(/^S[0-9]+$/),
+  organization: z.string(),
+  title: z.string(),
+  url: z.url(),
+});
+
+const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+
+const guides = defineCollection({
+  // Articles live outside web/ in d:\SucKhoe\content\ (owned by the editor).
+  loader: glob({ pattern: '**/*.mdx', base: '../content' }),
+  schema: z.object({
+    title: z.string().min(10).max(90),
+    description: z.string().min(50).max(170),
+    stage: z.enum(['stage-1', 'stage-2', 'stage-3', 'stage-4']),
+    slug: z.string().regex(/^[a-z0-9-]+$/),
+    country: z.literal('US'),
+    evidence_pack_id: z.string().regex(/^ep-s[1-4]-[a-z0-9-]+$/),
+    disclaimer_version: z.string(),
+    last_verified: date,
+    review_interval_months: z.union([z.literal(6), z.literal(12)]),
+    next_review_due: date,
+    audit_status: z.enum(['draft', 'cross_audited', 'verified']),
+    sources: z.array(source).min(2),
+  }),
+});
+
+export const collections = { guides };

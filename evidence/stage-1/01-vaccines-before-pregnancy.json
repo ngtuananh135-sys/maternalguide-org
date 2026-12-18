@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s1-vaccines-before-pregnancy",
+  "stage": "stage-1",
+  "slug": "vaccines-before-pregnancy",
+  "title": "Vaccines to Get Before Pregnancy (US CDC & Clinical Guidelines)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Vaccines Before Pregnancy (Moms-to-Be)",
+      "url": "https://www.cdc.gov/vaccines-pregnancy/moms-to-be/index.html",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Guidelines for Vaccinating Pregnant Women (HCP)",
+      "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Vaccine Safety for Moms-to-Be",
+      "url": "https://www.cdc.gov/vaccine-safety/about/pregnancy.html",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Summary of Maternal Immunization Recommendations Chart (PDF)",
+      "url": "https://www.cdc.gov/vaccines-pregnancy/media/files/immunizations-preg-chart.pdf",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "National Library of Medicine — NCBI Bookshelf (MotherToBaby)",
+      "title": "Measles, Mumps, Rubella (MMR) Vaccine Fact Sheet",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK583013/",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why preconception vaccination matters",
+      "statement": "Before becoming pregnant, women should review their vaccination history with a healthcare provider and confirm immunity (via records or blood titer tests where indicated), because live-virus vaccines cannot be given during pregnancy.",
+      "key_numbers_or_timeframes": "Plan vaccine review at least 1 to 3 months before trying to conceive",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "MMR (Measles, Mumps, Rubella) vaccine",
+      "statement": "MMR is a live, weakened-virus vaccine that should NOT be given during pregnancy. Rubella infection during pregnancy can cause severe birth defects (congenital rubella syndrome) or miscarriage. Women without proof of immunity should get vaccinated before pregnancy and avoid becoming pregnant for at least 1 month (28 days) after receiving the MMR vaccine.",
+      "key_numbers_or_timeframes": "Wait at least 1 month (28 days) after MMR vaccination before trying to conceive",
+      "source_ids": ["S1", "S2", "S3", "S5"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Varicella (Chickenpox) vaccine",
+      "statement": "Varicella is a live-virus vaccine that is contraindicated during pregnancy. Chickenpox infection during pregnancy can cause serious complications for both mother (such as pneumonia) and fetus (congenital varicella syndrome). Non-immune women should receive the 2-dose varicella series (typically spaced 4 to 8 weeks apart) before pregnancy and wait at least 1 month (28 days) after the final dose before trying to conceive. Pregnant women who are not immune should wait until after delivery to be vaccinated.",
+      "key_numbers_or_timeframes": "2 doses spaced 4–8 weeks apart; wait at least 1 month (28 days) after the last dose before conceiving",
+      "source_ids": ["S1", "S2", "S4"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "HPV (Human Papillomavirus) vaccine",
+      "statement": "HPV vaccination is recommended routinely through age 26 (and based on shared clinical decision-making for some adults aged 27 through 45). It is not recommended during pregnancy. Ideally, complete the HPV series before becoming pregnant. If a dose is given inadvertently during pregnancy, delay remaining doses until after delivery.",
+      "key_numbers_or_timeframes": "Routine through age 26; shared clinical decision-making ages 27–45; pause remaining doses if pregnancy occurs",
+      "source_ids": ["S2", "S4"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Hepatitis B vaccine",
+      "statement": "Hepatitis B vaccine is a recombinant (inactivated, non-live) vaccine. Unvaccinated or non-immune adults should get vaccinated before pregnancy to protect against chronic liver infection and prevent mother-to-baby transmission. Unlike live vaccines, Hepatitis B vaccination is also considered safe during pregnancy if not completed beforehand.",
+      "key_numbers_or_timeframes": "2-dose or 3-dose series depending on vaccine product; safe before or during pregnancy",
+      "source_ids": ["S2", "S4"]
+    },
+    {
+      "claim_id": "C6",
+      "topic": "Inadvertent live-vaccine exposure during early pregnancy",
+      "statement": "CDC states that routine pregnancy testing before giving MMR is not required, and if MMR, varicella, or HPV vaccine is accidentally given during pregnancy or within 28 days before conception, it is NOT a reason to terminate the pregnancy—patients should simply notify their healthcare provider for counseling and follow-up.",
+      "key_numbers_or_timeframes": "Within 28 days before conception or during early pregnancy",
+      "source_ids": ["S2", "S5"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "If you suspect you are already pregnant or missed a period right before a scheduled MMR or varicella (chickenpox) shot.",
+      "action": "Tell your healthcare provider before receiving the injection so live-virus vaccines can be postponed until after delivery.",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "warning": "If you accidentally received a live vaccine (MMR or varicella) and later discover you were pregnant or conceived within 28 days.",
+      "action": "Contact your OB-GYN or primary care provider to document the date and discuss follow-up. Per CDC guidelines, inadvertent vaccination is not an indication to terminate a pregnancy.",
+      "source_ids": ["S2", "S5"]
+    }
+  ],
+  "provider_questions": [
+    "Can you check my immunization records and run blood titer tests (such as rubella and varicella) before I stop contraception?",
+    "If I need both doses of the chickenpox (varicella) vaccine, what exact calendar date should I wait until before trying to conceive?",
+    "Am I up to date on my Hepatitis B and HPV vaccines, and which routine shots (like flu or Tdap) should I plan for during pregnancy instead?",
+    "Should my partner or household members also update any vaccines before we start trying?"
+  ]
+}

@@ -1,0 +1,17 @@
+# Dependencies & build outputs
+node_modules/
+web/dist/
+web/.astro/
+.DS_Store
+Thumbs.db
+
+# Python & validator caches
+__pycache__/
+*.pyc
+.venv/
+validators/.link-cache.json
+
+# Environment & secrets
+.env
+.env.*
+*.secret

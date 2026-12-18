@@ -1,0 +1,110 @@
+{
+  "version": "1.0.0",
+  "country": "US",
+  "updated": "2026-12-18",
+  "description": "Approved official US clinical, public health, and insurance/legal domains for MaternalGuide.org. Any citation outside this list MUST be rejected by validators/validate_site.py.",
+  "domains": [
+    {
+      "domain": "cdc.gov",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "tier": 1,
+      "category": "public_health"
+    },
+    {
+      "domain": "acog.org",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "tier": 1,
+      "category": "clinical_obgyn"
+    },
+    {
+      "domain": "aap.org",
+      "organization": "American Academy of Pediatrics (AAP)",
+      "tier": 1,
+      "category": "clinical_pediatrics"
+    },
+    {
+      "domain": "healthychildren.org",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "tier": 1,
+      "category": "clinical_pediatrics"
+    },
+    {
+      "domain": "uspreventiveservicestaskforce.org",
+      "organization": "U.S. Preventive Services Task Force (USPSTF)",
+      "tier": 1,
+      "category": "preventive_screening"
+    },
+    {
+      "domain": "nih.gov",
+      "organization": "National Institutes of Health (NIH)",
+      "tier": 1,
+      "category": "medical_research"
+    },
+    {
+      "domain": "medlineplus.gov",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "tier": 1,
+      "category": "patient_reference"
+    },
+    {
+      "domain": "nichd.nih.gov",
+      "organization": "Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD)",
+      "tier": 1,
+      "category": "medical_research"
+    },
+    {
+      "domain": "ncbi.nlm.nih.gov",
+      "organization": "National Center for Biotechnology Information (PubMed / LactMed / Bookshelf)",
+      "tier": 1,
+      "category": "medical_research"
+    },
+    {
+      "domain": "fda.gov",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "tier": 1,
+      "category": "drug_and_food_safety"
+    },
+    {
+      "domain": "womenshealth.gov",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "tier": 1,
+      "category": "public_health"
+    },
+    {
+      "domain": "hrsa.gov",
+      "organization": "Health Resources and Services Administration (HRSA)",
+      "tier": 1,
+      "category": "public_health"
+    },
+    {
+      "domain": "healthcare.gov",
+      "organization": "HealthCare.gov (U.S. Centers for Medicare & Medicaid Services)",
+      "tier": 2,
+      "category": "us_insurance"
+    },
+    {
+      "domain": "cms.gov",
+      "organization": "Centers for Medicare & Medicaid Services (CMS)",
+      "tier": 2,
+      "category": "us_insurance"
+    },
+    {
+      "domain": "medicaid.gov",
+      "organization": "Medicaid.gov",
+      "tier": 2,
+      "category": "us_insurance"
+    },
+    {
+      "domain": "dol.gov",
+      "organization": "U.S. Department of Labor (FMLA & PUMP Act)",
+      "tier": 2,
+      "category": "us_workplace_law"
+    },
+    {
+      "domain": "irs.gov",
+      "organization": "Internal Revenue Service (HSA/FSA Rules)",
+      "tier": 2,
+      "category": "us_tax_benefits"
+    }
+  ]
+}

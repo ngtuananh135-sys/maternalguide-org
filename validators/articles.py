@@ -1,0 +1,141 @@
+"""Parse article metadata and inspect visible Markdown without executing MDX."""
+
+from dataclasses import dataclass, field
+import re
+
+import yaml
+from markdown_it import MarkdownIt
+
+
+class FrontmatterLoader(yaml.SafeLoader):
+    def construct_mapping(self, node, deep=False):
+        mapping = super().construct_mapping(node, deep)
+        if len(mapping) != len(node.value):
+            raise ValueError("Duplicate YAML key")
+        if not all(isinstance(key, str) for key in mapping):
+            raise ValueError("Expected string keys in frontmatter")
+        return mapping
+
+
+# Astro permits unquoted ISO dates. Preserve their spelling for the JSON Schema.
+FrontmatterLoader.add_constructor(
+    "tag:yaml.org,2002:timestamp", FrontmatterLoader.construct_yaml_str
+)
+FRONTMATTER = re.compile(r"\A---[ \t]*\n(.*?)^---[ \t]*(?:\n|\Z)", re.M | re.S)
+
+
+def split_article(text):
+    match = FRONTMATTER.match(text)
+    if not match:
+        raise ValueError("Expected YAML frontmatter between --- lines")
+    metadata = yaml.load(match[1], Loader=FrontmatterLoader)
+    return metadata, text[match.end():], match[0].count("\n") + 1
+
+
+MARKDOWN = MarkdownIt("commonmark", {"html": False}).enable("table")
+COMMENTS = re.compile(r"<!--.*?-->|\{/\*.*?\*/\}", re.S)
+TAG = re.compile(r"</?[A-Za-z][\w.-]*(?:\s[^<>]*)?/?>")
+CITATION = re.compile(r"\[(S[0-9]+)\]")
+CLAIM = re.compile(
+    r"\d|\b(?:should|must|need(?:s)? to|avoid|take|wait|do not|never|"
+    r"recommend\w*|contraindicated|safe|unsafe|risk|dose|dosage|"
+    r"vaccinat\w*|seek care|call your|can cause|can prevent)\b", re.I
+)
+SECTIONS = {
+    "At a Glance": r"\bat a glance\b",
+    "When to Talk to a Doctor / Red Flags": (
+        r"\bred flags\b|\bwhen to (?:talk to|call|contact|see) (?:a |your )?"
+        r"(?:doctor|provider)\b|\bwhen to seek (?:urgent |medical )?care\b"
+    ),
+    "Official Sources": r"\bofficial sources\b",
+}
+
+
+def syllables(word):
+    """Approximate English syllables using vowel groups and common silent endings."""
+    word = word.lower().replace("'", "")
+    if word.endswith("e") and not re.search(r"[^aeiouy]le$", word):
+        word = word[:-1]
+    return max(1, len(re.findall(r"[aeiouy]+", word)))
+
+
+def grade_level(paragraphs):
+    words = sentences = total_syllables = 0
+    for paragraph in paragraphs:
+        for sentence in re.split(r"[.!?]+(?:\s+|$)", paragraph):
+            tokens = re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)?|\d+(?:[.,]\d+)*", sentence)
+            if tokens:
+                sentences += 1
+                words += len(tokens)
+                total_syllables += sum(map(syllables, tokens))
+    if not words:
+        return None
+    return round(0.39 * words / sentences + 11.8 * total_syllables / words - 15.59, 2)
+
+
+@dataclass
+class ArticleBody:
+    headings: list = field(default_factory=list)
+    citations: dict = field(default_factory=dict)
+    uncited: list = field(default_factory=list)
+    prose: list = field(default_factory=list)
+    links: list = field(default_factory=list)
+
+    def inspect_block(self, text, line, *, table=False, heading=False, references=False):
+        for source_id in CITATION.findall(text):
+            self.citations.setdefault(source_id, line)
+        if heading:
+            self.headings.append(text)
+        if heading or references:
+            return
+        text = re.sub(r"https?://\S+", "", text)
+        # Attach citations just after a full stop to the preceding claim.
+        text = re.sub(r"([.!?])\s*((?:\[S\d+\]\s*)+)", r" \2\1 ", text)
+        for sentence in re.split(r"(?<=[.!?])\s+", text):
+            if CLAIM.search(sentence) and not CITATION.search(sentence):
+                self.uncited.append((line, sentence.strip()[:120]))
+        if not table:
+            self.prose.append(CITATION.sub("", text))
+
+
+def inspect_body(body, first_line):
+    body = COMMENTS.sub(lambda m: "\n" * m[0].count("\n"), body)
+    body = re.sub(r"(?im)^[ \t]*(?:import|export)\s+.*$", "", body)
+    body = re.sub(r"(?i)<h([1-6])\b[^>]*>(.*?)</h\1>", r"## \2", body)
+    body = TAG.sub("", body)
+    result = ArticleBody()
+    references = False
+    row = None
+    tokens = MARKDOWN.parse(body)
+    for index, token in enumerate(tokens):
+        if token.type == "tr_open":
+            row = []
+            row_line = first_line + token.map[0]
+        elif token.type == "tr_close":
+            result.inspect_block(" ".join(row), row_line, table=True, references=references)
+            row = None
+        elif token.type == "inline":
+            parts = []
+            for child in token.children:
+                if child.type in ("link_open", "image"):
+                    url = child.attrGet("href") or child.attrGet("src")
+                    if url:
+                        result.links.append(url)
+                elif child.type in ("softbreak", "hardbreak"):
+                    parts.append(" ")
+                elif child.type == "text":
+                    parts.append(child.content)
+            text = "".join(parts)
+            # In [S1](url) the Markdown parser strips the citation brackets.
+            for sid in CITATION.findall(re.sub(r"`+[^`]*`+", "", token.content)):
+                if f"[{sid}]" not in text:
+                    text += f" [{sid}]"
+            if row is not None:
+                row.append(text)
+                continue
+            heading = tokens[index - 1].type == "heading_open"
+            if heading:
+                references = bool(re.search(SECTIONS["Official Sources"], text, re.I))
+            result.inspect_block(text, first_line + token.map[0],
+                                 heading=heading, references=references)
+    return result

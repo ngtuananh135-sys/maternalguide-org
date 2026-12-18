@@ -1,0 +1,37 @@
+export const SITE = {
+  name: 'MaternalGuide.org',
+  url: 'https://maternalguide.org',
+  tagline: 'Independent, non-profit, source-verified guides for US families — from planning a pregnancy to age 3.',
+};
+
+export const DISCLAIMER_VERSION = '1.0';
+
+export const STAGES = [
+  {
+    id: 'stage-1',
+    path: '/stage-1-before-pregnancy/',
+    name: 'Before Pregnancy',
+    short: 'Stage 1',
+    blurb: 'Checkups, vaccines, carrier screening, insurance, nutrition and medicines to sort out before you try to conceive.',
+    live: true,
+  },
+  { id: 'stage-2', path: null, name: 'Pregnancy', short: 'Stage 2', blurb: 'Trimester-by-trimester prenatal care, screenings and red flags.', live: false },
+  { id: 'stage-3', path: null, name: 'Postpartum (0–12 weeks)', short: 'Stage 3', blurb: 'Physical and mental recovery in the fourth trimester.', live: false },
+  { id: 'stage-4', path: null, name: 'Baby & Toddler (0–3 years)', short: 'Stage 4', blurb: 'Well-child visits, vaccines, milestones and illness guides.', live: false },
+] as const;
+
+export function stageById(id: string) {
+  return STAGES.find((s) => s.id === id);
+}
+
+export function guideUrl(stage: string, slug: string) {
+  const s = stageById(stage);
+  return `${s?.path ?? `/${stage}/`}${slug}/`;
+}
+
+export function formatDate(iso: string) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-US', {
+    year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
+  });
+}

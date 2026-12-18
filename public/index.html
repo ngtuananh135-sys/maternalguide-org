@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MaternalGuide.org — Non-Profit US Women's Health & Early Parenting Reference</title>
+  <meta name="description" content="Independent, non-profit, ad-free educational health reference for women and families in the United States — from pre-marriage and preconception through pregnancy, postpartum, and raising a child to age 3." />
+  <link rel="canonical" href="https://maternalguide.org/" />
+  <style>
+    :root {
+      --bg: #fafaf8;
+      --surface: #ffffff;
+      --text: #1c242b;
+      --muted: #52606d;
+      --accent: #1d6f63;
+      --accent-soft: #e7f4f1;
+      --border: #e2e8f0;
+      --warn-bg: #fff8eb;
+      --warn-border: #d97706;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11161a;
+        --surface: #1a2127;
+        --text: #edf2f7;
+        --muted: #a0aec0;
+        --accent: #4fd1b5;
+        --accent-soft: #15332d;
+        --border: #2d3748;
+        --warn-bg: #2a2112;
+        --warn-border: #f59e0b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.2; margin: 0 0 1rem; }
+    .lead { font-size: 1.125rem; color: var(--muted); margin: 0 0 2rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .card h2 { margin-top: 0; font-size: 1.2rem; color: var(--accent); }
+    .stages { display: grid; gap: 0.85rem; padding: 0; list-style: none; margin: 0; }
+    .stages li {
+      padding: 0.85rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg);
+    }
+    .stages strong { display: block; margin-bottom: 0.2rem; }
+    .disclaimer {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      padding: 1rem 1.25rem;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      margin-top: 2rem;
+    }
+    footer { margin-top: 2.5rem; font-size: 0.88rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 1.25rem; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Independent Non-Profit &bull; United States &bull; Ad-Free</span>
+    <h1>MaternalGuide.org</h1>
+    <p class="lead">
+      Evidence-synthesized health and practical preparation guides for women and families in the United States — from pre-marriage and preconception planning through pregnancy, postpartum recovery, and raising a child to age 3.
+    </p>
+
+    <section class="card">
+      <h2>What We Are Building (Phase 1 Launching Soon)</h2>
+      <ul class="stages">
+        <li>
+          <strong>Stage 1: Pre-Marriage &amp; Preconception (In Active Development)</strong>
+          Preconception health checkups, genetic carrier screening, CDC pre-pregnancy vaccine timelines, US maternity insurance planning (ACA, Employer, Medicaid, HSA/FSA), and nutrition/medication reviews.
+        </li>
+        <li>
+          <strong>Stage 2: Pregnancy (Trimester-by-Trimester)</strong>
+          Prenatal care schedules, routine screenings, warning signs, and US workplace/FMLA protections.
+        </li>
+        <li>
+          <strong>Stage 3: Postpartum / 4th Trimester (0–12 Weeks)</strong>
+          Maternal physical recovery, postpartum mental health support, urgent warning signs, and lactation guidance.
+        </li>
+        <li>
+          <strong>Stage 4: Infant &amp; Toddler Health (0–36 Months)</strong>
+          AAP well-child visits, CDC immunization schedules, developmental milestones, and practical symptom action guides.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Official US Sources Only</h2>
+      <p style="margin:0;">
+        Every clinical and insurance statement on MaternalGuide.org is cited directly to official US public health, clinical, and government guidelines, including <strong>CDC</strong>, <strong>ACOG</strong>, <strong>AAP</strong>, <strong>USPSTF</strong>, <strong>NIH / MedlinePlus</strong>, <strong>FDA</strong>, <strong>HealthCare.gov</strong>, <strong>Medicaid.gov</strong>, <strong>DOL</strong>, and <strong>IRS</strong>.
+      </p>
+    </section>
+
+    <aside class="disclaimer" role="note">
+      <strong>Educational Reference Only — Not Medical Advice.</strong>
+      MaternalGuide.org is an independent, non-profit educational resource synthesized strictly from official public US guidelines. It is not reviewed by a private physician board and does not replace care from a licensed healthcare provider. In an emergency, call <strong>911</strong>. For urgent maternal mental health support in the US, call or text <strong>988</strong> or <strong>1-833-TLC-MAMA (1-833-852-6262)</strong>.
+    </aside>
+
+    <footer>
+      &copy; 2026 MaternalGuide.org &mdash; Independent Non-Profit Educational Project. Zero ads, zero sponsorships.
+    </footer>
+  </main>
+</body>
+</html>

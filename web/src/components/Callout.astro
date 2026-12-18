@@ -1,0 +1,13 @@
+---
+interface Props { title?: string; tone?: 'info' | 'tip' }
+const { title, tone = 'info' } = Astro.props;
+---
+<aside class:list={[
+  'not-prose my-6 rounded-xl border-l-4 p-5 leading-relaxed [&_a.cite]:align-super [&_a.cite]:text-xs [&_a.cite]:font-semibold [&_p+p]:mt-2',
+  tone === 'tip'
+    ? 'border-brand-600 bg-brand-50 text-stone-800 dark:bg-brand-900/30 dark:text-stone-100 [&_a.cite]:text-brand-700 dark:[&_a.cite]:text-brand-300'
+    : 'border-sky-600 bg-sky-50 text-stone-800 dark:bg-sky-950/40 dark:text-stone-100 [&_a.cite]:text-sky-800 dark:[&_a.cite]:text-sky-300',
+]}>
+  {title && <p class="mb-1 font-semibold">{title}</p>}
+  <slot />
+</aside>
