@@ -1,0 +1,91 @@
+{
+  "evidence_pack_id": "ep-s3-postpartum-mental-health",
+  "stage": "stage-3",
+  "slug": "postpartum-mental-health",
+  "title": "Baby Blues vs. Postpartum Depression & Anxiety: Signs and US Support",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Postpartum Depression",
+      "url": "https://www.womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Postpartum Depression FAQs",
+      "url": "https://www.acog.org/womens-health/faqs/postpartum-depression",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Postpartum Depression",
+      "url": "https://medlineplus.gov/postpartumdepression.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What the baby blues are and how long they last",
+      "statement": "The 'baby blues' are common short-term feelings of sadness, crying, mood swings, and anxiety that typically start 2 to 3 days after childbirth and go away on their own within about 2 weeks without medical treatment.",
+      "key_numbers_or_timeframes": "Starts 2–3 days after birth; resolves within about 2 weeks",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "How postpartum depression differs from the baby blues",
+      "statement": "Postpartum depression is a serious, treatable medical condition—not a personal weakness. Unlike the baby blues, symptoms are more intense, last longer than 2 weeks, interfere with caring for yourself or your baby, and can begin anytime during the first year after giving birth.",
+      "key_numbers_or_timeframes": "Lasts longer than 2 weeks; can start anytime in the first year postpartum",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Common symptoms of postpartum depression and anxiety",
+      "statement": "Symptoms include persistent sadness, emptiness, or hopelessness; severe anxiety or panic; trouble sleeping even when the baby sleeps; feeling disconnected from the baby; loss of interest in usual activities; extreme fatigue; or feeling worthless or guilty.",
+      "key_numbers_or_timeframes": "Talk to a provider if symptoms last > 2 weeks or feel overwhelming at any time",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Effective treatments are available (including while breastfeeding)",
+      "statement": "Postpartum depression is treatable with talk therapy (counseling), support groups, and/or prescription medication. Many antidepressant medications can be used safely while breastfeeding—discuss options with your OB-GYN or mental health clinician.",
+      "key_numbers_or_timeframes": "Therapy, support, and breastfeeding-compatible medication options exist",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Postpartum psychosis is a rare medical emergency",
+      "statement": "Postpartum psychosis is a rare but severe emergency that can cause confusion, seeing or hearing things that are not there (hallucinations), paranoia, extreme agitation, or thoughts of harming yourself or your baby. It requires immediate emergency care (call 911).",
+      "key_numbers_or_timeframes": "Medical emergency — call 911 immediately",
+      "source_ids": ["S1", "S2", "S3"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Thoughts of harming yourself or your baby, hallucinations, severe confusion, or feeling out of touch with reality.",
+      "action": "Call 911 or go to the nearest emergency room immediately. You can also call or text 988 (Suicide & Crisis Lifeline) or call 1-833-TLC-MAMA (1-833-852-6262).",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "warning": "Sadness, anxiety, rage, or hopelessness lasting longer than 2 weeks after birth or making daily care hard.",
+      "action": "Contact your OB-GYN, primary care provider, or pediatrician right away for screening and treatment—do not wait until your next scheduled checkup.",
+      "source_ids": ["S1", "S2", "S3"]
+    }
+  ],
+  "provider_questions": [
+    "Can you screen me for postpartum depression and anxiety today?",
+    "Which therapists, support groups, or maternal mental health specialists in our area take my insurance?",
+    "If medication is recommended, which options are compatible with breastfeeding?",
+    "What warning signs should my partner or family watch for during the first year?"
+  ]
+}

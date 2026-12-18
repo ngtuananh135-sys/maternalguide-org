@@ -23,8 +23,22 @@ export const STAGES = [
     blurb: 'Trimester-by-trimester and week-by-week US prenatal visits, screenings, vaccines (Tdap & RSV), urgent warning signs, and leave rights.',
     live: true,
   },
-  { id: 'stage-3', path: null, name: 'Postpartum (0–12 weeks)', short: 'Stage 3', blurb: 'Physical and mental recovery in the fourth trimester.', live: false },
-  { id: 'stage-4', path: null, name: 'Baby & Toddler (0–3 years)', short: 'Stage 4', blurb: 'Well-child visits, vaccines, milestones and illness guides.', live: false },
+  {
+    id: 'stage-3',
+    path: '/stage-3-postpartum/',
+    name: 'Postpartum (0–12 weeks)',
+    short: 'Stage 3',
+    blurb: 'Fourth trimester recovery, ACOG 3-to-12-week checkups, urgent maternal warning signs, mental health support, and breastfeeding.',
+    live: true,
+  },
+  {
+    id: 'stage-4',
+    path: '/stage-4-baby-0-to-3/',
+    name: 'Baby & Toddler (0–3 years)',
+    short: 'Stage 4',
+    blurb: 'AAP safe sleep & well-child visits, CDC childhood vaccines, starting solids & allergens, fever emergency rules, and milestones.',
+    live: true,
+  },
 ] as const;
 
 export function stageById(id: string) {

@@ -1,0 +1,91 @@
+{
+  "evidence_pack_id": "ep-s4-fever-illness-and-milestones-0-to-3",
+  "stage": "stage-4",
+  "slug": "fever-illness-and-milestones-0-to-3",
+  "title": "Baby & Toddler Fever Rules (When to Call the Pediatrician) & CDC Milestones",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Fever and Your Baby: When to Call the Pediatrician",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Developmental Milestones (Learn the Signs. Act Early.)",
+      "url": "https://www.cdc.gov/act-early/milestones/index.html",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Toddler Development",
+      "url": "https://medlineplus.gov/toddlerdevelopment.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "CRITICAL RULE: Fever in babies under 3 months old (100.4°F / 38°C)",
+      "statement": "Per AAP guidance, if a baby is younger than 3 months (12 weeks) old and has a rectal temperature of 100.4°F (38°C) or higher, call your pediatrician or go to the emergency room immediately—even if the baby looks otherwise fine. Do not give fever-reducing medicine before a clinician evaluates a baby under 3 months.",
+      "key_numbers_or_timeframes": "Age < 3 months + temp >= 100.4°F (38°C) = IMMEDIATE medical evaluation",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "When to call the pediatrician for fever in ages 3 months to 3 years",
+      "statement": "For children 3 months and older, AAP advises calling the pediatrician if fever repeatedly rises above 104°F (40°C), lasts more than 24 hours in a child under age 2, lasts more than 3 days (72 hours) in a child age 2 or older, or is accompanied by symptoms like trouble breathing, stiff neck, severe headache, ear pain, unexplained rash, repeated vomiting/diarrhea, or signs of dehydration (very few wet diapers, no tears, dry mouth).",
+      "key_numbers_or_timeframes": "Temp > 104°F; > 24 hours if under age 2; > 3 days if age 2 or older",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Fever medicine safety rules for babies and toddlers",
+      "statement": "Never give aspirin to children or teenagers because of the risk of Reye syndrome. Ibuprofen is only for children 6 months of age and older. Always dose acetaminophen or ibuprofen by your child's current weight—not age—and confirm dosing with your pediatrician.",
+      "key_numbers_or_timeframes": "No aspirin; no ibuprofen under 6 months; dose strictly by weight",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Tracking CDC developmental milestones from 2 months to 3 years",
+      "statement": "CDC's 'Learn the Signs. Act Early.' program provides age-by-age milestone checklists (2m, 4m, 6m, 9m, 12m, 15m, 18m, 2y, 30m, and 3y) across four areas: social/emotional, language/communication, cognitive (learning/problem-solving), and movement/physical development.",
+      "key_numbers_or_timeframes": "Checklists aligned to well-child visits from 2 months through 3 years",
+      "source_ids": ["S2", "S3"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Acting early on developmental concerns",
+      "statement": "You do not need a doctor's referral to request a free developmental evaluation through your state's Early Intervention program for children under age 3. Acting early helps children build skills much faster than waiting to 'see if they catch up.'",
+      "key_numbers_or_timeframes": "Free state Early Intervention evaluations available for children under age 3",
+      "source_ids": ["S2"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby under 3 months old with a rectal temperature of 100.4°F (38°C) or higher.",
+      "action": "Call your pediatrician immediately or go straight to the emergency room—do not wait until morning.",
+      "source_ids": ["S1"]
+    },
+    {
+      "warning": "Any age: trouble breathing (ribs pulling in, fast breathing), blue lips, seizure, stiff neck, extreme limpness or inability to wake, purple/non-fading rash, or severe dehydration (no wet diaper for 8+ hours).",
+      "action": "Call 911 or go to the nearest emergency room immediately.",
+      "source_ids": ["S1"]
+    }
+  ],
+  "provider_questions": [
+    "Based on my child's current weight, what is the exact milliliter dose of infant acetaminophen (and ibuprofen if over 6 months)?",
+    "What is the best thermometer method to use for my child's age (rectal for babies under 3 months)?",
+    "Which after-hours nurse line or pediatric urgent care center do you recommend if my child gets a fever at night?",
+    "If I notice a milestone delay in speech, movement, or social interaction, how do we connect with our state's Early Intervention program?"
+  ]
+}

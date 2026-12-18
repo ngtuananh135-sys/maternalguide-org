@@ -1,0 +1,83 @@
+{
+  "evidence_pack_id": "ep-s4-feeding-solids-and-allergens",
+  "stage": "stage-4",
+  "slug": "feeding-solids-and-allergens",
+  "title": "Starting Solid Foods, Allergens & Foods to Avoid Under Age 1 (CDC & AAP)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Starting Solid Foods",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Foods and Drinks to Avoid or Limit (Infant & Toddler Nutrition)",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "When to start solid foods (around 6 months)",
+      "statement": "AAP and CDC recommend introducing solid foods around 6 months of age (not before 4 months) when a baby shows developmental readiness signs: good head and neck control, sitting up with support, bringing objects to the mouth, and showing interest in food.",
+      "key_numbers_or_timeframes": "Around 6 months of age (never before 4 months)",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "NEVER give honey before 12 months (infant botulism)",
+      "statement": "CDC and AAP strictly advise NEVER giving honey—raw, cooked, or baked into foods—to any baby younger than 12 months old. Honey can contain Clostridium botulinum spores that cause infant botulism, a rare but life-threatening illness.",
+      "key_numbers_or_timeframes": "Zero honey before 12 months (1 year) of age",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "No cow's milk as main drink before 12 months & limit juice/added sugar",
+      "statement": "Do not give regular cow's milk or fortified soy beverages as a main drink before 12 months of age (stick to breast milk or infant formula). Avoid added sugars and sugar-sweetened drinks under age 2, and avoid fruit juice completely before age 1.",
+      "key_numbers_or_timeframes": "No cow's milk as main drink or juice before 12 months; avoid added sugars under age 2",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Introducing common food allergens",
+      "statement": "AAP notes there is no need to delay common allergenic foods (such as smooth thinned peanut butter, eggs, yogurt, fish, soy, wheat, sesame) beyond around 6 months when starting solids—introducing them early in baby-safe textures may help reduce allergy risk. Babies with severe eczema or egg allergy should discuss peanut introduction timing with their pediatrician.",
+      "key_numbers_or_timeframes": "Introduce in baby-safe textures around 6 months (consult pediatrician first if severe eczema)",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Preventing choking in babies and toddlers",
+      "statement": "Always serve foods in soft, small, age-appropriate pieces while your child is seated upright and supervised. Avoid top choking hazards for infants and young toddlers such as whole grapes, whole nuts, popcorn, hot dog rounds, raw hard vegetables, chunks of meat or cheese, and thick globs of peanut butter.",
+      "key_numbers_or_timeframes": "Cut round/firm foods small and avoid hard choking hazards under age 3–4",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Signs of a severe allergic reaction (anaphylaxis) after trying a food: hives spreading over the body, swelling of lips/face/tongue, vomiting, coughing/wheezing, or trouble breathing.",
+      "action": "Call 911 immediately.",
+      "source_ids": ["S1"]
+    },
+    {
+      "warning": "Silent gagging with inability to cough, cry, or breathe (choking), or weakness/poor feeding/constipation in an infant under 12 months after possible honey exposure.",
+      "action": "Call 911 immediately for choking; seek emergency medical care immediately for suspected infant botulism.",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "provider_questions": [
+    "Is my baby showing all the readiness signs to start solid foods now?",
+    "Because of our family allergy history or my baby's eczema, how should we introduce peanuts and eggs safely?",
+    "How much water should my baby drink once they start solid foods at 6 months, and when do we transition to whole cow's milk at 12 months?",
+    "Does my baby need extra iron-rich foods or vitamin D supplements alongside solid foods?"
+  ]
+}

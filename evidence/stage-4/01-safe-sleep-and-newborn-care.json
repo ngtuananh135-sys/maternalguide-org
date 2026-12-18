@@ -1,0 +1,99 @@
+{
+  "evidence_pack_id": "ep-s4-safe-sleep-and-newborn-care",
+  "stage": "stage-4",
+  "slug": "safe-sleep-and-newborn-care",
+  "title": "Safe Sleep (AAP ABCs), Car Seats & Newborn Safety Essentials",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "A Parent's Guide to Safe Sleep",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "NIH Safe to Sleep (NICHD)",
+      "title": "Safe Sleep Environment for Baby",
+      "url": "https://safetosleep.nichd.nih.gov/reduce-risk/safe-sleep-environment",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Car Safety Seats: Information for Families",
+      "url": "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Infant and Newborn Care",
+      "url": "https://medlineplus.gov/infantandnewborncare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Safe sleep basics: back to sleep on a firm, flat surface",
+      "statement": "To reduce the risk of Sudden Infant Death Syndrome (SIDS) and sleep-related infant deaths, AAP and NIH recommend placing babies on their backs for every sleep (naps and nighttime) until age 1, on a firm, flat, non-inclined sleep surface such as a safety-approved crib, bassinet, or play yard with only a fitted sheet.",
+      "key_numbers_or_timeframes": "On their back for every sleep until 1 year of age",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Keep the crib completely bare (no loose bedding or toys)",
+      "statement": "Keep all soft objects and loose items out of the baby's sleep area: no loose blankets, pillows, crib bumpers, quilts, comforters, or stuffed toys. Avoid letting babies sleep on couches, armchairs, or inclined products.",
+      "key_numbers_or_timeframes": "Empty sleep surface with fitted sheet only",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Room-sharing without bed-sharing",
+      "statement": "AAP recommends room-sharing—keeping the baby's own separate crib or bassinet in the parents' bedroom close to the bed—for at least the first 6 months. Bed-sharing (sleeping in the same bed with a baby) significantly increases the risk of suffocation and SIDS.",
+      "key_numbers_or_timeframes": "Room-share on separate surfaces for at least the first 6 months",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Rear-facing car seat safety",
+      "statement": "AAP recommends that all infants and toddlers ride in a rear-facing car safety seat as long as possible, until they reach the highest weight or height limit allowed by their car seat manufacturer.",
+      "key_numbers_or_timeframes": "Rear-facing until reaching the car seat's maximum rear-facing height or weight limit",
+      "source_ids": ["S3"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Newborn care basics (jaundice & umbilical cord)",
+      "statement": "Newborns are checked closely in the first week for jaundice (yellowing of the skin or eyes) and feeding/weight gain. Keep the umbilical cord stump clean and dry until it falls off naturally, and avoid smoke exposure in the home.",
+      "key_numbers_or_timeframes": "Watch closely in the first 1–2 weeks after birth",
+      "source_ids": ["S1", "S4"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A newborn has trouble breathing, turns blue/pale, is limp or impossible to wake, or stops breathing.",
+      "action": "Call 911 immediately.",
+      "source_ids": ["S4"]
+    },
+    {
+      "warning": "Yellowing of the skin or whites of the eyes (jaundice) spreads downward or worsens, the umbilical stump develops redness/foul odor/pus, or the baby has very few wet diapers.",
+      "action": "Contact your pediatrician the same day for evaluation.",
+      "source_ids": ["S4"]
+    }
+  ],
+  "provider_questions": [
+    "Does our bassinet or crib setup meet current AAP safe sleep standards?",
+    "When should we stop swaddling our baby (such as at the first signs of attempting to roll)?",
+    "Where can we get our infant car seat installation checked by a certified child passenger safety technician?",
+    "What signs of newborn jaundice or dehydration mean we should call the office right away?"
+  ]
+}

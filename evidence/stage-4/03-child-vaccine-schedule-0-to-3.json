@@ -1,0 +1,91 @@
+{
+  "evidence_pack_id": "ep-s4-child-vaccine-schedule-0-to-3",
+  "stage": "stage-4",
+  "slug": "child-vaccine-schedule-0-to-3",
+  "title": "US Childhood Vaccine Schedule (Birth to Age 3): CDC Guide for Parents",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Child and Adolescent Immunization Schedule by Age",
+      "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+      "published_or_updated": "2025-07-02",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Childhood Vaccines",
+      "url": "https://medlineplus.gov/childhoodvaccines.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "RSV Vaccine Clinical Guidance for Pregnant People (and Infant RSV Antibody)",
+      "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/pregnant-people.html",
+      "published_or_updated": "2024-08-30",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Birth to 1 month immunizations (HepB & RSV protection)",
+      "statement": "CDC recommends the first dose of Hepatitis B (HepB) vaccine at birth (and a second dose at 1 to 2 months). For babies born during or entering RSV season whose mother did not receive the maternal RSV vaccine at least 14 days before birth, CDC recommends an infant RSV antibody immunization (such as nirsevimab).",
+      "key_numbers_or_timeframes": "Birth: HepB dose 1 (+ seasonal RSV antibody if not protected via maternal vaccine)",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "2, 4, and 6 months core infant series",
+      "statement": "During the 2-month, 4-month, and 6-month well-child visits, the CDC schedule includes core infant vaccines protecting against diphtheria/tetanus/whooping cough (DTaP), Haemophilus influenzae type b (Hib), pneumococcal disease (PCV), polio (IPV), and rotavirus (RV), plus the third HepB dose between 6 and 18 months.",
+      "key_numbers_or_timeframes": "Core series at 2, 4, and 6 months of age",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Annual flu vaccine starting at 6 months",
+      "statement": "Starting at 6 months of age, CDC recommends a yearly seasonal flu vaccine. Children aged 6 months through 8 years getting a flu vaccine for the first time typically need 2 doses spaced at least 4 weeks apart in their first season.",
+      "key_numbers_or_timeframes": "Yearly starting at 6 months (2 doses 4+ weeks apart in first flu season)",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "12 to 18 months vaccines (MMR, Varicella, HepA & boosters)",
+      "statement": "Between 12 and 15 months, CDC recommends the first doses of MMR (measles, mumps, rubella) and Varicella (chickenpox), along with Hib and PCV boosters. Between 12 and 23 months, children receive the 2-dose Hepatitis A (HepA) series (spaced at least 6 months apart), and a 4th DTaP booster between 15 and 18 months.",
+      "key_numbers_or_timeframes": "12–15 months: MMR, Varicella, Hib/PCV boosters; 12–23 months: 2-dose HepA; 15–18 months: DTaP dose 4",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Catch-up schedules if a dose is missed",
+      "statement": "If your child misses a scheduled vaccine appointment, you do not have to start the series over—CDC provides catch-up schedules so your pediatrician can simply pick up where you left off.",
+      "key_numbers_or_timeframes": "Never need to restart an interrupted vaccine series",
+      "source_ids": ["S1"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Signs of a severe allergic reaction shortly after a vaccine: hives, swelling of the face or throat, trouble breathing, or extreme weakness/unresponsiveness.",
+      "action": "Call 911 or seek emergency medical care immediately.",
+      "source_ids": ["S2"]
+    },
+    {
+      "warning": "High fever, inconsolable crying for hours, or unusual drowsiness after vaccination.",
+      "action": "Contact your child's pediatrician promptly for guidance.",
+      "source_ids": ["S2"]
+    }
+  ],
+  "provider_questions": [
+    "Which specific vaccines are scheduled at today's visit, and can I get a printed immunization record for daycare or my files?",
+    "Does my baby qualify for the seasonal RSV antibody immunization (nirsevimab) this fall or winter?",
+    "What normal mild side effects (such as a sore leg or low fever) should I expect, and what comfort steps do you recommend?",
+    "If my child has a mild cold on appointment day, should we still come in for scheduled vaccines?"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "evidence_pack_id": "ep-s4-well-child-visits-0-to-3",
+  "stage": "stage-4",
+  "slug": "well-child-visits-0-to-3",
+  "title": "US Well-Child Visit Schedule (Birth to Age 3): AAP Checkup Timeline",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Developmental Milestones (Learn the Signs. Act Early.)",
+      "url": "https://www.cdc.gov/act-early/milestones/index.html",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Toddler Development",
+      "url": "https://medlineplus.gov/toddlerdevelopment.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Standard AAP well-child visit schedule (birth to age 3)",
+      "statement": "The American Academy of Pediatrics (AAP) recommends routine well-child checkups even when your child is healthy: first-week visit (3 to 5 days old), 1 month, 2 months, 4 months, 6 months, 9 months, 12 months, 15 months, 18 months, 24 months (2 years), 30 months (2.5 years), and 3 years.",
+      "key_numbers_or_timeframes": "12 routine visits from newborn week through age 3",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "What pediatricians check at well-child visits",
+      "statement": "At each well-child visit, the pediatrician measures length/height, weight, and head circumference on growth charts, performs a head-to-toe physical exam, gives scheduled vaccines, reviews nutrition and sleep, and answers parent questions.",
+      "key_numbers_or_timeframes": "Every routine checkup from newborn through age 3",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Developmental and autism screening milestones",
+      "statement": "Pediatricians track development at every visit and use formal developmental screening questionnaires at 9 months, 18 months, and 30 months, plus specific autism spectrum disorder screening at 18 months and 24 months. Parents can also track skills using CDC's milestone checklists.",
+      "key_numbers_or_timeframes": "General developmental screens: 9m, 18m, 30m; Autism screens: 18m & 24m",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Why well-child visits matter even when a child is healthy",
+      "statement": "Routine well-child visits allow pediatricians to catch subtle growth, vision, hearing, lead, anemia, or developmental concerns early—when early intervention services are most effective.",
+      "key_numbers_or_timeframes": "Keep routine visits even when your child seems completely healthy",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Your child loses skills they once had (regression), does not respond to their name or sounds, or you feel worried about how they move, play, speak, or interact.",
+      "action": "Do not wait for the next scheduled well-child visit—contact your pediatrician right away and ask about developmental screening or your state's free early intervention program.",
+      "source_ids": ["S2", "S3"]
+    }
+  ],
+  "provider_questions": [
+    "How is my child's weight, length, and head circumference tracking on the growth curve?",
+    "Which vaccines or routine blood screenings (such as anemia or lead) are scheduled at today's visit or the next one?",
+    "When should my child have their first dental checkup (typically by age 1 or within 6 months of the first tooth)?",
+    "If I have a question about speech, walking, or behavior between visits, how should I contact your office?"
+  ]
+}

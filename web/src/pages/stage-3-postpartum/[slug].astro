@@ -1,0 +1,18 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import AtAGlance from '../../components/AtAGlance.astro';
+import RedFlags from '../../components/RedFlags.astro';
+import Callout from '../../components/Callout.astro';
+import ProviderQuestions from '../../components/ProviderQuestions.astro';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides', (e) => e.data.stage === 'stage-3');
+  return guides.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<ArticleLayout entry={entry}>
+  <Content components={{ AtAGlance, RedFlags, Callout, ProviderQuestions }} />
+</ArticleLayout>

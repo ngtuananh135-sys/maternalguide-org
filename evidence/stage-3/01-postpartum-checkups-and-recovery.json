@@ -1,0 +1,84 @@
+{
+  "evidence_pack_id": "ep-s3-postpartum-checkups-and-recovery",
+  "stage": "stage-3",
+  "slug": "postpartum-checkups-and-recovery",
+  "title": "Postpartum Recovery & Checkups (0–12 Weeks): The Fourth Trimester Guide",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Committee Opinion No. 736: Optimizing Postpartum Care",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care",
+      "published_or_updated": "2018-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Recovering from Birth",
+      "url": "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Postpartum Care",
+      "url": "https://medlineplus.gov/postpartumcare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "ACOG Fourth Trimester postpartum visit schedule (3 weeks & 12 weeks)",
+      "statement": "ACOG recommends ongoing postpartum care rather than a single 6-week visit: all women should have an initial contact with their OB-GYN or maternal care provider within the first 3 weeks after birth, followed by ongoing care as needed, and a comprehensive postpartum visit no later than 12 weeks after birth.",
+      "key_numbers_or_timeframes": "Initial contact within first 3 weeks; comprehensive postpartum visit no later than 12 weeks after birth",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "What the comprehensive postpartum visit covers",
+      "statement": "The comprehensive postpartum visit evaluates physical healing (vaginal tears or C-section incision), mood and emotional well-being, infant feeding, sleep and fatigue, sexuality, contraception and future birth spacing, and management of chronic health conditions such as high blood pressure or gestational diabetes.",
+      "key_numbers_or_timeframes": "No later than 12 weeks postpartum",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Normal physical recovery after vaginal birth or C-section",
+      "statement": "Common postpartum recovery symptoms include vaginal bleeding and discharge (lochia) that gradually lightens over several weeks, abdominal cramping as the uterus shrinks, soreness around vaginal tears or a C-section incision, breast engorgement, and fatigue. Recovery from a C-section is major abdominal surgery and typically takes longer than an uncomplicated vaginal birth.",
+      "key_numbers_or_timeframes": "First 6 to 12 weeks after birth",
+      "source_ids": ["S2", "S3"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Extra early follow-up for high blood pressure or pregnancy complications",
+      "statement": "Women who had high blood pressure or preeclampsia during pregnancy, a C-section, severe tearing, or gestational diabetes need closer early follow-up after hospital discharge—often a blood pressure check within days of going home.",
+      "key_numbers_or_timeframes": "Early follow-up within days to 3 weeks after discharge if high-risk",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Soaking through one or more pads in an hour, passing blood clots larger than an egg, or a C-section incision that becomes red, swollen, opens up, or oozes pus.",
+      "action": "Contact your OB-GYN or go to urgent/emergency care immediately.",
+      "source_ids": ["S2", "S3"]
+    },
+    {
+      "warning": "Fever of 100.4°F or higher, foul-smelling vaginal discharge, severe headache, vision changes, chest pain, or leg swelling/pain.",
+      "action": "Seek urgent medical care right away and state immediately that you gave birth recently.",
+      "source_ids": ["S2", "S3"]
+    }
+  ],
+  "provider_questions": [
+    "When is my initial check-in within the first 3 weeks, and when should I schedule my comprehensive visit before 12 weeks?",
+    "When is it safe for me to resume exercise, heavy lifting, and sexual activity based on my delivery?",
+    "Which birth control options are safe if I am breastfeeding, and what birth spacing do you recommend before another pregnancy?",
+    "If I had gestational diabetes or high blood pressure during pregnancy, what follow-up lab or blood pressure checks do I need postpartum?"
+  ]
+}

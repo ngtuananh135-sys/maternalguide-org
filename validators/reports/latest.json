@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T10:22:37.536358+00:00",
+  "generated_at": "2026-12-18T10:33:53.711544+00:00",
   "scope": "site",
   "status": "PASS",
   "summary": {
-    "files": 22,
-    "evidence_packs": 10,
-    "articles": 10,
-    "unique_urls": 52,
+    "files": 40,
+    "evidence_packs": 19,
+    "articles": 19,
+    "unique_urls": 74,
     "errors": 0,
     "warnings": 0
   },
@@ -79,6 +79,69 @@
       "sources": 4,
       "next_review_due": "2027-06-18",
       "verified_claims": 4,
+      "red_flags": 2
+    },
+    "evidence/stage-3/01-postpartum-checkups-and-recovery.json": {
+      "evidence_pack_id": "ep-s3-postpartum-checkups-and-recovery",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 4,
+      "red_flags": 2
+    },
+    "evidence/stage-3/02-postpartum-warning-signs.json": {
+      "evidence_pack_id": "ep-s3-postpartum-warning-signs",
+      "sources": 3,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 4,
+      "red_flags": 2
+    },
+    "evidence/stage-3/03-postpartum-mental-health.json": {
+      "evidence_pack_id": "ep-s3-postpartum-mental-health",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/04-breastfeeding-and-lactation-rights.json": {
+      "evidence_pack_id": "ep-s3-breastfeeding-and-lactation-rights",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 4,
+      "red_flags": 2
+    },
+    "evidence/stage-4/01-safe-sleep-and-newborn-care.json": {
+      "evidence_pack_id": "ep-s4-safe-sleep-and-newborn-care",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/02-well-child-visits-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-well-child-visits-0-to-3",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 4,
+      "red_flags": 1
+    },
+    "evidence/stage-4/03-child-vaccine-schedule-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-child-vaccine-schedule-0-to-3",
+      "sources": 3,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/04-feeding-solids-and-allergens.json": {
+      "evidence_pack_id": "ep-s4-feeding-solids-and-allergens",
+      "sources": 2,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/05-fever-illness-and-milestones-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-fever-illness-and-milestones-0-to-3",
+      "sources": 3,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
       "red_flags": 2
     },
     "content/stage-1/genetic-carrier-screening.mdx": {
@@ -216,6 +279,106 @@
       "evidence_pack_id": "ep-s2-third-trimester-weeks-28-to-40",
       "sources": 6
     },
+    "content/stage-3/breastfeeding-and-lactation-rights.mdx": {
+      "flesch_kincaid_grade": 7.22,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-breastfeeding-and-lactation-rights",
+      "sources": 4
+    },
+    "content/stage-3/postpartum-checkups-and-recovery.mdx": {
+      "flesch_kincaid_grade": 6.24,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-postpartum-checkups-and-recovery",
+      "sources": 3
+    },
+    "content/stage-3/postpartum-mental-health.mdx": {
+      "flesch_kincaid_grade": 6.49,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-postpartum-mental-health",
+      "sources": 3
+    },
+    "content/stage-3/postpartum-warning-signs.mdx": {
+      "flesch_kincaid_grade": 5.5,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s3-postpartum-warning-signs",
+      "sources": 3
+    },
+    "content/stage-4/child-vaccine-schedule-0-to-3.mdx": {
+      "flesch_kincaid_grade": 6.0,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s4-child-vaccine-schedule-0-to-3",
+      "sources": 3
+    },
+    "content/stage-4/feeding-solids-and-allergens.mdx": {
+      "flesch_kincaid_grade": 5.8,
+      "citations": [
+        "S1",
+        "S2"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-feeding-solids-and-allergens",
+      "sources": 2
+    },
+    "content/stage-4/fever-illness-and-milestones-0-to-3.mdx": {
+      "flesch_kincaid_grade": 7.24,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s4-fever-illness-and-milestones-0-to-3",
+      "sources": 3
+    },
+    "content/stage-4/safe-sleep-and-newborn-care.mdx": {
+      "flesch_kincaid_grade": 5.0,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-safe-sleep-and-newborn-care",
+      "sources": 4
+    },
+    "content/stage-4/well-child-visits-0-to-3.mdx": {
+      "flesch_kincaid_grade": 6.13,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-well-child-visits-0-to-3",
+      "sources": 3
+    },
     "content/tools/insurance-readiness.json": {},
     "content/tools/preconception-checklist.json": {}
   },
@@ -223,7 +386,27 @@
   "warnings": [],
   "check_links": true,
   "links": {
+    "https://medlineplus.gov/breastfeeding.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://medlineplus.gov/childhoodvaccines.html": {
+      "status": 200,
+      "cached": true
+    },
     "https://medlineplus.gov/genetics/understanding/testing/uses/": {
+      "status": 200,
+      "cached": true
+    },
+    "https://medlineplus.gov/infantandnewborncare.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://medlineplus.gov/postpartumcare.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://medlineplus.gov/postpartumdepression.html": {
       "status": 200,
       "cached": true
     },
@@ -239,6 +422,14 @@
       "status": 200,
       "cached": true
     },
+    "https://medlineplus.gov/toddlerdevelopment.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://safetosleep.nichd.nih.gov/reduce-risk/safe-sleep-environment": {
+      "status": 200,
+      "cached": true
+    },
     "https://webapps.dol.gov/elaws/ebsa/health/67.asp": {
       "status": 200,
       "cached": true
@@ -248,6 +439,14 @@
       "cached": true
     },
     "https://womenshealth.gov/pregnancy/you-get-pregnant/preconception-health": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care": {
+      "status": 200,
+      "cached": false
+    },
+    "https://www.acog.org/womens-health/faqs/breastfeeding-your-baby": {
       "status": 200,
       "cached": true
     },
@@ -267,6 +466,10 @@
       "status": 200,
       "cached": true
     },
+    "https://www.acog.org/womens-health/faqs/postpartum-depression": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy": {
       "status": 200,
       "cached": true
@@ -276,6 +479,10 @@
       "cached": true
     },
     "https://www.acog.org/womens-health/faqs/ultrasound-exams": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/act-early/milestones/index.html": {
       "status": 200,
       "cached": true
     },
@@ -308,6 +515,10 @@
       "cached": true
     },
     "https://www.cdc.gov/hpv/hcp/vaccination-considerations/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html": {
       "status": 200,
       "cached": true
     },
@@ -367,6 +578,10 @@
       "status": 200,
       "cached": true
     },
+    "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.dol.gov/agencies/ebsa/workers-and-families/childbirth-and-adoption": {
       "status": 200,
       "cached": true
@@ -403,6 +618,26 @@
       "status": 200,
       "cached": true
     },
+    "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.irs.gov/publications/p502": {
       "status": 200,
       "cached": true
@@ -415,11 +650,27 @@
       "status": 200,
       "cached": true
     },
+    "https://www.ncbi.nlm.nih.gov/books/NBK501922/": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.ncbi.nlm.nih.gov/books/NBK583013/": {
       "status": 200,
       "cached": true
     },
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.womenshealth.gov/breastfeeding": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth": {
       "status": 200,
       "cached": true
     },

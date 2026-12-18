@@ -1,0 +1,92 @@
+{
+  "evidence_pack_id": "ep-s3-breastfeeding-and-lactation-rights",
+  "stage": "stage-3",
+  "slug": "breastfeeding-and-lactation-rights",
+  "title": "Breastfeeding Basics, Safe Medications (LactMed) & Mastitis Warning Signs",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Breastfeeding Your Baby",
+      "url": "https://www.acog.org/womens-health/faqs/breastfeeding-your-baby",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Breastfeeding",
+      "url": "https://www.womenshealth.gov/breastfeeding",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Breastfeeding",
+      "url": "https://medlineplus.gov/breastfeeding.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — NIH LactMed (NCBI Bookshelf)",
+      "title": "Drugs and Lactation Database (LactMed)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK501922/",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Recommended duration of exclusive breastfeeding",
+      "statement": "Major US medical organizations including ACOG and OWH recommend exclusive breastfeeding for about the first 6 months of life, followed by continued breastfeeding alongside solid foods for at least 1 year and as long as mutually desired by parent and child.",
+      "key_numbers_or_timeframes": "Exclusive breastfeeding for about 6 months; continued alongside solids for 1+ year",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Early feeding and getting lactation support",
+      "statement": "Newborns typically feed frequently (often 8 to 12 times in 24 hours in the early weeks). Early skin-to-skin contact and working with a certified lactation consultant or your healthcare provider can help resolve latch pain, engorgement, or low-supply concerns.",
+      "key_numbers_or_timeframes": "Newborns often feed 8–12 times per 24 hours",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Checking medication safety while breastfeeding (NIH LactMed)",
+      "statement": "Most common prescription and over-the-counter medicines can be taken safely while breastfeeding, though a small number require caution or alternatives. The National Library of Medicine maintains the free, peer-reviewed LactMed database so clinicians and parents can check official evidence on specific drugs during lactation.",
+      "key_numbers_or_timeframes": "Always confirm medications with your provider or pharmacist using LactMed",
+      "source_ids": ["S1", "S4"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Recognizing mastitis (breast infection)",
+      "statement": "Mastitis is an inflammation or infection of the breast that causes a painful, warm, red or swollen area on the breast along with flu-like symptoms such as fever (100.4°F or higher) and chills. Prompt medical evaluation is important—antibiotics may be needed if a bacterial infection is present.",
+      "key_numbers_or_timeframes": "Fever >= 100.4°F with painful, warm, or red breast area",
+      "source_ids": ["S1", "S2", "S3"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Fever of 100.4°F or higher, chills, body aches, and a hot, red, or very painful area on your breast.",
+      "action": "Contact your OB-GYN or primary care provider promptly to evaluate for mastitis and whether antibiotics are needed.",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "warning": "Your newborn has very few wet diapers, seems overly sleepy or hard to wake for feeds, or is not gaining weight as expected.",
+      "action": "Contact your baby's pediatrician right away to check feeding and hydration.",
+      "source_ids": ["S2", "S3"]
+    }
+  ],
+  "provider_questions": [
+    "Does my health insurance cover a breast pump and visits with a certified lactation consultant?",
+    "How many wet and dirty diapers per day should I see in my baby's first two weeks?",
+    "Does my breastfed baby need daily vitamin D drops, and when should we start?",
+    "Are my current medications safe to continue while breastfeeding according to NIH LactMed?"
+  ]
+}
