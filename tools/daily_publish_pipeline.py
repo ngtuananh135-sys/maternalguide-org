@@ -206,7 +206,7 @@ def phase_publish(
         if codex_exe:
             prompt = build_codex_prompt(brief_rel, mdx_rel, brief)
             codex_proc = run_step(
-                [codex_exe, "exec", "--full-auto", "-C", str(ROOT), "-"],
+                [codex_exe, "exec", "-s", "workspace-write", "-C", str(ROOT), "-"],
                 stdin_text=prompt,
                 timeout=420,
                 label="Gate 4A: Codex Verification",
