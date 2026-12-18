@@ -64,7 +64,7 @@ export const FEATURED_TOPICS = [
     href: '/stage-4-baby-0-to-3/child-vaccine-schedule-0-to-3/',
     image: '/images/topic-vaccines.jpg',
     imageAlt: 'Friendly pediatrician smiling with a healthy baby and parent in a bright clinic',
-    bandClass: 'from-brand-900/85 via-brand-800/75 to-brand-800/55',
+    bandClass: 'from-brand-900/90 via-brand-900/65 to-transparent',
     tag: 'Immunizations',
   },
   {
@@ -73,7 +73,7 @@ export const FEATURED_TOPICS = [
     href: '/stage-4-baby-0-to-3/safe-sleep-and-newborn-care/',
     image: '/images/topic-sleep-care.jpg',
     imageAlt: 'Newborn baby sleeping safely on their back in a bare wooden crib',
-    bandClass: 'from-sage-700/85 via-sage-600/75 to-sage-600/55',
+    bandClass: 'from-sage-700/90 via-sage-700/65 to-transparent',
     tag: 'AAP Safe Sleep',
   },
   {
@@ -82,7 +82,7 @@ export const FEATURED_TOPICS = [
     href: '/stage-4-baby-0-to-3/feeding-solids-and-allergens/',
     image: '/images/topic-nutrition.jpg',
     imageAlt: 'Wholesome bowls of fresh berries, avocado, leafy greens, and steamed vegetables',
-    bandClass: 'from-amber-600/85 via-amber-500/75 to-amber-500/55',
+    bandClass: 'from-amber-600/90 via-amber-600/65 to-transparent',
     tag: 'Nutrition',
   },
   {
@@ -91,7 +91,7 @@ export const FEATURED_TOPICS = [
     href: '/stage-2-pregnancy/prenatal-visit-schedule/',
     image: '/images/stage-2-pregnancy.jpg',
     imageAlt: 'Expectant mother in warm sunlight resting hands on her belly',
-    bandClass: 'from-slate-900/85 via-slate-800/75 to-slate-800/55',
+    bandClass: 'from-slate-900/90 via-slate-900/65 to-transparent',
     tag: 'Prenatal Care',
   },
 ] as const;

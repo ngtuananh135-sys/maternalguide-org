@@ -5,7 +5,14 @@ import GuideCard from '../components/GuideCard.astro';
 import ToolLinks from '../components/tools/ToolLinks.astro';
 import { SITE, STAGES, FEATURED_TOPICS } from '../lib/site';
 
-const guides = (await getCollection('guides')).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const guides = await getCollection('guides', (entry) => entry.data.audit_status === 'verified');
+const essentials = [
+  'preconception-checkup', 'nutrition-and-medications',
+  'prenatal-visit-schedule', 'pregnancy-red-flags-and-workplace-rights',
+  'postpartum-checkups-and-recovery', 'postpartum-warning-signs',
+  'safe-sleep-and-newborn-care', 'well-child-visits-0-to-3',
+];
+const featured = essentials.flatMap((slug) => guides.filter((guide) => guide.data.slug === slug));
 const jsonLd = [{
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -74,7 +81,7 @@ const jsonLd = [{
           Choose your family's stage
         </h2>
       </div>
-      <p class="text-sm text-slate-600 dark:text-slate-400">4 complete stages · 19 verified US guides</p>
+      <p class="text-sm text-slate-600 dark:text-slate-400">4 complete stages · {guides.length} verified US guides</p>
     </div>
 
     <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -105,7 +112,7 @@ const jsonLd = [{
             </h3>
             <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{s.blurb}</p>
             <p class="mt-3 inline-flex items-center gap-1 text-xs font-bold text-brand-700 dark:text-brand-300">
-              View stage guides <span class="arrow-glide" aria-hidden="true">→</span>
+              Live &middot; {guides.filter((guide) => guide.data.stage === s.id).length} Verified Guides <span class="arrow-glide" aria-hidden="true">→</span>
             </p>
           </div>
         </li>
@@ -142,7 +149,7 @@ const jsonLd = [{
               class="card-zoom-img h-full w-full object-cover"
             />
             <div
-              class:list={['absolute inset-x-0 bottom-0 bg-gradient-to-t p-4 pt-12 text-white', topic.bandClass]}
+              class:list={['absolute inset-x-0 bottom-0 bg-gradient-to-t p-3.5 pt-8 text-white', topic.bandClass]}
             >
               <span class="inline-block rounded-full bg-white/20 px-2 py-0.5 text-[0.68rem] font-semibold tracking-wide backdrop-blur-xs">
                 {topic.tag}
@@ -161,31 +168,18 @@ const jsonLd = [{
   <!-- Interactive Planning Tools -->
   <ToolLinks includeStageTrackers />
 
-  <!-- All Guides with Lightweight Stage Filter Pills -->
-  <section aria-labelledby="latest" class="mt-14">
-    <div class="flex flex-wrap items-end justify-between gap-4">
-      <div>
-        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300">Complete Library</p>
-        <h2 id="latest" class="mt-1 font-serif text-2xl font-bold text-stone-900 sm:text-[1.75rem] dark:text-stone-50">
-          All verified guides
-        </h2>
-      </div>
-
-      <div id="guide-filters" class="flex flex-wrap gap-2" role="group" aria-label="Filter guides by stage">
-        <button type="button" data-filter="all" aria-pressed="true" class="btn-soft border-brand-600! bg-brand-600! text-white! dark:border-brand-300! dark:bg-brand-300! dark:text-slate-950!">
-          All ({guides.length})
-        </button>
-        {STAGES.map((s) => (
-          <button type="button" data-filter={s.id} aria-pressed="false" class="btn-soft">
-            {s.name}
-          </button>
-        ))}
-      </div>
+  <section aria-labelledby="essentials" class="mt-14">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <h2 id="essentials" class="font-serif text-2xl font-bold text-stone-900 sm:text-[1.75rem] dark:text-stone-50">
+        Featured Essential Guides
+      </h2>
+      <a href="/search/" class="btn-primary group">
+        Search all guides <span class="arrow-glide" aria-hidden="true">&rarr;</span>
+      </a>
     </div>
-
-    {guides.length === 0
-      ? <p class="mt-4 text-stone-700 dark:text-stone-300">Guides are being written and verified. Check back soon.</p>
-      : <ul id="guides-grid" class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{guides.map((g) => <GuideCard entry={g} />)}</ul>}
+    <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {featured.map((guide) => <GuideCard entry={guide} />)}
+    </ul>
   </section>
 
   <!-- Transparency Pledge -->
@@ -228,29 +222,4 @@ const jsonLd = [{
       </div>
     </div>
   </section>
-
-  <script>
-    const filterContainer = document.getElementById('guide-filters');
-    const grid = document.getElementById('guides-grid');
-    if (filterContainer && grid) {
-      const buttons = Array.from(filterContainer.querySelectorAll<HTMLButtonElement>('button[data-filter]'));
-      const cards = Array.from(grid.querySelectorAll<HTMLLIElement>('li[data-stage]'));
-      const activeClasses = ['border-brand-600!', 'bg-brand-600!', 'text-white!', 'dark:border-brand-300!', 'dark:bg-brand-300!', 'dark:text-slate-950!'];
-
-      buttons.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const target = btn.dataset.filter || 'all';
-          buttons.forEach((b) => {
-            const isSelected = b === btn;
-            b.setAttribute('aria-pressed', String(isSelected));
-            activeClasses.forEach((cls) => b.classList.toggle(cls, isSelected));
-          });
-          cards.forEach((card) => {
-            const show = target === 'all' || card.dataset.stage === target;
-            card.style.display = show ? '' : 'none';
-          });
-        });
-      });
-    }
-  </script>
 </BaseLayout>
