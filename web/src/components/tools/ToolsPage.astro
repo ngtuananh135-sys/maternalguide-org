@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../Breadcrumbs.astro';
+import Disclaimer from '../Disclaimer.astro';
+import ToolDirectory from './ToolDirectory.astro';
+import { SITE } from '../../lib/site';
+import { type Locale, LOCALE_TAG, localizePath, useTranslations } from '../../lib/i18n';
+import { localizedStages } from '../../lib/i18n-site';
+import { toolRoutes } from '../../lib/tool-routes';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const tr = useTranslations(locale);
+const title = tr('tools.pageTitle');
+const description = tr('tools.pageDescription', { n: toolRoutes.length });
+const path = localizePath('/tools/', locale);
+const crumbs = [{ name: tr('nav.home'), href: localizePath('/', locale) }, { name: tr('nav.tools'), href: path }];
+const abs = (p: string) => new URL(p, SITE.url).href;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: title,
+    description,
+    url: abs(path),
+    inLanguage: LOCALE_TAG[locale],
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: toolRoutes.map((tool, i) => ({
+        '@type': 'ListItem', position: i + 1, name: tool[locale].title, url: abs(localizePath(tool.path, locale)),
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: abs(c.href) })),
+  },
+];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd} locale={locale}>
+  <Breadcrumbs items={crumbs} locale={locale} />
+  <h1 class="mt-4 font-serif text-3xl font-bold text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+  <p class="mt-3 max-w-3xl text-lg text-slate-700 dark:text-slate-300">{description}</p>
+  <div class="mt-6 max-w-3xl"><Disclaimer compact locale={locale} /></div>
+  {localizedStages(locale).map((stage) => (
+    <ToolDirectory stageId={stage.id} heading={`${stage.short}: ${stage.name}`} locale={locale} />
+  ))}
+</BaseLayout>

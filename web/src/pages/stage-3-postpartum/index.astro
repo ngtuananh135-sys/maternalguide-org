@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StageHero from '../../components/StageHero.astro';
 import StageGuideLibrary from '../../components/StageGuideLibrary.astro';
+import ToolDirectory from '../../components/tools/ToolDirectory.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
 
@@ -30,6 +31,8 @@ const jsonLd = [{
   <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Stage 3: Postpartum', href: '/stage-3-postpartum/' }]} />
   <StageHero stageId="stage-3" title={title} description={description} />
   <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
+
+  <ToolDirectory stageId="stage-3" />
 
   <StageGuideLibrary heading="Postpartum Guides for Mothers" guides={guides} order={order} />
 </BaseLayout>

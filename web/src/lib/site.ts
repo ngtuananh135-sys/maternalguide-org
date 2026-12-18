@@ -1,5 +1,4 @@
-import fs from 'node:fs';
-import path from 'node:path';
+import { hasPhoto } from './images';
 
 export const SITE = {
   name: 'MaternalGuide.org',
@@ -114,9 +113,8 @@ export function stageById(id: string) {
 }
 
 export function guideImage(stage: string, slug: string): { src: string; alt: string } {
-  const guidesDir = path.join(process.cwd(), 'public', 'images', 'guides');
   for (const ext of ['webp', 'png', 'jpg']) {
-    if (fs.existsSync(path.join(guidesDir, `${slug}.${ext}`))) {
+    if (hasPhoto(`/images/guides/${slug}.${ext}`)) {
       return {
         src: `/images/guides/${slug}.${ext}`,
         alt: `Editorial health illustration for ${slug.replace(/-/g, ' ')}`,

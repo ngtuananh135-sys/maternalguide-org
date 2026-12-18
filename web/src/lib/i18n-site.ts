@@ -11,6 +11,7 @@ export const CORE_PATHS: readonly string[] = [
   '/sources/',
   '/search/',
   '/privacy/',
+  '/tools/',
   '/hubs/',
   '/hubs/insurance-and-benefits/',
   '/hubs/medication-and-food-safety/',

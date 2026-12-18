@@ -1,8 +1,9 @@
 ---
+import Photo from '../components/Photo.astro';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GuideCard from '../components/GuideCard.astro';
-import ToolLinks from '../components/tools/ToolLinks.astro';
+import ToolDirectory from '../components/tools/ToolDirectory.astro';
 import { SITE, STAGES, FEATURED_TOPICS } from '../lib/site';
 
 const guides = await getCollection('guides', (entry) => entry.data.audit_status === 'verified');
@@ -26,8 +27,10 @@ const jsonLd = [{
   <!-- Hero Banner (Editorial Photography + Translucent Overlay Card) -->
   <section class="relative overflow-hidden rounded-3xl border border-sand-200 bg-sand-100 shadow-sm dark:border-stone-700/80 dark:bg-stone-900">
     <div class="relative min-h-[340px] sm:min-h-[400px] lg:min-h-[430px]">
-      <img
+      <Photo
         src="/images/hero-family.jpg"
+        sizes="(min-width: 1152px) 1104px, 100vw"
+        priority
         alt="Mother gently holding her newborn baby in a warm sunlit room"
         class="absolute inset-0 h-full w-full object-cover object-[22%_center] sm:object-left"
       />
@@ -53,7 +56,7 @@ const jsonLd = [{
               Explore by Stage
               <span class="arrow-glide" aria-hidden="true">→</span>
             </a>
-            <a href="#planning-tools-section" class="btn-secondary group">
+            <a href="#interactive-tools" class="btn-secondary group">
               Interactive Tools
             </a>
           </div>
@@ -89,11 +92,10 @@ const jsonLd = [{
         <li class="card-lift group relative flex flex-col overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-xs hover:border-brand-300 dark:border-stone-700/80 dark:bg-stone-900 dark:hover:border-brand-300/60">
           <div class:list={['h-1.5 w-full', s.accentBar]} aria-hidden="true"></div>
           <div class="relative aspect-[4/3] w-full overflow-hidden bg-sand-100 dark:bg-stone-800">
-            <img
+            <Photo
               src={s.image}
               alt={s.imageAlt}
-              loading="eager"
-              decoding="async"
+              sizes="(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw"
               class="card-zoom-img h-full w-full object-cover"
             />
             <span class="absolute bottom-2.5 left-3 rounded-full bg-white/92 px-2.5 py-0.5 text-[0.72rem] font-bold text-slate-800 shadow-xs backdrop-blur-xs dark:bg-stone-900/90 dark:text-stone-100">
@@ -141,11 +143,10 @@ const jsonLd = [{
             href={topic.href}
             class="card-lift group relative block aspect-[3/2] overflow-hidden rounded-2xl border border-sand-200 bg-slate-900 shadow-xs dark:border-stone-700/80"
           >
-            <img
+            <Photo
               src={topic.image}
               alt={topic.imageAlt}
-              loading="lazy"
-              decoding="async"
+              sizes="(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw"
               class="card-zoom-img h-full w-full object-cover"
             />
             <div
@@ -166,7 +167,7 @@ const jsonLd = [{
   </section>
 
   <!-- Interactive Planning Tools -->
-  <ToolLinks includeStageTrackers />
+  <ToolDirectory showAllLink />
 
   <section aria-labelledby="essentials" class="mt-14">
     <div class="flex flex-wrap items-center justify-between gap-4">

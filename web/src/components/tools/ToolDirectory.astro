@@ -1,0 +1,57 @@
+---
+import { toolRoutes } from '../../lib/tool-routes';
+import { type Locale, localeFromPath, localizePath, useTranslations } from '../../lib/i18n';
+import { localizedStages } from '../../lib/i18n-site';
+
+interface Props {
+  /** Show one stage only, e.g. "stage-2". Omit for every tool. */
+  stageId?: string;
+  heading?: string;
+  /** Link to /tools/ beside the heading. */
+  showAllLink?: boolean;
+  locale?: Locale;
+}
+const { stageId, showAllLink = false } = Astro.props;
+const locale: Locale = Astro.props.locale ?? localeFromPath(Astro.url.pathname);
+const tr = useTranslations(locale);
+const heading = Astro.props.heading ?? tr('tools.heading');
+const headingId = stageId ? `tools-${stageId}` : 'interactive-tools';
+
+const cards = localizedStages(locale)
+  .filter((stage) => !stageId || stage.id === stageId)
+  .flatMap((stage) => toolRoutes
+    .map((tool) => ({ stage, href: localizePath(tool.path, locale), ...tool[locale] }))
+    .filter(({ href }) => href.startsWith(stage.path)));
+---
+{cards.length > 0 && (
+  <section aria-labelledby={headingId} class="mt-10">
+    <div class="flex flex-wrap items-end justify-between gap-2">
+      <div>
+        {!Astro.props.heading && <p class="text-xs font-bold uppercase tracking-wider text-sage-700 dark:text-sage-500">{tr('tools.private')}</p>}
+        <h2 id={headingId} class="mt-1 scroll-mt-48 font-serif text-2xl font-bold text-slate-900 dark:text-slate-50">{heading}</h2>
+      </div>
+      {showAllLink && (
+        <a href={localizePath('/tools/', locale)} class="btn-soft">{tr('tools.all')} <span class="arrow-glide" aria-hidden="true">→</span></a>
+      )}
+    </div>
+    <ul class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {cards.map(({ stage, href, title, blurb }) => (
+        <li class="card-lift group relative flex flex-col rounded-2xl border border-sand-200 bg-white p-5 shadow-xs hover:border-brand-300 dark:border-slate-700 dark:bg-slate-900 dark:hover:border-brand-300">
+          {!stageId && (
+            <p class="mb-1 flex items-center gap-1.5 text-[0.7rem] font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">
+              <span class:list={['h-1.5 w-1.5 rounded-full', stage.accentBar]} aria-hidden="true"></span>
+              {stage.name}
+            </p>
+          )}
+          <h3 class="font-serif text-lg font-bold leading-snug text-slate-900 dark:text-slate-50">
+            <a href={href} class="after:absolute after:inset-0 group-hover:text-brand-700 dark:group-hover:text-brand-300">{title}</a>
+          </h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-700 dark:text-slate-300">{blurb}</p>
+          <p class="mt-3 text-sm font-semibold text-brand-700 dark:text-brand-300">
+            {tr('tools.open')} <span class="arrow-glide" aria-hidden="true">→</span>
+          </p>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

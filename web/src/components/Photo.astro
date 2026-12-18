@@ -1,0 +1,29 @@
+---
+import { Image } from 'astro:assets';
+import { photo } from '../lib/images';
+
+interface Props {
+  /** Short path such as "/images/topic-vaccines.jpg" (see lib/images.ts). */
+  src: string;
+  alt: string;
+  /** Rendered width, so the browser can choose the smallest file that fits. */
+  sizes: string;
+  class?: string;
+  /** Set on the main image at the top of a page; everything else loads lazily. */
+  priority?: boolean;
+}
+const { src, alt, sizes, class: className, priority = false } = Astro.props;
+---
+<Image
+  src={photo(src)}
+  alt={alt}
+  width={800}
+  widths={[400, 800, 1200]}
+  sizes={sizes}
+  format="webp"
+  quality={72}
+  class={className}
+  loading={priority ? 'eager' : 'lazy'}
+  fetchpriority={priority ? 'high' : undefined}
+  decoding="async"
+/>

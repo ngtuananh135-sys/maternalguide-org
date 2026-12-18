@@ -4,9 +4,11 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookieConsent from '../components/CookieConsent.astro';
 import EngagementTracker from '../components/EngagementTracker.astro';
-import { ANALYTICS, SITE } from '../lib/site';
-import { type Locale, LOCALE_TAG, OG_LOCALE, localeFromPath } from '../lib/i18n';
-import { coreAlternates } from '../lib/i18n-site';
+import { getImage } from 'astro:assets';
+import { photo } from '../lib/images';
+import { ANALYTICS, SITE, STAGES } from '../lib/site';
+import { type Locale, LOCALE_TAG, OG_LOCALE, localeFromPath, stripLocale } from '../lib/i18n';
+import { coreAlternates, localizedStage } from '../lib/i18n-site';
 
 interface Props {
   title: string;
@@ -16,6 +18,8 @@ interface Props {
   locale?: Locale;
   /** Paths (EN unprefixed, ES under /es/) of this page in each language. Core pages get them automatically. */
   alternates?: { en?: string; es?: string };
+  /** Photo for link previews. Defaults to the stage photo, then the home photo. */
+  image?: { src: string; alt: string };
 }
 const { title, description, jsonLd = [], ogType = 'website' } = Astro.props;
 const locale: Locale = Astro.props.locale ?? localeFromPath(Astro.url.pathname);
@@ -32,6 +36,15 @@ const hreflangs = alternates?.en && alternates?.es
       { lang: 'x-default', href: abs(alternates.en) },
     ]
   : [];
+const shareStage = STAGES.find((s) => stripLocale(Astro.url.pathname).startsWith(s.path));
+const share = Astro.props.image ?? (shareStage
+  ? { src: shareStage.image, alt: localizedStage(shareStage.id, locale)!.imageAlt }
+  : { src: '/images/hero-family.jpg', alt: SITE.name });
+// Small photos are never enlarged, so keep the 1200x630 shape at the photo's own width.
+const sharePhoto = photo(share.src);
+const shareWidth = Math.min(1200, sharePhoto.width);
+const shareHeight = Math.round((shareWidth * 630) / 1200);
+const shareImage = await getImage({ src: sharePhoto, width: shareWidth, height: shareHeight, fit: 'cover', format: 'jpg', quality: 80 });
 const otherLocale: Locale = locale === 'es' ? 'en' : 'es';
 const alternateHref = alternates?.[otherLocale];
 ---
@@ -52,6 +65,11 @@ const alternateHref = alternates?.[otherLocale];
     <meta property="og:description" content={description} />
     <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={abs(shareImage.src)} />
+    <meta property="og:image:width" content={String(shareWidth)} />
+    <meta property="og:image:height" content={String(shareHeight)} />
+    <meta property="og:image:alt" content={share.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:locale" content={OG_LOCALE[locale]} />
     {hreflangs.length > 0 && <meta property="og:locale:alternate" content={OG_LOCALE[otherLocale]} />}
     <meta name="theme-color" content="#fcfaf5" media="(prefers-color-scheme: light)" />

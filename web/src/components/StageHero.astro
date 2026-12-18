@@ -1,4 +1,5 @@
 ---
+import Photo from './Photo.astro';
 import { type Locale, localeFromPath } from '../lib/i18n';
 import { localizedStage } from '../lib/i18n-site';
 
@@ -29,9 +30,11 @@ const stage = localizedStage(stageId, locale)!;
       </p>
     </div>
     <div class="relative aspect-[16/10] w-full overflow-hidden bg-sand-100 md:col-span-5 md:aspect-auto md:h-full md:min-h-[240px] dark:bg-stone-800">
-      <img
+      <Photo
         src={stage.image}
         alt={stage.imageAlt}
+        sizes="(min-width: 1152px) 480px, (min-width: 768px) 42vw, 100vw"
+        priority
         class="h-full w-full object-cover"
       />
     </div>

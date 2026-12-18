@@ -1,5 +1,6 @@
 ---
-import ToolDirectoryEs from '../../components/tools/ToolDirectoryEs.astro';
+import Photo from '../../components/Photo.astro';
+import ToolDirectory from '../../components/tools/ToolDirectory.astro';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import GuideCard from '../../components/GuideCard.astro';
@@ -86,8 +87,10 @@ const pledge = [
   <!-- Hero -->
   <section class="relative overflow-hidden rounded-3xl border border-sand-200 bg-sand-100 shadow-sm dark:border-stone-700/80 dark:bg-stone-900">
     <div class="relative min-h-[340px] sm:min-h-[400px] lg:min-h-[430px]">
-      <img
+      <Photo
         src="/images/hero-family.jpg"
+        sizes="(min-width: 1152px) 1104px, 100vw"
+        priority
         alt="Mamá sosteniendo con ternura a su bebé recién nacido en una habitación cálida y soleada"
         class="absolute inset-0 h-full w-full object-cover object-[22%_center] sm:object-left"
       />
@@ -150,7 +153,7 @@ const pledge = [
           <li class="card-lift group relative flex flex-col overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-xs hover:border-brand-300 dark:border-stone-700/80 dark:bg-stone-900 dark:hover:border-brand-300/60">
             <div class:list={['h-1.5 w-full', s.accentBar]} aria-hidden="true"></div>
             <div class="relative aspect-[4/3] w-full overflow-hidden bg-sand-100 dark:bg-stone-800">
-              <img src={s.image} alt={s.imageAlt} loading="eager" decoding="async" class="card-zoom-img h-full w-full object-cover" />
+              <Photo src={s.image} alt={s.imageAlt} sizes="(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw" class="card-zoom-img h-full w-full object-cover" />
               <span class="absolute bottom-2.5 left-3 rounded-full bg-white/92 px-2.5 py-0.5 text-[0.72rem] font-bold text-slate-800 shadow-xs backdrop-blur-xs dark:bg-stone-900/90 dark:text-stone-100">
                 {s.ageLabel}
               </span>
@@ -177,7 +180,7 @@ const pledge = [
   </section>
 
   <!-- Temas populares -->
-  <ToolDirectoryEs />
+  <ToolDirectory showAllLink />
 
   <section aria-labelledby="featured-topics" class="mt-12">
     <div class="flex flex-wrap items-end justify-between gap-2 border-t border-sage-200/80 pt-8 dark:border-stone-800">
@@ -200,7 +203,7 @@ const pledge = [
             hreflang={topic.enOnly ? 'en' : undefined}
             class="card-lift group relative block aspect-[3/2] overflow-hidden rounded-2xl border border-sand-200 bg-slate-900 shadow-xs dark:border-stone-700/80"
           >
-            <img src={topic.image} alt={topic.imageAlt} loading="lazy" decoding="async" class="card-zoom-img h-full w-full object-cover" />
+            <Photo src={topic.image} alt={topic.imageAlt} sizes="(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw" class="card-zoom-img h-full w-full object-cover" />
             {topic.enOnly && (
               <span class="absolute right-3 top-3 rounded-full bg-white/92 px-2 py-0.5 text-[0.65rem] font-bold text-slate-800 shadow-xs dark:bg-stone-900/90 dark:text-stone-100">
                 EN<span class="sr-only"> (en inglés)</span>

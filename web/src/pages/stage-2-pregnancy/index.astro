@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StageHero from '../../components/StageHero.astro';
 import StageGuideLibrary from '../../components/StageGuideLibrary.astro';
+import ToolDirectory from '../../components/tools/ToolDirectory.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
 
@@ -32,20 +33,7 @@ const jsonLd = [{
   <StageHero stageId="stage-2" title={title} description={description} />
   <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
 
-  <section aria-labelledby="stage2-tool" class="card-lift mt-8 rounded-2xl border border-brand-200 border-l-4 border-l-brand-600 bg-white p-6 shadow-xs dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900">
-    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Interactive Tool · Runs Privately on Your Device</p>
-    <h2 id="stage2-tool" class="mt-1 font-serif text-xl font-bold text-slate-900 dark:text-slate-50">
-      US Due Date &amp; Prenatal Care Timeline Calculator
-    </h2>
-    <p class="mt-2 max-w-3xl text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      Enter your last menstrual period or due date to see your current pregnancy week and personalized US milestone dates (NIPT/NT, 18–22w anatomy scan, 24–28w glucose test, Tdap, RSV, GBS swab) with 1-click Print / Save PDF.
-    </p>
-    <div class="mt-4">
-      <a href="/stage-2-pregnancy/tools/prenatal-timeline/" class="btn-primary group">
-        Open Timeline Calculator <span class="arrow-glide" aria-hidden="true">→</span>
-      </a>
-    </div>
-  </section>
+  <ToolDirectory stageId="stage-2" />
 
   <StageGuideLibrary heading="Pregnancy Guides (Trimester & Essentials)" guides={guides} order={order} />
 </BaseLayout>

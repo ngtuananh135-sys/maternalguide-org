@@ -1,7 +1,9 @@
 ---
+import Photo from '../components/Photo.astro';
 import BaseLayout from './BaseLayout.astro';
 import Disclaimer from '../components/Disclaimer.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import RelatedLinks from '../components/RelatedLinks.astro';
 import SourcesLog from '../components/SourcesLog.astro';
 import { SITE, guideUrl, guideImage } from '../lib/site';
 import { type Locale, LOCALE_TAG, formatDateLocale, localeFromPath, localizePath, useTranslations } from '../lib/i18n';
@@ -74,7 +76,7 @@ const jsonLd = [
   },
 ];
 ---
-<BaseLayout title={fm.title} description={fm.description} jsonLd={jsonLd} ogType="article" locale={locale} alternates={alternates}>
+<BaseLayout title={fm.title} description={fm.description} jsonLd={jsonLd} ogType="article" image={coverImg} locale={locale} alternates={alternates}>
   <article
     data-pagefind-body
     data-mg-guide="true"
@@ -100,13 +102,14 @@ const jsonLd = [
         </p>
       )}
       <figure class="mt-6 overflow-hidden rounded-2xl border border-sand-200 bg-sand-100 shadow-xs dark:border-stone-700/80 dark:bg-stone-800">
-        <img src={coverImg.src} alt={coverImg.alt} class="aspect-[21/9] w-full object-cover" />
+        <Photo src={coverImg.src} alt={coverImg.alt} sizes="(min-width: 768px) 768px, 100vw" priority class="aspect-[21/9] w-full object-cover" />
       </figure>
     </header>
     <div class="mt-6"><Disclaimer locale={locale} /></div>
     <div class="prose prose-stone mt-8 max-w-none prose-headings:font-serif prose-headings:text-stone-900 prose-a:text-brand-700 prose-table:text-sm prose-th:bg-sand-100 prose-th:px-3 prose-td:px-3 dark:prose-invert dark:prose-headings:text-stone-50 dark:prose-a:text-brand-300 dark:prose-th:bg-stone-800">
       <slot />
     </div>
+    <RelatedLinks stage={fm.stage} slug={fm.slug} locale={locale} />
     <SourcesLog
       sources={fm.sources}
       lastVerified={fm.last_verified}

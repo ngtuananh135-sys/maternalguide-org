@@ -1,4 +1,5 @@
 ---
+import Photo from '../components/Photo.astro';
 import BaseLayout from './BaseLayout.astro';
 import Disclaimer from '../components/Disclaimer.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
@@ -79,7 +80,7 @@ const jsonLd = [
   },
 ];
 ---
-<BaseLayout title={fm.title} description={fm.description} jsonLd={jsonLd} ogType="article">
+<BaseLayout title={fm.title} description={fm.description} jsonLd={jsonLd} ogType="article" image={coverImg}>
   <article data-pagefind-body class="mx-auto max-w-3xl">
     <Breadcrumbs items={crumbs} />
     <header class="mt-4">
@@ -101,7 +102,7 @@ const jsonLd = [
         <span>{fm.sources.length} {fm.sources.length === 1 ? 'source' : 'sources'}</span>
       </p>
       <figure class="mt-6 overflow-hidden rounded-2xl border border-sand-200 bg-sand-100 shadow-xs dark:border-stone-700/80 dark:bg-stone-800">
-        <img src={coverImg.src} alt={coverImg.alt} class="aspect-[21/9] w-full object-cover" />
+        <Photo src={coverImg.src} alt={coverImg.alt} sizes="(min-width: 768px) 768px, 100vw" priority class="aspect-[21/9] w-full object-cover" />
       </figure>
     </header>
 

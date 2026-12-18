@@ -1,5 +1,5 @@
 ---
-import ToolDirectoryEs from '../../../components/tools/ToolDirectoryEs.astro';
+import ToolDirectory from '../../../components/tools/ToolDirectory.astro';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
@@ -34,7 +34,7 @@ const jsonLd = [{
   <StageHero stageId="stage-2" title={title} description={description} locale="es" />
   <div class="mt-6 max-w-3xl"><Disclaimer compact locale="es" /></div>
 
-  <ToolDirectoryEs stage={2} />
+  <ToolDirectory stageId="stage-2" />
 
   {guides.length > 0 ? (
     <StageGuideLibrary heading="Guías del embarazo (por trimestre y esenciales)" guides={guides} order={order} locale="es" />

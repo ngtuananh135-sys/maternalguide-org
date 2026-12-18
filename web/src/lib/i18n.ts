@@ -68,6 +68,7 @@ const en = {
   'nav.stage3': 'Postpartum',
   'nav.stage4': 'Baby 0–3',
   'nav.updates': 'Updates',
+  'nav.tools': 'Tools',
   'nav.hubs': 'Topic Hubs',
   'nav.sources': 'Sources',
   'nav.about': 'About',
@@ -126,6 +127,16 @@ const en = {
   'footer.blurb': 'non-profit, ad-free, no affiliate links. Every guide is synthesized from official US sources and carries a public verification log.',
   'footer.nav': 'Footer',
 
+  // Tools and related links
+  'tools.heading': 'Interactive Tools',
+  'tools.private': 'Private · Saved on your device',
+  'tools.open': 'Open tool',
+  'tools.all': 'All tools',
+  'tools.pageTitle': 'Pregnancy and Baby Tools',
+  'tools.pageDescription': '{n} free checklists, calculators and trackers for US families, from planning a pregnancy to age 3. Your answers stay on your device.',
+  'related.guides': 'Related guides',
+  'related.tools': 'Helpful tools',
+
   // Misc
   'ui.clear': 'Clear',
   'ui.cancel': 'Cancel',
@@ -156,6 +167,7 @@ const es: Record<UIKey, string> = {
   'nav.stage3': 'Posparto',
   'nav.stage4': 'Bebé de 0 a 3',
   'nav.updates': 'Novedades',
+  'nav.tools': 'Herramientas',
   'nav.hubs': 'Temas',
   'nav.sources': 'Fuentes',
   'nav.about': 'Quiénes somos',
@@ -213,6 +225,16 @@ const es: Record<UIKey, string> = {
   'footer.cookies': 'Preferencias de cookies',
   'footer.blurb': 'sin fines de lucro, sin anuncios y sin enlaces de afiliados. Cada guía se elabora a partir de fuentes oficiales de los EE. UU. e incluye un registro público de verificación.',
   'footer.nav': 'Pie de página',
+
+  // Herramientas y enlaces relacionados
+  'tools.heading': 'Herramientas interactivas',
+  'tools.private': 'Privadas · Se guardan en su dispositivo',
+  'tools.open': 'Abrir herramienta',
+  'tools.all': 'Todas las herramientas',
+  'tools.pageTitle': 'Herramientas para el embarazo y el bebé',
+  'tools.pageDescription': '{n} listas, calculadoras y registros gratuitos para familias en los EE. UU., desde antes del embarazo hasta los 3 años. Sus respuestas se quedan en su dispositivo.',
+  'related.guides': 'Guías relacionadas',
+  'related.tools': 'Herramientas útiles',
 
   // Varios
   'ui.clear': 'Borrar',

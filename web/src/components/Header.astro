@@ -21,6 +21,7 @@ const links: { href: string; label: string; enOnly?: boolean }[] = [
   { href: L('/stage-3-postpartum/'), label: tr('nav.stage3') },
   { href: L('/stage-4-baby-0-to-3/'), label: tr('nav.stage4') },
   { href: '/updates/', label: tr('nav.updates'), enOnly: locale !== 'en' },
+  { href: L('/tools/'), label: tr('nav.tools') },
   { href: L('/hubs/'), label: tr('nav.hubs') },
   { href: L('/sources/'), label: tr('nav.sources') },
   { href: L('/about/'), label: tr('nav.about') },
@@ -84,7 +85,7 @@ const langLinks: { code: Locale; label: string; href: string }[] = [
 
     <div id="site-menu" class="site-menu">
     <nav aria-label={tr('nav.main')} class="lg:flex-1">
-      <ul class="grid grid-cols-2 gap-x-2 text-base font-medium lg:flex lg:flex-wrap lg:gap-y-1 lg:text-[0.9375rem]">
+      <ul class="grid grid-cols-2 gap-x-2 text-base font-medium lg:flex lg:flex-wrap lg:gap-y-1 lg:max-xl:gap-x-0 lg:text-sm xl:text-[0.9375rem]">
         {links.map((l) => (
           <li>
             <a
