@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s4-bilingual-speech-and-language-development-0-to-3",
+  "stage": "stage-4",
+  "slug": "bilingual-speech-and-language-development-0-to-3",
+  "title": "Raising a Bilingual Baby or Toddler (0–3): Myths, Facts & Speech Delays",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "7 Myths & Facts About Bilingual Children Learning Language",
+      "url": "https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/7-Myths-Facts-Bilingual-Children-Learning-Language.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "CDC's Developmental Milestones",
+      "url": "https://www.cdc.gov/act-early/milestones/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Learn the Signs. Act Early.",
+      "url": "https://www.cdc.gov/act-early/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Learning two languages does NOT cause speech delay",
+      "statement": "Bilingual babies hit core language milestones—such as babbling, first words around 12 months, and 2-word combinations by 24 months—on the same timeline as monolingual babies.",
+      "key_numbers_or_timeframes": "Bilingualism does NOT cause speech delay; same milestone timeline",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Count total vocabulary across BOTH languages",
+      "statement": "When checking vocabulary size (for example, 50 words by 30 months), count words your toddler knows in both languages combined—a word for 'dog' in English and Spanish counts as two words.",
+      "key_numbers_or_timeframes": "Combine vocabulary across both languages when counting words",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Code-switching (mixing languages) is normal and healthy",
+      "statement": "Using words from two languages in the same sentence is a normal, natural stage of bilingual development—not a sign of confusion.",
+      "key_numbers_or_timeframes": "Mixing languages in one sentence is normal, not confusion",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Speak the language you know best with rich daily talk",
+      "statement": "Parents should speak, read, and sing in the language in which they are most fluent so their child hears rich vocabulary and natural grammar.",
+      "key_numbers_or_timeframes": "Use the language you speak most naturally and fluently",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "When to evaluate a bilingual child for a true speech delay",
+      "statement": "A true speech or language delay shows up in BOTH languages (for instance, few words or gestures in either language) and should be evaluated promptly without dropping the home language.",
+      "key_numbers_or_timeframes": "True delay appears in BOTH languages—evaluate without stopping home language",
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Child has very few words or gestures across BOTH languages combined by 18–24 months, or does not respond to their name in either language.",
+      "action": "Request a pediatric hearing check and a bilingual speech-language evaluation through Early Intervention.",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Child loses words or stops communicating in either language at any age.",
+      "action": "Contact your pediatrician promptly for evaluation.",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "How should we count our child's combined words across both home languages?",
+    "If we need a speech evaluation, can we request a bilingual speech-language pathologist?",
+    "Should we check our toddler's hearing alongside language milestones?"
+  ]
+}

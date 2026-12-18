@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Head Bumps & Falls in Babies/Toddlers: Quick Action Guide">
+
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .hdr { fill: #005ea2; }
+      .hdr-txt { fill: #ffffff; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 18px; }
+      .sub-txt { fill: #dbeafe; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12px; }
+      .h2 { fill: #0f172a; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 14px; }
+      .b { fill: #334155; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12.5px; }
+      .sm { fill: #475569; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 11.5px; }
+      .pill { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 11px; fill: #ffffff; }
+      .warn { fill: #fef2f2; stroke: #b50909; stroke-width: 1.5; }
+      .warn-t { fill: #991b1b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .ok { fill: #f0fdf4; stroke: #15803d; stroke-width: 1.5; }
+      .ok-t { fill: #166534; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.5; }
+      .amber-t { fill: #92400e; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .foot { fill: #64748b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="800" height="360" rx="14"/>
+  <rect class="hdr" x="0" y="0" width="800" height="64" rx="14"/>
+  <rect class="hdr" x="0" y="40" width="800" height="24"/>
+  <text class="hdr-txt" x="28" y="32">Head Bumps & Falls in Babies/Toddlers: Quick Action Guide</text>
+  <text class="sub-txt" x="28" y="51">CDC HEADS UP & AAP signs for home monitoring vs. emergency care</text>
+
+  <rect class="ok" x="24" y="84" width="238" height="236" rx="10"/>
+  <text class="ok-t" x="40" y="112">WATCH AT HOME</text>
+  <text class="sm" x="40" y="132" font-weight="700">Minor low fall, age ≥6m</text>
+  <text class="b" x="40" y="158">• Cries &amp; calms in 10–15 min</text>
+  <text class="b" x="40" y="182">• Alert, normal play &amp; feeding</text>
+  <text class="b" x="40" y="206">• Small forehead 'goose egg'</text>
+  <text class="b" x="40" y="234">Action: Wrapped cold pack</text>
+  <text class="b" x="40" y="256">15–20 min; watch 24–48 hrs.</text>
+
+  <rect class="amber" x="281" y="84" width="238" height="236" rx="10"/>
+  <text class="amber-t" x="297" y="112">CALL PEDIATRICIAN</text>
+  <text class="sm" x="297" y="132" font-weight="700">Same-day guidance needed</text>
+  <text class="b" x="297" y="158">• Any fall in baby under 6m</text>
+  <text class="b" x="297" y="182">• Fall &gt;3 ft (bed/table/stairs)</text>
+  <text class="b" x="297" y="206">• Soft bump on side/back head</text>
+  <text class="b" x="297" y="230">• Unusual crankiness or poor</text>
+  <text class="b" x="297" y="252">  feeding over next 24–48 hrs</text>
+
+  <rect class="warn" x="538" y="84" width="238" height="236" rx="10"/>
+  <text class="warn-t" x="554" y="112">GO TO ER / CALL 911</text>
+  <text class="sm" x="554" y="132" font-weight="700">Immediate danger signs</text>
+  <text class="b" x="554" y="158">• Any loss of consciousness</text>
+  <text class="b" x="554" y="182">• Repeated vomiting or seizure</text>
+  <text class="b" x="554" y="206">• Hard to wake / very drowsy</text>
+  <text class="b" x="554" y="230">• Unequal pupils or bulging</text>
+  <text class="b" x="554" y="252">  soft spot; blood/fluid in ears</text>
+
+  <text class="foot" x="28" y="346">Source: Official US Guidelines (AAP / CDC / FDA / NIH) — MaternalGuide.org</text>
+</svg>

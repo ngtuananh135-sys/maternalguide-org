@@ -1,0 +1,119 @@
+{
+  "evidence_pack_id": "ep-s4-reading-play-and-brain-development-0-to-3",
+  "stage": "stage-4",
+  "slug": "reading-play-and-brain-development-0-to-3",
+  "title": "Reading Aloud, Play & Brain Development (0–3 Years): Daily Habits That Matter",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "The Power of Play: How Fun and Games Help Children Thrive",
+      "url": "https://www.healthychildren.org/English/family-life/power-of-play/Pages/the-power-of-play-how-fun-and-games-help-children-thrive.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Developmental Milestones of Early Literacy",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Developmental-Milestones-of-Early-Literacy.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD)",
+      "title": "Early Learning",
+      "url": "https://www.nichd.nih.gov/health/topics/early-learning",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD)",
+      "title": "Reading and Reading Disorders",
+      "url": "https://www.nichd.nih.gov/health/topics/reading",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Reading aloud from birth builds vocabulary and bonding",
+      "statement": "The AAP recommends reading aloud together every day starting in early infancy—pointing at pictures, naming objects, and responding to your baby's coos builds early language, literacy, and emotional closeness.",
+      "key_numbers_or_timeframes": "Read aloud daily starting in infancy; point, name, and chat",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Unstructured, playful interaction is essential brain food",
+      "statement": "Play is not a break from learning—peek-a-boo, stacking blocks, pouring water, outdoor movement, and pretend play build executive function, problem-solving, language, and self-regulation.",
+      "key_numbers_or_timeframes": "Daily joyful play builds language, motor, and self-regulation skills",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Simple toys beat noisy battery-powered gadgets",
+      "statement": "Open-ended, age-safe toys (board books, wooden blocks, cups, balls, dolls, crayons) encourage far more parent-child conversation and creativity than electronic toys that flash and talk for the child.",
+      "key_numbers_or_timeframes": "Choose open-ended toys (books, blocks, balls) over noisy electronic toys",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Protect playtime from background screens",
+      "statement": "Keep TVs and devices off during playtime and meals; babies and toddlers learn language and social cues best from live, responsive human faces and voices—not passive screen exposure.",
+      "key_numbers_or_timeframes": "Turn off background TV/screens during play and meals",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Follow your child's lead ('serve and return')",
+      "statement": "Notice what catches your baby's or toddler's curiosity, name it, wait for their sound or gesture, and respond warmly—this back-and-forth rhythm is the strongest driver of early brain growth.",
+      "key_numbers_or_timeframes": "Serve-and-return: notice, name, pause, and respond warmly",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Child shows little interest in interacting with caregivers, rarely shares looks or smiles during play, or does not respond to voice or sounds.",
+      "action": "Mention this to your pediatrician and ask about hearing and developmental screening.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Child is given toys with small detachable parts, button batteries, or magnets.",
+      "action": "Remove immediately—any toy small enough to fit inside a toilet-paper tube is a choking hazard under age 3.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does our pediatric clinic participate in Reach Out and Read or offer age-matched book lists?",
+    "What simple daily play routines best support my child's current speech and motor stage?",
+    "How can we balance busy family schedules while keeping daily screen-free play and reading time?"
+  ]
+}

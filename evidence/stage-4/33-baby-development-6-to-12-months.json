@@ -1,0 +1,119 @@
+{
+  "evidence_pack_id": "ep-s4-baby-development-6-to-12-months",
+  "stage": "stage-4",
+  "slug": "baby-development-6-to-12-months",
+  "title": "Baby Development Roadmap: Months 6 to 12 (Sitting, Crawling & First Words)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "CDC's Developmental Milestones",
+      "url": "https://www.cdc.gov/act-early/milestones/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Baby: Ages & Stages (0–12 Months)",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/default.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Infant and Newborn Development",
+      "url": "https://medlineplus.gov/infantandnewborndevelopment.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "9-month sitting, babbling, and name response",
+      "statement": "By 9 months, most babies sit without support, look when their name is called, play peek-a-boo, make repetitive consonant sounds like 'mamamama' or 'babababa', and move objects from one hand to the other.",
+      "key_numbers_or_timeframes": "9 months: sits unsupported, responds to name, babbles",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "AAP 9-month general developmental screening",
+      "statement": "The AAP recommends a formal standardized developmental screening tool at the 9-month well-child visit to check motor, language, and problem-solving progress.",
+      "key_numbers_or_timeframes": "Formal developmental screen at 9 months",
+      "source_ids": [
+        "S4",
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Separation anxiety and stranger wariness are normal",
+      "statement": "Around 8 to 10 months, babies develop object permanence and may cling to caregivers or cry around unfamiliar people—a healthy sign of attachment.",
+      "key_numbers_or_timeframes": "8–10 months: healthy separation anxiety begins",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "12-month standing, gestures, and first words",
+      "statement": "By 12 months, most babies pull up to stand, cruise along furniture, pick up small items using thumb and forefinger (pincer grasp), wave bye-bye, and call a parent 'mama' or 'dada'.",
+      "key_numbers_or_timeframes": "12 months: pulls to stand, pincer grasp, waves, first parent word",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Mobility requires proactive home safety upgrades",
+      "statement": "Once a baby begins sitting, scooting, crawling, and pulling up, lower the crib mattress to its lowest setting and lock cabinets, cords, and stairs.",
+      "key_numbers_or_timeframes": "Lower crib mattress before baby pulls to stand",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby does not sit unsupported or does not respond to their name by 9 months.",
+      "action": "Bring this up at the 9-month well-child visit and ask about Early Intervention evaluation.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "warning": "Baby does not babble, does not use gestures like waving or pointing, or does not bear weight on legs by 12 months.",
+      "action": "Contact your pediatrician promptly; US families can also self-refer to free state Early Intervention (ages 0–3).",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "How did my baby do on the 9-month developmental screening questionnaire?",
+    "Is my baby's crawling or scooting pattern symmetric on both sides?",
+    "What everyday play habits best encourage first words before 12 months?"
+  ]
+}

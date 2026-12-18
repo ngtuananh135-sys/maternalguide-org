@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T11:29:42.378913+00:00",
+  "generated_at": "2026-12-18T11:41:27.327515+00:00",
   "scope": "site",
   "status": "PASS",
   "summary": {
-    "files": 246,
-    "evidence_packs": 122,
-    "articles": 122,
-    "unique_urls": 231,
+    "files": 294,
+    "evidence_packs": 146,
+    "articles": 146,
+    "unique_urls": 283,
     "errors": 0,
-    "warnings": 1
+    "warnings": 0
   },
   "files": {
     "evidence/stage-1/01-vaccines-before-pregnancy.json": {
@@ -861,6 +861,174 @@
     "evidence/stage-4/31-vision-and-hearing-checks-0-to-3.json": {
       "evidence_pack_id": "ep-s4-vision-and-hearing-checks-0-to-3",
       "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/32-baby-development-0-to-6-months.json": {
+      "evidence_pack_id": "ep-s4-baby-development-0-to-6-months",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/33-baby-development-6-to-12-months.json": {
+      "evidence_pack_id": "ep-s4-baby-development-6-to-12-months",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/34-toddler-development-12-to-24-months.json": {
+      "evidence_pack_id": "ep-s4-toddler-development-12-to-24-months",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/35-toddler-development-24-to-36-months.json": {
+      "evidence_pack_id": "ep-s4-toddler-development-24-to-36-months",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/36-premature-baby-adjusted-age-and-nicu-follow-up.json": {
+      "evidence_pack_id": "ep-s4-premature-baby-adjusted-age-and-nicu-follow-up",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/37-bilingual-speech-and-language-development-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-bilingual-speech-and-language-development-0-to-3",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/38-baby-sleep-schedules-and-nap-transitions-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-baby-sleep-schedules-and-nap-transitions-0-to-3",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/39-sleep-regressions-night-wakings-and-night-terrors.json": {
+      "evidence_pack_id": "ep-s4-sleep-regressions-night-wakings-and-night-terrors",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/40-pacifier-thumb-sucking-and-weaning-safely.json": {
+      "evidence_pack_id": "ep-s4-pacifier-thumb-sucking-and-weaning-safely",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/41-baby-growth-charts-who-cdc-and-weight-gain.json": {
+      "evidence_pack_id": "ep-s4-baby-growth-charts-who-cdc-and-weight-gain",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/42-weaning-from-breastfeeding-or-bottles-0-to-2.json": {
+      "evidence_pack_id": "ep-s4-weaning-from-breastfeeding-or-bottles-0-to-2",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/43-sugar-honey-juice-and-plant-milks-under-3.json": {
+      "evidence_pack_id": "ep-s4-sugar-honey-juice-and-plant-milks-under-3",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/44-iron-anemia-and-lead-screening-9-to-24-months.json": {
+      "evidence_pack_id": "ep-s4-iron-anemia-and-lead-screening-9-to-24-months",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/45-acetaminophen-and-ibuprofen-dosing-safety-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-acetaminophen-and-ibuprofen-dosing-safety-0-to-3",
+      "sources": 4,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/46-head-bumps-falls-and-concussions-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-head-bumps-falls-and-concussions-0-to-3",
+      "sources": 4,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/47-poison-control-button-batteries-and-choking-first-aid.json": {
+      "evidence_pack_id": "ep-s4-poison-control-button-batteries-and-choking-first-aid",
+      "sources": 5,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/48-pink-eye-thrush-and-common-skin-infections-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-pink-eye-thrush-and-common-skin-infections-0-to-3",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/49-utis-in-babies-and-toddlers.json": {
+      "evidence_pack_id": "ep-s4-utis-in-babies-and-toddlers",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/50-wheezing-asthma-and-seasonal-allergies-toddlers.json": {
+      "evidence_pack_id": "ep-s4-wheezing-asthma-and-seasonal-allergies-toddlers",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/51-babyproofing-room-by-room-and-cpsc-recalls.json": {
+      "evidence_pack_id": "ep-s4-babyproofing-room-by-room-and-cpsc-recalls",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/52-wic-chip-medicaid-and-early-head-start-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-wic-chip-medicaid-and-early-head-start-0-to-3",
+      "sources": 4,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/53-choosing-safe-childcare-and-daycare-licensing-us.json": {
+      "evidence_pack_id": "ep-s4-choosing-safe-childcare-and-daycare-licensing-us",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/54-traveling-with-babies-and-toddlers-flying-and-car-trips.json": {
+      "evidence_pack_id": "ep-s4-traveling-with-babies-and-toddlers-flying-and-car-trips",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/55-reading-play-and-brain-development-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-reading-play-and-brain-development-0-to-3",
+      "sources": 4,
       "next_review_due": "2027-12-18",
       "verified_claims": 5,
       "red_flags": 2
@@ -1931,6 +2099,18 @@
       "evidence_pack_id": "ep-s3-umbilical-cord-and-newborn-bath-care",
       "sources": 3
     },
+    "content/stage-4/acetaminophen-and-ibuprofen-dosing-safety-0-to-3.mdx": {
+      "flesch_kincaid_grade": 9.16,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s4-acetaminophen-and-ibuprofen-dosing-safety-0-to-3",
+      "sources": 4
+    },
     "content/stage-4/autism-speech-and-early-intervention.mdx": {
       "flesch_kincaid_grade": 8.48,
       "citations": [
@@ -1941,6 +2121,77 @@
       ],
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-autism-speech-and-early-intervention",
+      "sources": 4
+    },
+    "content/stage-4/baby-development-0-to-6-months.mdx": {
+      "flesch_kincaid_grade": 7.18,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-baby-development-0-to-6-months",
+      "sources": 4
+    },
+    "content/stage-4/baby-development-6-to-12-months.mdx": {
+      "flesch_kincaid_grade": 7.68,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-baby-development-6-to-12-months",
+      "sources": 4
+    },
+    "content/stage-4/baby-growth-charts-who-cdc-and-weight-gain.mdx": {
+      "flesch_kincaid_grade": 8.18,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-baby-growth-charts-who-cdc-and-weight-gain",
+      "sources": 4
+    },
+    "content/stage-4/baby-sleep-schedules-and-nap-transitions-0-to-3.mdx": {
+      "flesch_kincaid_grade": 8.97,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-baby-sleep-schedules-and-nap-transitions-0-to-3",
+      "sources": 4
+    },
+    "content/stage-4/babyproofing-room-by-room-and-cpsc-recalls.mdx": {
+      "flesch_kincaid_grade": 8.54,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-babyproofing-room-by-room-and-cpsc-recalls",
+      "sources": 3
+    },
+    "content/stage-4/bilingual-speech-and-language-development-0-to-3.mdx": {
+      "flesch_kincaid_grade": 8.38,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-bilingual-speech-and-language-development-0-to-3",
       "sources": 4
     },
     "content/stage-4/car-seat-and-home-safety.mdx": {
@@ -1975,6 +2226,17 @@
       ],
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-choking-hazards-and-safe-food-prep-0-to-3",
+      "sources": 3
+    },
+    "content/stage-4/choosing-safe-childcare-and-daycare-licensing-us.mdx": {
+      "flesch_kincaid_grade": 9.91,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-choosing-safe-childcare-and-daycare-licensing-us",
       "sources": 3
     },
     "content/stage-4/colic-reflux-spit-up-and-soothing-crying.mdx": {
@@ -2122,6 +2384,41 @@
       "evidence_pack_id": "ep-s4-hand-foot-and-mouth-and-roseola-rashes",
       "sources": 3
     },
+    "content/stage-4/head-bumps-falls-and-concussions-0-to-3.mdx": {
+      "flesch_kincaid_grade": 8.64,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s4-head-bumps-falls-and-concussions-0-to-3",
+      "sources": 4
+    },
+    "content/stage-4/iron-anemia-and-lead-screening-9-to-24-months.mdx": {
+      "flesch_kincaid_grade": 8.05,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-iron-anemia-and-lead-screening-9-to-24-months",
+      "sources": 4
+    },
+    "content/stage-4/pacifier-thumb-sucking-and-weaning-safely.mdx": {
+      "flesch_kincaid_grade": 8.64,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-pacifier-thumb-sucking-and-weaning-safely",
+      "sources": 3
+    },
     "content/stage-4/picky-eating-and-toddler-nutrition-1-to-3.mdx": {
       "flesch_kincaid_grade": 6.48,
       "citations": [
@@ -2133,6 +2430,31 @@
       "evidence_pack_id": "ep-s4-picky-eating-and-toddler-nutrition-1-to-3",
       "sources": 3
     },
+    "content/stage-4/pink-eye-thrush-and-common-skin-infections-0-to-3.mdx": {
+      "flesch_kincaid_grade": 9.17,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-pink-eye-thrush-and-common-skin-infections-0-to-3",
+      "sources": 4
+    },
+    "content/stage-4/poison-control-button-batteries-and-choking-first-aid.mdx": {
+      "flesch_kincaid_grade": 8.97,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s4-poison-control-button-batteries-and-choking-first-aid",
+      "sources": 5
+    },
     "content/stage-4/potty-training-readiness-signs-18-to-36-months.mdx": {
       "flesch_kincaid_grade": 6.2,
       "citations": [
@@ -2143,6 +2465,30 @@
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-potty-training-readiness-signs-18-to-36-months",
       "sources": 3
+    },
+    "content/stage-4/premature-baby-adjusted-age-and-nicu-follow-up.mdx": {
+      "flesch_kincaid_grade": 9.79,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-premature-baby-adjusted-age-and-nicu-follow-up",
+      "sources": 4
+    },
+    "content/stage-4/reading-play-and-brain-development-0-to-3.mdx": {
+      "flesch_kincaid_grade": 7.92,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-reading-play-and-brain-development-0-to-3",
+      "sources": 4
     },
     "content/stage-4/rsv-antibody-nirsevimab-and-flu-shots-0-to-3.mdx": {
       "flesch_kincaid_grade": 8.74,
@@ -2167,6 +2513,18 @@
       "evidence_pack_id": "ep-s4-safe-sleep-and-newborn-care",
       "sources": 4
     },
+    "content/stage-4/sleep-regressions-night-wakings-and-night-terrors.mdx": {
+      "flesch_kincaid_grade": 8.41,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-sleep-regressions-night-wakings-and-night-terrors",
+      "sources": 4
+    },
     "content/stage-4/stomach-flu-vomiting-diarrhea-and-dehydration.mdx": {
       "flesch_kincaid_grade": 6.48,
       "citations": [
@@ -2177,6 +2535,18 @@
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-stomach-flu-vomiting-diarrhea-and-dehydration",
       "sources": 3
+    },
+    "content/stage-4/sugar-honey-juice-and-plant-milks-under-3.mdx": {
+      "flesch_kincaid_grade": 7.71,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-sugar-honey-juice-and-plant-milks-under-3",
+      "sources": 4
     },
     "content/stage-4/sunscreen-bug-spray-and-heat-safety-babies.mdx": {
       "flesch_kincaid_grade": 5.26,
@@ -2200,6 +2570,30 @@
       "evidence_pack_id": "ep-s4-teething-relief-and-unsafe-teething-products",
       "sources": 3
     },
+    "content/stage-4/toddler-development-12-to-24-months.mdx": {
+      "flesch_kincaid_grade": 7.31,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-toddler-development-12-to-24-months",
+      "sources": 4
+    },
+    "content/stage-4/toddler-development-24-to-36-months.mdx": {
+      "flesch_kincaid_grade": 8.03,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-toddler-development-24-to-36-months",
+      "sources": 4
+    },
     "content/stage-4/toddler-tantrums-biting-and-positive-discipline.mdx": {
       "flesch_kincaid_grade": 6.9,
       "citations": [
@@ -2222,6 +2616,17 @@
       "evidence_pack_id": "ep-s4-transitioning-to-whole-milk-and-cups-at-12-months",
       "sources": 3
     },
+    "content/stage-4/traveling-with-babies-and-toddlers-flying-and-car-trips.mdx": {
+      "flesch_kincaid_grade": 9.33,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-traveling-with-babies-and-toddlers-flying-and-car-trips",
+      "sources": 3
+    },
     "content/stage-4/tummy-time-and-flat-head-prevention.mdx": {
       "flesch_kincaid_grade": 5.94,
       "citations": [
@@ -2231,6 +2636,17 @@
       ],
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-tummy-time-and-flat-head-prevention",
+      "sources": 3
+    },
+    "content/stage-4/utis-in-babies-and-toddlers.mdx": {
+      "flesch_kincaid_grade": 8.53,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-utis-in-babies-and-toddlers",
       "sources": 3
     },
     "content/stage-4/vision-and-hearing-checks-0-to-3.mdx": {
@@ -2266,6 +2682,18 @@
       "evidence_pack_id": "ep-s4-water-safety-and-swim-lessons-toddlers",
       "sources": 3
     },
+    "content/stage-4/weaning-from-breastfeeding-or-bottles-0-to-2.mdx": {
+      "flesch_kincaid_grade": 8.82,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-weaning-from-breastfeeding-or-bottles-0-to-2",
+      "sources": 4
+    },
     "content/stage-4/well-child-visits-0-to-3.mdx": {
       "flesch_kincaid_grade": 6.13,
       "citations": [
@@ -2277,17 +2705,35 @@
       "evidence_pack_id": "ep-s4-well-child-visits-0-to-3",
       "sources": 3
     },
+    "content/stage-4/wheezing-asthma-and-seasonal-allergies-toddlers.mdx": {
+      "flesch_kincaid_grade": 9.52,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-wheezing-asthma-and-seasonal-allergies-toddlers",
+      "sources": 4
+    },
+    "content/stage-4/wic-chip-medicaid-and-early-head-start-0-to-3.mdx": {
+      "flesch_kincaid_grade": 9.06,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s4-wic-chip-medicaid-and-early-head-start-0-to-3",
+      "sources": 4
+    },
     "content/tools/insurance-readiness.json": {},
     "content/tools/preconception-checklist.json": {}
   },
   "errors": [],
-  "warnings": [
-    {
-      "file": "content/stage-4/toddler-tantrums-biting-and-positive-discipline.mdx",
-      "code": "uncited_claim",
-      "message": "Line 63: possible uncited claim: Step 1: Set the rule Use a short, firm rule: \"No biting."
-    }
-  ],
+  "warnings": [],
   "check_links": false,
   "links": {}
 }

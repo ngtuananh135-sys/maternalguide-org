@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Recommended Total Sleep Hours & Nap Transitions (0–3 Years)">
+
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .hdr { fill: #005ea2; }
+      .hdr-txt { fill: #ffffff; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 18px; }
+      .sub-txt { fill: #dbeafe; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12px; }
+      .h2 { fill: #0f172a; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 14px; }
+      .b { fill: #334155; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12.5px; }
+      .sm { fill: #475569; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 11.5px; }
+      .pill { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 11px; fill: #ffffff; }
+      .warn { fill: #fef2f2; stroke: #b50909; stroke-width: 1.5; }
+      .warn-t { fill: #991b1b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .ok { fill: #f0fdf4; stroke: #15803d; stroke-width: 1.5; }
+      .ok-t { fill: #166534; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.5; }
+      .amber-t { fill: #92400e; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .foot { fill: #64748b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="800" height="360" rx="14"/>
+  <rect class="hdr" x="0" y="0" width="800" height="64" rx="14"/>
+  <rect class="hdr" x="0" y="40" width="800" height="24"/>
+  <text class="hdr-txt" x="28" y="32">Recommended Total Sleep Hours & Nap Transitions (0–3 Years)</text>
+  <text class="sub-txt" x="28" y="51">AAP / AASM 24-hour sleep totals (including daytime naps)</text>
+
+  <rect class="card" x="24" y="84" width="752" height="170" rx="10"/>
+  <text class="h2" x="44" y="114">Newborn (0–3m)</text>
+  <rect x="210" y="98" width="440" height="24" rx="6" fill="#38bdf8"/>
+  <text class="pill" x="224" y="114">~16–17 hrs / 24h (short 1–3 hr cycles)</text>
+
+  <text class="h2" x="44" y="154">Infant (4–12m)</text>
+  <rect x="210" y="138" width="385" height="24" rx="6" fill="#0284c7"/>
+  <text class="pill" x="224" y="154">12–16 hrs / 24h (3 naps → 2 naps around 7–9m)</text>
+
+  <text class="h2" x="44" y="194">Toddler (1–2 yrs)</text>
+  <rect x="210" y="178" width="335" height="24" rx="6" fill="#005ea2"/>
+  <text class="pill" x="224" y="194">11–14 hrs / 24h (2 naps → 1 nap at 12–18m)</text>
+
+  <text class="h2" x="44" y="234">Age 3 (Preschool)</text>
+  <rect x="210" y="218" width="295" height="24" rx="6" fill="#1e3a8a"/>
+  <text class="pill" x="224" y="234">10–13 hrs / 24h (1 nap or quiet time)</text>
+
+  <rect class="ok" x="24" y="270" width="752" height="54" rx="10"/>
+  <text class="ok-t" x="44" y="293">AAP Safe Sleep Reminder (Under 12 Months): Every Nap &amp; Night</text>
+  <text class="b" x="44" y="313">Always place baby on their back on a firm, flat, bare crib or bassinet surface — no loose blankets, pillows, or bumpers.</text>
+
+  <text class="foot" x="28" y="346">Source: Official US Guidelines (AAP / CDC / FDA / NIH) — MaternalGuide.org</text>
+</svg>

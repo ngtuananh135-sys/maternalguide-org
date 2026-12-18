@@ -1,0 +1,127 @@
+{
+  "evidence_pack_id": "ep-s4-poison-control-button-batteries-and-choking-first-aid",
+  "stage": "stage-4",
+  "slug": "poison-control-button-batteries-and-choking-first-aid",
+  "title": "Poison Control, Button Batteries & Choking First Aid (0–3 Years)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Poison Prevention and Treatment Tips for Parents",
+      "url": "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Poison-Prevention.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Button Battery Injuries in Children: A Growing Risk",
+      "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Button-Battery-Injuries-in-Children-A-Growing-Risk.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Choking Prevention for Babies & Children",
+      "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Poisoning",
+      "url": "https://medlineplus.gov/poisoning.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Choking",
+      "url": "https://medlineplus.gov/choking.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Save US Poison Control (1-800-222-1222) in every caregiver's phone",
+      "statement": "If a baby or toddler swallows medicine, laundry pods, cleaning products, or plants—and is awake and breathing normally—call US Poison Control immediately at 1-800-222-1222 (free, confidential, 24/7); never force vomiting or give syrup of ipecac.",
+      "key_numbers_or_timeframes": "Poison Control: 1-800-222-1222 (24/7); NEVER induce vomiting",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Swallowed button batteries are a life-threatening emergency",
+      "statement": "A lithium coin/button battery stuck in a child's esophagus can burn through tissue in as little as 2 hours; go to the ER immediately—do NOT wait for symptoms.",
+      "key_numbers_or_timeframes": "Button battery swallowed = IMMEDIATE ER (burns tissue in <=2 hrs)",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Honey guidance ONLY for children >=12 months while heading to ER for button battery",
+      "statement": "For a child 12 months or older who swallowed a lithium button battery within the past 12 hours, Poison Control/AAP note giving 2 teaspoons of honey every 10 minutes (up to 6 doses) on the way to the ER can help coat the battery—NEVER give honey under 12 months and NEVER delay the ER.",
+      "key_numbers_or_timeframes": "Age >=12m only: honey en route to ER if advised; NEVER <12m or delay ER",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Infant (<1 year) vs. Toddler (>=1 year) choking rescue basics",
+      "statement": "If a child cannot cough, cry, or breathe: call 911. For infants under 1 year, alternate 5 firm back blows and 5 chest thrusts (never abdominal thrusts); for toddlers 1 year and older, give abdominal thrusts (Heimlich) and take an official infant/child CPR class.",
+      "key_numbers_or_timeframes": "<1y: 5 back blows + 5 chest thrusts; >=1y: abdominal thrusts + call 911",
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Lock up top household toddler hazards",
+      "statement": "Store all adult/child medicines, vitamins, laundry detergent pods, button-battery remotes/key fobs, high-powered magnets, and nicotine/cannabis products locked up high and out of sight.",
+      "key_numbers_or_timeframes": "Lock meds, laundry pods, coin batteries, magnets, nicotine/edibles",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Child is silent, turning blue, unable to cough or cry, or loses consciousness from choking.",
+      "action": "Call 911 immediately and begin age-appropriate choking rescue / CPR right away.",
+      "source_ids": [
+        "S3",
+        "S5"
+      ]
+    },
+    {
+      "warning": "Suspected swallowing of a button battery, high-powered magnets, caustic cleaner, or adult prescription medicine.",
+      "action": "Go straight to the ER (for button batteries/magnets) or call Poison Control 1-800-222-1222 / 911 immediately.",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Where can our family and babysitters take an accredited Infant & Child CPR and Choking class locally?",
+    "Which everyday medicines or vitamins in our home are most dangerous if a toddler swallows even one pill?",
+    "Should we keep Poison Control (1-800-222-1222) posted on our fridge for babysitters?"
+  ]
+}

@@ -1,0 +1,124 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import { SITE } from '../../../lib/site';
+
+const title = 'First Solids & Top-9 Allergen Tracker (Ages 6–12+ Months)';
+const description = 'Track infant-safe introductions of the 9 major FDA/AAP food allergens, iron-rich first foods, and safe texture milestones—saved privately in your browser.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: title,
+  url: `${SITE.url}/stage-4-baby-0-to-3/tools/solids-and-allergen-tracker/`,
+  applicationCategory: 'HealthApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+}];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[
+    { name: 'Home', href: '/' },
+    { name: 'Stage 4: Baby & Toddler (0–3)', href: '/stage-4-baby-0-to-3/' },
+    { name: 'Solids & Allergen Tracker', href: '/stage-4-baby-0-to-3/tools/solids-and-allergen-tracker/' },
+  ]} />
+
+  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Stage 4 Interactive Tool · CDC &amp; AAP Infant Nutrition</p>
+    <h1 class="mt-2 font-serif text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+    <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
+    <div class="mt-5"><Disclaimer compact /></div>
+
+    <div class="mt-6 rounded-2xl border border-red-200 border-l-4 border-l-red-700 bg-red-50/70 p-4 text-sm text-red-950 dark:border-red-800 dark:bg-red-950/40 dark:text-red-100">
+      <strong>Hard Safety Rules Under 12 Months:</strong> <strong>ZERO honey</strong> (raw or cooked — infant botulism risk). Never give whole nuts, chunks of peanut butter, whole grapes, or cow's milk as a main drink before 12 months. Always thin nut butters with warm water, breast milk, formula, or puree.
+    </div>
+
+    <div class="no-print mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-sand-200 bg-sand-50 p-4 dark:border-slate-700 dark:bg-slate-900">
+      <p id="sa-progress" class="text-sm font-semibold text-slate-800 dark:text-slate-100"></p>
+      <div class="flex gap-2">
+        <button type="button" id="sa-reset" class="btn-secondary text-xs">Reset</button>
+        <button type="button" onclick="window.print()" class="btn-primary text-xs">Print / Save PDF</button>
+      </div>
+    </div>
+
+    <h2 class="mt-8 font-serif text-2xl font-bold text-slate-900 dark:text-slate-50">Top 9 Major US Allergens (Infant-Safe Forms)</h2>
+    <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Introduce one new allergen at a time during daytime hours while watching for hives, swelling, or vomiting. Ask your pediatrician first if your baby has severe eczema.</p>
+    <div id="sa-allergens" class="mt-4 space-y-2.5"></div>
+
+    <h2 class="mt-8 font-serif text-2xl font-bold text-slate-900 dark:text-slate-50">Core Nutrition &amp; Texture Checkpoints</h2>
+    <div id="sa-checks" class="mt-4 space-y-2.5"></div>
+
+    <div class="mt-6 flex flex-wrap gap-3 text-sm">
+      <a href="/stage-4-baby-0-to-3/feeding-solids-and-allergens/" class="font-semibold text-brand-700 underline dark:text-brand-300">Read Starting Solids &amp; Allergens Guide →</a>
+      <a href="/stage-4-baby-0-to-3/choking-hazards-and-safe-food-prep-0-to-3/" class="font-semibold text-brand-700 underline dark:text-brand-300">Read Choking Hazards &amp; Safe Food Prep →</a>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const KEY = 'mg_s4_solids_allergens_v1';
+      let state = {};
+      try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+
+      const allergens = [
+        { id: 'peanut', name: 'Peanut', safe: 'Smooth peanut butter thinned with warm water/puree or peanut puffs (never whole nuts or globs)' },
+        { id: 'egg', name: 'Egg', safe: 'Well-cooked mashed scrambled egg or omelet strips' },
+        { id: 'dairy', name: 'Cow’s Milk Dairy (6m+)', safe: 'Plain whole-milk yogurt or grated pasteurized cheese (wait until 12m for liquid whole milk as a drink)' },
+        { id: 'treenut', name: 'Tree Nuts (almond, cashew, walnut)', safe: 'Smooth nut butter thinned into oatmeal or puree' },
+        { id: 'soy', name: 'Soy', safe: 'Soft tofu cubes or mashed edamame' },
+        { id: 'wheat', name: 'Wheat', safe: 'Iron-fortified infant wheat cereal, soft pasta, or toast strips' },
+        { id: 'sesame', name: 'Sesame', safe: 'Thinned tahini or smooth hummus' },
+        { id: 'fish', name: 'Finfish (low-mercury)', safe: 'Flaked cooked salmon, cod, or sardines (deboned carefully)' },
+        { id: 'shellfish', name: 'Shellfish', safe: 'Finely minced well-cooked shrimp or crab' },
+      ];
+
+      const checks = [
+        { id: 'readiness', text: 'Readiness signs (~6 months): sits with minimal support, steady head control, brings food to mouth' },
+        { id: 'iron', text: 'Daily iron-rich foods offered (iron-fortified cereal, lentils, beans, pureed/soft meats)' },
+        { id: 'water', text: 'Open cup or straw cup practice started (~6 months) with small sips of plain water' },
+        { id: 'pincer', text: 'Soft pea-sized finger foods introduced around 8–10 months as pincer grasp develops' },
+        { id: 'choking', text: 'Grapes, cherry tomatoes, and hot dogs quartered lengthwise; raw carrots/apples steamed soft' },
+        { id: 'milk12', text: 'At 12 months: transitioned to whole cow’s milk (max 16–24 oz/day) or fortified unsweetened soy milk' },
+      ];
+
+      const aEl = document.getElementById('sa-allergens');
+      const cEl = document.getElementById('sa-checks');
+      const pEl = document.getElementById('sa-progress');
+
+      function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
+      function render() {
+        const doneA = allergens.filter((x) => state['a_' + x.id]).length;
+        const doneC = checks.filter((x) => state['c_' + x.id]).length;
+        pEl.textContent = `Allergens tried: ${doneA}/${allergens.length} · Readiness & texture checks: ${doneC}/${checks.length}`;
+
+        aEl.innerHTML = allergens.map((a) => `
+          <label class="flex items-start gap-3 rounded-xl border border-sand-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900">
+            <input type="checkbox" data-k="a_${a.id}" ${state['a_' + a.id] ? 'checked' : ''} class="mt-1 h-4 w-4 rounded text-brand-600" />
+            <span class="text-sm"><strong class="text-slate-900 dark:text-slate-50">${a.name}:</strong> <span class="text-slate-700 dark:text-slate-300">${a.safe}</span></span>
+          </label>
+        `).join('');
+
+        cEl.innerHTML = checks.map((c) => `
+          <label class="flex items-start gap-3 rounded-xl border border-sand-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900">
+            <input type="checkbox" data-k="c_${c.id}" ${state['c_' + c.id] ? 'checked' : ''} class="mt-1 h-4 w-4 rounded text-brand-600" />
+            <span class="text-sm text-slate-800 dark:text-slate-200">${c.text}</span>
+          </label>
+        `).join('');
+      }
+
+      document.addEventListener('change', (e) => {
+        const k = e.target && e.target.getAttribute && e.target.getAttribute('data-k');
+        if (!k) return;
+        state[k] = e.target.checked;
+        save();
+        render();
+      });
+      document.getElementById('sa-reset').addEventListener('click', () => {
+        state = {};
+        save();
+        render();
+      });
+      render();
+    })();
+  </script>
+</BaseLayout>

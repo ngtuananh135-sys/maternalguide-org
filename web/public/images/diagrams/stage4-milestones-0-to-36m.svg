@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="0–36 Months: Developmental Roadmap & AAP Screening Checkpoints">
+
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .hdr { fill: #005ea2; }
+      .hdr-txt { fill: #ffffff; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 18px; }
+      .sub-txt { fill: #dbeafe; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12px; }
+      .h2 { fill: #0f172a; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 14px; }
+      .b { fill: #334155; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12.5px; }
+      .sm { fill: #475569; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 11.5px; }
+      .pill { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 11px; fill: #ffffff; }
+      .warn { fill: #fef2f2; stroke: #b50909; stroke-width: 1.5; }
+      .warn-t { fill: #991b1b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .ok { fill: #f0fdf4; stroke: #15803d; stroke-width: 1.5; }
+      .ok-t { fill: #166534; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.5; }
+      .amber-t { fill: #92400e; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .foot { fill: #64748b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="800" height="360" rx="14"/>
+  <rect class="hdr" x="0" y="0" width="800" height="64" rx="14"/>
+  <rect class="hdr" x="0" y="40" width="800" height="24"/>
+  <text class="hdr-txt" x="28" y="32">0–36 Months: Developmental Roadmap & AAP Screening Checkpoints</text>
+  <text class="sub-txt" x="28" y="51">Key CDC milestones and routine formal screenings from birth to age 3</text>
+
+  <rect class="card" x="24" y="84" width="178" height="228" rx="10"/>
+  <rect x="24" y="84" width="178" height="32" rx="10" fill="#0284c7"/>
+  <text class="pill" x="40" y="104">0–6 MONTHS (INFANT)</text>
+  <text class="h2" x="36" y="138">Social &amp; Head Control</text>
+  <text class="b" x="36" y="160">• 2m: Smiles &amp; coos</text>
+  <text class="b" x="36" y="182">• 4m: Steady head</text>
+  <text class="b" x="36" y="204">• 6m: Rolls tummy→back</text>
+  <text class="b" x="36" y="226">• Reaches &amp; grabs toys</text>
+  <rect x="36" y="252" width="154" height="44" rx="6" fill="#e0f2fe"/>
+  <text class="sm" x="44" y="270" font-weight="700" fill="#0369a1">Checkups:</text>
+  <text class="sm" x="44" y="286" fill="#0369a1">1m, 2m, 4m, 6m visits</text>
+
+  <rect class="card" x="216" y="84" width="178" height="228" rx="10"/>
+  <rect x="216" y="84" width="178" height="32" rx="10" fill="#0d9488"/>
+  <text class="pill" x="232" y="104">6–12 MONTHS</text>
+  <text class="h2" x="228" y="138">Sitting &amp; First Words</text>
+  <text class="b" x="228" y="160">• 9m: Sits unsupported</text>
+  <text class="b" x="228" y="182">• Responds to name</text>
+  <text class="b" x="228" y="204">• 12m: Pulls to stand</text>
+  <text class="b" x="228" y="226">• Waves &amp; says mama/dada</text>
+  <rect x="228" y="252" width="154" height="44" rx="6" fill="#ccfbf1"/>
+  <text class="sm" x="236" y="270" font-weight="700" fill="#0f766e">AAP Screen:</text>
+  <text class="sm" x="236" y="286" fill="#0f766e">9-Month Dev Screen</text>
+
+  <rect class="card" x="408" y="84" width="178" height="228" rx="10"/>
+  <rect x="408" y="84" width="178" height="32" rx="10" fill="#d97706"/>
+  <text class="pill" x="424" y="104">12–24 MONTHS</text>
+  <text class="h2" x="420" y="138">Walking &amp; Phrases</text>
+  <text class="b" x="420" y="160">• 18m: Walks &amp; points</text>
+  <text class="b" x="420" y="182">• 3+ single words</text>
+  <text class="b" x="420" y="204">• 24m: 2-word phrases</text>
+  <text class="b" x="420" y="226">• Runs &amp; kicks a ball</text>
+  <rect x="420" y="252" width="154" height="44" rx="6" fill="#fef3c7"/>
+  <text class="sm" x="428" y="270" font-weight="700" fill="#92400e">AAP Screens:</text>
+  <text class="sm" x="428" y="286" fill="#92400e">18m &amp; 24m Autism</text>
+
+  <rect class="card" x="600" y="84" width="176" height="228" rx="10"/>
+  <rect x="600" y="84" width="176" height="32" rx="10" fill="#7c3aed"/>
+  <text class="pill" x="616" y="104">24–36 MONTHS</text>
+  <text class="h2" x="612" y="138">Conversation &amp; Play</text>
+  <text class="b" x="612" y="160">• 30m: ~50 words</text>
+  <text class="b" x="612" y="182">• Jumps with 2 feet</text>
+  <text class="b" x="612" y="204">• 36m: Asks who/why</text>
+  <text class="b" x="612" y="226">• Pretend &amp; peer play</text>
+  <rect x="612" y="252" width="152" height="44" rx="6" fill="#ede9fe"/>
+  <text class="sm" x="620" y="270" font-weight="700" fill="#5b21b6">AAP Screen:</text>
+  <text class="sm" x="620" y="286" fill="#5b21b6">30-Month Dev Screen</text>
+
+  <text class="foot" x="28" y="346">Source: Official US Guidelines (AAP / CDC / FDA / NIH) — MaternalGuide.org</text>
+</svg>

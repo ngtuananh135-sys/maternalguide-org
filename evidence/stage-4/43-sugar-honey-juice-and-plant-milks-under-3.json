@@ -1,0 +1,117 @@
+{
+  "evidence_pack_id": "ep-s4-sugar-honey-juice-and-plant-milks-under-3",
+  "stage": "stage-4",
+  "slug": "sugar-honey-juice-and-plant-milks-under-3",
+  "title": "Honey, Added Sugar, Juice & Plant Milks Under Age 3: CDC & AAP Rules",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Foods and Drinks to Avoid or Limit",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Cow's Milk and Milk Alternatives",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/cows-milk-and-milk-alternatives.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "When, What, and How to Introduce Solid Foods",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Toddler Nutrition",
+      "url": "https://medlineplus.gov/toddlernutrition.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "ZERO honey before 12 months (infant botulism risk)",
+      "statement": "Never give honey—including raw honey, cooked honey, or honey-sweetened crackers/baked goods—to any baby under 12 months because honey can contain Clostridium botulinum spores that cause infant botulism.",
+      "key_numbers_or_timeframes": "NO honey in any form under 12 months (botulism risk)",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Avoid added sugars under age 2 and limit juice strictly",
+      "statement": "CDC and US Dietary Guidelines advise avoiding foods and drinks with added sugars before age 2; avoid 100% fruit juice under 12 months, and if offered from ages 1 to 3, limit to no more than 4 ounces (1/2 cup) per day in an open cup.",
+      "key_numbers_or_timeframes": "0 added sugar <2y; 0 juice <12m; max 4 oz/day juice ages 1–3",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "No cow's milk or plant milks as a main drink before 12 months",
+      "statement": "Before 12 months, babies should drink only breast milk or iron-fortified infant formula (plus small sips of water starting around 6 months)—cow's milk and plant milks lack the right nutrient balance and can strain infant kidneys.",
+      "key_numbers_or_timeframes": "Only breast milk or infant formula <12m (small water sips >=6m)",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Fortified unsweetened soy milk is the main dairy-free milk equivalent at 12–24m",
+      "statement": "If a 12- to 24-month-old cannot drink whole cow's milk, unsweetened fortified soy milk is the only plant milk nutritionally comparable in protein, vitamin D, and calcium; almond, oat, rice, and coconut milks are too low in protein and fat.",
+      "key_numbers_or_timeframes": "Dairy-free alternative 12–24m: unsweetened fortified soy milk",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Avoid unpasteurized milk/juice and caffeinated drinks",
+      "statement": "Never give babies or toddlers raw (unpasteurized) milk, unpasteurized juice, soda, sweet tea, sports drinks, or caffeinated beverages due to infection and dehydration/sleep risks.",
+      "key_numbers_or_timeframes": "Never give unpasteurized milk/juice or caffeinated drinks",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby under 12 months ate honey and later develops constipation, weak cry, poor feeding, drooping eyelids, or floppy muscle tone.",
+      "action": "Seek emergency medical care (ER) immediately—these are signs of infant botulism.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Toddler drinks mostly plant milks (like almond or rice milk) instead of whole milk or fortified soy milk and has slow weight gain.",
+      "action": "Review toddler nutrition with your pediatrician or pediatric dietitian.",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "If my child has a cow's milk allergy, which fortified milk alternative fits their age best?",
+    "How can I read US nutrition labels to spot hidden added sugars in toddler snacks?",
+    "How much plain water and milk should my toddler drink daily?"
+  ]
+}

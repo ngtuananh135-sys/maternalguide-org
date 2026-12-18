@@ -30,6 +30,11 @@
     "audit_status": { "type": "string", "enum": ["draft", "cross_audited", "verified"] },
     "cover_image": { "type": "string", "pattern": "^/images/[a-z0-9-]+\\.(jpg|jpeg|png|webp)$" },
     "cover_alt": { "type": "string", "minLength": 10, "maxLength": 160 },
+    "age_bands": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["0-3m", "4-12m", "12-24m", "24-36m"] },
+      "uniqueItems": true
+    },
     "sources": {
       "type": "array",
       "minItems": 2,

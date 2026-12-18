@@ -1,0 +1,118 @@
+{
+  "evidence_pack_id": "ep-s4-weaning-from-breastfeeding-or-bottles-0-to-2",
+  "stage": "stage-4",
+  "slug": "weaning-from-breastfeeding-or-bottles-0-to-2",
+  "title": "Weaning From Bottles & Breastfeeding (0–2 Years): Safe Timing & Steps",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Discontinuing the Bottle",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Discontinuing-the-Bottle.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Weaning Your Baby",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Weaning-Your-Baby.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Weaning",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/weaning.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Infant and Newborn Nutrition",
+      "url": "https://medlineplus.gov/infantandnewbornnutrition.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Start cup practice at 6 months and phase out bottles by 12–18 months",
+      "statement": "The AAP recommends introducing an open or straw cup around 6 months and completely weaning off bottles starting around 12 months—ideally finishing before 15 to 18 months to protect teeth and iron levels.",
+      "key_numbers_or_timeframes": "Introduce cups ~6m; phase out bottles by 12–18 months",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Why prolonged bottle use harms toddlers",
+      "statement": "Drinking milk from a bottle past 18 months—especially in bed—raises the risk of early childhood tooth decay, excess milk intake that crowds out iron-rich foods, and ear infections.",
+      "key_numbers_or_timeframes": "Prolonged bottles raise cavity, anemia, and ear infection risks",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Gradual bottle-weaning strategy",
+      "statement": "Drop one bottle every few days (starting with daytime bottles and saving the bedtime bottle for last), offer milk only in cups at meals/snacks, and never send a child to bed with a bottle.",
+      "key_numbers_or_timeframes": "Drop 1 bottle every few days; never put child to bed with a bottle",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Breastfeeding weaning is flexible and gradual",
+      "statement": "The AAP supports breastfeeding for 2 years and beyond as mutually desired; when ready to wean, drop one feeding session every few days to a week so milk supply decreases gradually without engorgement or mastitis.",
+      "key_numbers_or_timeframes": "Drop 1 breastfeed every few days–1 week to prevent mastitis",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Replace feeds with age-appropriate nutrition and extra cuddles",
+      "statement": "Under 12 months, dropped breastfeeds must be replaced with iron-fortified infant formula; after 12 months, pair solid meals with whole cow's milk (or fortified soy milk) and water in cups plus extra comfort routines.",
+      "key_numbers_or_timeframes": "<12m: replace with infant formula; >=12m: solids + milk/water in cups",
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Parent develops a hot, painful, swollen breast lump with fever or flu-like chills while weaning from breastfeeding.",
+      "action": "Contact your OB-GYN or primary care clinician promptly—these can be signs of mastitis.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Toddler refuses all fluids during bottle weaning and has fewer wet diapers, dry lips, or dark urine.",
+      "action": "Pause rapid changes, offer water-rich foods and different cup styles, and call your pediatrician if signs of dehydration appear.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "What cup type (open cup or straw cup) do you recommend as we transition off bottles?",
+    "How much milk and water should my toddler drink each day after weaning?",
+    "How can I gradually reduce pumping or nursing sessions without clogged ducts?"
+  ]
+}

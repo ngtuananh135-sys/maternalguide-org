@@ -1,0 +1,119 @@
+{
+  "evidence_pack_id": "ep-s4-baby-development-0-to-6-months",
+  "stage": "stage-4",
+  "slug": "baby-development-0-to-6-months",
+  "title": "Baby Development Roadmap: Months 0 to 6 Milestones & Care",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "CDC's Developmental Milestones",
+      "url": "https://www.cdc.gov/act-early/milestones/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Baby: Ages & Stages (0–12 Months)",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/default.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Infant and Newborn Development",
+      "url": "https://medlineplus.gov/infantandnewborndevelopment.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "2-month social and movement checkpoints",
+      "statement": "By 2 months, most babies calm when spoken to or picked up, smile when you talk or smile at them, make cooing sounds other than crying, and hold their head up during tummy time.",
+      "key_numbers_or_timeframes": "2 months: social smile, cooing, brief head lift on tummy",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "4-month interaction and motor milestones",
+      "statement": "By 4 months, most babies chuckle when you try to make them laugh, hold their head steady without support when held, push up onto elbows during tummy time, and bring hands to their mouth.",
+      "key_numbers_or_timeframes": "4 months: steady head control, chuckling, pushing onto elbows",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "6-month rolling, reaching, and readiness cues",
+      "statement": "By 6 months, most babies know familiar people, take turns making sounds and blowing raspberries, reach to grab toys, roll from tummy to back, and begin leaning on hands to support sitting.",
+      "key_numbers_or_timeframes": "6 months: rolling tummy to back, reaching, turn-taking sounds",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Well-child visits track growth and early skills",
+      "statement": "Routine AAP well-child visits at 1, 2, 4, and 6 months monitor head-to-toe growth, feeding, vision, hearing, and motor symmetry so concerns are spotted early.",
+      "key_numbers_or_timeframes": "Checkups at 1, 2, 4, and 6 months",
+      "source_ids": [
+        "S4",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Everyday responsive interaction builds brain architecture",
+      "statement": "Simple back-and-forth talking, singing, reading aloud, and supervised floor play on a firm mat support early communication and muscle development.",
+      "key_numbers_or_timeframes": "Daily serve-and-return talk and floor play",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby does not respond to loud sounds, does not smile at people by 2–3 months, or cannot hold head steady by 4 months.",
+      "action": "Schedule a prompt check-in with your pediatrician and ask about early developmental or hearing evaluation.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "warning": "Baby seems unusually stiff, very floppy, or loses any skill they previously had.",
+      "action": "Contact your pediatrician right away—loss of skills at any age warrants evaluation.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Are my baby's motor, social, and communication milestones on track for their age?",
+    "How should we adjust tummy time and floor play as my baby starts rolling?",
+    "When should I check in between well-child visits if a milestone seems delayed?"
+  ]
+}

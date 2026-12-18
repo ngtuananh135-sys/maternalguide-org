@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Room-by-Room Babyproofing Essentials (Start by 4–6 Months)">
+
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .hdr { fill: #005ea2; }
+      .hdr-txt { fill: #ffffff; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 18px; }
+      .sub-txt { fill: #dbeafe; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12px; }
+      .h2 { fill: #0f172a; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 14px; }
+      .b { fill: #334155; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12.5px; }
+      .sm { fill: #475569; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 11.5px; }
+      .pill { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 11px; fill: #ffffff; }
+      .warn { fill: #fef2f2; stroke: #b50909; stroke-width: 1.5; }
+      .warn-t { fill: #991b1b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .ok { fill: #f0fdf4; stroke: #15803d; stroke-width: 1.5; }
+      .ok-t { fill: #166534; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.5; }
+      .amber-t { fill: #92400e; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .foot { fill: #64748b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="800" height="360" rx="14"/>
+  <rect class="hdr" x="0" y="0" width="800" height="64" rx="14"/>
+  <rect class="hdr" x="0" y="40" width="800" height="24"/>
+  <text class="hdr-txt" x="28" y="32">Room-by-Room Babyproofing Essentials (Start by 4–6 Months)</text>
+  <text class="sub-txt" x="28" y="51">Inspect at hands-and-knees eye level before your baby begins crawling</text>
+
+  <rect class="card" x="24" y="84" width="240" height="236" rx="10"/>
+  <rect x="24" y="84" width="240" height="30" rx="10" fill="#005ea2"/>
+  <text class="pill" x="40" y="103">NURSERY &amp; LIVING ROOM</text>
+  <text class="b" x="38" y="138">• Anchor dressers, shelves &amp; TVs</text>
+  <text class="b" x="38" y="162">  to wall studs (anti-tip straps)</text>
+  <text class="b" x="38" y="190">• Cordless window blinds only</text>
+  <text class="b" x="38" y="216">• Window guards (open ≤4 in)</text>
+  <text class="b" x="38" y="242">• Hardware gate at top of stairs</text>
+  <text class="b" x="38" y="268">• Cover outlets; hide all cords</text>
+
+  <rect class="card" x="280" y="84" width="240" height="236" rx="10"/>
+  <rect x="280" y="84" width="240" height="30" rx="10" fill="#0d9488"/>
+  <text class="pill" x="296" y="103">KITCHEN &amp; LAUNDRY</text>
+  <text class="b" x="294" y="138">• Cook on back burners only</text>
+  <text class="b" x="294" y="164">• Turn pot handles inward</text>
+  <text class="b" x="294" y="190">• Lock cleaners &amp; laundry pods</text>
+  <text class="b" x="294" y="216">  up high &amp; out of sight</text>
+  <text class="b" x="294" y="242">• Secure button-battery remotes</text>
+  <text class="b" x="294" y="268">• No tablecloths (pull hazard)</text>
+
+  <rect class="card" x="536" y="84" width="240" height="236" rx="10"/>
+  <rect x="536" y="84" width="240" height="30" rx="10" fill="#d97706"/>
+  <text class="pill" x="552" y="103">BATHROOM &amp; ALARMS</text>
+  <text class="b" x="550" y="138">• Water heater ≤120°F (49°C)</text>
+  <text class="b" x="550" y="164">• Touch supervision in bath</text>
+  <text class="b" x="550" y="190">• Lock all meds &amp; vitamins</text>
+  <text class="b" x="550" y="216">• Toilet locks; empty buckets</text>
+  <text class="b" x="550" y="242">• Smoke &amp; CO alarms monthly</text>
+  <text class="b" x="550" y="268">• Register baby gear for recalls</text>
+
+  <text class="foot" x="28" y="346">Source: Official US Guidelines (AAP / CDC / FDA / NIH) — MaternalGuide.org</text>
+</svg>

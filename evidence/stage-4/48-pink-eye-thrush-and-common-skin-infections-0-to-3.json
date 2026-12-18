@@ -1,0 +1,118 @@
+{
+  "evidence_pack_id": "ep-s4-pink-eye-thrush-and-common-skin-infections-0-to-3",
+  "stage": "stage-4",
+  "slug": "pink-eye-thrush-and-common-skin-infections-0-to-3",
+  "title": "Pink Eye, Oral Thrush & Impetigo in Babies and Toddlers (0–3 Years)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Conjunctivitis (Pink Eye)",
+      "url": "https://www.cdc.gov/conjunctivitis/about/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Pink Eye",
+      "url": "https://medlineplus.gov/pinkeye.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Thrush and Other Candida Infections",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/Thrush-and-Other-Candida-Infections.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Impetigo",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/skin/Pages/Impetigo.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Viral vs. bacterial pink eye (conjunctivitis)",
+      "statement": "Pink eye causes redness, tearing, or crusted discharge; viral pink eye often accompanies a cold and clears on its own in 1 to 2 weeks, while bacterial pink eye causes thicker yellow-green discharge and may be treated with prescription antibiotic eye drops.",
+      "key_numbers_or_timeframes": "Viral clears in 1–2w; bacterial has thick discharge & may need drops",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Newborn eye discharge in the first month needs prompt medical care",
+      "statement": "Any red, swollen eye or pus-like discharge in a newborn (under 28 days old) requires immediate pediatric evaluation to rule out serious newborn eye infections.",
+      "key_numbers_or_timeframes": "Newborn (<28 days) eye discharge = urgent pediatric exam",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Oral thrush in babies looks like white patches that don't wipe off",
+      "statement": "Thrush is a common yeast (Candida) infection inside a baby's cheeks, gums, or tongue; unlike milk residue, thrush patches do not wipe away easily and are treated with prescription antifungal liquid drops (and treating breastfeeding nipples if needed).",
+      "key_numbers_or_timeframes": "Thrush = white patches that don't wipe off; needs antifungal drops",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Impetigo causes honey-colored crusts around the nose, mouth, or scrapes",
+      "statement": "Impetigo is a contagious bacterial skin infection common in toddlers and daycare; pediatricians treat it with prescription antibiotic ointment (or oral antibiotics if widespread) and children are usually non-contagious 24 hours after starting treatment.",
+      "key_numbers_or_timeframes": "Impetigo = honey-colored crusts; non-contagious ~24h after antibiotics",
+      "source_ids": [
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Handwashing and separate towels stop household spread",
+      "statement": "Frequent handwashing, washing bedding/towels in hot water, sanitizing pacifiers/bottle nipples during thrush, and keeping sores covered prevent spreading pink eye, thrush, or impetigo.",
+      "key_numbers_or_timeframes": "Wash hands, separate towels, sanitize pacifiers, cover sores",
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Newborn under 1 month develops red eyes, swollen eyelids, or thick eye discharge.",
+      "action": "Contact your pediatrician the same day—newborn conjunctivitis needs urgent evaluation.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Child has severe eye pain, light sensitivity, blurry vision, rapidly spreading red skin swelling, or fever with skin sores.",
+      "action": "Seek prompt same-day medical care or urgent evaluation.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does my child's pink eye look viral or bacterial, and do they need prescription drops?",
+    "When is it safe for my child to return to daycare after pink eye or impetigo?",
+    "If my baby has oral thrush, do we also need to treat my nipples and boil bottle parts daily?"
+  ]
+}

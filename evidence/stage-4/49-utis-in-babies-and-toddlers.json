@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s4-utis-in-babies-and-toddlers",
+  "stage": "stage-4",
+  "slug": "utis-in-babies-and-toddlers",
+  "title": "Urinary Tract Infections (UTIs) in Babies & Toddlers: Signs & Testing",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Detecting Urinary Tract Infections",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/genitourinary-tract/Pages/Detecting-Urinary-Tract-Infections.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Urinary Tract Infections",
+      "url": "https://medlineplus.gov/urinarytractinfections.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Unexplained fever is often the ONLY sign of a UTI in babies",
+      "statement": "Unlike adults who feel burning when urinating, babies and young toddlers under age 2 with a UTI frequently have a fever without a runny nose, cough, or ear infection—alongside fussiness, poor feeding, or vomiting.",
+      "key_numbers_or_timeframes": "Under age 2: unexplained fever may be the ONLY sign of a UTI",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Accurate urine testing in diapered babies matters",
+      "statement": "Pediatricians confirm a UTI with a clean urine culture (often collected via a brief, sterile catheter sample in babies who are not potty-trained) because stick-on urine bags easily pick up skin bacteria and cause false positives.",
+      "key_numbers_or_timeframes": "Sterile urine culture needed in diapered babies (bags contaminate easily)",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "UTIs require prompt prescription antibiotics to protect the kidneys",
+      "statement": "Bacterial UTIs do not clear on their own; pediatricians prescribe oral antibiotics (or IV antibiotics for young infants/severe kidney infection) and symptoms usually improve within 24 to 48 hours—always finish the full course.",
+      "key_numbers_or_timeframes": "Finish full antibiotic course; protects kidneys from scarring",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Follow-up imaging may be ordered after a febrile UTI",
+      "statement": "After a first UTI with fever in a baby or young toddler, pediatricians often recommend a painless kidney and bladder ultrasound to check urinary tract anatomy.",
+      "key_numbers_or_timeframes": "Painless kidney/bladder ultrasound often checked after febrile UTI",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Everyday prevention habits for toddlers",
+      "statement": "Preventing constipation, wiping front-to-back during diaper changes and potty training, avoiding irritating bubble baths, and encouraging steady water intake help lower repeat UTI risk.",
+      "key_numbers_or_timeframes": "Treat constipation, wipe front-to-back, avoid bubble baths, hydrate",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby under 3 months has a fever of 100.4°F (38°C) or higher, or any child with a suspected UTI has high fever, back/belly pain, repeated vomiting, or cannot keep fluids down.",
+      "action": "Seek immediate pediatric or ER evaluation—young infants with UTIs need prompt medical treatment.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Fever does not begin improving after 48 hours on prescribed UTI antibiotics.",
+      "action": "Call your pediatrician right away to check urine culture results and antibiotic match.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Should we check a urine test for this unexplained fever?",
+    "Will we need a follow-up kidney ultrasound after this UTI clears?",
+    "Could toddler constipation be contributing to repeat urinary symptoms?"
+  ]
+}

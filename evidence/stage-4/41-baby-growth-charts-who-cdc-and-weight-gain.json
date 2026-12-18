@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s4-baby-growth-charts-who-cdc-and-weight-gain",
+  "stage": "stage-4",
+  "slug": "baby-growth-charts-who-cdc-and-weight-gain",
+  "title": "Baby & Toddler Growth Charts (0–3): Reading WHO & CDC Percentiles",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "WHO Growth Standards Are Recommended for Use in the U.S. for Infants and Children 0 to 2 Years of Age",
+      "url": "https://www.cdc.gov/growthcharts/who-growth-charts.htm",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "CDC Growth Charts (Ages 2 Years and Older)",
+      "url": "https://www.cdc.gov/growthcharts/cdc-growth-charts.htm",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Baby Health Checkup",
+      "url": "https://medlineplus.gov/babyhealthcheckup.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "US clinics use WHO charts from 0–24 months and CDC charts from age 2+",
+      "statement": "The CDC and AAP recommend using World Health Organization (WHO) growth standards for all US children from birth to 24 months, then switching to CDC growth charts starting at age 2.",
+      "key_numbers_or_timeframes": "0–24 months: WHO growth standards; 24+ months: CDC growth charts",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "What a percentile actually means",
+      "statement": "A percentile compares your child's weight, length/height, or head circumference to other healthy children of the same age and sex—being in the 25th or 75th percentile is equally healthy if growth is steady.",
+      "key_numbers_or_timeframes": "Steady curve along own channel matters more than a single number",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Why pediatricians measure length, weight, and head circumference",
+      "statement": "Tracking all three measurements over time shows overall nutrition, brain growth, and proportionality; length is measured lying down under age 2 and standing height starts at age 2.",
+      "key_numbers_or_timeframes": "Lying length <2y; standing height >=2y; head circumference tracked",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Normal shift when switching from WHO to CDC at age 2",
+      "statement": "Because WHO charts reflect optimal breastfed growth and standing height is slightly shorter than lying length, a small percentile shift at the 2-year visit is common and expected.",
+      "key_numbers_or_timeframes": "Small shift at age 2 (lying to standing + WHO to CDC) is normal",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "When a change in growth curve needs a closer look",
+      "statement": "Crossing two or more major percentile lines downward (or flattening in weight/length over consecutive visits) prompts a pediatric review of feeding, calories, absorption, or medical factors.",
+      "key_numbers_or_timeframes": "Crossing 2+ major percentile lines warrants pediatric evaluation",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby is losing weight after the first 2 weeks of life, dropping across multiple weight percentiles, or having fewer wet diapers than expected.",
+      "action": "Schedule a prompt weight check and feeding evaluation with your pediatrician.",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "warning": "Head circumference is growing unusually fast or unusually slowly compared to previous visits.",
+      "action": "Discuss right away with your pediatrician for measurement verification and follow-up.",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can you show me my child's weight, length, and head circumference trends on the growth chart?",
+    "Is my child tracking steadily along their own growth channel?",
+    "At age 2, how does the switch from WHO to CDC charts affect my toddler's percentiles?"
+  ]
+}

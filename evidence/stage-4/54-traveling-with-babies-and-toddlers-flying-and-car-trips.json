@@ -1,0 +1,106 @@
+{
+  "evidence_pack_id": "ep-s4-traveling-with-babies-and-toddlers-flying-and-car-trips",
+  "stage": "stage-4",
+  "slug": "traveling-with-babies-and-toddlers-flying-and-car-trips",
+  "title": "Traveling With a Baby or Toddler (0–3): Flying, Car Seats & Breast Milk Rules",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Flying with Baby: Parent FAQs",
+      "url": "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Flying-with-Baby.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Car Seats: Information for Families",
+      "url": "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Travel Recommendations for Nursing Families",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/travel-recommendations.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Safest way to fly: an FAA-approved car seat in the child's own airplane seat",
+      "statement": "Although US airlines allow children under age 2 to fly as lap infants, the AAP and FAA strongly recommend purchasing a seat and buckling your baby or toddler into an FAA-approved car seat to protect against turbulence.",
+      "key_numbers_or_timeframes": "Safest flying option: own seat + FAA-approved car seat (look for red FAA sticker)",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Easing baby ear pressure during takeoff and landing",
+      "statement": "Swallowing helps equalize ear pressure: nurse, offer a bottle or pacifier, or give a toddler sips of water or a chewable snack during airplane descent and takeoff.",
+      "key_numbers_or_timeframes": "Feed, nurse, or offer pacifier/sips during takeoff and landing",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Flying with breast milk and formula (US travel guidance)",
+      "statement": "Breast milk, infant formula, and ice packs are medically exempt from standard 3.4-ounce liquid limits at US airport security; pack milk in an insulated cooler with frozen gel packs and inform TSA officers at screening.",
+      "key_numbers_or_timeframes": "Breast milk & formula exempt from 3.4 oz rule; keep chilled with ice packs",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Road trip car seat safety and stretch breaks",
+      "statement": "Keep babies and toddlers rear-facing as long as possible up to the seat's height/weight limit, remove bulky winter coats under harness straps, and plan regular breaks every 2 to 3 hours for feeding, diaper changes, and movement.",
+      "key_numbers_or_timeframes": "Rear-facing; no bulky coats under straps; break every 2–3 hours",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Never leave a sleeping baby in a car seat outside the vehicle—and bring safe sleep gear",
+      "statement": "On arrival, always move a sleeping baby onto a firm, flat portable crib or bassinet; never let babies sleep unsupervised in a car seat on a hotel floor or bed, and never leave a child alone in a parked car.",
+      "key_numbers_or_timeframes": "Transfer to firm portable crib on arrival; never leave child in parked car",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby is traveling internationally before 12 months (especially ages 6–11 months).",
+      "action": "Ask your pediatrician at least 4 to 6 weeks before travel about an early measles (MMR) dose and destination-specific vaccines.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Baby has an active ear infection, fever, or recent premature birth/lung condition before a flight.",
+      "action": "Check with your pediatrician before flying to confirm it is safe to travel.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does my baby need any early or extra vaccines (such as an early MMR dose at 6–11 months) before our upcoming trip?",
+    "Is our current car seat labeled 'certified for use in motor vehicles and aircraft'?",
+    "What basic travel health kit (fever medicine, oral syringe, saline drops, thermometer) should we pack?"
+  ]
+}

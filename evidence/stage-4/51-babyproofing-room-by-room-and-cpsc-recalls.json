@@ -1,0 +1,113 @@
+{
+  "evidence_pack_id": "ep-s4-babyproofing-room-by-room-and-cpsc-recalls",
+  "stage": "stage-4",
+  "slug": "babyproofing-room-by-room-and-cpsc-recalls",
+  "title": "Room-by-Room Babyproofing Checklist & Product Safety (0–3 Years)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Make Baby's Room Safe: Parent Checklist",
+      "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Make-Babys-Room-Safe.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Home Safety: Here's How",
+      "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Home-Safety-Heres-How.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Child Safety",
+      "url": "https://medlineplus.gov/childsafety.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Start babyproofing BEFORE your baby crawls (around 4–6 months)",
+      "statement": "Get down on your hands and knees at baby's eye level to spot electrical outlets, dangling cords, small choking hazards, and tip-over risks before mobility catches you off guard.",
+      "key_numbers_or_timeframes": "Inspect at hands-and-knees eye level by 4–6 months",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Anchor heavy furniture and TVs to wall studs",
+      "statement": "Dressers, bookshelves, and flat-screen TVs can tip over and fatally crush climbing toddlers; secure all tall or heavy furniture to wall studs using anti-tip straps and never place toys/remotes on top.",
+      "key_numbers_or_timeframes": "Anchor all dressers, bookcases, and TVs to wall studs",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Stairs, windows, and blind cords require hardware safety",
+      "statement": "Install hardware-mounted safety gates at the top of stairs (never pressure-mounted at the top), use cordless window blinds to prevent strangulation, and add window guards or stops so windows open no more than 4 inches.",
+      "key_numbers_or_timeframes": "Hardware gate at top of stairs; cordless blinds; window stops <=4 in",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Prevent burns and scalds in the kitchen and bathroom",
+      "statement": "Set your home water heater thermostat to 120°F (49°C) or lower, cook on back stove burners with pot handles turned inward, and keep hot drinks away from table edges and tablecloths.",
+      "key_numbers_or_timeframes": "Water heater <=120°F (49°C); back burners; pot handles turned in",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Lock cabinets, check recalls, and test smoke/CO alarms",
+      "statement": "Lock cleaning supplies, medicines, and batteries in high/latched cabinets, register baby gear (cribs, strollers, high chairs) for safety recall notices, and test smoke and carbon monoxide alarms monthly.",
+      "key_numbers_or_timeframes": "Lock chemicals/meds; register baby gear for recalls; test alarms monthly",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A dresser, TV, or heavy object tips onto a child, or a child falls from a window or down stairs.",
+      "action": "Call 911 immediately even if injuries are not obvious on the outside.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Child suffers a scald burn larger than a palm, on the face/hands/groin, or with blistering.",
+      "action": "Run cool (not ice-cold) water over the burn and seek immediate medical care.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Which home safety upgrades are most urgent for my child's current mobility stage?",
+    "Do we have working smoke and carbon monoxide detectors on every level and near sleeping areas?",
+    "Have we registered our crib, car seat, and high chair for US safety recall alerts?"
+  ]
+}

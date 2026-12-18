@@ -29,6 +29,7 @@ const guides = defineCollection({
     audit_status: z.enum(['draft', 'cross_audited', 'verified']),
     cover_image: z.string().regex(/^\/images\/[a-z0-9-]+\.(jpg|jpeg|png|webp)$/).optional(),
     cover_alt: z.string().min(10).max(160).optional(),
+    age_bands: z.array(z.enum(['0-3m', '4-12m', '12-24m', '24-36m'])).optional(),
     sources: z.array(source).min(2),
   }),
 });

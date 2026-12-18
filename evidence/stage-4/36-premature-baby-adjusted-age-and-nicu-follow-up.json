@@ -1,0 +1,119 @@
+{
+  "evidence_pack_id": "ep-s4-premature-baby-adjusted-age-and-nicu-follow-up",
+  "stage": "stage-4",
+  "slug": "premature-baby-adjusted-age-and-nicu-follow-up",
+  "title": "Premature Baby Care: Adjusted Age, Milestones & NICU Follow-Up (0–2 Years)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Corrected Age for Preemies",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Corrected-Age-For-Preemies.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Preterm Birth",
+      "url": "https://www.cdc.gov/maternal-infant-health/preterm-birth/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD)",
+      "title": "Preterm Labor and Birth",
+      "url": "https://www.nichd.nih.gov/health/topics/preterm",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Premature Babies",
+      "url": "https://medlineplus.gov/prematurebabies.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What preterm birth means in the US",
+      "statement": "A baby born before 37 completed weeks of pregnancy is considered premature (preterm); in the United States, roughly 1 in 10 babies is born preterm.",
+      "key_numbers_or_timeframes": "Preterm = born before 37 weeks (~1 in 10 US births)",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "How to calculate corrected (adjusted) age",
+      "statement": "Subtract the number of weeks early your baby was born from their chronological age since birth; for example, a 16-week-old born 6 weeks early has a corrected age of 10 weeks.",
+      "key_numbers_or_timeframes": "Corrected age = chronological age minus weeks born early",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Use corrected age for milestones and growth through age 2",
+      "statement": "Pediatricians generally use corrected age to evaluate developmental milestones and growth charts until a preterm child reaches about 2 years of age.",
+      "key_numbers_or_timeframes": "Use corrected age for milestones/growth up to ~2 years",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Routine vaccines follow chronological age—not corrected age",
+      "statement": "Most routine childhood vaccines (with specific birth-dose Hepatitis B weight rules) are given on schedule based on chronological age since birth, not corrected age.",
+      "key_numbers_or_timeframes": "Vaccines follow chronological age since birth",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "NICU follow-up clinics and Early Intervention support",
+      "statement": "Many preterm infants benefit from specialized NICU follow-up clinics, hearing/vision checks, and automatic or priority eligibility for state Early Intervention therapy.",
+      "key_numbers_or_timeframes": "Ask about NICU follow-up, vision/hearing checks & Early Intervention",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Preterm baby shows pauses in breathing (apnea), bluish color around lips, poor feeding, or fever of 100.4°F (38°C) or higher.",
+      "action": "Seek urgent medical evaluation or call 911 immediately—premature infants are at higher risk from infections and breathing changes.",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "warning": "Baby is not meeting milestones even for their corrected age.",
+      "action": "Ask your pediatrician for a referral to developmental follow-up or Early Intervention.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Until what age should we use my baby's corrected age for growth and milestones?",
+    "Does my baby need extra iron, vitamin D, or higher-calorie formula/fortified milk?",
+    "Should my baby be seen by a NICU follow-up clinic or state Early Intervention team?"
+  ]
+}

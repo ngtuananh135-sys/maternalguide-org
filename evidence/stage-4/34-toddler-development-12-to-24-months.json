@@ -1,0 +1,119 @@
+{
+  "evidence_pack_id": "ep-s4-toddler-development-12-to-24-months",
+  "stage": "stage-4",
+  "slug": "toddler-development-12-to-24-months",
+  "title": "Toddler Development Roadmap: Months 12 to 24 (Walking, Words & Big Feelings)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "CDC's Developmental Milestones",
+      "url": "https://www.cdc.gov/act-early/milestones/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Toddler: Ages & Stages (1–3 Years)",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/default.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Toddler Development",
+      "url": "https://medlineplus.gov/toddlerdevelopment.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "15- to 18-month walking, pointing, and single words",
+      "statement": "By 15 to 18 months, most toddlers walk independently, point to show you something interesting, try to say 3 or more words besides mama or dada, and follow 1-step directions without gestures.",
+      "key_numbers_or_timeframes": "15–18 months: independent walking, pointing to share interest, 3+ words",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "AAP 18-month and 24-month autism and developmental screenings",
+      "statement": "The AAP recommends formal developmental screening at 18 months and autism-specific screening (such as M-CHAT) at both the 18-month and 24-month well-child visits.",
+      "key_numbers_or_timeframes": "Autism screen at 18m & 24m; developmental screen at 18m",
+      "source_ids": [
+        "S4",
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "24-month two-word phrases and motor skills",
+      "statement": "By 24 months, most toddlers say at least two words together (like 'more milk'), point to pictures in a book when asked, kick a ball, run, and walk up a few stairs with or without help.",
+      "key_numbers_or_timeframes": "24 months: 2-word phrases, runs, kicks ball, points in books",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Growing independence brings normal toddler frustration",
+      "statement": "Between 12 and 24 months, toddlers understand more than they can say, so short meltdowns are common; calm routines, simple choices, and naming feelings help them cope.",
+      "key_numbers_or_timeframes": "Understand more than they can speak; offer simple choices",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Early Intervention is free in every US state for ages 0–3",
+      "statement": "If a parent notices delayed speech, limited pointing, or missed motor milestones, they can request a free evaluation through their state Early Intervention program without waiting for a diagnosis.",
+      "key_numbers_or_timeframes": "Free state Early Intervention evaluation under age 3",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Toddler is not walking independently by 18 months or does not point to show interest.",
+      "action": "Discuss promptly with your pediatrician and request an Early Intervention evaluation.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "warning": "Toddler is not using 2-word phrases by 24 months or loses words or social skills at any time.",
+      "action": "Contact your pediatrician immediately for speech, hearing, and developmental screening.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can we review our 18-month or 24-month M-CHAT and developmental screening results today?",
+    "How many words and gestures do you expect to see at my toddler's current age?",
+    "Should we check my toddler's hearing if speech seems unclear or slow to take off?"
+  ]
+}

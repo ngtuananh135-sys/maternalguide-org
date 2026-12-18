@@ -8,16 +8,60 @@ import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
 
 const order = [
+  'baby-development-0-to-6-months',
+  'baby-development-6-to-12-months',
+  'toddler-development-12-to-24-months',
+  'toddler-development-24-to-36-months',
   'safe-sleep-and-newborn-care',
   'well-child-visits-0-to-3',
   'child-vaccine-schedule-0-to-3',
   'feeding-solids-and-allergens',
   'fever-illness-and-milestones-0-to-3',
+  'acetaminophen-and-ibuprofen-dosing-safety-0-to-3',
 ];
 const guides = await getCollection('guides', (e) => e.data.stage === 'stage-4');
 
+const STAGE4_TOOLS = [
+  {
+    badge: 'Visits & Vaccines',
+    title: 'Well-Child & Vaccine Tracker',
+    desc: 'Generate personalized US calendar dates for all 12 AAP well-child visits, CDC immunizations, and autism screenings.',
+    href: '/stage-4-baby-0-to-3/tools/well-child-tracker/',
+  },
+  {
+    badge: 'CDC Act Early',
+    title: 'Milestone Tracker (2m–36m)',
+    desc: 'Interactive communication, social, and motor checklists by age with 9m, 18m, 24m, and 30m AAP screening reminders.',
+    href: '/stage-4-baby-0-to-3/tools/milestone-tracker/',
+  },
+  {
+    badge: 'Urgent Triage',
+    title: 'Fever & Symptom Action Helper',
+    desc: 'Select child age, temperature, and warning signs to see AAP call-doctor vs. ER thresholds and weight-based medicine rules.',
+    href: '/stage-4-baby-0-to-3/tools/fever-and-symptom-helper/',
+  },
+  {
+    badge: 'Starting Solids',
+    title: 'First Solids & Top-9 Allergen Tracker',
+    desc: 'Track safe food textures (6m–12m+) and the 9 major FDA/AAP allergens with private browser storage and 1-click PDF print.',
+    href: '/stage-4-baby-0-to-3/tools/solids-and-allergen-tracker/',
+  },
+  {
+    badge: 'Home Safety',
+    title: 'Room-by-Room Babyproofing Checklist',
+    desc: 'Filter AAP & CPSC home safety steps by mobility stage (rolling, crawling, walking) to secure furniture, stairs, and meds.',
+    href: '/stage-4-baby-0-to-3/tools/babyproofing-checklist/',
+  },
+  {
+    badge: 'AAP Car Safety',
+    title: 'Car Seat Stage Finder',
+    desc: 'Match your child’s age, weight, and height to rear-facing, forward-facing, and harness safety guidelines.',
+    href: '/stage-4-baby-0-to-3/tools/car-seat-finder/',
+  },
+];
+
 const title = 'Stage 4: Baby & Toddler Health (0–3 Years)';
-const description = 'Evidence-based US infant and toddler care from birth to age 3: AAP safe sleep, well-child visits, CDC vaccine schedule, starting solids & allergens, fever rules, and milestones.';
+const description = 'Evidence-based US infant and toddler care from birth to age 3 (0–36 months): age-by-age milestones, AAP safe sleep, vaccines, solids, fever rules, safety, and interactive tools.';
 const jsonLd = [{
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -32,20 +76,33 @@ const jsonLd = [{
   <StageHero stageId="stage-4" title={title} description={description} />
   <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
 
-  <section aria-labelledby="stage4-tool" class="card-lift mt-8 rounded-2xl border border-brand-200 border-l-4 border-l-coral-500 bg-white p-6 shadow-xs dark:border-slate-700 dark:border-l-amber-400 dark:bg-slate-900">
-    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Interactive Tool · Runs Privately on Your Device</p>
-    <h2 id="stage4-tool" class="mt-1 font-serif text-xl font-bold text-slate-900 dark:text-slate-50">
-      US Well-Child Visit &amp; Vaccine Schedule Tracker (Birth to Age 3)
-    </h2>
-    <p class="mt-2 max-w-3xl text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-      Enter your baby's birth date to generate personalized US calendar dates for all 12 AAP well-child visits, CDC routine immunizations, and developmental/autism screening milestones with 1-click Print / Save PDF.
-    </p>
-    <div class="mt-4">
-      <a href="/stage-4-baby-0-to-3/tools/well-child-tracker/" class="btn-primary group">
-        Open Well-Child Tracker <span class="arrow-glide" aria-hidden="true">→</span>
-      </a>
+  <section aria-labelledby="stage4-tools-heading" class="mt-8">
+    <div class="flex flex-wrap items-baseline justify-between gap-2">
+      <h2 id="stage4-tools-heading" class="font-serif text-2xl font-bold text-slate-900 dark:text-slate-50">
+        Interactive Tools for Ages 0–3
+      </h2>
+      <p class="text-xs font-semibold uppercase tracking-wide text-brand-700 dark:text-brand-300">
+        100% Private · Saved on Your Device · Print / PDF
+      </p>
+    </div>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {STAGE4_TOOLS.map((tool) => (
+        <a
+          href={tool.href}
+          class="card-lift group flex flex-col rounded-2xl border border-brand-200 border-l-4 border-l-coral-500 bg-white p-5 shadow-xs hover:border-brand-400 dark:border-slate-700 dark:border-l-amber-400 dark:bg-slate-900"
+        >
+          <span class="text-[0.7rem] font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">{tool.badge}</span>
+          <h3 class="mt-1 font-serif text-lg font-bold text-slate-900 group-hover:text-brand-700 dark:text-slate-50 dark:group-hover:text-brand-300">
+            {tool.title}
+          </h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-700 dark:text-slate-300">{tool.desc}</p>
+          <span class="mt-3 text-sm font-semibold text-brand-700 dark:text-brand-300">
+            Open tool <span class="arrow-glide" aria-hidden="true">→</span>
+          </span>
+        </a>
+      ))}
     </div>
   </section>
 
-  <StageGuideLibrary heading="Infant & Toddler Guides (0–36 Months)" guides={guides} order={order} />
+  <StageGuideLibrary heading="Infant & Toddler Guides (0–36 Months)" guides={guides} order={order} showAgeFilter={true} />
 </BaseLayout>

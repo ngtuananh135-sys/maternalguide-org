@@ -1,0 +1,165 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import { SITE } from '../../../lib/site';
+
+const title = 'Fever & Symptom Action Helper (Ages 0–3 Years)';
+const description = 'Check AAP fever thresholds by age (under 3 months vs. 3–36 months), urgent ER red flags, and safe weight-based acetaminophen and ibuprofen rules.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: title,
+  url: `${SITE.url}/stage-4-baby-0-to-3/tools/fever-and-symptom-helper/`,
+  applicationCategory: 'HealthApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+}];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[
+    { name: 'Home', href: '/' },
+    { name: 'Stage 4: Baby & Toddler (0–3)', href: '/stage-4-baby-0-to-3/' },
+    { name: 'Fever & Symptom Helper', href: '/stage-4-baby-0-to-3/tools/fever-and-symptom-helper/' },
+  ]} />
+
+  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Stage 4 Interactive Tool · AAP Fever &amp; Medication Safety</p>
+    <h1 class="mt-2 font-serif text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+    <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
+    <div class="mt-5"><Disclaimer compact /></div>
+
+    <div class="mt-6 space-y-5 rounded-2xl border border-sand-200 bg-sand-50 p-5 dark:border-slate-700 dark:bg-slate-900">
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label for="fh-age" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">1. Child's age</label>
+          <select id="fh-age" class="mt-1.5 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
+            <option value="u3">Under 3 months (0–11 weeks)</option>
+            <option value="3to5">3 to 5 months</option>
+            <option value="6to23" selected>6 to 23 months</option>
+            <option value="24to36">24 to 36 months (2–3 years)</option>
+          </select>
+        </div>
+        <div>
+          <label for="fh-temp" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">2. Highest temperature</label>
+          <select id="fh-temp" class="mt-1.5 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
+            <option value="normal">Under 100.4°F (38.0°C) — No fever</option>
+            <option value="mild" selected>100.4°F – 102.2°F (38.0°C – 39.0°C)</option>
+            <option value="mod">102.3°F – 104.0°F (39.1°C – 40.0°C)</option>
+            <option value="high">Above 104.0°F (40.0°C)</option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-sm font-semibold text-slate-800 dark:text-slate-200">3. Check any symptoms present right now</p>
+        <div id="fh-flags" class="mt-2 grid gap-2 sm:grid-cols-2">
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="er" class="mt-0.5 h-4 w-4 rounded text-red-700" />
+            <span>Fast/labored breathing, ribs pulling in, or bluish lips</span>
+          </label>
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="er" class="mt-0.5 h-4 w-4 rounded text-red-700" />
+            <span>Hard to wake up, limp, stiff neck, or seizure</span>
+          </label>
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="er" class="mt-0.5 h-4 w-4 rounded text-red-700" />
+            <span>Purple/blood-red spots that don't fade when pressed</span>
+          </label>
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="doc" class="mt-0.5 h-4 w-4 rounded text-amber-700" />
+            <span>Very few wet diapers, no tears, or refusing fluids</span>
+          </label>
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="doc" class="mt-0.5 h-4 w-4 rounded text-amber-700" />
+            <span>Fever lasting more than 24h (&lt;2y) or &gt;3 days (≥2y)</span>
+          </label>
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="doc" class="mt-0.5 h-4 w-4 rounded text-amber-700" />
+            <span>Ear pulling, severe fussiness, or fever with no cold signs</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div id="fh-result" class="mt-6"></div>
+    <div id="fh-meds" class="mt-5"></div>
+
+    <div class="mt-6 flex flex-wrap gap-3 text-sm">
+      <a href="/stage-4-baby-0-to-3/acetaminophen-and-ibuprofen-dosing-safety-0-to-3/" class="font-semibold text-brand-700 underline dark:text-brand-300">Read Full Fever Medicine Safety Guide →</a>
+      <a href="/stage-4-baby-0-to-3/fever-illness-and-milestones-0-to-3/" class="font-semibold text-brand-700 underline dark:text-brand-300">Read Fever &amp; Illness Guide →</a>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const ageEl = document.getElementById('fh-age');
+      const tempEl = document.getElementById('fh-temp');
+      const flagsEl = document.getElementById('fh-flags');
+      const resultEl = document.getElementById('fh-result');
+      const medsEl = document.getElementById('fh-meds');
+
+      function evaluate() {
+        const age = ageEl.value;
+        const temp = tempEl.value;
+        const erFlags = flagsEl.querySelectorAll('input[data-sev="er"]:checked').length;
+        const docFlags = flagsEl.querySelectorAll('input[data-sev="doc"]:checked').length;
+
+        let level = 'home';
+        let heading = 'Home Comfort & Close Observation';
+        let msg = 'Focus on your child’s comfort, fluids, and rest—not forcing the thermometer back to 98.6°F. Dress in one light layer and recheck if symptoms worsen.';
+
+        if (erFlags > 0 || (age === 'u3' && temp !== 'normal')) {
+          level = 'er';
+          heading = age === 'u3' && temp !== 'normal'
+            ? 'URGENT: Fever Under 3 Months — Seek Immediate Medical Care'
+            : 'EMERGENCY: Go to the ER or Call 911 Now';
+          msg = age === 'u3' && temp !== 'normal'
+            ? 'A temperature of 100.4°F (38.0°C) or higher in a baby under 12 weeks requires immediate pediatric or Emergency Room evaluation BEFORE giving any fever-reducing medicine.'
+            : 'One or more emergency warning signs are checked. Seek immediate Emergency Room care or call 911 right away.';
+        } else if (docFlags > 0 || temp === 'high' || (age === '3to5' && temp === 'mod')) {
+          level = 'doc';
+          heading = 'Call Your Pediatrician Today';
+          msg = 'Based on your child’s age, temperature, or symptoms checked, call your pediatrician’s office or nurse line today for individualized guidance and possible same-day evaluation.';
+        }
+
+        const boxClass = level === 'er'
+          ? 'border-red-700 bg-red-50 text-red-950 dark:border-red-500 dark:bg-red-950/50 dark:text-red-100'
+          : level === 'doc'
+            ? 'border-amber-600 bg-amber-50 text-amber-950 dark:border-amber-500 dark:bg-amber-950/40 dark:text-amber-100'
+            : 'border-emerald-700 bg-emerald-50 text-emerald-950 dark:border-emerald-500 dark:bg-emerald-950/40 dark:text-emerald-100';
+
+        resultEl.innerHTML = `
+          <div class="rounded-2xl border-l-4 p-5 ${boxClass}">
+            <h2 class="font-serif text-xl font-bold">${heading}</h2>
+            <p class="mt-2 text-sm leading-relaxed">${msg}</p>
+          </div>
+        `;
+
+        const canIbu = age === '6to23' || age === '24to36';
+        const acetRule = age === 'u3'
+          ? 'Under 12 weeks: Do NOT give acetaminophen unless directly instructed by a doctor after evaluation.'
+          : 'Allowed when needed for comfort. Dose strictly by CURRENT WEIGHT (160 mg/5 mL US standard liquid) using the included oral syringe.';
+        const ibuRule = canIbu
+          ? 'Allowed for ages 6 months and older. Dose strictly by CURRENT WEIGHT. Verify label concentration: Infant drops (50 mg/1.25 mL) are stronger than Children’s liquid (100 mg/5 mL).'
+          : 'NOT SAFE under 6 months of age. Never give ibuprofen (Motrin/Advil) to babies younger than 6 months.';
+
+        medsEl.innerHTML = `
+          <div class="rounded-2xl border border-sand-200 bg-white p-5 dark:border-slate-700 dark:bg-slate-900">
+            <h3 class="font-serif text-lg font-bold text-slate-900 dark:text-slate-50">Safe Medicine Rules for This Age Group (AAP &amp; FDA)</h3>
+            <ul class="mt-3 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+              <li><strong>Acetaminophen (Tylenol):</strong> ${acetRule}</li>
+              <li><strong>Ibuprofen (Motrin / Advil):</strong> ${ibuRule}</li>
+              <li><strong>Hard FDA/AAP Warnings:</strong> NEVER give aspirin (Reye syndrome risk). Avoid OTC cough &amp; cold medicines under age 2 (AAP: under age 4). US Poison Control: <strong>1-800-222-1222</strong>.</li>
+            </ul>
+          </div>
+        `;
+      }
+
+      ageEl.addEventListener('change', evaluate);
+      tempEl.addEventListener('change', evaluate);
+      flagsEl.addEventListener('change', evaluate);
+      evaluate();
+    })();
+  </script>
+</BaseLayout>

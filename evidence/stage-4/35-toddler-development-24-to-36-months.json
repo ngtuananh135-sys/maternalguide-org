@@ -1,0 +1,119 @@
+{
+  "evidence_pack_id": "ep-s4-toddler-development-24-to-36-months",
+  "stage": "stage-4",
+  "slug": "toddler-development-24-to-36-months",
+  "title": "Toddler Development Roadmap: Months 24 to 36 (Language, Play & Preschool Prep)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "CDC's Developmental Milestones",
+      "url": "https://www.cdc.gov/act-early/milestones/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Toddler: Ages & Stages (1–3 Years)",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/default.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Toddler Development",
+      "url": "https://medlineplus.gov/toddlerdevelopment.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "30-month language, play, and AAP developmental screening",
+      "statement": "By 30 months, most toddlers say about 50 words, use 2-word phrases with action words, follow simple routines, jump off the ground with both feet, and receive a formal AAP developmental screen.",
+      "key_numbers_or_timeframes": "30 months: ~50 words, jumps with both feet, formal developmental screen",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "36-month back-and-forth conversation and questions",
+      "statement": "By 36 months (3 years), most children carry on at least 2 back-and-forth conversational exchanges, ask 'who,' 'what,' 'where,' or 'why' questions, and speak clearly enough for others to understand most of the time.",
+      "key_numbers_or_timeframes": "36 months: 2+ back-and-forth exchanges, asks wh-questions",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Social play and emotional separation skills",
+      "statement": "By age 3, many children calm down within 10 minutes after a parent leaves at childcare, notice other children and join them in play, and engage in imaginative pretend play.",
+      "key_numbers_or_timeframes": "Calms within 10 min at drop-off; joins peers in pretend play",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Self-help and fine motor independence",
+      "statement": "Around 30 to 36 months, toddlers practice stringing large beads, using a fork, washing hands, and putting on loose clothing items with minimal help.",
+      "key_numbers_or_timeframes": "Strings items, uses fork, puts on simple clothes",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Transitioning from Early Intervention to school district services at age 3",
+      "statement": "In the United States, free Early Intervention (IDEA Part C) serves ages 0 to 3; children who still need speech or developmental support transition to free public school preschool services (Part B) at age 3.",
+      "key_numbers_or_timeframes": "Age 3 transition: state Early Intervention to school district services",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Child does not speak in short sentences, cannot be understood by family most of the time, or avoids eye contact and peer interaction by age 3.",
+      "action": "Ask your pediatrician for a speech-language and developmental evaluation and contact your local school district for free preschool screening.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "warning": "Child loses previously gained speech, motor, or social skills at any age.",
+      "action": "Seek prompt pediatric evaluation right away.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "How did my child score on the 30-month developmental screening?",
+    "Is my 3-year-old's speech clarity within the expected range for strangers to understand?",
+    "What vision, hearing, and dental checks should we complete before preschool?"
+  ]
+}

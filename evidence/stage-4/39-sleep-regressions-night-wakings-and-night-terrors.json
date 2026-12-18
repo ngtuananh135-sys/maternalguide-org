@@ -1,0 +1,118 @@
+{
+  "evidence_pack_id": "ep-s4-sleep-regressions-night-wakings-and-night-terrors",
+  "stage": "stage-4",
+  "slug": "sleep-regressions-night-wakings-and-night-terrors",
+  "title": "Sleep Regressions, Night Wakings & Night Terrors (0–3 Years)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Getting Your Baby to Sleep",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Getting-Your-Baby-to-Sleep.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Nightmares and Night Terrors in Young Children",
+      "url": "https://www.healthychildren.org/English/ages-stages/preschool/Pages/Nightmares-and-Night-Terrors.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Healthy Sleep Habits: How Many Hours Does Your Child Need?",
+      "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Healthy-Sleep-Habits-How-Many-Hours-Does-Your-Child-Need.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Toddler: Ages & Stages (1–3 Years)",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/default.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why temporary sleep disruptions happen during growth spurts",
+      "statement": "Night wakings often spike around 4 months (when infant sleep cycles mature) and again during major motor leaps (rolling, crawling, standing), teething, illness, or separation anxiety.",
+      "key_numbers_or_timeframes": "Wakings peak around 4m sleep-cycle shift & motor/separation leaps",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Responding safely to infant night wakings",
+      "statement": "Keep night feeds and diaper changes calm, dim, and quiet; pause briefly to see if an older baby settles on their own before intervening, and never place loose pillows or blankets in the crib under age 1.",
+      "key_numbers_or_timeframes": "Keep night interactions dim and calm; maintain bare crib <12m",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Nightmares vs. night terrors in toddlers",
+      "statement": "Nightmares occur during REM sleep (usually later in the night) and toddlers wake up scared and seek comfort; night terrors happen during deep non-REM sleep (1–3 hours after bedtime), and the child appears awake or screaming but is still asleep and will not remember it.",
+      "key_numbers_or_timeframes": "Nightmares = wakes & wants comfort; Night terrors = asleep, no memory",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "How to handle a toddler night terror safely",
+      "statement": "Do not try to forcefully wake a child during a night terror—stay nearby to keep them physically safe until the episode passes (usually a few minutes), and prevent overtiredness with earlier, steady bedtimes.",
+      "key_numbers_or_timeframes": "Do not wake during night terror; protect safety & prevent overtiredness",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Safe crib-to-bed timing (typically 18–36 months)",
+      "statement": "Keep toddlers in a crib as long as it is safe; transition to a toddler bed or floor mattress once the child climbs out or reaches the crib's height limit (often ~35 inches), and fully babyproof the bedroom.",
+      "key_numbers_or_timeframes": "Move to bed when climbing out or ~35 in tall; babyproof entire room",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Child has frequent night terrors that cause injury, happen multiple times a week, or occur alongside loud snoring or breathing pauses.",
+      "action": "Talk with your pediatrician to rule out sleep apnea or other sleep disorders.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Parent feels severely sleep-deprived, overwhelmed, or at risk of falling asleep while holding the baby on a couch or chair.",
+      "action": "Place the baby safely on their back in a bare crib and ask a partner, family member, or pediatrician for support right away.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Which gentle sleep-coaching approach fits our baby's age and temperament?",
+    "Are my toddler's night episodes nightmares or night terrors, and do we need any follow-up?",
+    "What safety checks should we do before switching from a crib to a toddler bed?"
+  ]
+}

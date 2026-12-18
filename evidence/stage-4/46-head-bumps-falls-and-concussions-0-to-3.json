@@ -1,0 +1,121 @@
+{
+  "evidence_pack_id": "ep-s4-head-bumps-falls-and-concussions-0-to-3",
+  "stage": "stage-4",
+  "slug": "head-bumps-falls-and-concussions-0-to-3",
+  "title": "Baby & Toddler Head Bumps, Falls & Concussions (0–3): When to Go to the ER",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Head Injury in Children: How to Know If It's Minor or Serious",
+      "url": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Head-Injury.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "HEADS UP to Brain Injury Safety",
+      "url": "https://www.cdc.gov/heads-up/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Head Injuries",
+      "url": "https://medlineplus.gov/headinjuries.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Concussion",
+      "url": "https://medlineplus.gov/concussion.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Most minor bumps cause a brief cry and a 'goose egg' on the forehead",
+      "statement": "Because the scalp has many small blood vessels, minor toddler falls often produce a quick forehead bump and crying that settles within 10 to 15 minutes; apply a wrapped cold pack for 15–20 minutes and observe closely.",
+      "key_numbers_or_timeframes": "Minor bump: settles in 10–15 min, normal play, wrapped cold pack",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Fall height and baby's age change the risk level",
+      "statement": "Falls from higher than 3 feet (such as a changing table, adult bed, or down stairs), falls onto concrete/tile, or any head injury in a baby under 3 to 6 months require prompt pediatric evaluation even if the baby looks okay at first.",
+      "key_numbers_or_timeframes": "Higher risk: age <6m, fall >3 feet, stairs, or hard surface",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Immediate ER / 911 danger signs after a head bump",
+      "statement": "Go to the ER or call 911 right away for any loss of consciousness, repeated vomiting, unequal pupil size, clear fluid or blood from nose/ears, bulging soft spot, seizure, inconsolable crying, or extreme drowsiness/difficulty waking.",
+      "key_numbers_or_timeframes": "ER/911: blackout, repeated vomiting, seizure, bulging fontanelle, hard to wake",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Concussion signs in babies and toddlers look different than in older kids",
+      "statement": "Because toddlers cannot describe a headache, concussion signs include unusual crankiness, refusing to nurse or eat, changes in sleep or balance, staring blankly, or losing interest in favorite toys over the next 24 to 48 hours.",
+      "key_numbers_or_timeframes": "Watch 24–48h for crankiness, poor feeding, balance or sleep changes",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "It is safe to let a child sleep after a minor bump once cleared—just check breathing/color",
+      "statement": "If your doctor confirms a minor bump with no danger signs, your child does not need to be kept awake all night; check that their breathing, color, and ease of rousing look normal.",
+      "key_numbers_or_timeframes": "After minor bump cleared by doctor, normal sleep with periodic checks is safe",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Child loses consciousness (even briefly), vomits more than once, has a seizure, has blood/fluid from ears or nose, or is very hard to wake up.",
+      "action": "Call 911 or go to the nearest Emergency Room immediately.",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Baby under 6 months falls from a bed, couch, or changing table, or develops a soft/boggy swelling on the side or back of the head.",
+      "action": "Call your pediatrician immediately or go to urgent/emergency care for evaluation.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Based on my child's age and fall height, should we come in for an exam or monitor at home?",
+    "What exact symptoms over the next 24 to 48 hours mean we should go straight to the ER?",
+    "Is acetaminophen safe for discomfort after a minor bump once danger signs are ruled out?"
+  ]
+}

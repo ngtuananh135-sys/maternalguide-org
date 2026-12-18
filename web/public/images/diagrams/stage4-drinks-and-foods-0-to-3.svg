@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Safe Drinks & Foods Timeline (Birth to Age 3)">
+
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .hdr { fill: #005ea2; }
+      .hdr-txt { fill: #ffffff; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 18px; }
+      .sub-txt { fill: #dbeafe; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12px; }
+      .h2 { fill: #0f172a; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 14px; }
+      .b { fill: #334155; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12.5px; }
+      .sm { fill: #475569; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 11.5px; }
+      .pill { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 11px; fill: #ffffff; }
+      .warn { fill: #fef2f2; stroke: #b50909; stroke-width: 1.5; }
+      .warn-t { fill: #991b1b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .ok { fill: #f0fdf4; stroke: #15803d; stroke-width: 1.5; }
+      .ok-t { fill: #166534; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.5; }
+      .amber-t { fill: #92400e; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .foot { fill: #64748b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="800" height="360" rx="14"/>
+  <rect class="hdr" x="0" y="0" width="800" height="64" rx="14"/>
+  <rect class="hdr" x="0" y="40" width="800" height="24"/>
+  <text class="hdr-txt" x="28" y="32">Safe Drinks & Foods Timeline (Birth to Age 3)</text>
+  <text class="sub-txt" x="28" y="51">CDC & AAP rules on breast milk, formula, water, whole milk, honey & added sugar</text>
+
+  <rect class="card" x="24" y="84" width="240" height="236" rx="10"/>
+  <rect x="24" y="84" width="240" height="32" rx="10" fill="#0284c7"/>
+  <text class="pill" x="40" y="104">0–12 MONTHS</text>
+  <text class="ok-t" x="38" y="138">YES:</text>
+  <text class="b" x="38" y="158">• Breast milk or infant formula</text>
+  <text class="b" x="38" y="178">• Solids + tiny water sips (~6m)</text>
+  <text class="b" x="38" y="198">• Open/straw cup practice (~6m)</text>
+  <text class="warn-t" x="38" y="232">NEVER UNDER 12M:</text>
+  <text class="b" x="38" y="252">• ZERO honey (botulism risk)</text>
+  <text class="b" x="38" y="272">• No cow's milk or plant milks</text>
+  <text class="b" x="38" y="292">• No juice or added sugar</text>
+
+  <rect class="card" x="280" y="84" width="240" height="236" rx="10"/>
+  <rect x="280" y="84" width="240" height="32" rx="10" fill="#0d9488"/>
+  <text class="pill" x="296" y="104">12–24 MONTHS</text>
+  <text class="ok-t" x="294" y="138">YES:</text>
+  <text class="b" x="294" y="158">• Whole cow's milk (max 16–24 oz)</text>
+  <text class="b" x="294" y="178">• Or fortified unsweetened soy</text>
+  <text class="b" x="294" y="198">• Plain water in cups</text>
+  <text class="b" x="294" y="218">• Phase out bottles by 12–18m</text>
+  <text class="warn-t" x="294" y="252">AVOID UNDER AGE 2:</text>
+  <text class="b" x="294" y="272">• ZERO added sugars</text>
+  <text class="b" x="294" y="292">• Skip almond/oat/rice as main milk</text>
+
+  <rect class="card" x="536" y="84" width="240" height="236" rx="10"/>
+  <rect x="536" y="84" width="240" height="32" rx="10" fill="#7c3aed"/>
+  <text class="pill" x="552" y="104">24–36 MONTHS</text>
+  <text class="ok-t" x="550" y="138">YES:</text>
+  <text class="b" x="550" y="158">• Plain water &amp; low-fat/whole milk</text>
+  <text class="b" x="550" y="178">• Iron + vitamin C family foods</text>
+  <text class="b" x="550" y="198">• Max 4 oz/day 100% juice (optional)</text>
+  <text class="warn-t" x="550" y="232">STILL AVOID:</text>
+  <text class="b" x="550" y="252">• Unpasteurized milk or juice</text>
+  <text class="b" x="550" y="272">• Soda, sweet tea, caffeine</text>
+  <text class="b" x="550" y="292">• Whole grapes/hot dogs (choking)</text>
+
+  <text class="foot" x="28" y="346">Source: Official US Guidelines (AAP / CDC / FDA / NIH) — MaternalGuide.org</text>
+</svg>

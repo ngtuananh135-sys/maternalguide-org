@@ -1,0 +1,119 @@
+{
+  "evidence_pack_id": "ep-s4-baby-sleep-schedules-and-nap-transitions-0-to-3",
+  "stage": "stage-4",
+  "slug": "baby-sleep-schedules-and-nap-transitions-0-to-3",
+  "title": "Baby & Toddler Sleep Schedules: Hours Needed & Nap Transitions (0–3 Years)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Healthy Sleep Habits: How Many Hours Does Your Child Need?",
+      "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Healthy-Sleep-Habits-How-Many-Hours-Does-Your-Child-Need.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Getting Your Baby to Sleep",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Getting-Your-Baby-to-Sleep.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Baby: Ages & Stages (0–12 Months)",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/default.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Toddler: Ages & Stages (1–3 Years)",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/default.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "AAP/AASM recommended total sleep hours (4 months to 3 years)",
+      "statement": "The AAP endorses AASM sleep guidelines: infants 4 to 12 months need 12 to 16 hours per 24 hours (including naps), and toddlers 1 to 2 years need 11 to 14 hours per 24 hours (including naps).",
+      "key_numbers_or_timeframes": "4–12m: 12–16 hrs/day; 1–2y: 11–14 hrs/day (with naps)",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Newborns (0–3 months) sleep in short, irregular stretches",
+      "statement": "Young newborns typically sleep 16 to 17 hours across 24 hours in short 1- to 3-hour stretches because their stomachs are small and circadian rhythms are still developing.",
+      "key_numbers_or_timeframes": "0–3m: ~16–17 hrs total in short 1–3 hr cycles",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Typical nap transitions from 3 naps down to 1 nap",
+      "statement": "Most babies settle into 2 to 3 daytime naps around 6 months, consolidate to 2 naps around 7 to 9 months, and transition to 1 afternoon nap between 12 and 18 months.",
+      "key_numbers_or_timeframes": "2–3 naps (~6m) -> 2 naps (~8m) -> 1 nap (12–18m)",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Consistent bedtime routines improve sleep quality",
+      "statement": "A predictable 20- to 30-minute wind-down (bath, pajamas, feeding, quiet book or lullaby) and putting baby down drowsy but awake help build steady sleep habits.",
+      "key_numbers_or_timeframes": "Predictable 20–30 min bedtime routine; avoid screens before bed",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Every sleep—naps and nights—follows AAP safe sleep rules",
+      "statement": "Through 12 months, always place your baby on their back on a firm, flat, bare sleep surface with no loose blankets, pillows, or bumpers, even for short daytime naps.",
+      "key_numbers_or_timeframes": "Back to sleep on a firm, bare surface for every nap under 12m",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Child snores loudly most nights, gasps or pauses in breathing during sleep, or seems persistently overtired despite adequate time in bed.",
+      "action": "Discuss with your pediatrician to evaluate for enlarged tonsils/adenoids or pediatric sleep-disordered breathing.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "warning": "Newborn is very hard to wake for feeds or sleeps through multiple feedings with fewer wet diapers.",
+      "action": "Contact your pediatrician the same day to check hydration and weight gain.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Is my child's total 24-hour sleep within the healthy range for their age?",
+    "How can we ease the transition from two naps to one nap without overtired bedtimes?",
+    "When is it safe to introduce a small comfort blanket or stuffed toy (after 12 months)?"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s4-wheezing-asthma-and-seasonal-allergies-toddlers",
+  "stage": "stage-4",
+  "slug": "wheezing-asthma-and-seasonal-allergies-toddlers",
+  "title": "Wheezing, Early Asthma & Seasonal Allergies in Toddlers (0–3 Years)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Asthma",
+      "url": "https://www.cdc.gov/asthma/about/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Asthma in Children",
+      "url": "https://medlineplus.gov/asthmainchildren.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Allergy",
+      "url": "https://medlineplus.gov/allergy.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Not all toddler wheezing means lifelong asthma",
+      "statement": "Many babies and toddlers wheeze during viral colds (such as RSV or rhinovirus) because their airways are tiny; pediatricians look at symptom patterns over time—including coughing at night, wheezing with play/crying, or eczema/family allergy history—to assess asthma risk.",
+      "key_numbers_or_timeframes": "Viral wheezing is common; recurrent/nighttime wheezing suggests asthma risk",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Seasonal allergies typically appear after age 1 to 2",
+      "statement": "Environmental allergies (pollen, dust mites, pet dander) usually take at least one to two seasons of exposure to develop, causing clear runny nose, sneezing, itchy/watery eyes, and frequent nose rubbing without fever.",
+      "key_numbers_or_timeframes": "Allergies: clear runny nose, sneezing, itchy eyes, NO fever",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "An Asthma Action Plan and spacer make toddler inhalers effective",
+      "statement": "If a pediatrician prescribes a quick-relief inhaler (like albuterol) or daily controller medicine, toddlers should use a metered-dose inhaler with a valved holding chamber (spacer) and face mask—or a nebulizer—guided by a written Asthma Action Plan.",
+      "key_numbers_or_timeframes": "Use spacer + mask or nebulizer with a written Asthma Action Plan",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Eliminating smoke and triggers protects tiny lungs",
+      "statement": "Keeping the home and car 100% free of tobacco and vape smoke, washing bedding weekly in hot water, and using HEPA filtration reduce wheezing and allergy flare-ups.",
+      "key_numbers_or_timeframes": "100% smoke/vape-free home & car; reduce dust/mold triggers",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Never give OTC cough/allergy meds to toddlers without pediatric dosing",
+      "statement": "Always check with your pediatrician before giving any antihistamine or allergy liquid to children under age 2, and keep annual flu shots up to date for children with wheezing or asthma.",
+      "key_numbers_or_timeframes": "Verify any allergy med <2y with doctor; annual flu shot protects airways",
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Child is breathing fast, sucking in skin around ribs/neck (retractions), flaring nostrils, unable to speak/cry normally, or turning pale/bluish around lips.",
+      "action": "Call 911 or go to the Emergency Room immediately—these are signs of severe breathing distress.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Quick-relief inhaler or nebulizer does not ease wheezing, or child needs rescue doses more often than directed in their action plan.",
+      "action": "Seek urgent pediatric or emergency medical care right away.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Could my toddler's recurring nighttime cough or wheezing be early asthma or allergies?",
+    "Can you demonstrate the right way to use a spacer with a face mask for my toddler?",
+    "Should we have a written Asthma Action Plan to share with our daycare?"
+  ]
+}

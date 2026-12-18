@@ -1,0 +1,110 @@
+{
+  "evidence_pack_id": "ep-s4-pacifier-thumb-sucking-and-weaning-safely",
+  "stage": "stage-4",
+  "slug": "pacifier-thumb-sucking-and-weaning-safely",
+  "title": "Pacifiers & Thumb Sucking (0–3 Years): Safe Sleep Benefits & When to Wean",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Pacifiers and Thumb Sucking",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Pacifiers-and-Thumb-Sucking.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Getting Your Baby to Sleep",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Getting-Your-Baby-to-Sleep.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Toddler: Ages & Stages (1–3 Years)",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/default.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Pacifiers at sleep time help lower SIDS risk",
+      "statement": "Offering a clean, dry pacifier at naps and bedtime reduces the risk of Sudden Infant Death Syndrome (SIDS); if breastfeeding, wait until breastfeeding is well established (or as advised by your pediatrician).",
+      "key_numbers_or_timeframes": "Pacifier at sleep lowers SIDS risk; do not force if baby refuses",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Pacifier safety rules under 12 months",
+      "statement": "Never attach a pacifier to a string, ribbon, or clip around a baby's neck or crib during sleep, never dip it in honey or sugar, and check regularly for cracks or wear.",
+      "key_numbers_or_timeframes": "No strings/clips in crib; never dip in honey or sweet liquids",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "When to start weaning the pacifier",
+      "statement": "Limiting pacifier use to sleep only after 6 to 12 months lowers ear infection risk; most pediatricians and pediatric dentists encourage full pacifier weaning between 12 and 24 months (and ideally before age 2 to 3).",
+      "key_numbers_or_timeframes": "Limit to sleep after 6–12m; aim to wean by 12–24m (before age 3)",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Thumb and finger sucking is normal self-soothing in infancy",
+      "statement": "Most babies and young toddlers naturally stop thumb sucking on their own between ages 2 and 4; gentle positive praise works far better than scolding or harsh reminders.",
+      "key_numbers_or_timeframes": "Most children stop thumb sucking on their own between ages 2–4",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Protecting developing teeth and bite alignment",
+      "statement": "Prolonged, vigorous pacifier use or thumb sucking past age 3 to 4—especially as permanent teeth approach—can affect bite alignment and roof-of-mouth shape.",
+      "key_numbers_or_timeframes": "Discuss with pediatric dentist if intense sucking persists past age 3–4",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Pacifier nipple is cracked, sticky, torn, or separating from the shield.",
+      "action": "Discard immediately—damaged pacifiers are a serious choking hazard.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Toddler has recurrent middle ear infections while using a pacifier all day, or noticeable front-tooth bite changes.",
+      "action": "Ask your pediatrician and pediatric dentist for a gentle weaning plan.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "When is the best time to limit our baby's pacifier to naps and bedtime only?",
+    "Are our toddler's teeth or palate showing any changes from pacifier use or thumb sucking?",
+    "What gentle, positive strategies do you recommend for pacifier weaning?"
+  ]
+}

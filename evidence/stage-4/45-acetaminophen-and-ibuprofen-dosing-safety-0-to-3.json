@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s4-acetaminophen-and-ibuprofen-dosing-safety-0-to-3",
+  "stage": "stage-4",
+  "slug": "acetaminophen-and-ibuprofen-dosing-safety-0-to-3",
+  "title": "Baby & Toddler Fever Medicine Safety: Acetaminophen & Ibuprofen Rules (0–3)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Acetaminophen Dosing Tables for Fever and Pain in Children",
+      "url": "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Acetaminophen-for-Fever-and-Pain.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Ibuprofen Dosing Table for Fever and Pain",
+      "url": "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Ibuprofen-for-Fever-and-Pain.aspx",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "title": "Should You Give Kids Medicine for Coughs and Colds?",
+      "url": "https://www.fda.gov/consumers/consumer-updates/should-you-give-kids-medicine-coughs-and-colds",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "title": "Use Caution When Giving Cough and Cold Products to Kids",
+      "url": "https://www.fda.gov/drugs/special-features/use-caution-when-giving-cough-and-cold-products-kids",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Always dose by WEIGHT—not age—and use the included oral syringe",
+      "statement": "AAP guidelines stress dosing liquid acetaminophen and ibuprofen strictly by your child's current weight in pounds or kilograms using the oral syringe or dosing cup that comes with the bottle—never kitchen spoons.",
+      "key_numbers_or_timeframes": "Dose by WEIGHT only; use oral syringe, never kitchen spoons",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Age cutoffs: NO ibuprofen under 6 months; check doctor for acetaminophen under 12 weeks",
+      "statement": "Ibuprofen must NEVER be given to babies under 6 months old; for babies under 12 weeks (3 months), call your pediatrician before giving any fever medicine because fever under 3 months needs immediate medical evaluation.",
+      "key_numbers_or_timeframes": "No ibuprofen <6m; call doctor before any fever med <12 weeks",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Check concentration and avoid accidental double-dosing",
+      "statement": "Infant and children's liquid acetaminophen in the US are now standardized to 160 mg/5 mL, whereas infant ibuprofen drops (50 mg/1.25 mL) are MORE concentrated than children's ibuprofen liquid (100 mg/5 mL)—always check the label and never combine with multi-symptom cold meds.",
+      "key_numbers_or_timeframes": "Verify mg/mL concentration—infant vs children's ibuprofen differ!",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "FDA warns against OTC cough and cold medicines for babies and toddlers",
+      "statement": "The FDA recommends NOT giving over-the-counter cough and cold medicines to children under 2 years old (and AAP advises avoiding them under age 4) due to serious side effects and lack of proven benefit.",
+      "key_numbers_or_timeframes": "Avoid OTC cough & cold medicines under age 2 (AAP: under 4)",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "NEVER give aspirin to children or teenagers",
+      "statement": "Never give aspirin or aspirin-containing products to babies or toddlers because of the risk of Reye syndrome, a rare but life-threatening condition.",
+      "key_numbers_or_timeframes": "NEVER give aspirin to children (Reye syndrome risk)",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby under 3 months (12 weeks) has a rectal temperature of 100.4°F (38°C) or higher.",
+      "action": "Seek immediate medical evaluation (ER or urgent pediatric instruction) BEFORE giving fever-reducing medicine.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Child accidentally received a double dose, wrong concentration, or adult medicine.",
+      "action": "Call Poison Control immediately at 1-800-222-1222 (free, 24/7 in the US) or call 911 if the child is unresponsive or having trouble breathing.",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can you write down my child's exact weight-based acetaminophen and ibuprofen dose in mL at today's visit?",
+    "Should we focus on comfort rather than bringing every mild fever down to 98.6°F?",
+    "What non-medicine relief (saline drops, cool-mist humidifier, fluids) is safest for my child's cough or cold?"
+  ]
+}

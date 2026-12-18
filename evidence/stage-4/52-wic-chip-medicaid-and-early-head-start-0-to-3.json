@@ -1,0 +1,117 @@
+{
+  "evidence_pack_id": "ep-s4-wic-chip-medicaid-and-early-head-start-0-to-3",
+  "stage": "stage-4",
+  "slug": "wic-chip-medicaid-and-early-head-start-0-to-3",
+  "title": "US Public Health & Support Programs for Families (0–3): Medicaid, CHIP & Early Intervention",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HealthCare.gov (U.S. Centers for Medicare & Medicaid Services)",
+      "title": "The Children's Health Insurance Program (CHIP)",
+      "url": "https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HealthCare.gov (U.S. Centers for Medicare & Medicaid Services)",
+      "title": "Medicaid & CHIP Coverage",
+      "url": "https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Medicaid.gov",
+      "title": "Early and Periodic Screening, Diagnostic, and Treatment (EPSDT)",
+      "url": "https://www.medicaid.gov/medicaid/benefits/early-and-periodic-screening-diagnostic-and-treatment",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Learn the Signs. Act Early.",
+      "url": "https://www.cdc.gov/act-early/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Medicaid & CHIP cover babies and toddlers at higher income limits than adults",
+      "statement": "Even if parents do not qualify for Medicaid themselves, babies and toddlers up to age 19 often qualify for free or low-cost coverage through Medicaid or the Children's Health Insurance Program (CHIP), with enrollment open year-round.",
+      "key_numbers_or_timeframes": "CHIP/Medicaid for kids has higher income limits & year-round enrollment",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "EPSDT guarantees comprehensive preventive care under Medicaid",
+      "statement": "Under Medicaid's Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) benefit, enrolled children receive comprehensive well-child checkups, vaccines, vision, hearing, dental care, blood lead testing, and medically necessary follow-up treatment.",
+      "key_numbers_or_timeframes": "EPSDT covers well-child visits, vaccines, dental, vision, hearing & lead tests",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Free state Early Intervention services for developmental delays (ages 0–3)",
+      "statement": "Every US state runs an Early Intervention program (under federal IDEA Part C) offering free developmental evaluations and low- or no-cost speech, physical, or occupational therapy for eligible children under age 3—no doctor referral required.",
+      "key_numbers_or_timeframes": "Free Early Intervention evaluation under age 3 in every US state",
+      "source_ids": [
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Newborns born to Medicaid-covered mothers get automatic initial coverage",
+      "statement": "Babies born to mothers covered by Medicaid at delivery are automatically eligible for Medicaid coverage for their first year of life, though parents should still notify the state agency promptly.",
+      "key_numbers_or_timeframes": "Newborns of Medicaid mothers qualify automatically for year 1",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Pair health coverage with nutrition and family support programs",
+      "statement": "Ask your pediatric clinic or state benefits portal about pairing Medicaid/CHIP with WIC (nutrition support for pregnant/postpartum parents and children under 5) and local early learning programs.",
+      "key_numbers_or_timeframes": "Ask clinic social worker/state portal about WIC & local family programs",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby or toddler is uninsured and needs routine vaccines, checkups, or urgent care.",
+      "action": "Apply right away at HealthCare.gov or your state Medicaid/CHIP office—enrollment is open 365 days a year, and community health centers offer sliding-scale care.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Parent suspects a developmental or speech delay before age 3 and is waiting months for a specialist.",
+      "action": "Call your state's Early Intervention program directly for a free evaluation without waiting for a specialist referral.",
+      "source_ids": [
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does this clinic accept our state's Medicaid or CHIP plan, and is there a care coordinator who can help us apply?",
+    "Are all recommended EPSDT screenings (lead, vision, hearing, dental, autism) included at our well-child visits?",
+    "What is the direct phone number for our state's Early Intervention program?"
+  ]
+}

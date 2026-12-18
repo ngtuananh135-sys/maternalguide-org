@@ -1,0 +1,118 @@
+{
+  "evidence_pack_id": "ep-s4-iron-anemia-and-lead-screening-9-to-24-months",
+  "stage": "stage-4",
+  "slug": "iron-anemia-and-lead-screening-9-to-24-months",
+  "title": "Iron-Deficiency Anemia & Lead Screening (9–24 Months): US Pediatric Blood Tests",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Testing Children for Lead Poisoning",
+      "url": "https://www.cdc.gov/lead-prevention/testing/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Preventing Childhood Lead Exposure",
+      "url": "https://www.cdc.gov/lead-prevention/prevention/index.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Lead Poisoning",
+      "url": "https://medlineplus.gov/leadpoisoning.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Anemia",
+      "url": "https://medlineplus.gov/anemia.html",
+      "published_or_updated": "2025-01-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Routine 12-month anemia screening (and 9-month check for risk)",
+      "statement": "Pediatricians routinely screen US toddlers for iron-deficiency anemia around 12 months (often via a quick finger-stick hemoglobin test) because rapid growth and excess cow's milk can deplete iron stores.",
+      "key_numbers_or_timeframes": "Routine anemia blood screen around 12 months",
+      "source_ids": [
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "US blood lead testing at 12 and 24 months",
+      "statement": "Federal Medicaid rules require blood lead screening for all enrolled children at 12 and 24 months, and many states or clinics screen all toddlers living in or visiting homes built before 1978.",
+      "key_numbers_or_timeframes": "Lead blood test at 12m & 24m (required for Medicaid; pre-1978 homes)",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "No safe blood lead level in children",
+      "statement": "The CDC emphasizes there is no safe blood lead level in children—even low levels can affect learning, attention, and behavior, and most children with lead exposure look and feel completely fine.",
+      "key_numbers_or_timeframes": "No safe blood lead level; children usually have zero symptoms",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Top US sources of lead exposure for babies and toddlers",
+      "statement": "Peeling or friction-worn paint dust in homes built before 1978, contaminated soil, older plumbing pipes, and certain imported spices, cookware, or painted toys are common sources.",
+      "key_numbers_or_timeframes": "Pre-1978 paint dust, old pipes, soil, some imported toys/spices",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Iron, calcium, and vitamin C help block lead absorption",
+      "statement": "Serving iron-rich foods (beans, fortified cereals, meat, lentils), vitamin C foods, and calcium—while wet-mopping window sills and washing toddler hands—helps protect against both anemia and lead absorption.",
+      "key_numbers_or_timeframes": "Iron + vitamin C + calcium + wet-cleaning reduce lead absorption",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Child's blood lead test returns at or above the CDC Blood Lead Reference Value (3.5 µg/dL).",
+      "action": "Follow up promptly with your pediatrician and local health department to find and remove the lead source and retest.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Toddler is unusually pale, fatigued, irritable, drinks more than 24 oz of cow's milk daily, or craves non-food items like dirt or ice.",
+      "action": "Ask your pediatrician for an iron/anemia and lead evaluation.",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Will my child receive hemoglobin (anemia) and blood lead screening at the 12- and 24-month visits?",
+    "Our home or daycare was built before 1978—should we test our water or paint dust?",
+    "How can we limit cow's milk to 16–24 oz/day so it doesn't interfere with iron absorption?"
+  ]
+}
