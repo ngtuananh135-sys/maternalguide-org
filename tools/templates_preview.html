@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MaternalGuide.org — UI Template Gallery (3 Options)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== STUDIO TOP BAR ===== */
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Inter', system-ui, sans-serif; background: #0f1419; color: #eef3f7; }
+    .studio-bar {
+      position: sticky; top: 0; z-index: 100;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;
+      padding: 0.75rem 1.25rem; background: #131a21; border-bottom: 1px solid #26323d;
+    }
+    .studio-title { font-weight: 700; font-size: 0.95rem; display: flex; align-items: center; gap: 0.5rem; }
+    .studio-title span { color: #4fd1b5; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+    .sbtn {
+      border: 1px solid #2d3b48; background: #1a242e; color: #cbd5e1;
+      padding: 0.42rem 0.85rem; border-radius: 8px; font-size: 0.82rem; font-weight: 600; cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sbtn:hover { border-color: #4fd1b5; color: #fff; }
+    .sbtn.active { background: #0f766e; border-color: #14b8a6; color: #fff; }
+    .sbtn.sub.active { background: #2563eb; border-color: #60a5fa; }
+    .studio-info {
+      background: #18212a; border-bottom: 1px solid #26323d;
+      padding: 0.65rem 1.25rem; font-size: 0.84rem; color: #b8c7d6;
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem;
+    }
+    .studio-info strong { color: #fff; }
+    .stage-frame {
+      padding: 1.5rem 1rem 3rem; display: flex; justify-content: center;
+      background: #0b1015; min-height: calc(100vh - 105px);
+    }
+    .preview-shell {
+      width: 100%; max-width: 1180px; border-radius: 16px; overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.55); border: 1px solid #2b3844;
+      transition: max-width 0.25s ease;
+    }
+    .preview-shell.mobile { max-width: 410px; border-radius: 28px; border: 6px solid #2b3844; }
+
+    /* ===== SHARED TEMPLATE VARIABLES ===== */
+    .tpl {
+      --bg: #faf8f5; --surface: #ffffff; --surface-2: #f3efe8;
+      --text: #1c242b; --muted: #52606d; --border: #e5dfd5;
+      --brand: #0f5c54; --brand-soft: #e6f4f1; --brand-text: #0f5c54;
+      --accent: #c25e3b; --accent-soft: #fdf0eb;
+      --danger-bg: #fef2f2; --danger-border: #dc2626; --danger-text: #991b1b;
+      --font-head: 'Source Serif 4', Georgia, serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --radius: 12px;
+      background: var(--bg); color: var(--text); font-family: var(--font-body); line-height: 1.65;
+    }
+
+    /* ===== TEMPLATE B: CLEAN US PUBLIC HEALTH (NHS / NIH) ===== */
+    .tpl.tpl-b {
+      --bg: #ffffff; --surface: #ffffff; --surface-2: #f0f4f8;
+      --text: #111827; --muted: #4b5563; --border: #d1d5db;
+      --brand: #005ea2; --brand-soft: #e7f3fa; --brand-text: #00477a;
+      --accent: #00766c; --accent-soft: #e6f6f4;
+      --danger-bg: #fff5f5; --danger-border: #b50909; --danger-text: #8b0000;
+      --font-head: 'Inter', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --radius: 6px;
+    }
+
+    /* ===== TEMPLATE C: MODERN GUIDED JOURNEY (STRIPE / CALM) ===== */
+    .tpl.tpl-c {
+      --bg: #f5f8f7; --surface: #ffffff; --surface-2: #ebf3f0;
+      --text: #13221f; --muted: #4c645f; --border: #d8e6e2;
+      --brand: #1b6b5c; --brand-soft: #e2f5ef; --brand-text: #145347;
+      --accent: #6b5b95; --accent-soft: #f2eff9;
+      --danger-bg: #fff4f2; --danger-border: #d9483b; --danger-text: #9a241a;
+      --font-head: 'Plus Jakarta Sans', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --radius: 18px;
+    }
+
+    /* ===== DARK MODE OVERRIDES ===== */
+    .tpl.dark {
+      --bg: #111518; --surface: #181f24; --surface-2: #202930;
+      --text: #edf2f7; --muted: #9fb0bf; --border: #2a3640;
+      --brand: #38c9b0; --brand-soft: #13312c; --brand-text: #5eead4;
+      --accent: #f08a65; --accent-soft: #2e1d17;
+      --danger-bg: #2b1416; --danger-border: #ef4444; --danger-text: #fca5a5;
+    }
+    .tpl.tpl-b.dark {
+      --bg: #0c1117; --surface: #141b24; --surface-2: #1c2532;
+      --brand: #58a6ff; --brand-soft: #11243b; --brand-text: #79c0ff;
+    }
+    .tpl.tpl-c.dark {
+      --bg: #0d1513; --surface: #14201d; --surface-2: #1b2b27;
+      --brand: #34d399; --brand-soft: #103329; --brand-text: #6ee7b7;
+      --accent: #b79ced; --accent-soft: #231d33;
+    }
+
+    /* ===== TEMPLATE INTERNAL LAYOUT ===== */
+    .disclaimer-strip {
+      background: var(--surface-2); border-bottom: 1px solid var(--border);
+      padding: 0.5rem 1.5rem; font-size: 0.78rem; color: var(--muted); text-align: center;
+    }
+    .disclaimer-strip strong { color: var(--text); }
+    .site-header {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 0.95rem 1.5rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
+    }
+    .brand-logo {
+      font-family: var(--font-head); font-weight: 700; font-size: 1.25rem; color: var(--brand);
+      display: flex; align-items: center; gap: 0.5rem; text-decoration: none;
+    }
+    .logo-mark {
+      width: 28px; height: 28px; border-radius: 8px; background: var(--brand); color: #fff;
+      display: inline-flex; align-items: center; justify-content: center; font-size: 0.9rem; font-weight: 800;
+    }
+    .tpl.dark .logo-mark { color: #0c1117; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 1.15rem; font-size: 0.88rem; font-weight: 500; color: var(--muted); }
+    .nav-links span.active-nav { color: var(--brand); font-weight: 700; }
+    .search-pill {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 999px;
+      padding: 0.35rem 0.9rem; font-size: 0.82rem; color: var(--muted);
+    }
+
+    /* Stage Journey Ribbon (Template B & C highlight) */
+    .journey-ribbon {
+      background: var(--brand-soft); border-bottom: 1px solid var(--border);
+      padding: 0.6rem 1.5rem; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; justify-content: center;
+      font-size: 0.8rem;
+    }
+    .step-chip {
+      padding: 0.25rem 0.7rem; border-radius: 999px; font-weight: 600;
+      background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+    }
+    .step-chip.current { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .tpl.dark .step-chip.current { color: #0c1117; }
+
+    .page-inner { max-width: 1020px; margin: 0 auto; padding: 2rem 1.5rem 3rem; }
+    .hero { margin-bottom: 2.25rem; }
+    .tpl-c .hero {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 2rem; box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+    }
+    .eyebrow {
+      display: inline-block; font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--brand-text); background: var(--brand-soft); padding: 0.28rem 0.7rem; border-radius: 999px; margin-bottom: 0.85rem;
+    }
+    .hero h1 {
+      font-family: var(--font-head); font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+      line-height: 1.18; margin: 0 0 0.85rem; letter-spacing: -0.02em;
+    }
+    .hero p.lead { font-size: 1.05rem; color: var(--muted); max-width: 680px; margin: 0 0 1.4rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .cta-primary {
+      background: var(--brand); color: #fff; padding: 0.7rem 1.25rem; border-radius: var(--radius);
+      font-weight: 600; font-size: 0.9rem; border: none; cursor: pointer;
+    }
+    .tpl.dark .cta-primary { color: #0c1117; }
+    .cta-secondary {
+      background: var(--surface); color: var(--text); padding: 0.7rem 1.25rem; border-radius: var(--radius);
+      font-weight: 600; font-size: 0.9rem; border: 1px solid var(--border); cursor: pointer;
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-top: 1.5rem;
+      padding-top: 1.15rem; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--muted);
+    }
+    .org-tag {
+      background: var(--surface-2); border: 1px solid var(--border); padding: 0.18rem 0.55rem;
+      border-radius: 6px; font-weight: 700; color: var(--text); font-size: 0.75rem;
+    }
+
+    /* 4-Stage Grid */
+    .section-h { font-family: var(--font-head); font-size: 1.35rem; margin: 0 0 1rem; }
+    .stage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 2.25rem; }
+    .stage-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 1.25rem; position: relative; transition: transform 0.15s ease;
+    }
+    .stage-card.live { border-top: 4px solid var(--brand); }
+    .tpl-b .stage-card.live { border-top: 1px solid var(--border); border-left: 5px solid var(--brand); }
+    .tpl-c .stage-card.live { box-shadow: 0 6px 18px rgba(0,0,0,0.04); }
+    .stage-num { font-size: 0.75rem; font-weight: 700; color: var(--brand-text); text-transform: uppercase; letter-spacing: 0.05em; }
+    .stage-card h3 { font-family: var(--font-head); margin: 0.35rem 0 0.45rem; font-size: 1.08rem; }
+    .stage-card p { margin: 0 0 0.85rem; font-size: 0.86rem; color: var(--muted); }
+    .tag-live { font-size: 0.72rem; font-weight: 700; color: var(--brand-text); background: var(--brand-soft); padding: 0.18rem 0.55rem; border-radius: 999px; }
+    .tag-soon { font-size: 0.72rem; font-weight: 600; color: var(--muted); background: var(--surface-2); padding: 0.18rem 0.55rem; border-radius: 999px; }
+
+    /* Tools Strip */
+    .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+    .tool-card {
+      background: var(--accent-soft); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 1.25rem;
+    }
+    .tool-card h3 { font-family: var(--font-head); margin: 0 0 0.35rem; font-size: 1.05rem; color: var(--text); }
+    .tool-card p { margin: 0; font-size: 0.86rem; color: var(--muted); }
+
+    /* ===== ARTICLE VIEW ===== */
+    .article-layout { display: grid; grid-template-columns: 220px 1fr; gap: 2rem; align-items: start; }
+    .preview-shell.mobile .article-layout { grid-template-columns: 1fr; }
+    .preview-shell.mobile .toc-sidebar { display: none; }
+    .toc-sidebar {
+      position: sticky; top: 1rem; background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1rem; font-size: 0.82rem;
+    }
+    .toc-sidebar h4 { margin: 0 0 0.65rem; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .toc-sidebar ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.45rem; }
+    .toc-sidebar li { color: var(--muted); }
+    .toc-sidebar li.toc-active { color: var(--brand-text); font-weight: 700; }
+
+    .article-meta {
+      display: flex; flex-wrap: wrap; gap: 0.65rem; font-size: 0.78rem; color: var(--muted); margin-bottom: 1.25rem;
+    }
+    .verified-badge {
+      background: var(--brand-soft); color: var(--brand-text); font-weight: 700;
+      padding: 0.18rem 0.6rem; border-radius: 999px;
+    }
+    .at-a-glance {
+      background: var(--brand-soft); border-left: 4px solid var(--brand);
+      border-radius: var(--radius); padding: 1.15rem 1.35rem; margin-bottom: 1.5rem;
+    }
+    .at-a-glance h2 { font-family: var(--font-head); margin: 0 0 0.6rem; font-size: 1.05rem; color: var(--brand-text); }
+    .at-a-glance ul { margin: 0; padding-left: 1.2rem; font-size: 0.92rem; }
+    .at-a-glance li { margin-bottom: 0.35rem; }
+    .cite { font-size: 0.72em; font-weight: 700; vertical-align: super; color: var(--brand-text); margin-left: 2px; }
+
+    .data-table {
+      width: 100%; border-collapse: collapse; margin: 1.25rem 0 1.5rem; font-size: 0.86rem;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+    }
+    .data-table th, .data-table td { text-align: left; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border); }
+    .data-table th { background: var(--surface-2); font-weight: 700; }
+
+    .red-flags {
+      background: var(--danger-bg); border-left: 4px solid var(--danger-border);
+      border-radius: var(--radius); padding: 1.15rem 1.35rem; margin: 1.5rem 0;
+    }
+    .red-flags h2 { font-family: var(--font-head); margin: 0 0 0.55rem; font-size: 1.05rem; color: var(--danger-text); }
+    .red-flags ul { margin: 0; padding-left: 1.2rem; font-size: 0.9rem; }
+
+    .site-footer {
+      background: var(--surface-2); border-top: 1px solid var(--border);
+      padding: 1.5rem; font-size: 0.82rem; color: var(--muted); text-align: center;
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="studio-bar">
+    <div class="studio-title">MaternalGuide.org · <span>Chọn Giao Diện (3 Template)</span></div>
+    <div class="btn-group">
+      <button class="sbtn active" id="btn-a" onclick="setTpl('a')">A · Warm Editorial</button>
+      <button class="sbtn" id="btn-b" onclick="setTpl('b')">B · US Public Health (NHS/NIH)</button>
+      <button class="sbtn" id="btn-c" onclick="setTpl('c')">C · Modern Guided App</button>
+    </div>
+    <div class="btn-group">
+      <button class="sbtn sub active" id="view-home" onclick="setView('home')">Trang chủ</button>
+      <button class="sbtn sub" id="view-article" onclick="setView('article')">Trang bài viết</button>
+      <button class="sbtn" id="btn-dark" onclick="toggleDark()">🌙 Dark Mode</button>
+      <button class="sbtn" id="btn-mobile" onclick="toggleMobile()">📱 Mobile</button>
+    </div>
+  </div>
+
+  <div class="studio-info" id="tpl-desc"></div>
+
+  <div class="stage-frame">
+    <div class="preview-shell" id="shell">
+      <div class="tpl tpl-a" id="tpl-root">
+        <div class="disclaimer-strip">
+          <strong>Independent US Non-Profit Educational Reference</strong> · Synthesized strictly from CDC, ACOG, AAP, USPSTF, NIH &amp; HealthCare.gov · Not medical advice · Emergency: <strong>911</strong>
+        </div>
+
+        <header class="site-header">
+          <a class="brand-logo" href="javascript:void(0)">
+            <span class="logo-mark">M</span> MaternalGuide.org
+          </a>
+          <nav class="nav-links">
+            <span class="active-nav">Before Pregnancy</span>
+            <span>Pregnancy</span>
+            <span>Postpartum</span>
+            <span>Baby 0–3</span>
+            <span>Tools</span>
+            <span>Sources</span>
+          </nav>
+          <div class="search-pill">🔍 Search vaccines, insurance, tests…</div>
+        </header>
+
+        <div class="journey-ribbon">
+          <span class="step-chip current">1. Before Pregnancy</span>
+          <span class="step-chip">2. Pregnancy</span>
+          <span class="step-chip">3. Postpartum (0–12w)</span>
+          <span class="step-chip">4. Baby &amp; Toddler (0–3y)</span>
+        </div>
+
+        <!-- ===== VIEW 1: HOMEPAGE ===== -->
+        <div class="page-inner" id="page-home">
+          <section class="hero">
+            <span class="eyebrow">United States · Ad-Free · 100% Cited to Official Guidelines</span>
+            <h1>Clear, source-verified health guides from planning a family to age 3.</h1>
+            <p class="lead">
+              Every test, vaccine timeline, and US maternity insurance rule—explained in plain English and linked directly to CDC, ACOG, AAP, USPSTF, NIH, and HealthCare.gov. Zero ads, zero sponsorships.
+            </p>
+            <div class="cta-row">
+              <button class="cta-primary" onclick="setView('article')">Explore Stage 1: Before Pregnancy →</button>
+              <button class="cta-secondary">Open Preconception Checklist (PDF)</button>
+            </div>
+            <div class="trust-strip">
+              <span>Verified strictly against:</span>
+              <span class="org-tag">CDC</span>
+              <span class="org-tag">ACOG</span>
+              <span class="org-tag">AAP</span>
+              <span class="org-tag">USPSTF</span>
+              <span class="org-tag">NIH</span>
+              <span class="org-tag">FDA</span>
+              <span class="org-tag">HealthCare.gov</span>
+            </div>
+          </section>
+
+          <h2 class="section-h">Choose Your Stage</h2>
+          <div class="stage-grid">
+            <div class="stage-card live" onclick="setView('article')" style="cursor:pointer">
+              <div class="stage-num">Stage 1</div>
+              <h3>Before Pregnancy</h3>
+              <p>Pre-marriage &amp; preconception checkups, carrier screening, live vaccine wait times, US maternity insurance, and folic acid.</p>
+              <span class="tag-live">Live · Phase 1 Deep Dive</span>
+            </div>
+            <div class="stage-card">
+              <div class="stage-num">Stage 2</div>
+              <h3>Pregnancy</h3>
+              <p>Trimester-by-trimester OB-GYN visit schedule, routine screenings, warning signs, and FMLA workplace rights.</p>
+              <span class="tag-soon">Coming in Phase 2</span>
+            </div>
+            <div class="stage-card">
+              <div class="stage-num">Stage 3</div>
+              <h3>Postpartum (0–12 Weeks)</h3>
+              <p>Maternal physical recovery, urgent postpartum warning signs, pelvic floor, mental health support, and feeding.</p>
+              <span class="tag-soon">Coming in Phase 3</span>
+            </div>
+            <div class="stage-card">
+              <div class="stage-num">Stage 4</div>
+              <h3>Baby &amp; Toddler (0–3 Years)</h3>
+              <p>AAP well-child visits, CDC vaccine schedule, developmental milestones, and practical fever/illness action guides.</p>
+              <span class="tag-soon">Coming in Phase 4</span>
+            </div>
+          </div>
+
+          <h2 class="section-h">Practical Tools to Bring to Your Visit</h2>
+          <div class="tools-grid">
+            <div class="tool-card">
+              <h3>📋 12–6–3–1 Month Preconception Checklist</h3>
+              <p>Interactive timeline saved privately on your device with 1-click Print / Save as PDF to bring to your OB-GYN.</p>
+            </div>
+            <div class="tool-card">
+              <h3>🛡️ US Maternity Insurance Readiness Guide</h3>
+              <p>Exact questions to ask HR or your insurer about deductibles, out-of-pocket max, Open Enrollment, HSA/FSA &amp; Short-Term Disability.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== VIEW 2: ARTICLE PAGE ===== -->
+        <div class="page-inner hidden" id="page-article">
+          <div class="article-layout">
+            <aside class="toc-sidebar">
+              <h4>On This Page</h4>
+              <ul>
+                <li class="toc-active">At a Glance</li>
+                <li>What to check first</li>
+                <li>Vaccines summary table</li>
+                <li>MMR (28-day wait)</li>
+                <li>Chickenpox (Varicella)</li>
+                <li>HPV &amp; Hepatitis B</li>
+                <li>Tdap &amp; Flu shots</li>
+                <li>Red Flags &amp; Questions</li>
+                <li>16 Official Sources</li>
+              </ul>
+            </aside>
+
+            <article>
+              <span class="eyebrow">Stage 1 · Before Pregnancy</span>
+              <h1 style="font-family:var(--font-head); font-size:clamp(1.6rem,3vw,2.15rem); line-height:1.2; margin:0 0 0.75rem;">
+                Vaccines to Get Before Pregnancy: What to Check and When
+              </h1>
+              <div class="article-meta">
+                <span class="verified-badge">✓ Verified against 16 CDC/NIH sources</span>
+                <span>Last verified: Dec 18, 2026</span>
+                <span>Next review: Jun 18, 2027</span>
+                <span>Readability: Grade 7.6</span>
+              </div>
+
+              <section class="at-a-glance">
+                <h2>At a Glance</h2>
+                <ul>
+                  <li>Bring your vaccine records to your provider before trying to conceive.<span class="cite">[S3][S13]</span></li>
+                  <li>If you need <strong>MMR</strong>, wait <strong>at least 28 days</strong> after the shot before trying.<span class="cite">[S2][S13]</span></li>
+                  <li>For <strong>chickenpox</strong>, wait <strong>1 month after each dose</strong>, including the last one.<span class="cite">[S2]</span></li>
+                  <li>Plan for <strong>Tdap</strong> in each pregnancy (weeks 27–36) and a <strong>flu shot</strong> each flu season.<span class="cite">[S2][S14]</span></li>
+                </ul>
+              </section>
+
+              <h2 style="font-family:var(--font-head); font-size:1.3rem;">Quick Comparison Table</h2>
+              <table class="data-table">
+                <thead>
+                  <tr><th>Vaccine</th><th>Live?</th><th>Before Pregnancy</th><th>During Pregnancy</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>MMR</strong></td><td>Yes<span class="cite">[S1]</span></td><td>Get at least 28 days before trying<span class="cite">[S13]</span></td><td>Wait until after delivery<span class="cite">[S12]</span></td></tr>
+                  <tr><td><strong>Chickenpox</strong></td><td>Yes<span class="cite">[S5]</span></td><td>Wait 1 month after each shot<span class="cite">[S2]</span></td><td>Wait until after delivery<span class="cite">[S1][S3]</span></td></tr>
+                  <tr><td><strong>HPV</strong></td><td>No<span class="cite">[S9]</span></td><td>Catch-up through age 26<span class="cite">[S8]</span></td><td>Pause until after delivery<span class="cite">[S2]</span></td></tr>
+                  <tr><td><strong>Hepatitis B</strong></td><td>No<span class="cite">[S2]</span></td><td>Check universal 19–59 series<span class="cite">[S11]</span></td><td>Safe options: Engerix-B, Heplisav-B, Recombivax HB, Twinrix<span class="cite">[S10]</span></td></tr>
+                  <tr><td><strong>Tdap</strong></td><td>No<span class="cite">[S1]</span></td><td>Note date of last dose<span class="cite">[S3]</span></td><td>1 dose every pregnancy (weeks 27–36)<span class="cite">[S14]</span></td></tr>
+                </tbody>
+              </table>
+
+              <aside class="red-flags">
+                <h2>⚠️ When to Contact Your Provider (Red Flags)</h2>
+                <ul>
+                  <li><strong>You might be pregnant or missed a period:</strong> Tell your provider before a planned MMR or chickenpox shot so live vaccines can wait until after delivery.<span class="cite">[S1][S2]</span></li>
+                  <li><strong>Accidental live vaccine in early pregnancy:</strong> Contact your provider with the dates. Per CDC, this exposure alone is <strong>not a reason to end a pregnancy</strong>.<span class="cite">[S2][S3]</span></li>
+                </ul>
+              </aside>
+            </article>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          MaternalGuide.org · Independent Non-Profit Educational Project · Zero ads · Public Verification Audit Log · US Mental Health: 988 · Maternal Mental Health Hotline: 1-833-TLC-MAMA
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const INFO = {
+      a: '<strong>Template A — Warm Clinical Editorial (Mayo Clinic + NPR Health):</strong> Nền giấy kem dịu mắt, chữ Serif sang trọng + xanh cổ vịt trầm. Rất hợp web sức khỏe phụ nữ: ấm áp, đọc lâu ban đêm không mỏi mắt, SEO bài dài cực tốt.',
+      b: '<strong>Template B — Clean US Public Health (NHS.uk + NIH MedlinePlus):</strong> Nền trắng tinh khiết, xanh y tế chuẩn Mỹ, tương phản cực cao (WCAG AAA). Tối giản tuyệt đối, tạo cảm giác uy tín như cổng thông tin y tế công cộng.',
+      c: '<strong>Template C — Modern Guided Journey (Stripe Docs + Calm):</strong> Bo góc mềm mại, thẻ trực quan, thanh lộ trình 4 chặng & công cụ Checklist nổi bật. Tối ưu trải nghiệm điện thoại 1 tay cho mẹ trẻ.'
+    };
+    let curTpl = 'a';
+    function setTpl(t) {
+      curTpl = t;
+      const root = document.getElementById('tpl-root');
+      root.classList.remove('tpl-a', 'tpl-b', 'tpl-c');
+      root.classList.add('tpl-' + t);
+      ['a','b','c'].forEach(x => document.getElementById('btn-' + x).classList.toggle('active', x === t));
+      document.getElementById('tpl-desc').innerHTML = INFO[t];
+    }
+    function setView(v) {
+      document.getElementById('page-home').classList.toggle('hidden', v !== 'home');
+      document.getElementById('page-article').classList.toggle('hidden', v !== 'article');
+      document.getElementById('view-home').classList.toggle('active', v === 'home');
+      document.getElementById('view-article').classList.toggle('active', v === 'article');
+    }
+    function toggleDark() {
+      const on = document.getElementById('tpl-root').classList.toggle('dark');
+      document.getElementById('btn-dark').classList.toggle('active', on);
+    }
+    function toggleMobile() {
+      const on = document.getElementById('shell').classList.toggle('mobile');
+      document.getElementById('btn-mobile').classList.toggle('active', on);
+    }
+    setTpl('a');
+  </script>
+</body>
+</html>

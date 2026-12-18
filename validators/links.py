@@ -11,7 +11,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
 DOMAIN = re.compile(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}")
-URL = re.compile(r"""(?i)(?:[a-z][a-z0-9+.-]*://|(?<![:/\w])//(?=\w))[^\s<>"'`\[\]{}|]*""")
+URL = re.compile(r"""(?i)(?:\b[a-z][a-z0-9+.-]*://|(?<![:/\w])//(?=\w))[^\s<>"'`\[\]{}|]*""")
 USER_AGENT = "MaternalGuide-LinkCheck/1.0 (+https://maternalguide.org/about/)"
 CACHE_SECONDS = 24 * 60 * 60
 
@@ -86,13 +86,13 @@ def check_links(urls, domains, cache_path):
         cache = {}
     opener = build_opener(ApprovedRedirects(domains))
     results = {}
-    successes = {}
+    successes = {url: stamp for url, stamp in cache.items()
+                 if isinstance(stamp, (int, float)) and now - CACHE_SECONDS < stamp <= now}
     for url in sorted(urls):
-        stamp = cache.get(url)
-        cached = isinstance(stamp, (int, float)) and 0 <= now - stamp < CACHE_SECONDS
+        cached = url in successes
         result = {"status": 200} if cached else probe(opener, url)
         results[url] = {**result, "cached": cached}
-        if result.get("status") == 200:
-            successes[url] = stamp if cached else time.time()
+        if result.get("status") == 200 and not cached:
+            successes[url] = time.time()
     cache_path.write_text(json.dumps(successes, indent=2) + "\n", encoding="utf-8")
     return results

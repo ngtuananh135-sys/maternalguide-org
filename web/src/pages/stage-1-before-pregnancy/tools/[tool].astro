@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Planner from '../../../components/tools/Planner.astro';
+import { stage, tools, type PlanningTool } from '../../../components/tools/tools';
+import { SITE } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return tools.map((tool) => ({ params: { tool: tool.slug }, props: { tool } }));
+}
+
+interface Props { tool: PlanningTool }
+const { tool } = Astro.props;
+const crumbs = [
+  { name: 'Home', href: '/' },
+  { name: 'Before Pregnancy', href: stage },
+  { name: tool.title, href: tool.path },
+];
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map(({ name, href }, i) => ({
+    '@type': 'ListItem', position: i + 1, name, item: SITE.url + href,
+  })),
+}, {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: tool.title,
+  description: tool.description,
+  url: SITE.url + tool.path,
+  citation: tool.sources.map(({ url }) => url),
+}];
+---
+<BaseLayout title={tool.title} description={tool.description} jsonLd={jsonLd}>
+  <div class="no-print"><Breadcrumbs items={crumbs} /></div>
+  <Planner tool={tool} />
+</BaseLayout>

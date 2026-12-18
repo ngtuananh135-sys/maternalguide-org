@@ -1,18 +1,30 @@
 ---
 import ThemeToggle from './ThemeToggle.astro';
+import { STAGES } from '../lib/site';
+
 const path = Astro.url.pathname;
 const links = [
   { href: '/stage-1-before-pregnancy/', label: 'Before Pregnancy' },
   { href: '/sources/', label: 'Sources' },
   { href: '/about/', label: 'About' },
+  { href: '/status/', label: 'Status' },
   { href: '/search/', label: 'Search' },
 ];
 ---
-<header data-site-header class="sticky top-0 z-30 border-b border-sand-200 bg-sand-50/90 backdrop-blur dark:border-stone-800 dark:bg-stone-950/90">
-  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-stone-900">Skip to content</a>
+<header data-site-header class="sticky top-0 z-30 border-b border-sand-200 bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-[#0c1117]/95">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:text-slate-900">Skip to content</a>
+
+  <div class="border-b border-sand-200 bg-sand-100 px-4 py-1.5 text-center text-xs text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
+    <strong class="font-semibold text-slate-900 dark:text-white">Independent US Non-Profit Educational Reference</strong>
+    <span class="mx-1.5">·</span>
+    Official CDC, ACOG, AAP, USPSTF, NIH &amp; HealthCare.gov sources only
+    <span class="mx-1.5">·</span>
+    Emergency: <strong class="font-semibold text-slate-900 dark:text-white">911</strong>
+  </div>
+
   <div class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
-    <a href="/" class="flex items-center gap-2 font-serif text-lg font-semibold text-brand-800 dark:text-brand-200">
-      <img src="/favicon.svg" alt="" width="28" height="28" />
+    <a href="/" class="flex items-center gap-2.5 text-lg font-bold tracking-tight text-brand-700 dark:text-brand-300">
+      <span class="inline-flex h-7 w-7 items-center justify-center rounded-md bg-brand-600 text-sm font-extrabold text-white dark:text-slate-950">M</span>
       MaternalGuide.org
     </a>
     <nav aria-label="Main" class="order-3 w-full sm:order-none sm:w-auto sm:flex-1">
@@ -22,7 +34,7 @@ const links = [
             <a
               href={l.href}
               aria-current={path.startsWith(l.href) ? 'page' : undefined}
-              class="rounded px-1 py-1 text-stone-700 hover:text-brand-700 aria-[current=page]:font-semibold aria-[current=page]:text-brand-800 dark:text-stone-300 dark:hover:text-brand-200 dark:aria-[current=page]:text-brand-200"
+              class="rounded px-1.5 py-1 text-slate-700 hover:text-brand-600 aria-[current=page]:font-bold aria-[current=page]:text-brand-700 dark:text-slate-300 dark:hover:text-brand-300 dark:aria-[current=page]:text-brand-300"
             >{l.label}</a>
           </li>
         ))}
@@ -30,4 +42,29 @@ const links = [
     </nav>
     <div class="ml-auto sm:ml-0"><ThemeToggle /></div>
   </div>
+
+  <nav aria-label="Life stages" class="no-print border-t border-sand-200 bg-brand-50/70 px-4 py-2 dark:border-slate-800 dark:bg-slate-900/80">
+    <div class="mx-auto flex max-w-5xl flex-wrap items-center gap-2 text-xs font-semibold">
+      {STAGES.map((s, idx) => {
+        const isCurrent = s.path ? path.startsWith(s.path) : false;
+        return s.live && s.path ? (
+          <a
+            href={s.path}
+            class:list={[
+              'rounded-md border px-2.5 py-1 transition-colors',
+              isCurrent
+                ? 'border-brand-600 bg-brand-600 text-white dark:border-brand-300 dark:bg-brand-300 dark:text-slate-950'
+                : 'border-brand-200 bg-white text-brand-700 hover:bg-brand-100 dark:border-slate-700 dark:bg-slate-800 dark:text-brand-300',
+            ]}
+          >
+            {idx + 1}. {s.name}
+          </a>
+        ) : (
+          <span class="rounded-md border border-sand-200 bg-white/70 px-2.5 py-1 text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-500">
+            {idx + 1}. {s.name}
+          </span>
+        );
+      })}
+    </div>
+  </nav>
 </header>

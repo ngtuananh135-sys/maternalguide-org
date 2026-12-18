@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s1-nutrition-and-medications",
+  "stage": "stage-1",
+  "slug": "nutrition-and-medications",
+  "title": "Folic Acid, Preconception Nutrition & Medication Review (US Guidelines)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Folic Acid",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "U.S. Preventive Services Task Force (USPSTF)",
+      "title": "Folic Acid Supplementation to Prevent Neural Tube Defects: Preventive Medication",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+      "published_or_updated": "2023-08-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "title": "Questions & Answers from the FDA/EPA Advice about Eating Fish",
+      "url": "https://www.fda.gov/food/consumers/questions-answers-fdaepa-advice-about-eating-fish-those-who-might-become-or-are-pregnant-or",
+      "published_or_updated": "2024-03-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Preconception Health",
+      "url": "https://womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Planning for Pregnancy",
+      "url": "https://www.cdc.gov/pregnancy/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Daily folic acid for all people capable of becoming pregnant",
+      "statement": "CDC and USPSTF (Grade A recommendation) recommend that all people who plan to or could become pregnant take a daily supplement containing 400 to 800 micrograms (mcg) of folic acid—at least 400 mcg daily per CDC—starting at least 1 month before conception. Neural tube defects (serious birth defects of the brain and spine such as spina bifida and anencephaly) form in the first few weeks of pregnancy, often before a missed period.",
+      "key_numbers_or_timeframes": "400 mcg daily (USPSTF range: 400–800 mcg/day), starting at least 1 month before trying to conceive",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Higher folic acid dose for prior neural tube defect pregnancy",
+      "statement": "People who have had a previous pregnancy affected by a neural tube defect should talk to their doctor about taking a much higher prescription dose of 4,000 mcg (4.0 mg) of folic acid daily, starting 1 month before trying to conceive and continuing through the first 3 months of pregnancy.",
+      "key_numbers_or_timeframes": "4,000 mcg (4.0 mg) daily starting 1 month before conception through the first 3 months (only under medical supervision)",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Low-mercury fish guidelines when planning pregnancy",
+      "statement": "FDA and EPA advise people who might become pregnant, are pregnant, or are breastfeeding to eat 2 to 3 servings (8 to 12 ounces total; 1 adult serving = 4 ounces) per week of 'Best Choices' low-mercury fish such as salmon, canned light tuna, shrimp, tilapia, cod, or catfish. Limit 'Good Choices' fish (such as albacore/white tuna) to 1 serving (4 to 6 ounces) per week with no other fish that week.",
+      "key_numbers_or_timeframes": "8 to 12 ounces (2–3 servings) per week of Best Choices fish",
+      "source_ids": ["S3"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "High-mercury fish to avoid",
+      "statement": "FDA and EPA advise avoiding 7 fish species highest in mercury if you might become pregnant or are pregnant: shark, swordfish, king mackerel, Gulf of Mexico tilefish, bigeye tuna, marlin, and orange roughy.",
+      "key_numbers_or_timeframes": "Avoid 7 high-mercury fish species completely",
+      "source_ids": ["S3"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Preconception medication and supplement safety review",
+      "statement": "Before stopping birth control, review every prescription drug, over-the-counter medicine, vitamin, and herbal product with a healthcare provider. Some medications can cause birth defects if taken during early pregnancy, while stopping other needed prescriptions abruptly (such as medications for seizures, blood pressure, or mood disorders) can harm both parent and baby.",
+      "key_numbers_or_timeframes": "Complete medication review before stopping contraception; never stop essential prescriptions without medical guidance",
+      "source_ids": ["S4", "S5"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "You are taking a known high-risk prescription medication (such as isotretinoin for acne or certain blood pressure or anti-seizure medicines) and want to start trying to conceive.",
+      "action": "Talk to your prescribing clinician before stopping contraception to verify safe washout timelines or switch to a pregnancy-compatible alternative.",
+      "source_ids": ["S4", "S5"]
+    },
+    {
+      "warning": "You have had a prior pregnancy affected by a neural tube defect (spina bifida or anencephaly).",
+      "action": "Do not take multiple standard multivitamins to reach 4,000 mcg (which risks vitamin A toxicity). Ask your doctor for a standalone 4,000 mcg folic acid prescription at least 1 month before conceiving.",
+      "source_ids": ["S1"]
+    }
+  ],
+  "provider_questions": [
+    "Does my prenatal vitamin contain at least 400 mcg of folic acid, and do I need a higher dose or extra iron/vitamin D based on my blood work?",
+    "Are any of my current prescriptions, over-the-counter pain relievers, or herbal supplements unsafe while trying to conceive?",
+    "If I need to switch a daily medication before pregnancy, how many weeks or months before stopping birth control should we make the change?",
+    "Are there any dietary restrictions or local fish advisories I should follow in my state?"
+  ]
+}

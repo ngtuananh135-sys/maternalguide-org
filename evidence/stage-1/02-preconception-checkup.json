@@ -1,0 +1,99 @@
+{
+  "evidence_pack_id": "ep-s1-preconception-checkup",
+  "stage": "stage-1",
+  "slug": "preconception-checkup",
+  "title": "Pre-Marriage & Preconception Health Checkup (US Guidelines)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Planning for Pregnancy",
+      "url": "https://www.cdc.gov/pregnancy/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Preconception Health",
+      "url": "https://womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Preconception Care",
+      "url": "https://medlineplus.gov/preconceptioncare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "STI Treatment Guidelines — Pregnant Women & Screening",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/pregnant.htm",
+      "published_or_updated": "2024-07-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Purpose of a preconception checkup",
+      "statement": "A preconception visit with an OB-GYN, midwife, or primary care provider reviews your medical history, chronic conditions, vaccines, medications, and family health history before stopping contraception so risks can be addressed before early fetal development begins.",
+      "key_numbers_or_timeframes": "Schedule a preconception checkup before you stop birth control or start trying to conceive",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Managing chronic conditions before pregnancy",
+      "statement": "Pre-existing conditions such as diabetes, high blood pressure (hypertension), asthma, thyroid disease, epilepsy, or depression should be evaluated and well controlled before pregnancy. Uncontrolled blood sugar or blood pressure increases risks of miscarriage, birth defects, and pregnancy complications such as preeclampsia.",
+      "key_numbers_or_timeframes": "Optimize blood sugar, blood pressure, and condition management before conceiving",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "STI and infectious disease screening",
+      "statement": "Testing for and treating sexually transmitted infections (such as HIV, syphilis, chlamydia, gonorrhea, and viral hepatitis) before pregnancy protects both partners and reduces risks of pregnancy complications or transmission to a newborn. Many STIs cause no noticeable symptoms.",
+      "key_numbers_or_timeframes": "Screen before conception if you or your partner have not been recently tested or have risk factors",
+      "source_ids": ["S1", "S2", "S4"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Medication, substance, and lifestyle review",
+      "statement": "Review all prescription medicines, over-the-counter drugs, and herbal supplements with a provider before pregnancy, because some treatments (such as certain blood pressure, acne, or seizure medications) may need safer alternatives. Avoid smoking, vaping, alcohol, and recreational drugs when trying to conceive, and discuss healthy weight and mental health support.",
+      "key_numbers_or_timeframes": "No known safe amount of alcohol or tobacco during pregnancy",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Partner health and family medical history",
+      "statement": "Preconception planning includes both partners: reviewing both sides' family medical histories for inherited conditions, checking STI status, and addressing partner tobacco or substance use and workplace chemical exposures that can affect fertility and household health.",
+      "key_numbers_or_timeframes": "Gather family health history from both sides before your visit",
+      "source_ids": ["S2", "S3"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "You take daily prescription medication for high blood pressure, diabetes, seizures, acne, or a mental health condition and plan to stop birth control.",
+      "action": "Do not abruptly stop prescription medication on your own. Meet with your prescribing clinician or OB-GYN first to transition safely to pregnancy-compatible options if needed.",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "warning": "You or your partner have symptoms of a possible STI (unusual discharge, sores, pelvic pain) or an unmonitored chronic condition such as uncontrolled high blood sugar or high blood pressure.",
+      "action": "Schedule testing and stabilization with your healthcare provider before trying to conceive.",
+      "source_ids": ["S1", "S4"]
+    }
+  ],
+  "provider_questions": [
+    "Which baseline blood tests or screenings (such as blood sugar, thyroid, STI panel, or immunity titers) should I complete before stopping birth control?",
+    "Are any of my current prescriptions, over-the-counter medicines, or supplements unsafe to take while trying to conceive?",
+    "How should we manage my existing health conditions before I become pregnant?",
+    "What health checks or screenings do you recommend for my partner before we start trying?"
+  ]
+}

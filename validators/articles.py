@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass, field
 import re
+from textwrap import shorten
 
 import yaml
 from markdown_it import MarkdownIt
@@ -49,6 +50,26 @@ SECTIONS = {
     ),
     "Official Sources": r"\bofficial sources\b",
 }
+COMPONENT_HEADINGS = {
+    "AtAGlance": "At a Glance",
+    "RedFlags": "Red Flags",
+    "SourcesLog": "Official Sources",
+}
+
+
+def layout_has_sources(root):
+    """The Astro article layout can render the log from the article's sources."""
+    web = root / "web/src"
+    layout = web / "layouts/ArticleLayout.astro"
+    log = web / "components/SourcesLog.astro"
+    if not layout.is_file() or not log.is_file():
+        return False
+    template = COMMENTS.sub("", layout.read_text(encoding="utf-8"))
+    component = COMMENTS.sub("", log.read_text(encoding="utf-8"))
+    return bool(
+        re.search(r"<SourcesLog\b[^>]*\bsources=\{fm\.sources\}", template)
+        and re.search(r"<h[1-6]\b[^>]*>\s*Official Sources\b", component, re.I)
+    )
 
 
 def syllables(word):
@@ -92,8 +113,11 @@ class ArticleBody:
         # Attach citations just after a full stop to the preceding claim.
         text = re.sub(r"([.!?])\s*((?:\[S\d+\]\s*)+)", r" \2\1 ", text)
         for sentence in re.split(r"(?<=[.!?])\s+", text):
+            sentence = sentence.strip()
+            if sentence.endswith(("?", ":")):
+                continue
             if CLAIM.search(sentence) and not CITATION.search(sentence):
-                self.uncited.append((line, sentence.strip()[:120]))
+                self.uncited.append((line, shorten(sentence, width=160)))
         if not table:
             self.prose.append(CITATION.sub("", text))
 
@@ -102,7 +126,12 @@ def inspect_body(body, first_line):
     body = COMMENTS.sub(lambda m: "\n" * m[0].count("\n"), body)
     body = re.sub(r"(?im)^[ \t]*(?:import|export)\s+.*$", "", body)
     body = re.sub(r"(?i)<h([1-6])\b[^>]*>(.*?)</h\1>", r"## \2", body)
-    body = TAG.sub("", body)
+    body = re.sub(
+        r"(?m)^[ \t]*<(AtAGlance|RedFlags|SourcesLog)\b[^>]*>",
+        lambda m: "## " + COMPONENT_HEADINGS[m[1]] + "\n" * m[0].count("\n"),
+        body,
+    )
+    body = TAG.sub(lambda m: "\n" * m[0].count("\n"), body)
     result = ArticleBody()
     references = False
     row = None
@@ -111,12 +140,14 @@ def inspect_body(body, first_line):
         if token.type == "tr_open":
             row = []
             row_line = first_line + token.map[0]
+            header_row = tokens[index + 1].type == "th_open"
         elif token.type == "tr_close":
-            result.inspect_block(" ".join(row), row_line, table=True, references=references)
+            result.inspect_block(" ".join(row), row_line, table=True,
+                                 references=references or header_row)
             row = None
         elif token.type == "inline":
             parts = []
-            for child in token.children:
+            for pos, child in enumerate(token.children):
                 if child.type in ("link_open", "image"):
                     url = child.attrGet("href") or child.attrGet("src")
                     if url:
@@ -124,12 +155,11 @@ def inspect_body(body, first_line):
                 elif child.type in ("softbreak", "hardbreak"):
                     parts.append(" ")
                 elif child.type == "text":
-                    parts.append(child.content)
+                    # Markdown links such as [S1](url) lose their brackets in the AST.
+                    linked_id = (pos > 0 and token.children[pos - 1].type == "link_open"
+                                 and re.fullmatch(r"S[0-9]+", child.content))
+                    parts.append(f"[{child.content}]" if linked_id else child.content)
             text = "".join(parts)
-            # In [S1](url) the Markdown parser strips the citation brackets.
-            for sid in CITATION.findall(re.sub(r"`+[^`]*`+", "", token.content)):
-                if f"[{sid}]" not in text:
-                    text += f" [{sid}]"
             if row is not None:
                 row.append(text)
                 continue

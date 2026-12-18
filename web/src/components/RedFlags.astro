@@ -2,8 +2,8 @@
 interface Props { title?: string }
 const { title = 'When to Talk to a Doctor / Red Flags' } = Astro.props;
 ---
-<section aria-labelledby="red-flags" class="not-prose my-10 rounded-2xl border-2 border-red-300 bg-red-50 p-6 dark:border-red-800 dark:bg-red-950/40">
-  <h2 id="red-flags" class="flex items-center gap-2 font-serif text-xl font-semibold text-red-900 dark:text-red-100">
+<section aria-labelledby="red-flags" class="not-prose my-10 rounded-md border border-red-200 border-l-4 border-l-[#b50909] bg-[#fff5f5] p-6 dark:border-red-900 dark:border-l-red-500 dark:bg-red-950/40">
+  <h2 id="red-flags" class="flex items-center gap-2 text-xl font-bold text-[#8b0000] dark:text-red-100">
     <svg class="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></svg>
     {title}
   </h2>

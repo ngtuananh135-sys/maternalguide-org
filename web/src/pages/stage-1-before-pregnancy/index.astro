@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import GuideCard from '../../components/GuideCard.astro';
+import ToolLinks from '../../components/tools/ToolLinks.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
 
@@ -30,6 +31,7 @@ const jsonLd = [{
   <h1 class="mt-4 font-serif text-3xl font-bold text-stone-900 sm:text-4xl dark:text-stone-50">{title}</h1>
   <p class="mt-3 max-w-2xl text-lg text-stone-700 dark:text-stone-300">{description}</p>
   <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
+  <ToolLinks />
   <h2 class="mt-10 font-serif text-2xl font-semibold text-stone-900 dark:text-stone-50">Guides</h2>
   <ul class="mt-4 grid gap-4 sm:grid-cols-2">{guides.map((g) => <GuideCard entry={g} />)}</ul>
   {planned.length > 0 && (

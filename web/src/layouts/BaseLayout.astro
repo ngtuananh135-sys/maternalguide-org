@@ -29,8 +29,8 @@ const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
     <meta property="og:description" content={description} />
     <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonical} />
-    <meta name="theme-color" content="#fdfbf7" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0c0a09" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c1117" media="(prefers-color-scheme: dark)" />
     <script is:inline>
       (function () {
         try {
@@ -43,7 +43,7 @@ const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
     </script>
     {jsonLd.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)} />)}
   </head>
-  <body class="min-h-screen bg-sand-50 font-sans text-stone-800 dark:bg-stone-950 dark:text-stone-200">
+  <body class="min-h-screen bg-white font-sans text-slate-900 dark:bg-[#0c1117] dark:text-slate-100">
     <Header />
     <main id="main" class="mx-auto max-w-5xl px-4 pt-8">
       <slot />

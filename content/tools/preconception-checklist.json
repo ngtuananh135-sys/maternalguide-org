@@ -1,0 +1,94 @@
+{
+  "slug": "preconception-checklist",
+  "title": "Preconception Checklist",
+  "description": "Use these flexible planning milestones to prepare for pregnancy. Start wherever you are and bring your checklist to your next visit.",
+  "last_verified": "2026-12-18",
+  "next_review_due": "2027-06-18",
+  "disclaimer_version": "1.0",
+  "sources": [
+    {
+      "id": "S1",
+      "label": "CDC",
+      "title": "Planning for Pregnancy",
+      "url": "https://www.cdc.gov/pregnancy/about/index.html"
+    },
+    {
+      "id": "S2",
+      "label": "CDC",
+      "title": "Family Health History and Pregnancy",
+      "url": "https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-pregnancy.html"
+    },
+    {
+      "id": "S3",
+      "label": "CDC",
+      "title": "Medicine and Pregnancy",
+      "url": "https://www.cdc.gov/medicine-and-pregnancy/about/index.html"
+    },
+    {
+      "id": "S4",
+      "label": "CDC",
+      "title": "Pregnancy and Vaccines",
+      "url": "https://www.cdc.gov/vaccine-safety/about/pregnancy.html"
+    },
+    {
+      "id": "S5",
+      "label": "CDC",
+      "title": "About Folic Acid",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html"
+    },
+    {
+      "id": "S6",
+      "label": "HealthCare.gov",
+      "title": "Health coverage before and during pregnancy",
+      "url": "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/"
+    },
+    {
+      "id": "S7",
+      "label": "CDC",
+      "title": "Guidelines for Vaccinating Pregnant Women",
+      "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html"
+    }
+  ],
+  "groups": [
+    {
+      "id": "12m",
+      "title": "12 Months Before",
+      "subtitle": "Gather your records",
+      "items": [
+        { "id": "visit", "text": "Book a visit to talk about your health and plans for pregnancy.", "source": "S1" },
+        { "id": "family", "text": "Collect family health history from both sides and flag questions about genetic counseling.", "source": "S2" },
+        { "id": "coverage", "text": "Find your health plan’s maternity coverage details and enrollment dates.", "source": "S6" }
+      ]
+    },
+    {
+      "id": "6m",
+      "title": "6 Months Before",
+      "subtitle": "Review your health with a clinician",
+      "items": [
+        { "id": "conditions", "text": "Make a care plan for any ongoing health conditions with your clinician.", "source": "S1" },
+        { "id": "meds", "text": "List your medicines, vitamins and supplements. Ask before starting or stopping any medicine.", "source": "S3" },
+        { "id": "vaccines", "text": "Bring your vaccine records and ask which shots you need before pregnancy.", "source": "S4" }
+      ]
+    },
+    {
+      "id": "3m",
+      "title": "3 Months Before",
+      "subtitle": "Prepare for daily life",
+      "items": [
+        { "id": "folate", "text": "Ask which folic acid dose is right for you and when to start.", "source": "S5" },
+        { "id": "exposure", "text": "Check for chemical exposures at home or work and discuss ways to reduce them.", "source": "S1" },
+        { "id": "support", "text": "Identify someone to contact for mental health support or help quitting tobacco or alcohol.", "source": "S1" }
+      ]
+    },
+    {
+      "id": "1m",
+      "title": "1 Month Before",
+      "subtitle": "Confirm your plan",
+      "items": [
+        { "id": "timing", "text": "If you received MMR or a chickenpox shot, confirm when you can start trying.", "source": "S7" },
+        { "id": "routine", "text": "Check that your daily folic acid routine matches the plan you discussed.", "source": "S5" },
+        { "id": "next-visit", "text": "Write down remaining questions and confirm who to call when you become pregnant.", "source": "S1" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "insurance-readiness",
+  "title": "US Maternity Insurance Readiness Worksheet",
+  "description": "Use these questions when you call your insurer or HR team. Record their answers and check off each question once you have what you need.",
+  "last_verified": "2026-12-18",
+  "next_review_due": "2027-06-18",
+  "disclaimer_version": "1.0",
+  "sources": [
+    {
+      "id": "S1",
+      "label": "HealthCare.gov",
+      "title": "Compare total health care costs",
+      "url": "https://www.healthcare.gov/choose-a-plan/your-total-costs/"
+    },
+    {
+      "id": "S2",
+      "label": "HealthCare.gov",
+      "title": "Health plan types and provider networks",
+      "url": "https://www.healthcare.gov/choose-a-plan/plan-types/"
+    },
+    {
+      "id": "S3",
+      "label": "HealthCare.gov",
+      "title": "Health coverage before and during pregnancy",
+      "url": "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/"
+    },
+    {
+      "id": "S4",
+      "label": "DOL",
+      "title": "Childbirth and Adoption",
+      "url": "https://www.dol.gov/agencies/ebsa/workers-and-families/childbirth-and-adoption"
+    },
+    {
+      "id": "S5",
+      "label": "DOL",
+      "title": "Health Benefits Advisor — Disability",
+      "url": "https://webapps.dol.gov/elaws/ebsa/health/67.asp"
+    },
+    {
+      "id": "S6",
+      "label": "IRS",
+      "title": "Publication 969 — Health Savings Accounts and Other Tax-Favored Health Plans",
+      "url": "https://www.irs.gov/publications/p969"
+    },
+    {
+      "id": "S7",
+      "label": "HealthCare.gov",
+      "title": "Summary of Benefits and Coverage",
+      "url": "https://www.healthcare.gov/glossary/summary-of-benefits-and-coverage/"
+    },
+    {
+      "id": "S8",
+      "label": "HealthCare.gov",
+      "title": "Preauthorization",
+      "url": "https://www.healthcare.gov/glossary/preauthorization/"
+    }
+  ],
+  "groups": [
+    {
+      "id": "costs",
+      "title": "Costs and limits",
+      "subtitle": "Ask your insurer",
+      "items": [
+        {
+          "id": "deductible",
+          "text": "What are my individual and family deductibles, how much is left, and when do they reset?",
+          "source": "S1",
+          "hint": "Individual, family, remaining amount and reset date"
+        },
+        {
+          "id": "maximum",
+          "text": "What are my in-network out-of-pocket maximums? Which charges do not count toward them?",
+          "source": "S1",
+          "hint": "Individual and family limits, excluded costs"
+        },
+        {
+          "id": "estimate",
+          "text": "Can you send my Summary of Benefits and Coverage and estimate my share of prenatal visits, delivery and newborn care?",
+          "source": "S7",
+          "hint": "Copays, coinsurance and estimated costs"
+        }
+      ]
+    },
+    {
+      "id": "network",
+      "title": "Doctors and hospitals",
+      "subtitle": "Check your exact plan and location",
+      "items": [
+        {
+          "id": "ob",
+          "text": "Is my OB-GYN in network at the office where I plan to receive care? Do I need a referral?",
+          "source": "S2",
+          "hint": "Practice, location and referral steps"
+        },
+        {
+          "id": "hospital",
+          "text": "Is my preferred delivery hospital in network? What about anesthesia, labs and newborn care?",
+          "source": "S2",
+          "hint": "Facility, service teams and alternatives"
+        },
+        {
+          "id": "approval",
+          "text": "Which services require prior authorization, and who requests it?",
+          "source": "S8",
+          "hint": "Services, deadlines and contact department"
+        }
+      ]
+    },
+    {
+      "id": "enrollment",
+      "title": "Enrollment and deadlines",
+      "subtitle": "Ask HR or the Marketplace",
+      "items": [
+        {
+          "id": "open",
+          "text": "When is my next Open Enrollment window, and when would changes take effect?",
+          "source": "S3",
+          "hint": "Opening, closing and coverage start dates"
+        },
+        {
+          "id": "special",
+          "text": "Outside Open Enrollment, which events qualify me for a Special Enrollment Period (SEP) under this plan?",
+          "source": "S3",
+          "hint": "Qualifying events, proof and deadlines"
+        },
+        {
+          "id": "baby",
+          "text": "After a birth, how do I add my baby to my employer plan, by what deadline, and when does coverage start?",
+          "source": "S4",
+          "hint": "Forms, contact and coverage date"
+        }
+      ]
+    },
+    {
+      "id": "benefits",
+      "title": "Leave and spending accounts",
+      "subtitle": "Ask your HR benefits team",
+      "items": [
+        {
+          "id": "disability",
+          "text": "Does short-term disability cover recovery after birth? What waiting periods apply before enrollment and before benefits start?",
+          "source": "S5",
+          "hint": "Eligibility, waiting periods, pay and duration"
+        },
+        {
+          "id": "claim",
+          "text": "How do I file a disability claim and coordinate it with paid leave?",
+          "source": "S5",
+          "hint": "Forms, documentation and filing deadline"
+        },
+        {
+          "id": "accounts",
+          "text": "Can I use a health savings account (HSA) or health flexible spending arrangement (FSA)? Which maternity expenses qualify, and when must I submit receipts?",
+          "source": "S6",
+          "hint": "Eligibility, eligible costs and deadlines"
+        }
+      ]
+    }
+  ]
+}

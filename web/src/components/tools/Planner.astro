@@ -1,0 +1,115 @@
+---
+import { tools, type PlanningTool } from './tools';
+import ToolArt from './ToolArt.astro';
+import Disclaimer from '../Disclaimer.astro';
+import { formatDate } from '../../lib/site';
+import './planner.css';
+
+interface Props { tool: PlanningTool }
+const { tool } = Astro.props;
+const { insurance, groups, count } = tool;
+const related = tools.find(({ slug }) => slug !== tool.slug)!;
+const kind = insurance ? 'worksheet' : 'checklist';
+---
+<article class="planner" data-planner={tool.slug} data-pagefind-body>
+  <div class="plan-intro">
+    <div>
+      <p class="plan-kicker">MaternalGuide.org <span aria-hidden="true">/</span> Planning tools</p>
+      <h1 class="font-serif">{tool.title}</h1>
+      <p class="plan-description">{tool.description}</p>
+    </div>
+    <ToolArt insurance={insurance} />
+  </div>
+
+  <div class="plan-grid">
+    <aside id="progress" class="plan-tracker" aria-label="Progress and actions" data-pagefind-ignore>
+      <div class="plan-metric">
+        <h2>Your progress</h2>
+        <strong data-percent>0%</strong>
+      </div>
+      <progress max={count} value="0" aria-label="Overall completion"></progress>
+      <p role="status" data-total>0 of {count} {insurance ? 'questions' : 'tasks'} complete</p>
+      <nav class="no-print" aria-label="Jump to a section">
+        {groups.map((group) => (
+          <a href={`#plan-${group.id}`}>
+            {group.title}<span data-count-for={group.id}>0/{group.items.length}</span>
+          </a>
+        ))}
+      </nav>
+      <div class="plan-actions no-print" hidden>
+        <button type="button" class="plan-primary" data-print>
+          <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9V3h12v6M6 18H3V9h18v9h-3M6 14h12v7H6zM16 11.5h2"/>
+          </svg>
+          Print / Save as PDF
+        </button>
+        {insurance && <button type="button" class="plan-secondary" data-download>Download summary (.txt)</button>}
+        <p data-storage role="status"></p>
+        <button type="button" class="plan-clear" data-clear disabled>Clear {kind}</button>
+        <div class="plan-confirm" data-confirm hidden>
+          <p>Clear all checks{insurance && ' and answers'} from this {kind}?</p>
+          <button type="button" data-cancel>Cancel</button>
+          <button type="button" data-erase>Yes, clear</button>
+        </div>
+      </div>
+      <noscript>Check the boxes and print with your browser. Turn on JavaScript to track and save progress.</noscript>
+    </aside>
+
+    <div class="plan-sections">
+      {insurance && <p class="plan-tip no-print">Keep notes brief. Leave out names, policy numbers and personal health details. Anyone using this browser profile can read saved answers.</p>}
+      {groups.map((group, index) => (
+        <section id={`plan-${group.id}`} data-group={group.id} aria-labelledby={`title-${group.id}`}>
+          <div class="plan-section-heading">
+            <span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+            <div>
+              <h2 class="font-serif" id={`title-${group.id}`}>{group.title}</h2>
+              <p>{group.subtitle}</p>
+            </div>
+            <span data-count-for={group.id} class="plan-tally no-print">0/{group.items.length}</span>
+          </div>
+          <ul>
+            {group.items.map(({id, text, source, hint}) => (
+              <li data-item={id}>
+                <div class="plan-question">
+                  <label>
+                    <input type="checkbox" autocomplete="off" />
+                    <span class="paper-box" aria-hidden="true"></span>
+                    <span data-text id={`task-${id}`}>{text}</span>
+                  </label>
+                  <a class="plan-source" href={source.url} target="_blank" rel="noopener noreferrer"
+                     title={source.title} aria-label={`${source.label} — ${source.title} (opens in a new tab)`}>
+                    {source.label} [{source.id}]<span aria-hidden="true"> ↗</span>
+                  </a>
+                </div>
+                {hint && (
+                  <div class="plan-response">
+                    <label for={`answer-${id}`} class="sr-only">Answer for {text}</label>
+                    <textarea id={`answer-${id}`} rows="2" maxlength="500" placeholder={hint}
+                       autocomplete="off" spellcheck="false" autocorrect="off"></textarea>
+                    <div class="paper-answer" aria-hidden="true"></div>
+                  </div>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+      {!insurance && <div class="paper-notes" aria-hidden="true">Questions for my visit</div>}
+      <a class="plan-return no-print" href="#progress">Back to progress and print ↑</a>
+      <details class="plan-references no-print" data-pagefind-ignore>
+        <summary>Official sources ({tool.sources.length})</summary>
+        <ul>
+          {tool.sources.map((s) => <li><a href={s.url} rel="noopener noreferrer" target="_blank">[{s.id}] {s.label} — {s.title}</a></li>)}
+        </ul>
+      </details>
+      <p class="plan-review">Sources checked {formatDate(tool.last_verified)} · Next review {formatDate(tool.next_review_due)}</p>
+      <p class="plan-related no-print">Also available <a href={related.path}>{related.title} →</a></p>
+    </div>
+  </div>
+  <div class="plan-notice"><Disclaimer compact /></div>
+</article>
+
+<script>
+  import { startPlanner } from './planner';
+  document.querySelectorAll<HTMLElement>('[data-planner]').forEach(startPlanner);
+</script>

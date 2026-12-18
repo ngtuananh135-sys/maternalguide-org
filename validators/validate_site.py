@@ -11,7 +11,7 @@ import sys
 import yaml
 from jsonschema import Draft202012Validator, SchemaError
 
-from articles import SECTIONS, grade_level, inspect_body, split_article
+from articles import SECTIONS, grade_level, inspect_body, layout_has_sources, split_article
 from links import DOMAIN, approved_url, check_links, extract_urls
 
 
@@ -42,15 +42,18 @@ def read_schema(path):
 
 
 def strings(obj):
-    if isinstance(obj, str):
-        yield obj
-    elif isinstance(obj, dict):
-        for key, value in obj.items():
-            yield key
-            yield from strings(value)
-    elif isinstance(obj, list):
-        for value in obj:
-            yield from strings(value)
+    """Walk decoded values once, even for shared or cyclic YAML aliases."""
+    seen = set()
+    pending = [obj]
+    while pending:
+        value = pending.pop()
+        if isinstance(value, str):
+            yield value
+        elif isinstance(value, (dict, list)) and id(value) not in seen:
+            seen.add(id(value))
+            pending.extend(value)
+            if isinstance(value, dict):
+                pending.extend(value.values())
 
 
 def add_months(start, months):
@@ -105,7 +108,9 @@ class Validator:
             except ValueError as exc:
                 self.error(path, "url", f"{exc}: {url}")
             else:
-                self.urls.setdefault(normalized, []).append(path)
+                paths = self.urls.setdefault(normalized, [])
+                if path not in paths:
+                    paths.append(path)
 
     def parse_date(self, path, field, value):
         try:
@@ -167,6 +172,8 @@ class Validator:
 
     def check_article(self, path, meta, body):
         for name, pattern in SECTIONS.items():
+            if name == "Official Sources" and layout_has_sources(self.root):
+                continue
             if not any(re.search(pattern, heading, re.I) for heading in body.headings):
                 self.error(path, "missing_section", f"Missing section: {name}")
         for line, snippet in body.uncited:
@@ -199,26 +206,32 @@ class Validator:
 
     def check_file(self, file):
         path = file.relative_to(self.root).as_posix()
-        self.files[path] = {}
+        suffix = file.suffix.lower()
         try:
-            text = file.read_text(encoding="utf-8-sig")
-            suffix = file.suffix.lower()
+            try:
+                text = file.read_text(encoding="utf-8-sig")
+            except UnicodeDecodeError:
+                if suffix in {".json", ".mdx", ".md", ".txt", ".html", ".yml", ".yaml", ".csv"}:
+                    raise
+                return  # Binary asset
+            self.files[path] = {}
+            obj = None
             if suffix == ".json":
                 obj = parse_json(text)
-                urls = [url for value in strings(obj) for url in extract_urls(value)]
+                urls = []
                 if path.startswith("evidence/"):
                     self.check_pack(path, obj)
             elif suffix == ".mdx" and path.startswith("content/"):
                 obj, body, line = split_article(text)
                 article = inspect_body(body, line)
                 urls = list(extract_urls(text))
-                urls.extend(url for value in strings(obj) for url in extract_urls(value))
                 urls.extend(url for url in article.links if url.startswith("//") or
                             re.match(r"^[A-Za-z][\w+.-]*:", url))
                 self.check_article(path, obj, article)
             else:
-                obj = None
                 urls = list(extract_urls(text))
+            # Scan decoded strings too, including JSON-escaped slashes.
+            urls.extend(url for value in strings(obj) for url in extract_urls(value))
             # Source fields must themselves be web URLs, even without a scheme match.
             if isinstance(obj, dict) and isinstance(obj.get("sources"), list):
                 urls.extend(s["url"] for s in obj["sources"]
@@ -239,9 +252,7 @@ class Validator:
         else:
             for folder in (evidence, self.root / "content"):
                 for file in sorted(folder.rglob("*")):
-                    if file.is_file() and file.suffix.lower() in {
-                        ".json", ".mdx", ".md", ".txt", ".html", ".yml", ".yaml", ".csv"
-                    }:
+                    if file.is_file():
                         self.check_file(file)
             if not self.packs and not self.errors:
                 self.error("evidence/", "no_evidence", "No evidence packs found")
@@ -266,6 +277,10 @@ class Validator:
             "status": "FAIL" if self.errors else "PASS",
             "summary": {
                 "files": len(self.files),
+                "evidence_packs": sum(p.startswith("evidence/") and p.lower().endswith(".json")
+                                      for p in self.files),
+                "articles": sum(p.startswith("content/") and p.lower().endswith(".mdx")
+                                for p in self.files),
                 "unique_urls": len(self.urls),
                 "errors": len(self.errors),
                 "warnings": len(self.warnings),
@@ -294,6 +309,9 @@ def main(argv=None, root=ROOT):
             print(f"{level} {issue['file']} [{issue['code']}] {issue['message']}")
     for path, details in gate.files.items():
         print(path, json.dumps(details))
+    for url, result in gate.link_results.items():
+        status = result.get("status", "failed")
+        print(f"HTTP {status}{' (cached)' if result['cached'] else ''} {url}")
     print(report["status"], json.dumps(report["summary"]))
     output = root / "validators/reports/latest.json"
     try:

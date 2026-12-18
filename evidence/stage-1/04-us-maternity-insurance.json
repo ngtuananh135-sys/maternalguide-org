@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s1-us-maternity-insurance",
+  "stage": "stage-1",
+  "slug": "us-maternity-insurance",
+  "title": "US Maternity Insurance & Financial Planning Before Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Health Coverage If You're Pregnant or Plan to Get Pregnant",
+      "url": "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Special Enrollment Period (SEP)",
+      "url": "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Medicaid & CHIP Coverage",
+      "url": "https://www.healthcare.gov/medicaid-chip/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Medicaid.gov (CMS)",
+      "title": "Postpartum Care & 12-Month Continuous Postpartum Coverage Option",
+      "url": "https://www.medicaid.gov/medicaid/quality-of-care/quality-improvement/maternal-infant-health-care-quality/postpartum-care",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "Internal Revenue Service (IRS)",
+      "title": "Publication 502: Medical and Dental Expenses (HSA/FSA Eligibility)",
+      "url": "https://www.irs.gov/publications/p502",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Maternity care as an ACA Essential Health Benefit",
+      "statement": "All qualified ACA Marketplace health plans (and most employer-sponsored plans) must cover pregnancy, maternity, and newborn care as essential health benefits. Insurers cannot deny coverage or charge higher premiums for pregnancy as a pre-existing condition.",
+      "key_numbers_or_timeframes": "100% of ACA Marketplace plans cover prenatal, delivery, and newborn care",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Pregnancy does NOT trigger a federal Marketplace Special Enrollment Period",
+      "statement": "On HealthCare.gov (the federal Marketplace), becoming pregnant by itself is NOT a qualifying life event that opens a Special Enrollment Period (SEP). Unless you live in a state-based marketplace with a pregnancy SEP or qualify for Medicaid/CHIP, you must enroll or switch plans during Open Enrollment or after another qualifying event such as getting married.",
+      "key_numbers_or_timeframes": "Federal Open Enrollment is typically Nov 1 to Jan 15; marriage triggers a 60-day SEP",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Getting married or having a baby triggers a 60-day SEP",
+      "statement": "Getting married qualifies you for a 60-day Special Enrollment Period to enroll in or change Marketplace coverage (coverage usually starts the first day of the next month after selecting a plan). Having a baby also triggers a 60-day SEP, and Marketplace coverage can start retroactively on the day the baby is born.",
+      "key_numbers_or_timeframes": "60-day Special Enrollment Period after marriage or birth of a baby",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Medicaid and CHIP enrollment is open year-round",
+      "statement": "Medicaid and the Children's Health Insurance Program (CHIP) have no open enrollment window—eligible pregnant individuals can apply any day of the year, and income limits for pregnancy coverage are often higher than for non-pregnant adults. Under permanent federal law, states may provide 12 months of continuous postpartum coverage (extended from the traditional 60 days) across Medicaid and CHIP.",
+      "key_numbers_or_timeframes": "Apply year-round; up to 12 months continuous postpartum coverage in participating states",
+      "source_ids": ["S1", "S3", "S4"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Tax-advantaged savings (HSA & FSA) for pregnancy expenses",
+      "statement": "IRS Publication 502 outlines qualified medical expenses eligible for tax-advantaged accounts such as Health Savings Accounts (HSA) and Flexible Spending Accounts (FSA), including prenatal visits, hospital delivery fees, prescription prenatal vitamins, and breast pumps and lactation supplies.",
+      "key_numbers_or_timeframes": "Plan HSA/FSA contributions during annual employer open enrollment before your delivery year",
+      "source_ids": ["S5"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "You are uninsured or on a plan that does not cover maternity care (such as a short-term medical plan or health-sharing ministry) and plan to try to conceive soon.",
+      "action": "Enroll in an ACA-compliant Marketplace or employer plan during Open Enrollment (or within 60 days of marriage), or check Medicaid/CHIP eligibility immediately—do not wait until a positive pregnancy test.",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "warning": "Your pregnancy spans two calendar years (e.g., prenatal visits in fall and delivery in spring).",
+      "action": "Budget for meeting your annual deductible and out-of-pocket maximum across two separate plan years, and confirm your OB-GYN and preferred delivery hospital are in-network before Open Enrollment closes.",
+      "source_ids": ["S1"]
+    }
+  ],
+  "provider_questions": [
+    "Is my preferred OB-GYN practice and delivery hospital in-network for both prenatal visits and inpatient delivery?",
+    "What are my individual and family deductibles, coinsurance rates, and out-of-pocket maximums for an uncomplicated vaginal delivery versus a C-section?",
+    "Does my employer offer Short-Term Disability (STD) for maternity recovery, and must I enroll before becoming pregnant to avoid a pre-existing condition exclusion?",
+    "How many days do I have after delivery to add my newborn to my health insurance plan (typically 30 days for employer plans, 60 days for Marketplace)?"
+  ]
+}

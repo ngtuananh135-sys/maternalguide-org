@@ -1,0 +1,165 @@
+{
+  "generated_at": "2026-12-18T06:09:31.167468+00:00",
+  "scope": "site",
+  "status": "PASS",
+  "summary": {
+    "files": 4,
+    "evidence_packs": 1,
+    "articles": 1,
+    "unique_urls": 28,
+    "errors": 0,
+    "warnings": 0
+  },
+  "files": {
+    "evidence/stage-1/01-vaccines-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-vaccines-before-pregnancy",
+      "sources": 16,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 8,
+      "red_flags": 3
+    },
+    "content/stage-1/vaccines-before-pregnancy.mdx": {
+      "flesch_kincaid_grade": 7.63,
+      "citations": [
+        "S1",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s1-vaccines-before-pregnancy",
+      "sources": 16
+    },
+    "content/tools/insurance-readiness.json": {},
+    "content/tools/preconception-checklist.json": {}
+  },
+  "errors": [],
+  "warnings": [],
+  "check_links": true,
+  "links": {
+    "https://webapps.dol.gov/elaws/ebsa/health/67.asp": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/chickenpox/hcp/clinical-guidance/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-pregnancy.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/flu/vaccine-safety/vaccine-pregnant.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/folic-acid/about/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/hepatitis-b/hcp/vaccine-administration/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/hpv/hcp/vaccination-considerations/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/medicine-and-pregnancy/about/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/mmwr/volumes/73/wr/mm7348a3.htm": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/pertussis/hcp/vaccine-recommendations/vaccinating-pregnant-patients.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-11-human-papillomavirus.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/pregnancy/about/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/rubella/hcp/vaccine-considerations/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/rubella/pregnancy/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/vaccine-safety/about/pregnancy.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/vaccines-pregnancy/media/files/immunizations-preg-chart.pdf": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/vaccines-pregnancy/moms-to-be/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.dol.gov/agencies/ebsa/workers-and-families/childbirth-and-adoption": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthcare.gov/choose-a-plan/plan-types/": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthcare.gov/choose-a-plan/your-total-costs/": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthcare.gov/glossary/preauthorization/": {
+      "status": 200,
+      "cached": false
+    },
+    "https://www.healthcare.gov/glossary/summary-of-benefits-and-coverage/": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.irs.gov/publications/p969": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.ncbi.nlm.nih.gov/books/NBK583013/": {
+      "status": 200,
+      "cached": true
+    }
+  }
+}

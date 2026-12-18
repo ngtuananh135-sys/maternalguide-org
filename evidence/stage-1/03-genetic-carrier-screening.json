@@ -1,0 +1,91 @@
+{
+  "evidence_pack_id": "ep-s1-genetic-carrier-screening",
+  "stage": "stage-1",
+  "slug": "genetic-carrier-screening",
+  "title": "Genetic Carrier Screening Before Pregnancy (ACOG & NIH Guide)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Carrier Screening FAQs",
+      "url": "https://www.acog.org/womens-health/faqs/carrier-screening",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus Genetics",
+      "title": "What are the types of genetic tests? (Carrier Testing)",
+      "url": "https://medlineplus.gov/genetics/understanding/testing/uses/",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Preconception Care",
+      "url": "https://medlineplus.gov/preconceptioncare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What genetic carrier screening is",
+      "statement": "Carrier screening is a blood or saliva test that checks whether a healthy person carries a gene variant for certain inherited conditions. Most carriers have no symptoms and no known family history of the condition.",
+      "key_numbers_or_timeframes": "Simple blood or saliva test; optional and voluntary",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "How autosomal recessive inheritance works",
+      "statement": "For autosomal recessive conditions, a child is affected only if both biological parents pass on a changed copy of the same gene. When both parents are carriers of the same autosomal recessive condition, each pregnancy has a 1 in 4 (25%) chance of having the condition, a 1 in 2 (50%) chance of being an unaffected carrier, and a 1 in 4 (25%) chance of inheriting neither variant.",
+      "key_numbers_or_timeframes": "25% (1 in 4) chance per pregnancy if both parents carry the same autosomal recessive condition",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Core conditions offered to all patients in the US",
+      "statement": "ACOG recommends that carrier screening for cystic fibrosis (CF) and spinal muscular atrophy (SMA), along with complete blood count (CBC) and hemoglobinopathy screening (such as sickle cell disease and thalassemias), be offered to all patients who are pregnant or considering pregnancy, regardless of ethnicity or family history.",
+      "key_numbers_or_timeframes": "Offered universally to all patients considering pregnancy or pregnant",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Targeted vs. expanded carrier screening",
+      "statement": "Patients may choose targeted screening (specific conditions based on universal guidance and ancestry/family history, such as Tay-Sachs or fragile X syndrome when indicated) or expanded carrier screening (a single panel testing many conditions at once). ACOG considers both targeted and expanded approaches acceptable.",
+      "key_numbers_or_timeframes": "Usually performed once in a lifetime, though panels may be updated between pregnancies",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Why preconception timing gives the most options",
+      "statement": "Completing carrier screening before pregnancy allows time to test your partner if you screen positive and to meet with a genetic counselor. Before pregnancy, couples have the widest range of reproductive options, including in vitro fertilization (IVF) with preimplantation genetic testing (PGT), donor gametes, adoption, or planning for prenatal diagnostic testing (CVS or amniocentesis) and specialized delivery care.",
+      "key_numbers_or_timeframes": "Ideally performed before trying to conceive; partner tested if initial screen is positive",
+      "source_ids": ["S1", "S3"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "You or your partner have a known family history of a genetic disorder, unexplained infant death, or intellectual disability (such as fragile X syndrome).",
+      "action": "Ask your OB-GYN for a referral to a certified genetic counselor before conceiving so the right targeted or expanded panel is ordered.",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "warning": "Both biological parents screen positive as carriers for the same genetic condition.",
+      "action": "Schedule genetic counseling to review exact inheritance probabilities and reproductive or prenatal diagnostic testing options.",
+      "source_ids": ["S1"]
+    }
+  ],
+  "provider_questions": [
+    "Should I do targeted carrier screening (CF, SMA, hemoglobinopathies) or an expanded carrier screening panel?",
+    "If my result comes back positive as a carrier, how quickly can my partner be tested?",
+    "Will my health insurance cover carrier screening before pregnancy, and what billing codes should I check with my insurer?",
+    "Based on our family histories and ancestries, should we speak with a genetic counselor?"
+  ]
+}
