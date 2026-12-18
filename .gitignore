@@ -15,3 +15,7 @@ validators/.link-cache.json
 .env
 .env.*
 *.secret
+
+# Social media production kits (local images/videos)
+social-kits/
+
