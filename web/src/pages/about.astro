@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Disclaimer from '../components/Disclaimer.astro';
+const title = 'About & Methodology';
+const description = 'Who we are, how MaternalGuide.org writes and checks every guide, and what we will never do. Non-profit, ad-free, official US sources only.';
+---
+<BaseLayout title={title} description={description}>
+  <div class="prose prose-stone max-w-3xl prose-headings:font-serif dark:prose-invert">
+    <h1>{title}</h1>
+    <p class="lead">{description}</p>
+    <h2>Who we are</h2>
+    <p>
+      MaternalGuide.org is an independent, non-profit educational reference for women and families in the United
+      States. We turn official public guidance into plain-language guides, from planning a pregnancy through a
+      child's third birthday.
+    </p>
+    <p>
+      <strong>We do not have doctors on staff.</strong> We never list made-up authors, reviewers or credentials.
+      Our guides are not a substitute for care from your own licensed provider.
+    </p>
+    <h2>Where our facts come from</h2>
+    <p>
+      We only cite an approved list of official US sources, such as CDC, ACOG, AAP, USPSTF, NIH and MedlinePlus,
+      FDA, HealthCare.gov, CMS and Medicaid.gov, the US Department of Labor and the IRS. We do not cite blogs, news
+      sites, forums or companies that sell products. See the full <a href="/sources/">Official Sources Registry</a>.
+    </p>
+    <h2>How every guide is checked</h2>
+    <ol>
+      <li><strong>Research:</strong> official guidance is collected into an "Evidence Pack" with exact links and the date each one was checked.</li>
+      <li><strong>Writing:</strong> the guide is written in plain language using only facts from that Evidence Pack. Each fact carries a marker like <strong>[S1]</strong> that links to its source.</li>
+      <li><strong>Cross-audit:</strong> a separate reviewer checks every number, timeframe and claim against the Evidence Pack.</li>
+      <li><strong>Automated checks:</strong> software checks that every source is on the approved list, every link works, every citation matches, and the disclaimer and review dates are present.</li>
+    </ol>
+    <p>
+      These steps are done by different AI systems so that no single system writes and approves the same medical
+      content. A guide marked <strong>Draft</strong> has not yet passed every step.
+    </p>
+    <h2>Keeping guides up to date</h2>
+    <p>
+      Each guide shows the date it was last verified and the date it is due for review. Fast-changing topics such
+      as vaccines and insurance are reviewed every 6 months; more stable topics every 12 months.
+    </p>
+    <h2>Our promises</h2>
+    <ul>
+      <li>No ads, sponsors or affiliate links.</li>
+      <li>No tracking of what you read. Interactive checklists save only to your own device.</li>
+      <li>When two official groups disagree, we name both and their dates instead of blending them.</li>
+    </ul>
+  </div>
+  <div class="mt-8 max-w-3xl"><Disclaimer /></div>
+</BaseLayout>

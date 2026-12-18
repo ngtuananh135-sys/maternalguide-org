@@ -1,0 +1,142 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+
+const repoRoot = path.resolve(process.cwd(), '..');
+
+// Read docs/STATUS.md table
+interface StatusRow {
+  date: string;
+  agent: string;
+  milestone: string;
+  status: string;
+  nextAction: string;
+}
+
+const statusRows: StatusRow[] = [];
+const statusPath = path.join(repoRoot, 'docs', 'STATUS.md');
+if (fs.existsSync(statusPath)) {
+  const lines = fs.readFileSync(statusPath, 'utf-8').split(/\r?\n/);
+  for (const raw of lines) {
+    const line = raw.trim();
+    if (!line.startsWith('|') || line.startsWith('| Date') || line.startsWith('| :---')) continue;
+    const parts = line.replace(/^\||\|$/g, '').split('|').map((s) => s.trim());
+    if (parts.length >= 5) {
+      statusRows.push({
+        date: parts[0],
+        agent: parts[1],
+        milestone: parts[2].replace(/\[([^\]]+)\]\([^)]+\)/g, '$1'),
+        status: parts[3],
+        nextAction: parts[4],
+      });
+    }
+  }
+}
+
+// Read latest Codex validator report
+let validatorReport: any = null;
+const reportPath = path.join(repoRoot, 'validators', 'reports', 'latest.json');
+if (fs.existsSync(reportPath)) {
+  try {
+    validatorReport = JSON.parse(fs.readFileSync(reportPath, 'utf-8'));
+  } catch {}
+}
+
+const linksOk = validatorReport?.links
+  ? Object.values(validatorReport.links).filter((l: any) => l.status === 200).length
+  : 0;
+const linksTotal = validatorReport?.links ? Object.keys(validatorReport.links).length : 0;
+const builtAt = new Date().toISOString().replace('T', ' ').slice(0, 16) + ' UTC';
+
+function badgeTone(status: string) {
+  const u = status.toUpperCase();
+  if (u.includes('DONE') || u.includes('PASS') || u.includes('VERIFIED')) {
+    return 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300';
+  }
+  if (u.includes('BLOCK') || u.includes('FAIL')) {
+    return 'bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-300';
+  }
+  return 'bg-amber-100 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300';
+}
+---
+
+<BaseLayout
+  title="Build & Verification Status"
+  description="Public transparency log showing MaternalGuide.org build progress, official US source verification results, and multi-agent audit status."
+>
+  <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Project Status' }]} />
+
+  <section class="mt-4">
+    <h1 class="text-3xl font-bold tracking-tight text-stone-900 dark:text-stone-50">
+      Public Build &amp; Verification Status
+    </h1>
+    <p class="mt-2 max-w-3xl text-stone-600 dark:text-stone-400">
+      As an independent, non-profit educational resource, MaternalGuide.org publishes its content pipeline and automated source-verification checks openly. Last built: <strong>{builtAt}</strong>.
+    </p>
+  </section>
+
+  {validatorReport && (
+    <section class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="rounded-xl border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900">
+        <div class="text-xs font-semibold uppercase tracking-wide text-stone-500">Automated Gate</div>
+        <div class="mt-2">
+          <span class={`inline-block rounded-full px-3 py-1 text-sm font-bold ${badgeTone(validatorReport.status)}`}>
+            {validatorReport.status}
+          </span>
+        </div>
+      </div>
+      <div class="rounded-xl border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900">
+        <div class="text-xs font-semibold uppercase tracking-wide text-stone-500">Evidence Packs</div>
+        <div class="mt-1 text-2xl font-bold text-stone-900 dark:text-stone-100">
+          {validatorReport.summary?.evidence_packs ?? 0}
+        </div>
+      </div>
+      <div class="rounded-xl border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900">
+        <div class="text-xs font-semibold uppercase tracking-wide text-stone-500">Guides Tracked</div>
+        <div class="mt-1 text-2xl font-bold text-stone-900 dark:text-stone-100">
+          {validatorReport.summary?.articles ?? 0}
+        </div>
+      </div>
+      <div class="rounded-xl border border-stone-200 bg-white p-4 dark:border-stone-800 dark:bg-stone-900">
+        <div class="text-xs font-semibold uppercase tracking-wide text-stone-500">Official Links HTTP 200</div>
+        <div class="mt-1 text-2xl font-bold text-stone-900 dark:text-stone-100">
+          {linksOk} / {linksTotal}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="mt-10">
+    <h2 class="text-xl font-semibold text-stone-900 dark:text-stone-100">Milestone &amp; Handoff Log</h2>
+    <div class="mt-4 overflow-x-auto rounded-xl border border-stone-200 bg-white dark:border-stone-800 dark:bg-stone-900">
+      <table class="w-full border-collapse text-left text-sm">
+        <thead class="border-b border-stone-200 bg-stone-50 text-stone-600 dark:border-stone-800 dark:bg-stone-950/60 dark:text-stone-400">
+          <tr>
+            <th class="px-4 py-3 font-semibold">Date</th>
+            <th class="px-4 py-3 font-semibold">Team / Agent</th>
+            <th class="px-4 py-3 font-semibold">Milestone</th>
+            <th class="px-4 py-3 font-semibold">Status</th>
+            <th class="px-4 py-3 font-semibold">Next Step</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-stone-200 dark:divide-stone-800">
+          {statusRows.slice().reverse().map((row) => (
+            <tr>
+              <td class="whitespace-nowrap px-4 py-3 text-stone-500">{row.date}</td>
+              <td class="whitespace-nowrap px-4 py-3 font-semibold text-stone-900 dark:text-stone-100">{row.agent}</td>
+              <td class="px-4 py-3 text-stone-700 dark:text-stone-300">{row.milestone}</td>
+              <td class="whitespace-nowrap px-4 py-3">
+                <span class={`inline-block rounded-full px-2.5 py-0.5 text-xs font-semibold ${badgeTone(row.status)}`}>
+                  {row.status}
+                </span>
+              </td>
+              <td class="px-4 py-3 text-stone-500 dark:text-stone-400">{row.nextAction}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</BaseLayout>
