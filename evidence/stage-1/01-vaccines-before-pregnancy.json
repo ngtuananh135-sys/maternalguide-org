@@ -11,99 +11,219 @@
     {
       "id": "S1",
       "organization": "Centers for Disease Control and Prevention (CDC)",
-      "title": "Vaccines Before Pregnancy (Moms-to-Be)",
+      "title": "Vaccine Safety for Moms-To-Be",
       "url": "https://www.cdc.gov/vaccines-pregnancy/moms-to-be/index.html",
+      "published_or_updated": "2026-10-07",
       "accessed_date": "2026-12-18"
     },
     {
       "id": "S2",
       "organization": "Centers for Disease Control and Prevention (CDC)",
-      "title": "Guidelines for Vaccinating Pregnant Women (HCP)",
+      "title": "Guidelines for Vaccinating Pregnant Women",
       "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html",
+      "published_or_updated": "2025-08-22",
       "accessed_date": "2026-12-18"
     },
     {
       "id": "S3",
       "organization": "Centers for Disease Control and Prevention (CDC)",
-      "title": "Vaccine Safety for Moms-to-Be",
+      "title": "Pregnancy and Vaccines",
       "url": "https://www.cdc.gov/vaccine-safety/about/pregnancy.html",
+      "published_or_updated": "2025-01-31",
       "accessed_date": "2026-12-18"
     },
     {
       "id": "S4",
-      "organization": "Centers for Disease Control and Prevention (CDC)",
-      "title": "Summary of Maternal Immunization Recommendations Chart (PDF)",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG), hosted by CDC",
+      "title": "Summary of Maternal Immunization Recommendations (PDF)",
       "url": "https://www.cdc.gov/vaccines-pregnancy/media/files/immunizations-preg-chart.pdf",
+      "published_or_updated": "2018-12",
       "accessed_date": "2026-12-18"
     },
     {
       "id": "S5",
-      "organization": "National Library of Medicine — NCBI Bookshelf (MotherToBaby)",
-      "title": "Measles, Mumps, Rubella (MMR) Vaccine Fact Sheet",
+      "organization": "MotherToBaby (OTIS), NCBI Bookshelf",
+      "title": "Varicella (Chickenpox) Vaccine",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK583013/",
+      "published_or_updated": "2025-02",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S6",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Varicella Vaccine Recommendations",
+      "url": "https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/index.html",
+      "published_or_updated": "2024-07-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S7",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Clinical Guidance for People at Risk for Severe Varicella",
+      "url": "https://www.cdc.gov/chickenpox/hcp/clinical-guidance/index.html",
+      "published_or_updated": "2024-04-24",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S8",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "HPV Vaccine Recommendations",
+      "url": "https://www.cdc.gov/hpv/hcp/vaccination-considerations/index.html",
+      "published_or_updated": "2024-07-09",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S9",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Pink Book, Chapter 11 — Human Papillomavirus",
+      "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-11-human-papillomavirus.html",
+      "published_or_updated": "2024-04-23",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S10",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Hepatitis B Vaccine Administration",
+      "url": "https://www.cdc.gov/hepatitis-b/hcp/vaccine-administration/index.html",
+      "published_or_updated": "2025-09-18",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S11",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Updated Recommendation for Universal Hepatitis B Vaccination in Adults Aged 19–59 Years — United States, 2024",
+      "url": "https://www.cdc.gov/mmwr/volumes/73/wr/mm7348a3.htm",
+      "published_or_updated": "2024-12-05",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S12",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Pregnancy and Rubella",
+      "url": "https://www.cdc.gov/rubella/pregnancy/index.html",
+      "published_or_updated": "2025-07-11",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S13",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Rubella Vaccine Recommendations",
+      "url": "https://www.cdc.gov/rubella/hcp/vaccine-considerations/index.html",
+      "published_or_updated": "2025-01-17",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S14",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Vaccinating Pregnant Patients (Whooping Cough)",
+      "url": "https://www.cdc.gov/pertussis/hcp/vaccine-recommendations/vaccinating-pregnant-patients.html",
+      "published_or_updated": "2025-12-02",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S15",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Flu Vaccine Safety and Pregnancy",
+      "url": "https://www.cdc.gov/flu/vaccine-safety/vaccine-pregnant.html",
+      "published_or_updated": "2024-09-17",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S16",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Adult Immunization Schedule Notes",
+      "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html",
+      "published_or_updated": "2025-07-02",
       "accessed_date": "2026-12-18"
     }
   ],
   "verified_claims": [
     {
       "claim_id": "C1",
-      "topic": "Why preconception vaccination matters",
-      "statement": "Before becoming pregnant, women should review their vaccination history with a healthcare provider and confirm immunity (via records or blood titer tests where indicated), because live-virus vaccines cannot be given during pregnancy.",
-      "key_numbers_or_timeframes": "Plan vaccine review at least 1 to 3 months before trying to conceive",
-      "source_ids": ["S1", "S2", "S3"]
+      "topic": "Preconception review",
+      "statement": "Before trying to conceive, review vaccination records with a health care provider. For rubella, documented vaccination or a positive antibody test can show immunity. Ask which vaccines are due and whether any need to be given before trying.",
+      "key_numbers_or_timeframes": "Review before trying to conceive. Timing depends on the specific vaccine.",
+      "source_ids": ["S1", "S3", "S13"],
+      "notes": "S3 covers preconception review. S13 specifies acceptable evidence of rubella immunity. The timing in S1 for MMR is not a general deadline for reviewing all vaccines."
     },
     {
       "claim_id": "C2",
-      "topic": "MMR (Measles, Mumps, Rubella) vaccine",
-      "statement": "MMR is a live, weakened-virus vaccine that should NOT be given during pregnancy. Rubella infection during pregnancy can cause severe birth defects (congenital rubella syndrome) or miscarriage. Women without proof of immunity should get vaccinated before pregnancy and avoid becoming pregnant for at least 1 month (28 days) after receiving the MMR vaccine.",
-      "key_numbers_or_timeframes": "Wait at least 1 month (28 days) after MMR vaccination before trying to conceive",
-      "source_ids": ["S1", "S2", "S3", "S5"]
+      "topic": "Measles, mumps and rubella (MMR)",
+      "statement": "Rubella during pregnancy can lead to miscarriage or severe birth defects (congenital rubella syndrome). MMR is a live vaccine. If evidence of rubella immunity is missing, arrange vaccination before trying to conceive. Do not give MMR during pregnancy or while actively trying. If already pregnant and susceptible, vaccinate after delivery.",
+      "key_numbers_or_timeframes": "Avoid pregnancy for at least 28 days (4 weeks) after MMR.",
+      "source_ids": ["S1", "S2", "S3", "S12", "S13"],
+      "notes": "S12 covers complications. S13 specifies the timing for people who may become pregnant. Use the precise interval in S2 and S13."
     },
     {
       "claim_id": "C3",
-      "topic": "Varicella (Chickenpox) vaccine",
-      "statement": "Varicella is a live-virus vaccine that is contraindicated during pregnancy. Chickenpox infection during pregnancy can cause serious complications for both mother (such as pneumonia) and fetus (congenital varicella syndrome). Non-immune women should receive the 2-dose varicella series (typically spaced 4 to 8 weeks apart) before pregnancy and wait at least 1 month (28 days) after the final dose before trying to conceive. Pregnant women who are not immune should wait until after delivery to be vaccinated.",
-      "key_numbers_or_timeframes": "2 doses spaced 4–8 weeks apart; wait at least 1 month (28 days) after the last dose before conceiving",
-      "source_ids": ["S1", "S2", "S4"]
+      "topic": "Chickenpox (varicella)",
+      "statement": "Chickenpox in pregnancy can cause pneumonia. Infection in the first or early second trimester carries a small risk of congenital varicella syndrome. Adults without evidence of immunity who have never received the vaccine need a two-dose series. Check previous doses rather than automatically starting over. This live vaccine is contraindicated in pregnancy. If needed during pregnancy, defer vaccination until after delivery.",
+      "key_numbers_or_timeframes": "Adults starting the series need 2 doses 4 to 8 weeks apart. Avoid pregnancy for 1 month after each injection, including the last one.",
+      "source_ids": ["S1", "S2", "S3", "S5", "S6", "S7"],
+      "notes": "S6 covers evidence of immunity and dose spacing. S7 addresses disease complications. S1 and S3 exclude vaccination during pregnancy. S2 specifies a month after each dose. S5 is a supplemental varicella fact sheet."
     },
     {
       "claim_id": "C4",
-      "topic": "HPV (Human Papillomavirus) vaccine",
-      "statement": "HPV vaccination is recommended routinely through age 26 (and based on shared clinical decision-making for some adults aged 27 through 45). It is not recommended during pregnancy. Ideally, complete the HPV series before becoming pregnant. If a dose is given inadvertently during pregnancy, delay remaining doses until after delivery.",
-      "key_numbers_or_timeframes": "Routine through age 26; shared clinical decision-making ages 27–45; pause remaining doses if pregnancy occurs",
-      "source_ids": ["S2", "S4"]
+      "topic": "Human papillomavirus (HPV)",
+      "statement": "HPV vaccines contain noninfectious virus-like particles and are not live. Catch-up vaccination is recommended through age 26 for people who have not completed vaccination. Some incompletely vaccinated adults ages 27 through 45 may choose vaccination with their clinician. Do not plan HPV doses during pregnancy. An HPV dose given inadvertently in pregnancy requires no special intervention. Inform the provider and defer remaining doses until after pregnancy.",
+      "key_numbers_or_timeframes": "Routine vaccination at ages 11 to 12, catch-up through 26, shared clinical decision-making for some adults ages 27 to 45.",
+      "source_ids": ["S2", "S3", "S8", "S9", "S16"],
+      "notes": "S8 and S16 establish eligibility. S9 describes the vaccine. S2 addresses inadvertent exposure. The MMR and varicella waiting periods do not apply to HPV."
     },
     {
       "claim_id": "C5",
-      "topic": "Hepatitis B vaccine",
-      "statement": "Hepatitis B vaccine is a recombinant (inactivated, non-live) vaccine. Unvaccinated or non-immune adults should get vaccinated before pregnancy to protect against chronic liver infection and prevent mother-to-baby transmission. Unlike live vaccines, Hepatitis B vaccination is also considered safe during pregnancy if not completed beforehand.",
-      "key_numbers_or_timeframes": "2-dose or 3-dose series depending on vaccine product; safe before or during pregnancy",
-      "source_ids": ["S2", "S4"]
+      "topic": "Hepatitis B (HepB)",
+      "statement": "Adult hepatitis B vaccines use noninfectious antigen. CDC recommends vaccination for adults ages 19 through 59 who have not completed the series, including in pregnancy. When HepB vaccination is needed during pregnancy, CDC lists Engerix-B, Heplisav-B, Recombivax HB and Twinrix. The provider selects the product and schedule based on age, health and prior doses. PreHevbrio is not a pregnancy option and was recalled after the manufacturer discontinued operations.",
+      "key_numbers_or_timeframes": "Adult series can involve 2, 3 or 4 doses. For example, Heplisav-B alone uses 2 doses. Twinrix can use 3 or 4 doses.",
+      "source_ids": ["S2", "S10", "S11", "S16"],
+      "notes": "Use the CDC 2024 update (S11) and 2025 product guidance (S10) instead of relying on the older risk-based discussion in the 2018 ACOG chart (S4). S16 lists the pregnancy precaution for PreHevbrio."
     },
     {
       "claim_id": "C6",
-      "topic": "Inadvertent live-vaccine exposure during early pregnancy",
-      "statement": "CDC states that routine pregnancy testing before giving MMR is not required, and if MMR, varicella, or HPV vaccine is accidentally given during pregnancy or within 28 days before conception, it is NOT a reason to terminate the pregnancy—patients should simply notify their healthcare provider for counseling and follow-up.",
-      "key_numbers_or_timeframes": "Within 28 days before conception or during early pregnancy",
-      "source_ids": ["S2", "S5"]
+      "topic": "Inadvertent MMR or varicella vaccination",
+      "statement": "CDC does not advise routine pregnancy testing before MMR or varicella vaccination. If one of these vaccines is given during pregnancy, or conception occurs soon after vaccination, contact the clinician to discuss dates and the theoretical risk. This exposure by itself is not a medical indication to end a pregnancy.",
+      "key_numbers_or_timeframes": "CDC counseling windows for conception after vaccination are within 28 days after MMR or within 4 weeks after varicella.",
+      "source_ids": ["S2", "S3"],
+      "notes": "These are the exposure counseling windows in S2. For planned conception after each varicella injection, use the one-month precaution in C3."
+    },
+    {
+      "claim_id": "C7",
+      "topic": "Tdap (tetanus, diphtheria and pertussis)",
+      "statement": "Plan a Tdap dose in every pregnancy, even after a dose before pregnancy, to help protect the newborn against whooping cough. It can be given earlier if indicated, for example for wound care. If it was already given earlier in the same pregnancy, do not repeat it later in that pregnancy.",
+      "key_numbers_or_timeframes": "1 dose per pregnancy, ideally early in weeks 27 through 36.",
+      "source_ids": ["S1", "S2", "S3", "S4", "S14"],
+      "notes": "S14 addresses earlier dosing and avoiding repetition. S1 identifies Tdap as non-live. The timing in S4 agrees with current CDC guidance."
+    },
+    {
+      "claim_id": "C8",
+      "topic": "Seasonal influenza (flu)",
+      "statement": "Plan seasonal flu vaccination before or during pregnancy. Pregnant patients can receive an age-appropriate inactivated or recombinant flu shot in any trimester. Avoid the live nasal spray vaccine during pregnancy. A flu shot during pregnancy helps protect both the pregnant patient and the baby.",
+      "key_numbers_or_timeframes": "Each flu season. An injectable flu vaccine can be given in any trimester.",
+      "source_ids": ["S1", "S2", "S3", "S15"],
+      "notes": "S2 distinguishes injectable products from the live nasal spray. S15 addresses trimester and protection for mother and baby."
     }
   ],
   "red_flags": [
     {
-      "warning": "If you suspect you are already pregnant or missed a period right before a scheduled MMR or varicella (chickenpox) shot.",
-      "action": "Tell your healthcare provider before receiving the injection so live-virus vaccines can be postponed until after delivery.",
-      "source_ids": ["S1", "S2"]
+      "warning": "You may be pregnant or have missed a period and are due for MMR or a chickenpox shot.",
+      "action": "Tell the vaccination provider before the injection. If pregnant, postpone these live vaccines until after delivery.",
+      "source_ids": ["S1", "S2", "S3"]
     },
     {
-      "warning": "If you accidentally received a live vaccine (MMR or varicella) and later discover you were pregnant or conceived within 28 days.",
-      "action": "Contact your OB-GYN or primary care provider to document the date and discuss follow-up. Per CDC guidelines, inadvertent vaccination is not an indication to terminate a pregnancy.",
-      "source_ids": ["S2", "S5"]
+      "warning": "You received MMR or chickenpox vaccine while pregnant, or conceived within 28 days of MMR or within 4 weeks of a chickenpox shot.",
+      "action": "Call your OB-GYN or primary care provider with the dates for counseling. This exposure alone is not a reason to end a pregnancy.",
+      "source_ids": ["S2", "S3"]
+    },
+    {
+      "warning": "You learned you were pregnant when you received an HPV dose.",
+      "action": "Let your provider know. No special intervention is needed for that dose. Schedule the remaining doses after pregnancy.",
+      "source_ids": ["S2", "S3", "S8"]
     }
   ],
   "provider_questions": [
-    "Can you check my immunization records and run blood titer tests (such as rubella and varicella) before I stop contraception?",
-    "If I need both doses of the chickenpox (varicella) vaccine, what exact calendar date should I wait until before trying to conceive?",
-    "Am I up to date on my Hepatitis B and HPV vaccines, and which routine shots (like flu or Tdap) should I plan for during pregnancy instead?",
-    "Should my partner or household members also update any vaccines before we start trying?"
+    "Do my records show protection against rubella and chickenpox? Would a blood test help?",
+    "Which doses am I missing, and when can I start trying to conceive after each shot?",
+    "Do I need to finish my HPV or hepatitis B series? Which product fits my schedule?",
+    "When should I plan for Tdap and this season’s flu shot?"
   ]
 }
