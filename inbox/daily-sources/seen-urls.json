@@ -4,6 +4,66 @@
   "recent_topics": [
     {
       "date": "2026-12-18",
+      "slug": "flowers-foods-bread-recall-december-2026",
+      "source": "fda.gov",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "shein-baby-rattle-teether-recall-2026",
+      "source": "cpsc.gov",
+      "url": "https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Baby-Rattle-and-Teether-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Small-Parts-Ban"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "vitaquest-iron-supplement-child-resistant-recall-2026",
+      "source": "cpsc.gov",
+      "url": "https://www.cpsc.gov/Recalls/2026/Vitaquest-International-Recalls-Multiple-Iron-Supplement-Bottles-and-Packets-Due-to-Risk-of-Serious-Injury-or-Death-from-Poisoning-to-Young-Children-Violates-Mandatory-Standard-for-Child-Resistant-Packaging"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "joolz-aer2-car-seat-adapters-recall-2026",
+      "source": "cpsc.gov",
+      "url": "https://www.cpsc.gov/Recalls/2026/Joolz-Recalls-Aer2-Car-Seat-Adapters-for-Strollers-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "fda-formula-supply-chain-nara-botulism-2026",
+      "source": "fda.gov",
+      "url": "https://www.fda.gov/food/hfp-constituent-updates/fda-calls-infant-formula-industry-better-safeguard-against-contaminants-introduced-through-their"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "dol-pump-act-cms-postpartum-medicaid-2026",
+      "source": "dol.gov / cms.gov",
+      "url": "https://www.dol.gov/agencies/whd/pump-at-work"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "ap-healthy-moms-healthy-babies-america-2026",
+      "source": "apnews.com",
+      "url": "https://apnews.com/article/olivia-walton-healthy-moms-0403bf7a6fe3c3414dc93c32f8a41ff8"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "aap-2026-routine-immunization-schedule",
+      "source": "aap.org",
+      "url": "https://publications.aap.org/aapnews/news/34141/AAP-s-2026-immunization-schedule-keeps-routine"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "healthychildren-bringing-baby-home-2026",
+      "source": "healthychildren.org",
+      "url": "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Bringing-Baby-Home.aspx"
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "mayo-newborn-first-week-care-2026",
+      "source": "mayoclinic.org",
+      "url": "https://communityhealth.mayoclinic.org/featured-stories/newborn-care"
+    },
+    {
+      "date": "2026-12-18",
       "slug": "acog-independent-maternal-immunization-schedule-2026",
       "source": "acog.org / cdc.gov",
       "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/pregnant-people.html"
@@ -37,12 +97,6 @@
       "slug": "ap-postpartum-mental-health-nurse-home-visits-2026",
       "source": "apnews.com",
       "url": "https://apnews.com"
-    },
-    {
-      "date": "2026-12-18",
-      "slug": "mayo-newborn-first-week-rules-2026",
-      "source": "mayoclinic.org",
-      "url": "https://www.mayoclinic.org"
     },
     {
       "date": "2026-12-18",

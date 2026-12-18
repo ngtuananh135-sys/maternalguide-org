@@ -1,0 +1,56 @@
+{
+  "brief_id": "ub-2026-12-18-flowers-foods-bread-recall-december-2026",
+  "slug": "flowers-foods-bread-recall-december-2026",
+  "category": "safety-recall",
+  "title_suggestion": "Flowers Foods Bread Recall (Dec 2026): Check Brands, States & Dates",
+  "published_date": "2026-12-18",
+  "last_verified": "2026-12-18",
+  "country": "US",
+  "related_stage": "stage-4",
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "title": "Flowers Foods Issues Recall of Select Products Due to Possible Foreign Matter Contamination",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "statement": "Flowers Foods, Inc. announced a voluntary recall on December 14, 2026 (published by the FDA on December 16, 2026) of multiple sliced bread products produced at Lepage Bakeries - Cedar St. in Lewiston, Maine, due to the potential presence of aluminum metal fragments.",
+      "source_ids": ["S1"]
+    },
+    {
+      "fact_id": "F2",
+      "statement": "Flowers Foods initiated the recall out of an abundance of caution after discovering pieces of aluminum in select loaves during a regular internal quality control review; no related illnesses or incidents have been reported to date.",
+      "source_ids": ["S1"]
+    },
+    {
+      "fact_id": "F3",
+      "statement": "The recalled bread loaves were distributed to retail customers across 12 U.S. states: Connecticut, Delaware, Massachusetts, Maryland, Maine, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island, Virginia, and Vermont.",
+      "source_ids": ["S1"]
+    },
+    {
+      "fact_id": "F4",
+      "statement": "Recalled products span seven listed brand names — Country Kitchen, Dave's Killer Bread, Great Value, Hannaford, Harris Teeter, L'Oven Fresh, and Nature's Own — plus Lepage (Clear Bag) 12 Grain 24 oz., and are limited to loaves with specific product codes and 'Best If Used By' dates between Dec 22 26 and Dec 31 26.",
+      "source_ids": ["S1"]
+    },
+    {
+      "fact_id": "F5",
+      "statement": "Affected Best If Used By dates by brand include Dec 31 26 for four Country Kitchen Simply Whole Grain varieties; Dec 22 26 or Dec 23 26 for ten Dave's Killer Bread varieties (including 100% Wheat, 21 Whole Grain Thin Sliced, Good Seed, Powerseed, Sprouted Wholegrain, and Whitebread Done Right); Dec 26 26 or Dec 29 26 for Great Value, Hannaford, Harris Teeter, and Lepage (Clear Bag) loaves; Dec 26 26, Dec 27 26, Dec 28 26, or Dec 29 26 for L'Oven Fresh loaves; and Dec 24 26 for Nature's Own 100% Whole Grain 20 oz. (UPC 72250025232).",
+      "source_ids": ["S1"]
+    },
+    {
+      "fact_id": "F6",
+      "statement": "Consumers should discard affected bread loaves or return them to the place of purchase for a full refund. Questions can be directed to Flowers' Consumer Relations Center at 1-866-245-8921 (Monday through Friday, 8:00 a.m. to 5:00 p.m. Eastern Time).",
+      "source_ids": ["S1"]
+    }
+  ],
+  "practical_takeaways": [
+    "Check bread bags in your pantry and freezer right away if you live in CT, DE, MA, MD, ME, NH, NJ, NY, PA, RI, VA, or VT, especially before serving toast or sandwiches to toddlers or pregnant family members.",
+    "Match the exact brand, loaf size, UPC number, product code, and Best If Used By date (Dec 22 26 through Dec 31 26) against the official FDA recall table.",
+    "Do not eat or serve recalled loaves — throw them away or bring them back to the store for a full refund, and call 1-866-245-8921 (Mon-Fri, 8:00 a.m.-5:00 p.m. ET) if you have questions."
+  ]
+}
