@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+const title = 'Quiénes somos y metodología';
+const description = 'Quiénes somos, cómo MaternalGuide.org escribe y verifica cada guía, y lo que nunca haremos. Sin fines de lucro, sin anuncios y solo con fuentes oficiales de los EE. UU.';
+---
+<BaseLayout title={title} description={description} locale="es">
+  <div class="prose prose-stone max-w-3xl prose-headings:font-serif dark:prose-invert">
+    <h1>{title}</h1>
+    <p class="lead">{description}</p>
+    <h2>Quiénes somos</h2>
+    <p>
+      MaternalGuide.org es una referencia educativa independiente y sin fines de lucro para mujeres y familias en los
+      Estados Unidos. Convertimos la información oficial y pública en guías de lenguaje sencillo, desde la
+      planificación del embarazo hasta el tercer cumpleaños de su hijo.
+    </p>
+    <p>
+      <strong>No tenemos médicos en el equipo.</strong> Nunca publicamos autores, revisores ni credenciales
+      inventados. Nuestras guías no reemplazan la atención de su propio proveedor de atención médica con licencia.
+    </p>
+    <h2>De dónde vienen nuestros datos</h2>
+    <p>
+      Solo citamos una lista aprobada de fuentes oficiales de los EE. UU., como los CDC, ACOG, la AAP, USPSTF, los NIH
+      y MedlinePlus, la FDA, HealthCare.gov, CMS y Medicaid.gov, el Departamento de Trabajo de los EE. UU. y el IRS.
+      No citamos blogs, sitios de noticias, foros ni empresas que venden productos. Vea el
+      <a href="/es/sources/">Registro de fuentes oficiales</a> completo.
+    </p>
+    <h2>Cómo se verifica cada guía</h2>
+    <ol>
+      <li><strong>Investigación:</strong> la información oficial se reúne en un “paquete de evidencia” (Evidence Pack) con los enlaces exactos y la fecha en que se revisó cada uno.</li>
+      <li><strong>Redacción:</strong> la guía se escribe en lenguaje sencillo usando solo datos de ese paquete de evidencia. Cada dato lleva un marcador como <strong>[S1]</strong> que enlaza con su fuente.</li>
+      <li><strong>Auditoría cruzada:</strong> un revisor distinto compara cada número, plazo y afirmación con el paquete de evidencia.</li>
+      <li><strong>Verificaciones automáticas:</strong> un programa comprueba que cada fuente esté en la lista aprobada, que cada enlace funcione, que cada cita coincida y que el aviso médico y las fechas de revisión estén presentes.</li>
+    </ol>
+    <p>
+      Estos pasos los realizan sistemas de inteligencia artificial distintos, para que ningún sistema escriba y apruebe
+      por sí solo el mismo contenido médico. Una guía marcada como <strong>Borrador</strong> todavía no ha pasado
+      todos los pasos.
+    </p>
+    <h2>Guías en español</h2>
+    <p>
+      Las guías en español se preparan a partir de los mismos paquetes de evidencia verificados que las guías en
+      inglés y pasan por los mismos pasos de verificación antes de publicarse. Mientras una guía no esté lista en
+      español, le indicamos la versión en inglés.
+    </p>
+    <h2>Cómo mantenemos las guías al día</h2>
+    <p>
+      Cada guía muestra la fecha de su última verificación y la fecha de su próxima revisión. Los temas que cambian
+      rápido, como las vacunas y los seguros médicos, se revisan cada 6 meses; los temas más estables, cada 12 meses.
+    </p>
+    <h2>Nuestros compromisos</h2>
+    <ul>
+      <li>Sin anuncios, patrocinadores ni enlaces de afiliados.</li>
+      <li>Sin rastreo publicitario ni venta de datos. Cloudflare Web Analytics (sin cookies) y Google Analytics opcional (solo si usted acepta las cookies) nos ayudan a mejorar las guías. Las listas de verificación interactivas se guardan solo en su propio dispositivo. Vea nuestra <a href="/es/privacy/">Política de privacidad y cookies</a>.</li>
+      <li>Cuando dos organizaciones oficiales no están de acuerdo, nombramos a ambas y sus fechas en lugar de mezclar sus recomendaciones.</li>
+    </ul>
+  </div>
+  <div class="mt-8 max-w-3xl"><Disclaimer locale="es" /></div>
+</BaseLayout>

@@ -1,0 +1,160 @@
+{
+  "slug": "insurance-readiness",
+  "title": "Hoja de preparación para el seguro de maternidad en EE. UU.",
+  "description": "Use estas preguntas al llamar a su aseguradora o a Recursos Humanos. Anote las respuestas y marque cada pregunta cuando tenga la información que necesita.",
+  "last_verified": "2026-12-18",
+  "next_review_due": "2027-06-18",
+  "disclaimer_version": "1.0",
+  "sources": [
+    {
+      "id": "S1",
+      "label": "HealthCare.gov",
+      "title": "Comparación de costos totales de atención médica",
+      "url": "https://www.healthcare.gov/choose-a-plan/your-total-costs/"
+    },
+    {
+      "id": "S2",
+      "label": "HealthCare.gov",
+      "title": "Tipos de planes de salud y redes de proveedores",
+      "url": "https://www.healthcare.gov/choose-a-plan/plan-types/"
+    },
+    {
+      "id": "S3",
+      "label": "HealthCare.gov",
+      "title": "Cobertura médica antes y durante el embarazo",
+      "url": "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/"
+    },
+    {
+      "id": "S4",
+      "label": "DOL",
+      "title": "Nacimiento y adopción",
+      "url": "https://www.dol.gov/agencies/ebsa/workers-and-families/childbirth-and-adoption"
+    },
+    {
+      "id": "S5",
+      "label": "DOL",
+      "title": "Asesor de beneficios de salud: incapacidad",
+      "url": "https://webapps.dol.gov/elaws/ebsa/health/67.asp"
+    },
+    {
+      "id": "S6",
+      "label": "IRS",
+      "title": "Publicación 969 sobre cuentas de ahorro para gastos médicos y otros planes con beneficios fiscales",
+      "url": "https://www.irs.gov/publications/p969"
+    },
+    {
+      "id": "S7",
+      "label": "HealthCare.gov",
+      "title": "Resumen de beneficios y cobertura",
+      "url": "https://www.healthcare.gov/glossary/summary-of-benefits-and-coverage/"
+    },
+    {
+      "id": "S8",
+      "label": "HealthCare.gov",
+      "title": "Autorización previa",
+      "url": "https://www.healthcare.gov/glossary/preauthorization/"
+    }
+  ],
+  "groups": [
+    {
+      "id": "costs",
+      "title": "Costos y límites",
+      "subtitle": "Pregunte a su aseguradora",
+      "items": [
+        {
+          "id": "deductible",
+          "text": "¿Cuáles son mis deducibles individual y familiar, cuánto me falta por pagar y cuándo se reinician?",
+          "source": "S1",
+          "hint": "Deducibles, saldo pendiente y fecha de reinicio"
+        },
+        {
+          "id": "maximum",
+          "text": "¿Cuáles son mis límites de gastos de bolsillo dentro de la red? ¿Qué cargos no cuentan para esos límites?",
+          "source": "S1",
+          "hint": "Límites individual y familiar, gastos excluidos"
+        },
+        {
+          "id": "estimate",
+          "text": "¿Puede enviarme el resumen de beneficios y cobertura y calcular cuánto pagaré por las consultas prenatales, el parto y la atención del bebé?",
+          "source": "S7",
+          "hint": "Copagos, coseguro y costos estimados"
+        }
+      ]
+    },
+    {
+      "id": "network",
+      "title": "Médicos y hospitales",
+      "subtitle": "Verifique su plan y el lugar donde recibirá atención",
+      "items": [
+        {
+          "id": "ob",
+          "text": "¿Está mi obstetra dentro de la red en el consultorio donde me atenderé? ¿Necesito una remisión?",
+          "source": "S2",
+          "hint": "Consultorio, ubicación y pasos para la remisión"
+        },
+        {
+          "id": "hospital",
+          "text": "¿Está en la red el hospital donde quiero dar a luz? ¿Y los servicios de anestesia, laboratorio y atención del recién nacido?",
+          "source": "S2",
+          "hint": "Centro, equipos de atención y alternativas"
+        },
+        {
+          "id": "approval",
+          "text": "¿Qué servicios necesitan autorización previa y quién la solicita?",
+          "source": "S8",
+          "hint": "Servicios, plazos y departamento de contacto"
+        }
+      ]
+    },
+    {
+      "id": "enrollment",
+      "title": "Inscripción y plazos",
+      "subtitle": "Pregunte a Recursos Humanos o al Mercado de Seguros Médicos",
+      "items": [
+        {
+          "id": "open",
+          "text": "¿Cuándo es mi próximo período de inscripción abierta y cuándo entrarían en vigor los cambios?",
+          "source": "S3",
+          "hint": "Fechas de apertura, cierre e inicio de cobertura"
+        },
+        {
+          "id": "special",
+          "text": "Fuera de la inscripción abierta, ¿qué eventos me dan derecho a un período especial de inscripción (SEP) en este plan?",
+          "source": "S3",
+          "hint": "Eventos que califican, comprobantes y plazos"
+        },
+        {
+          "id": "baby",
+          "text": "¿Cómo agrego al bebé al plan de mi empleador después del nacimiento, cuál es el plazo y cuándo empieza la cobertura?",
+          "source": "S4",
+          "hint": "Formularios, contacto y fecha de cobertura"
+        }
+      ]
+    },
+    {
+      "id": "benefits",
+      "title": "Licencias y cuentas para gastos médicos",
+      "subtitle": "Pregunte al equipo de beneficios de Recursos Humanos",
+      "items": [
+        {
+          "id": "disability",
+          "text": "¿Cubre el seguro de incapacidad a corto plazo la recuperación posparto? ¿Cuánto debo esperar para inscribirme y para recibir beneficios?",
+          "source": "S5",
+          "hint": "Requisitos, períodos de espera, pago y duración"
+        },
+        {
+          "id": "claim",
+          "text": "¿Cómo presento una solicitud de beneficios por incapacidad y la coordino con la licencia pagada?",
+          "source": "S5",
+          "hint": "Formularios, documentos y plazo de presentación"
+        },
+        {
+          "id": "accounts",
+          "text": "¿Puedo usar una cuenta de ahorros para gastos médicos (HSA) o una cuenta de gastos flexibles de salud (FSA)? ¿Qué gastos de maternidad cubre y cuándo debo entregar los recibos?",
+          "source": "S6",
+          "hint": "Requisitos, gastos cubiertos y plazos"
+        }
+      ]
+    }
+  ]
+}

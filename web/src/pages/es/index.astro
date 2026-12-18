@@ -1,0 +1,278 @@
+---
+import ToolDirectoryEs from '../../components/tools/ToolDirectoryEs.astro';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import TranslationNotice from '../../components/TranslationNotice.astro';
+import { SITE, FEATURED_TOPICS } from '../../lib/site';
+import { t } from '../../lib/i18n';
+import { localizedStages, localizedGuideUrl } from '../../lib/i18n-site';
+
+const locale = 'es' as const;
+const guidesEs = await getCollection('guidesEs', (entry) => entry.data.audit_status === 'verified');
+const esSlugs = new Set(guidesEs.map((g) => `${g.data.stage}/${g.data.slug}`));
+const stages = localizedStages(locale);
+
+const essentials = [
+  'preconception-checkup', 'nutrition-and-medications',
+  'prenatal-visit-schedule', 'pregnancy-red-flags-and-workplace-rights',
+  'postpartum-checkups-and-recovery', 'postpartum-warning-signs',
+  'safe-sleep-and-newborn-care', 'well-child-visits-0-to-3',
+];
+const featured = essentials.flatMap((slug) => guidesEs.filter((guide) => guide.data.slug === slug));
+
+// Spanish labels for the featured topic tiles. Each tile opens the Spanish guide
+// when it exists; otherwise it opens the English guide and is marked "EN".
+const TOPIC_ES: Record<string, { title: string; subtitle: string; tag: string; imageAlt: string }> = {
+  '/stage-4-baby-0-to-3/child-vaccine-schedule-0-to-3/': {
+    title: 'Calendario de vacunas infantiles (0–3)',
+    subtitle: 'Vacunas de rutina de los CDC y cuándo se aplican',
+    tag: 'Vacunas',
+    imageAlt: 'Pediatra amable sonriendo con un bebé sano y su mamá o papá en una clínica luminosa',
+  },
+  '/stage-4-baby-0-to-3/safe-sleep-and-newborn-care/': {
+    title: 'Sueño seguro y cuidado del recién nacido',
+    subtitle: 'Cuna firme y despejada según la AAP',
+    tag: 'Sueño seguro (AAP)',
+    imageAlt: 'Bebé recién nacido durmiendo boca arriba en una cuna de madera despejada',
+  },
+  '/stage-4-baby-0-to-3/feeding-solids-and-allergens/': {
+    title: 'Alimentos sólidos y alérgenos',
+    subtitle: 'Señales de preparación, alimentos ricos en hierro y cacahuate',
+    tag: 'Nutrición',
+    imageAlt: 'Tazones de bayas frescas, aguacate, hojas verdes y verduras al vapor',
+  },
+  '/stage-2-pregnancy/prenatal-visit-schedule/': {
+    title: 'Calendario de consultas prenatales',
+    subtitle: 'Pruebas y análisis en los EE. UU., semana a semana',
+    tag: 'Atención prenatal',
+    imageAlt: 'Futura mamá bajo la luz cálida del sol con las manos sobre su vientre',
+  },
+};
+const topics = FEATURED_TOPICS.map((topic) => {
+  const es = TOPIC_ES[topic.href];
+  const [, stageDir, slug] = topic.href.split('/');
+  const stageId = stages.find((s) => s.path.includes(`/${stageDir}/`))?.id ?? '';
+  const hasEs = esSlugs.has(`${stageId}/${slug}`);
+  return {
+    ...topic,
+    title: es?.title ?? topic.title,
+    subtitle: es?.subtitle ?? topic.subtitle,
+    tag: es?.tag ?? topic.tag,
+    imageAlt: es?.imageAlt ?? topic.imageAlt,
+    href: hasEs ? localizedGuideUrl(stageId, slug, locale) : topic.href,
+    enOnly: !hasEs,
+  };
+});
+
+const tagline = t(locale, 'site.tagline');
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: `${SITE.url}/es/`,
+  inLanguage: 'es-US',
+  potentialAction: { '@type': 'SearchAction', target: `${SITE.url}/es/search/?q={query}`, 'query-input': 'required name=query' },
+}];
+
+const pledge = [
+  'No tenemos médicos en el equipo y nunca inventamos revisores ni credenciales.',
+  'Cada dato de salud enlaza con una fuente oficial de los EE. UU. (CDC, ACOG, AAP, USPSTF, NIH, FDA).',
+  'Registro público de verificación con fechas de última revisión y próxima revisión en cada guía.',
+  '100 % sin anuncios, sin patrocinadores, sin enlaces de afiliados y sin rastreo publicitario.',
+];
+---
+<BaseLayout title={SITE.name} description={tagline} jsonLd={jsonLd} locale={locale}>
+  <!-- Hero -->
+  <section class="relative overflow-hidden rounded-3xl border border-sand-200 bg-sand-100 shadow-sm dark:border-stone-700/80 dark:bg-stone-900">
+    <div class="relative min-h-[340px] sm:min-h-[400px] lg:min-h-[430px]">
+      <img
+        src="/images/hero-family.jpg"
+        alt="Mamá sosteniendo con ternura a su bebé recién nacido en una habitación cálida y soleada"
+        class="absolute inset-0 h-full w-full object-cover object-[22%_center] sm:object-left"
+      />
+      <div
+        class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/30 to-transparent sm:bg-gradient-to-r sm:from-transparent sm:via-white/50 sm:to-white/95 dark:sm:via-[#24201b]/55 dark:sm:to-[#24201b]/95"
+        aria-hidden="true"
+      ></div>
+
+      <div class="relative z-10 flex min-h-[340px] items-end p-5 sm:min-h-[400px] sm:items-center sm:justify-end sm:p-8 lg:min-h-[430px] lg:p-10">
+        <div class="w-full max-w-xl rounded-2xl border border-white/70 bg-white/92 p-6 shadow-lg backdrop-blur-md sm:p-7 dark:border-stone-700/80 dark:bg-[#24201b]/92">
+          <p class="inline-flex items-center gap-2 rounded-full bg-sage-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-sage-700 dark:bg-sage-100/20 dark:text-sage-500">
+            <span class="h-1.5 w-1.5 rounded-full bg-sage-500" aria-hidden="true"></span>
+            Sin fines de lucro · Sin anuncios · Fuentes oficiales de los EE. UU.
+          </p>
+          <h1 class="mt-3 font-serif text-3xl font-bold leading-tight text-slate-900 sm:text-[2.35rem] dark:text-stone-50">
+            Guías de salud claras y verificadas para el próximo paso de su familia.
+          </h1>
+          <p class="mt-3 text-[0.98rem] leading-relaxed text-slate-700 dark:text-stone-300">
+            {tagline}
+          </p>
+          <div class="mt-5 flex flex-wrap items-center gap-3">
+            <a href="#ages-stages" class="btn-primary group">
+              Explorar por etapa
+              <span class="arrow-glide" aria-hidden="true">→</span>
+            </a>
+            <a href="/es/hubs/" class="btn-secondary group">
+              Temas por categoría
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-center gap-2 border-t border-sand-200 bg-white/95 px-5 py-3 text-xs text-slate-600 dark:border-stone-800 dark:bg-stone-900/95 dark:text-stone-400">
+      <span class="font-semibold text-slate-700 dark:text-stone-300">Verificado estrictamente con:</span>
+      {['CDC', 'ACOG', 'AAP', 'USPSTF', 'NIH', 'FDA', 'HealthCare.gov'].map((org) => (
+        <span class="rounded-full border border-sand-200 bg-sand-50 px-2.5 py-0.5 font-bold text-slate-800 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-200">
+          {org}
+        </span>
+      ))}
+    </div>
+  </section>
+
+  <!-- Etapas -->
+  <section id="ages-stages" aria-labelledby="journey" class="mt-12">
+    <div class="flex flex-wrap items-end justify-between gap-2">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300">Edades y etapas</p>
+        <h2 id="journey" class="mt-1 font-serif text-2xl font-bold text-slate-900 sm:text-[1.75rem] dark:text-slate-50">
+          Elija la etapa de su familia
+        </h2>
+      </div>
+      <p class="text-sm text-slate-600 dark:text-slate-400">4 etapas · {guidesEs.length} {guidesEs.length === 1 ? 'guía verificada' : 'guías verificadas'} en español</p>
+    </div>
+
+    <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {stages.map((s) => {
+        const count = guidesEs.filter((guide) => guide.data.stage === s.id).length;
+        return (
+          <li class="card-lift group relative flex flex-col overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-xs hover:border-brand-300 dark:border-stone-700/80 dark:bg-stone-900 dark:hover:border-brand-300/60">
+            <div class:list={['h-1.5 w-full', s.accentBar]} aria-hidden="true"></div>
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-sand-100 dark:bg-stone-800">
+              <img src={s.image} alt={s.imageAlt} loading="eager" decoding="async" class="card-zoom-img h-full w-full object-cover" />
+              <span class="absolute bottom-2.5 left-3 rounded-full bg-white/92 px-2.5 py-0.5 text-[0.72rem] font-bold text-slate-800 shadow-xs backdrop-blur-xs dark:bg-stone-900/90 dark:text-stone-100">
+                {s.ageLabel}
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col p-4">
+              <p class="text-[0.7rem] font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300">{s.short}</p>
+              <h3 class="mt-0.5 font-serif text-xl font-bold text-slate-900 dark:text-slate-50">
+                <a href={s.path} class="after:absolute after:inset-0 group-hover:text-brand-700 dark:group-hover:text-brand-200">
+                  {s.name}
+                </a>
+              </h3>
+              <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{s.blurb}</p>
+              <p class="mt-3 inline-flex items-center gap-1 text-xs font-bold text-brand-700 dark:text-brand-300">
+                {count > 0
+                  ? <>{count} {count === 1 ? 'guía verificada' : 'guías verificadas'}</>
+                  : <>Guías en español: próximamente</>}
+                <span class="arrow-glide" aria-hidden="true">→</span>
+              </p>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  <!-- Temas populares -->
+  <ToolDirectoryEs />
+
+  <section aria-labelledby="featured-topics" class="mt-12">
+    <div class="flex flex-wrap items-end justify-between gap-2 border-t border-sage-200/80 pt-8 dark:border-stone-800">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-sage-600 dark:text-sage-500">Guías populares</p>
+        <h2 id="featured-topics" class="mt-1 font-serif text-2xl font-bold text-slate-900 sm:text-[1.75rem] dark:text-slate-50">
+          También en MaternalGuide.org
+        </h2>
+      </div>
+      <a href="/es/search/" class="btn-soft">
+        Buscar todos los temas <span class="arrow-glide" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {topics.map((topic) => (
+        <li>
+          <a
+            href={topic.href}
+            hreflang={topic.enOnly ? 'en' : undefined}
+            class="card-lift group relative block aspect-[3/2] overflow-hidden rounded-2xl border border-sand-200 bg-slate-900 shadow-xs dark:border-stone-700/80"
+          >
+            <img src={topic.image} alt={topic.imageAlt} loading="lazy" decoding="async" class="card-zoom-img h-full w-full object-cover" />
+            {topic.enOnly && (
+              <span class="absolute right-3 top-3 rounded-full bg-white/92 px-2 py-0.5 text-[0.65rem] font-bold text-slate-800 shadow-xs dark:bg-stone-900/90 dark:text-stone-100">
+                EN<span class="sr-only"> (en inglés)</span>
+              </span>
+            )}
+            <div class:list={['absolute inset-x-0 bottom-0 bg-gradient-to-t p-3.5 pt-8 text-white', topic.bandClass]}>
+              <span class="inline-block rounded-full bg-white/20 px-2 py-0.5 text-[0.68rem] font-semibold tracking-wide backdrop-blur-xs">
+                {topic.tag}
+              </span>
+              <h3 class="mt-1.5 font-serif text-base font-bold leading-snug text-white drop-shadow-xs">
+                {topic.title}
+              </h3>
+              <p class="mt-0.5 line-clamp-1 text-xs text-white/90">{topic.subtitle}</p>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+    {topics.some((topic) => topic.enOnly) && (
+      <p class="mt-3 text-xs text-slate-600 dark:text-slate-400">
+        Las guías marcadas con <strong>EN</strong> todavía están solo en inglés.
+      </p>
+    )}
+  </section>
+
+  <!-- Guías esenciales -->
+  <section aria-labelledby="essentials" class="mt-14">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <h2 id="essentials" class="font-serif text-2xl font-bold text-stone-900 sm:text-[1.75rem] dark:text-stone-50">
+        Guías esenciales destacadas
+      </h2>
+      <a href="/es/search/" class="btn-primary group">
+        Buscar todas las guías <span class="arrow-glide" aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+    {featured.length > 0 ? (
+      <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {featured.map((guide) => <GuideCard entry={guide} locale={locale} />)}
+      </ul>
+    ) : (
+      <TranslationNotice enHref="/#essentials" />
+    )}
+  </section>
+
+  <!-- Compromiso de transparencia -->
+  <section aria-labelledby="pledge" class="mt-14 overflow-hidden rounded-3xl border border-sand-200 bg-white shadow-xs dark:border-stone-700/80 dark:bg-stone-900">
+    <div class="grid gap-6 p-6 sm:p-8 lg:grid-cols-3 lg:items-center">
+      <div class="lg:col-span-2">
+        <p class="text-xs font-bold uppercase tracking-wider text-sage-600 dark:text-sage-500">Estándar editorial YMYL</p>
+        <h2 id="pledge" class="mt-1 font-serif text-2xl font-bold text-stone-900 dark:text-stone-50">
+          Nuestro compromiso de transparencia
+        </h2>
+        <ul class="mt-4 grid gap-2.5 text-[0.95rem] text-stone-700 sm:grid-cols-2 dark:text-stone-300">
+          {pledge.map((item) => (
+            <li class="flex items-start gap-2">
+              <span class="mt-1 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sage-100 text-xs font-bold text-sage-700 dark:bg-sage-100/20 dark:text-sage-500">✓</span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div class="flex flex-col items-start gap-3 rounded-2xl bg-sand-50 p-5 lg:items-end lg:text-right dark:bg-stone-800/70">
+        <p class="text-sm font-medium text-stone-700 dark:text-stone-300">
+          ¿Quiere ver cómo verificamos cada dato, línea por línea, con las guías oficiales de los EE. UU.?
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <a class="btn-primary group" href="/es/about/">
+            Cómo verificamos <span class="arrow-glide" aria-hidden="true">→</span>
+          </a>
+          <a class="btn-secondary" href="/es/sources/">Fuentes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

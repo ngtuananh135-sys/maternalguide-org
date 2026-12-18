@@ -1,8 +1,10 @@
 ---
-interface Props { items: { name: string; href: string }[] }
+import { type Locale, localeFromPath, t } from '../lib/i18n';
+interface Props { items: { name: string; href: string }[]; locale?: Locale }
 const { items } = Astro.props;
+const locale: Locale = Astro.props.locale ?? localeFromPath(Astro.url.pathname);
 ---
-<nav aria-label="Breadcrumb" class="text-sm text-stone-600 dark:text-stone-400">
+<nav aria-label={t(locale, 'nav.breadcrumb')} class="text-sm text-stone-600 dark:text-stone-400">
   <ol class="flex flex-wrap items-center gap-1">
     {items.map((it, i) => (
       <li class="flex items-center gap-1">

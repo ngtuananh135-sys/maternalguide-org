@@ -1,26 +1,31 @@
 ---
 import Disclaimer from './Disclaimer.astro';
+import { type Locale, localeFromPath, localizePath, useTranslations } from '../lib/i18n';
+
+interface Props { locale?: Locale }
+const locale: Locale = Astro.props.locale ?? localeFromPath(Astro.url.pathname);
+const tr = useTranslations(locale);
+const L = (p: string) => localizePath(p, locale);
 ---
 <footer data-site-footer class="mt-16 border-t border-sand-200 bg-sand-100 dark:border-stone-800 dark:bg-stone-900">
   <div class="mx-auto max-w-6xl space-y-6 px-4 py-10 text-sm text-stone-700 sm:px-6 dark:text-stone-300">
-    <Disclaimer compact />
+    <Disclaimer compact locale={locale} />
     <div class="flex flex-wrap justify-between gap-4">
       <p>
-        <strong>MaternalGuide.org</strong> — non-profit, ad-free, no affiliate links. Every guide is synthesized from
-        official US sources and carries a public verification log.
+        <strong>MaternalGuide.org</strong> — {tr('footer.blurb')}
       </p>
-      <nav aria-label="Footer">
+      <nav aria-label={tr('footer.nav')}>
         <ul class="flex flex-wrap gap-4">
-          <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href="/about/">About &amp; Methodology</a></li>
-          <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href="/sources/">Official Sources</a></li>
-          <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href="/privacy/">Privacy &amp; Cookies</a></li>
+          <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href={L('/about/')}>{tr('footer.about')}</a></li>
+          <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href={L('/sources/')}>{tr('footer.sources')}</a></li>
+          <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href={L('/privacy/')}>{tr('footer.privacy')}</a></li>
           <li>
             <button
               type="button"
               data-open-cookie-prefs
               class="cursor-pointer underline hover:text-brand-700 dark:hover:text-brand-200"
             >
-              Cookie Preferences
+              {tr('footer.cookies')}
             </button>
           </li>
         </ul>

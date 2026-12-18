@@ -78,6 +78,42 @@ class SiteTest(unittest.TestCase):
         gate.run(online=online)
         return gate
 
+    def test_spanish_translation(self):
+        self.article()
+        es = self.root / "content/es/stage-1/example.mdx"
+        es.parent.mkdir(parents=True)
+        self.assertFalse(self.run_site().errors)
+        original = (self.root / ARTICLE).read_text(encoding="utf-8")
+        for summary, flags in [("En resumen", "Señales de alerta"),
+                               ("Resumen rápido", "Cuándo hablar con un médico")]:
+            translated = (original.replace("At a Glance", summary)
+                          .replace("When to Talk to a Doctor", flags)
+                          .replace("Official Sources", "Fuentes oficiales")
+                          .replace("Read the guide", "Consulta las recomendaciones"))
+            es.write_text(translated, encoding="utf-8")
+            gate = self.run_site()
+            self.assertEqual(gate.errors + gate.warnings, [])
+            report = gate.files["content/es/stage-1/example.mdx"]
+            self.assertIsNotNone(report["words_per_sentence"])
+            self.assertNotIn("flesch_kincaid_grade", report)
+            self.assertIn("flesch_kincaid_grade", gate.files[ARTICLE.as_posix()])
+        for before, after, code in [
+            ("[S1]", "[S99]", "orphan_citation"),
+            (flags, "Consejos", "missing_section"),
+            ("ep-s1-example", "ep-s1-other", "unknown_pack"),
+            ("www.cdc.gov", "bad.invalid", "url"),
+            ("example-1", "example-5", "source_mismatch"),
+            ("example-1", "example-5", "translation_mismatch"),
+            ("audit_status:", "other:", "schema"),
+        ]:
+            with self.subTest(before=before):
+                es.write_text(translated.replace(before, after), encoding="utf-8")
+                errors = self.run_site().errors
+                self.assertIn(code, {e["code"] for e in errors})
+        es.write_text(translated, encoding="utf-8")
+        shutil.copy(es, es.with_name("copy.mdx"))
+        self.assertIn("duplicate_slug", {e["code"] for e in self.run_site().errors})
+
     def test_valid_article_and_pack_are_offline(self):
         self.article()
         with patch("links.build_opener", side_effect=AssertionError("unexpected HTTP")):

@@ -1,63 +1,117 @@
 ---
 import ThemeToggle from './ThemeToggle.astro';
-import { STAGES } from '../lib/site';
+import { type Locale, LOCALE_NAME, localeFromPath, localizePath, useTranslations } from '../lib/i18n';
+import { localizedStages, switchLanguageHref } from '../lib/i18n-site';
+
+interface Props {
+  locale?: Locale;
+  /** Exact page in the other language (from hreflang alternates). Falls back to a safe hub. */
+  alternateHref?: string;
+}
 
 const path = Astro.url.pathname;
-const links = [
-  { href: '/stage-1-before-pregnancy/', label: 'Before Pregnancy' },
-  { href: '/stage-2-pregnancy/', label: 'Pregnancy' },
-  { href: '/stage-3-postpartum/', label: 'Postpartum' },
-  { href: '/stage-4-baby-0-to-3/', label: 'Baby 0–3' },
-  { href: '/updates/', label: 'Updates' },
-  { href: '/hubs/', label: 'Topic Hubs' },
-  { href: '/sources/', label: 'Sources' },
-  { href: '/about/', label: 'About' },
+const locale: Locale = Astro.props.locale ?? localeFromPath(path);
+const tr = useTranslations(locale);
+const L = (p: string) => localizePath(p, locale);
+
+// `enOnly` sections have no Spanish version yet: keep the English URL and mark it.
+const links: { href: string; label: string; enOnly?: boolean }[] = [
+  { href: L('/stage-1-before-pregnancy/'), label: tr('nav.stage1') },
+  { href: L('/stage-2-pregnancy/'), label: tr('nav.stage2') },
+  { href: L('/stage-3-postpartum/'), label: tr('nav.stage3') },
+  { href: L('/stage-4-baby-0-to-3/'), label: tr('nav.stage4') },
+  { href: '/updates/', label: tr('nav.updates'), enOnly: locale !== 'en' },
+  { href: L('/hubs/'), label: tr('nav.hubs') },
+  { href: L('/sources/'), label: tr('nav.sources') },
+  { href: L('/about/'), label: tr('nav.about') },
+];
+const stages = localizedStages(locale);
+
+const otherLocale: Locale = locale === 'en' ? 'es' : 'en';
+const otherHref = Astro.props.alternateHref ?? switchLanguageHref(path, otherLocale);
+const langLinks: { code: Locale; label: string; href: string }[] = [
+  { code: 'en', label: 'EN', href: locale === 'en' ? path : otherHref },
+  { code: 'es', label: 'ES', href: locale === 'es' ? path : otherHref },
 ];
 ---
 <header data-site-header class="sticky top-0 z-30 border-b border-sand-200 bg-white/95 shadow-[0_1px_10px_-4px_rgba(15,23,42,0.08)] backdrop-blur-md dark:border-slate-800 dark:bg-[#24201b]/95">
-  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:text-slate-900 focus:shadow">Skip to content</a>
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:text-slate-900 focus:shadow">{tr('nav.skip')}</a>
 
   <div class="border-b border-sand-200 bg-sand-100 px-4 py-1.5 text-center text-xs text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
-    <strong class="font-semibold text-slate-900 dark:text-white">Independent US Non-Profit Educational Reference</strong>
+    <strong class="font-semibold text-slate-900 dark:text-white">{tr('site.badge')}</strong>
     <span class="mx-1.5 text-slate-400">·</span>
-    Official CDC, ACOG, AAP, USPSTF, NIH &amp; HealthCare.gov sources only
+    {tr('site.sourcesOnly')}
     <span class="mx-1.5 text-slate-400">·</span>
-    Emergency: <strong class="font-semibold text-coral-600 dark:text-amber-300">911</strong>
+    {tr('site.emergency')}: <strong class="font-semibold text-coral-600 dark:text-amber-300">911</strong>
   </div>
 
   <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3 sm:px-6">
-    <a href="/" class="group flex items-center gap-2.5 text-lg font-bold tracking-tight text-brand-700 transition-colors hover:text-brand-600 dark:text-brand-300">
+    <a href={L('/')} class="group flex items-center gap-2.5 text-lg font-bold tracking-tight text-brand-700 transition-colors hover:text-brand-600 dark:text-brand-300">
       <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-brand-600 text-sm font-extrabold text-white shadow-sm transition-transform duration-200 group-hover:scale-105 dark:bg-brand-300 dark:text-slate-950">M</span>
       <span class="font-serif text-[1.15rem] tracking-tight">MaternalGuide<span class="font-sans text-sm font-semibold text-sage-600 dark:text-sage-500">.org</span></span>
     </a>
 
-    <nav aria-label="Main" class="order-3 w-full sm:order-none sm:w-auto sm:flex-1">
+    <nav aria-label={tr('nav.main')} class="order-3 w-full sm:order-none sm:w-auto sm:flex-1">
       <ul class="flex flex-wrap gap-x-2 gap-y-1 text-[0.9375rem] font-medium">
         {links.map((l) => (
           <li>
             <a
               href={l.href}
+              hreflang={l.enOnly ? 'en' : undefined}
               aria-current={path.startsWith(l.href) ? 'page' : undefined}
               class="nav-link text-slate-700 hover:bg-sand-100/80 hover:text-brand-700 aria-[current=page]:font-bold aria-[current=page]:text-brand-700 dark:text-slate-300 dark:hover:bg-slate-800/70 dark:hover:text-brand-200 dark:aria-[current=page]:text-brand-300"
-            >{l.label}</a>
+            >{l.label}{l.enOnly && (
+              <span class="ml-1 rounded bg-sand-100 px-1 py-px align-middle text-[0.6rem] font-bold text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+                EN<span class="sr-only"> ({LOCALE_NAME.en})</span>
+              </span>
+            )}</a>
           </li>
         ))}
       </ul>
     </nav>
 
     <div class="ml-auto flex items-center gap-2 sm:ml-0">
-      <a href="/search/" class="btn-soft inline-flex" aria-label="Search guides">
+      <a href={L('/search/')} class="btn-soft inline-flex" aria-label={tr('nav.searchLabel')}>
         <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <span>Search</span>
+        <span>{tr('nav.search')}</span>
       </a>
+      <nav
+        aria-label={tr('nav.language')}
+        data-lang-switch
+        class="no-print inline-flex items-center rounded-full border border-sand-200 bg-white p-0.5 text-xs font-bold shadow-xs dark:border-slate-700 dark:bg-slate-800"
+      >
+        {langLinks.map((l) =>
+          l.code === locale ? (
+            <span
+              aria-current="true"
+              lang={l.code}
+              title={LOCALE_NAME[l.code]}
+              class="rounded-full bg-brand-600 px-2.5 py-1 text-white dark:bg-brand-300 dark:text-slate-950"
+            >
+              {l.label}<span class="sr-only"> — {LOCALE_NAME[l.code]}</span>
+            </span>
+          ) : (
+            <a
+              href={l.href}
+              hreflang={l.code}
+              lang={l.code}
+              title={tr('nav.switchLanguage')}
+              aria-label={`${LOCALE_NAME[l.code]} — ${tr('nav.switchLanguage')}`}
+              class="rounded-full px-2.5 py-1 text-slate-600 transition-colors hover:bg-sand-100 hover:text-brand-700 dark:text-slate-300 dark:hover:bg-slate-700 dark:hover:text-brand-200"
+            >
+              {l.label}
+            </a>
+          )
+        )}
+      </nav>
       <ThemeToggle />
     </div>
   </div>
 
-  <nav aria-label="Life stages" class="no-print border-t border-sand-200/80 bg-sand-50/90 px-4 py-2 sm:px-6 dark:border-slate-800 dark:bg-slate-900/85">
+  <nav aria-label={tr('nav.lifeStages')} class="no-print border-t border-sand-200/80 bg-sand-50/90 px-4 py-2 sm:px-6 dark:border-slate-800 dark:bg-slate-900/85">
     <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-2 text-xs font-semibold">
-      <span class="mr-1 hidden text-[0.7rem] font-bold uppercase tracking-wider text-slate-500 sm:inline dark:text-slate-400">Stages:</span>
-      {STAGES.map((s, idx) => {
+      <span class="mr-1 hidden text-[0.7rem] font-bold uppercase tracking-wider text-slate-500 sm:inline dark:text-slate-400">{tr('nav.stages')}</span>
+      {stages.map((s, idx) => {
         const isCurrent = s.path ? path.startsWith(s.path) : false;
         return s.live && s.path ? (
           <a

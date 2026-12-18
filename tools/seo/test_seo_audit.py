@@ -36,6 +36,32 @@ class AuditTests(unittest.TestCase):
         seo.technical(english, set(), self.root, result)
         self.assertNotIn("html lang", str(result))
 
+    def test_spanish_pages(self):
+        html = ('<html lang="es-US"><title>Same</title><meta name="description" content="Same">'
+                '<link rel="alternate" hreflang="es-US" href="https://maternalguide.org/es/">')
+        pages = {"/": seo.Page("/", html.replace('lang="es-US"', 'lang="en-US"', 1)),
+                 "/es/": seo.Page("/es/", html)}
+        seo.technical(pages, set(), self.root, self.r)
+        for term in ("duplicate", "html lang", "hreflang"):
+            self.assertNotIn(term, str(self.r))
+        pages["/es/"] = seo.Page("/es/", html.replace("es-US", "en-US"))
+        seo.technical(pages, set(), self.root, self.r)
+        for term in ("html lang", "hreflang"):
+            self.assertIn(term, str(self.r))
+        file = self.write("es/stage-1/test.mdx", "---\nnext_review_due: 2099-01-01\n---\n¿Qué debo hacer?")
+        seo.onpage({}, self.root, self.r)
+        self.assertEqual(self.r["words_per_sentence"][file.as_posix()], 3)
+
+    def test_spanish_guard(self):
+        path = "content/es/stage-1/example.mdx"
+        header = f"--- a/{path}\n+++ b/{path}\n@@ -8 +8 @@\n"
+        for old, new in [("## Señales de alerta", "## Ayuda"), ("Leer [S1]", "Leer"),
+                         ("dos días", "tres días"), ("2 días", "2 semanas"), ("2 días", "3 días"),
+                         ("Más", "[Más](https://bad.invalid/)")]:
+            with self.subTest(old=old, new=new):
+                self.assertTrue(check(header + f"-{old}\n+{new}\n"))
+        self.assertFalse(check(header + "-## Señales de alerta\n+## Cuándo hablar con un médico\n"))
+
     def test_schema(self):
         def run(data):
             p = seo.Page("/guides/test/", f'<script type="application/ld+json">{data}</script>')

@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import { SITE } from '../../../lib/site';
+
+const title = 'Temas de salud en los EE. UU. para todas las etapas';
+const description = 'Siga los temas esenciales de la maternidad en los EE. UU. (seguro médico y licencias, seguridad de medicamentos y alimentos, y vacunas y pruebas de detección) desde antes del embarazo hasta los 3 años.';
+
+const hubs = [
+  {
+    href: '/es/hubs/insurance-and-benefits/',
+    eyebrow: 'Leyes, seguros y beneficios en los EE. UU.',
+    title: 'Seguro de maternidad, licencias y beneficios para el recién nacido en 30 días',
+    blurb: 'Beneficios de salud esenciales de la ACA, inscripción abierta, cuentas HSA/FSA, reglas de 12 meses de la FMLA, lactancia en el trabajo (Ley PUMP), inscripción del recién nacido en 30 días y Medicaid posparto de 12 meses.',
+    cta: 'Ver temas de seguros y beneficios →',
+  },
+  {
+    href: '/es/hubs/medication-and-food-safety/',
+    eyebrow: 'FDA, CDC y NIH LactMed',
+    title: 'Seguridad de medicamentos y alimentos: de antes del embarazo a los 3 años',
+    blurb: 'Revisión de medicamentos antes del embarazo, reglas de la FDA sobre pescado bajo en mercurio y Listeria, NIH LactMed durante la lactancia, preparación segura de fórmula, inicio de sólidos y dosis para la fiebre en niños.',
+    cta: 'Ver temas de medicamentos y alimentos →',
+  },
+  {
+    href: '/es/hubs/vaccines-and-screenings/',
+    eyebrow: 'CDC, ACOG, AAP y USPSTF',
+    title: 'Vacunas y pruebas de detección en las 4 etapas',
+    blurb: 'Espera de 1 mes tras vacunas de virus vivos antes del embarazo, pruebas de portador genético, NIPT, detección de diabetes gestacional y preeclampsia, Tdap y VSR en el embarazo, y vacunas infantiles y detección del autismo (0–3 años).',
+    cta: 'Ver temas de vacunas y pruebas →',
+  },
+];
+
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITE.url}/es/` },
+    { '@type': 'ListItem', position: 2, name: title, item: `${SITE.url}/es/hubs/` },
+  ],
+}];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd} locale="es">
+  <Breadcrumbs items={[{ name: 'Inicio', href: '/es/' }, { name: 'Temas', href: '/es/hubs/' }]} />
+  <h1 class="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+  <p class="mt-3 max-w-3xl text-lg text-slate-700 dark:text-slate-300">{description}</p>
+  <div class="mt-6 max-w-3xl"><Disclaimer compact locale="es" /></div>
+
+  <ul class="mt-8 grid gap-5">
+    {hubs.map((h) => (
+      <li class="relative rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/40 p-6 transition-colors hover:bg-brand-50 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900">
+        <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">{h.eyebrow}</p>
+        <h2 class="mt-1 text-2xl font-bold text-slate-900 dark:text-slate-50">
+          <a href={h.href} class="after:absolute after:inset-0 hover:text-brand-600 dark:hover:text-brand-300">{h.title}</a>
+        </h2>
+        <p class="mt-2 text-[0.95rem] text-slate-700 dark:text-slate-300">{h.blurb}</p>
+        <p class="mt-3 text-sm font-semibold text-brand-700 dark:text-brand-300">{h.cta}</p>
+      </li>
+    ))}
+  </ul>
+</BaseLayout>

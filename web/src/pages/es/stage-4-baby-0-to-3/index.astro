@@ -1,0 +1,115 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import StageHero from '../../../components/StageHero.astro';
+import StageGuideLibrary from '../../../components/StageGuideLibrary.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import TranslationNotice from '../../../components/TranslationNotice.astro';
+import { SITE } from '../../../lib/site';
+
+const order = [
+  'baby-development-0-to-6-months',
+  'baby-development-6-to-12-months',
+  'toddler-development-12-to-24-months',
+  'toddler-development-24-to-36-months',
+  'safe-sleep-and-newborn-care',
+  'well-child-visits-0-to-3',
+  'child-vaccine-schedule-0-to-3',
+  'feeding-solids-and-allergens',
+  'fever-illness-and-milestones-0-to-3',
+  'acetaminophen-and-ibuprofen-dosing-safety-0-to-3',
+];
+const guides = await getCollection('guidesEs', (e) => e.data.stage === 'stage-4');
+
+// The tools themselves are English-only for now; cards say so.
+const STAGE4_TOOLS = [
+  {
+    badge: 'Consultas y vacunas',
+    title: 'Registro de consultas de niño sano y vacunas',
+    desc: 'Genere fechas en su calendario para las 12 consultas de niño sano de la AAP, las vacunas de los CDC y las pruebas de detección del autismo.',
+    href: '/es/stage-4-baby-0-to-3/tools/well-child-tracker/',
+  },
+  {
+    badge: 'CDC: Reconozca los signos',
+    title: 'Registro de hitos del desarrollo (2–36 meses)',
+    desc: 'Listas interactivas de comunicación, habilidades sociales y movimiento por edad, con recordatorios de las pruebas de la AAP a los 9, 18, 24 y 30 meses.',
+    href: '/es/stage-4-baby-0-to-3/tools/milestone-tracker/',
+  },
+  {
+    badge: 'Atención urgente',
+    title: 'Ayuda para la fiebre y los síntomas',
+    desc: 'Elija la edad del niño, la temperatura y las señales de alerta para ver cuándo llamar al médico o ir a la sala de emergencias según la AAP, y las reglas de dosis por peso.',
+    href: '/es/stage-4-baby-0-to-3/tools/fever-and-symptom-helper/',
+  },
+  {
+    badge: 'Primeros sólidos',
+    title: 'Registro de primeros sólidos y de los 9 alérgenos principales',
+    desc: 'Lleve la cuenta de las texturas seguras (6–12+ meses) y de los 9 alérgenos principales de la FDA y la AAP, con almacenamiento privado en su navegador e impresión en PDF.',
+    href: '/es/stage-4-baby-0-to-3/tools/solids-and-allergen-tracker/',
+  },
+  {
+    badge: 'Seguridad en el hogar',
+    title: 'Lista de seguridad para el bebé, cuarto por cuarto',
+    desc: 'Filtre los pasos de seguridad en el hogar de la AAP y la CPSC según la etapa de movimiento (rodar, gatear, caminar) para asegurar muebles, escaleras y medicamentos.',
+    href: '/es/stage-4-baby-0-to-3/tools/babyproofing-checklist/',
+  },
+  {
+    badge: 'Seguridad en el auto (AAP)',
+    title: 'Buscador de etapa del asiento de seguridad',
+    desc: 'Compare la edad, el peso y la estatura de su hijo con las pautas de seguridad para asientos orientados hacia atrás, hacia adelante y con arnés.',
+    href: '/es/stage-4-baby-0-to-3/tools/car-seat-finder/',
+  },
+];
+
+const title = 'Etapa 4: Salud del bebé y del niño pequeño (0–3 años)';
+const description = 'Cuidado del bebé y del niño pequeño en los EE. UU. desde el nacimiento hasta los 3 años (0–36 meses): hitos por edad, sueño seguro de la AAP, vacunas, sólidos, reglas para la fiebre, seguridad y herramientas interactivas.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITE.url}/es/` },
+    { '@type': 'ListItem', position: 2, name: title, item: `${SITE.url}/es/stage-4-baby-0-to-3/` },
+  ],
+}];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd} locale="es">
+  <Breadcrumbs items={[{ name: 'Inicio', href: '/es/' }, { name: 'Etapa 4: Bebé y niño pequeño (0–3)', href: '/es/stage-4-baby-0-to-3/' }]} />
+  <StageHero stageId="stage-4" title={title} description={description} locale="es" />
+  <div class="mt-6 max-w-3xl"><Disclaimer compact locale="es" /></div>
+
+  <section aria-labelledby="stage4-tools-heading" class="mt-8">
+    <div class="flex flex-wrap items-baseline justify-between gap-2">
+      <h2 id="stage4-tools-heading" class="font-serif text-2xl font-bold text-slate-900 dark:text-slate-50">
+        Herramientas interactivas para 0–3 años
+      </h2>
+      <p class="text-xs font-semibold uppercase tracking-wide text-brand-700 dark:text-brand-300">
+        100 % privadas · Se guardan en su dispositivo
+      </p>
+    </div>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {STAGE4_TOOLS.map((tool) => (
+        <a
+          href={tool.href}
+          hreflang="es-US"
+          class="card-lift group flex flex-col rounded-2xl border border-brand-200 border-l-4 border-l-coral-500 bg-white p-5 shadow-xs hover:border-brand-400 dark:border-slate-700 dark:border-l-amber-400 dark:bg-slate-900"
+        >
+          <span class="text-[0.7rem] font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">{tool.badge}</span>
+          <h3 class="mt-1 font-serif text-lg font-bold text-slate-900 group-hover:text-brand-700 dark:text-slate-50 dark:group-hover:text-brand-300">
+            {tool.title}
+          </h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-700 dark:text-slate-300">{tool.desc}</p>
+          <span class="mt-3 text-sm font-semibold text-brand-700 dark:text-brand-300">
+            Abrir herramienta <span class="arrow-glide" aria-hidden="true">→</span>
+          </span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  {guides.length > 0 ? (
+    <StageGuideLibrary heading="Guías para bebés y niños pequeños (0–36 meses)" guides={guides} order={order} showAgeFilter={true} locale="es" />
+  ) : (
+    <TranslationNotice enHref="/stage-4-baby-0-to-3/" cta="Leer las guías de la Etapa 4 en inglés" />
+  )}
+</BaseLayout>

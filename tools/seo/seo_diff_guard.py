@@ -16,14 +16,17 @@ from articles import CITATION, SECTIONS, COMMENTS
 METRIC = re.compile(
     r"[-+−<>≤≥]?\d+(?:[.,:/–-]\d+)*(?:[ \t-]*(?:%|°[FC]|(?:mcg|µg|μg|mg|kg|g|ml|l|iu|"
     r"units?|oz|lbs?|mmhg|bpm|minutes?|hours?|days?|weeks?|months?|years?|hrs?|"
-    r"mins?|doses?|times?|milligrams?|micrograms?|grams?|milliliters?)\b"
+    r"minutos?|horas?|días?|semanas?|mes(?:es)?|años?|dosis|veces|unidades?|"
+    r"miligramos?|microgramos?|gramos?|mililitros?|mins?|doses?|times?|milligrams?|micrograms?|grams?|milliliters?)\b"
     r"(?:/(?:kg|ml|day|hour|dose)\b)*))?|\b(?:once|twice|daily|weekly|monthly)\b|"
+    r"\b(?:un[ao]?|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|doce|medi[ao])"
+    r"\s+(?:vez|veces|días?|semanas?|mes(?:es)?|años?|horas?|dosis)\b|"
     r"\b(?:one|two|three|four|five|six|seven|eight|nine|ten|twelve|half)\b"
     r"[ -]+(?:times?|days?|weeks?|months?|years?|hours?|doses?|daily)\b", re.I)
 LOCKS = {
-    "Medical Disclaimer": r"medical\s*disclaimer|<Disclaimer\b",
+    "Medical Disclaimer": r"medical\s*disclaimer|aviso médico|<Disclaimer\b",
     "Red Flags": SECTIONS["When to Talk to a Doctor / Red Flags"] + r"|<RedFlags\b",
-    "Official Sources": r"official sources|<SourcesLog\b",
+    "Official Sources": SECTIONS["Official Sources"] + r"|<SourcesLog\b",
 }
 
 

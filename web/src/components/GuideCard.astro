@@ -1,19 +1,27 @@
 ---
-import { guideUrl, guideImage, stageById, formatDate } from '../lib/site';
+import { guideImage } from '../lib/site';
+import { type Locale, formatDateLocale, localeFromPath } from '../lib/i18n';
+import { localizedStage, localizedGuideUrl } from '../lib/i18n-site';
 import type { CollectionEntry } from 'astro:content';
 
 interface Props {
-  entry: CollectionEntry<'guides'>;
+  entry: CollectionEntry<'guides'> | CollectionEntry<'guidesEs'>;
   showImage?: boolean;
+  locale?: Locale;
 }
 
 const { entry, showImage = true } = Astro.props;
+const locale: Locale = Astro.props.locale ?? localeFromPath(Astro.url.pathname);
 const fm = entry.data;
-const stage = stageById(fm.stage);
+const stage = localizedStage(fm.stage, locale);
 const fallbackImg = guideImage(fm.stage, fm.slug);
 const img = fm.cover_image
   ? { src: fm.cover_image, alt: fm.cover_alt ?? fm.title }
   : fallbackImg;
+const COPY = {
+  en: { verified: 'Verified', sources: 'sources', draft: 'Draft', read: 'Read' },
+  es: { verified: 'Verificado el', sources: 'fuentes', draft: 'Borrador', read: 'Leer' },
+}[locale];
 ---
 <li
   data-stage={fm.stage}
@@ -40,7 +48,7 @@ const img = fm.cover_image
   <div class="flex flex-1 flex-col p-5">
     <h3 class="font-serif text-lg font-semibold leading-snug text-stone-900 dark:text-stone-50">
       <a
-        href={guideUrl(fm.stage, fm.slug)}
+        href={localizedGuideUrl(fm.stage, fm.slug, locale)}
         class="after:absolute after:inset-0 group-hover:text-brand-700 dark:group-hover:text-brand-200"
       >
         {fm.title}
@@ -60,11 +68,11 @@ const img = fm.cover_image
     )}
     <div class="mt-4 flex items-center justify-between gap-2 border-t border-sand-100 pt-3 text-xs text-stone-600 dark:border-stone-800 dark:text-stone-400">
       <span>
-        Verified <time datetime={fm.last_verified}>{formatDate(fm.last_verified)}</time> · {fm.sources.length} sources
-        {fm.audit_status === 'draft' && <span> · Draft</span>}
+        {COPY.verified} <time datetime={fm.last_verified}>{formatDateLocale(fm.last_verified, locale)}</time> · {fm.sources.length} {COPY.sources}
+        {fm.audit_status === 'draft' && <span> · {COPY.draft}</span>}
       </span>
       <span class="font-semibold text-brand-700 dark:text-brand-300">
-        Read <span class="arrow-glide" aria-hidden="true">→</span>
+        {COPY.read} <span class="arrow-glide" aria-hidden="true">→</span>
       </span>
     </div>
   </div>

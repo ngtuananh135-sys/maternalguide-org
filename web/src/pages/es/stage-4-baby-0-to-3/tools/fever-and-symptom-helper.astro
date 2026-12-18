@@ -1,0 +1,166 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import Disclaimer from '../../../../components/Disclaimer.astro';
+import { SITE } from '../../../../lib/site';
+
+const title = 'Qué hacer ante la fiebre y otros síntomas (de 0 a 3 años)';
+const description = 'Consulte los umbrales de fiebre de la AAP por edad (menores de 3 meses y de 3 a 36 meses), las señales de emergencia y el uso seguro de acetaminofén e ibuprofeno según el peso.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  inLanguage: 'es-US',
+  name: title,
+  url: `${SITE.url}/es/stage-4-baby-0-to-3/tools/fever-and-symptom-helper/`,
+  applicationCategory: 'HealthApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+}];
+---
+<BaseLayout locale="es" title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[
+    { name: 'Inicio', href: '/es/' },
+    { name: 'Etapa 4: Bebés y niños pequeños (0–3 años)', href: '/es/stage-4-baby-0-to-3/' },
+    { name: 'Fiebre y otros síntomas', href: '/es/stage-4-baby-0-to-3/tools/fever-and-symptom-helper/' },
+  ]} />
+
+  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Herramienta de la etapa 4 · Fiebre y uso seguro de medicamentos según la AAP</p>
+    <h1 class="mt-2 font-serif text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+    <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
+    <div class="mt-5"><Disclaimer compact /></div>
+
+    <div class="mt-6 space-y-5 rounded-2xl border border-sand-200 bg-sand-50 p-5 dark:border-slate-700 dark:bg-slate-900">
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label for="fh-age" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">1. Edad del niño</label>
+          <select id="fh-age" class="mt-1.5 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
+            <option value="u3">Menos de 3 meses (0–11 semanas)</option>
+            <option value="3to5">De 3 a 5 meses</option>
+            <option value="6to23" selected>De 6 a 23 meses</option>
+            <option value="24to36">De 24 a 36 meses (2–3 años)</option>
+          </select>
+        </div>
+        <div>
+          <label for="fh-temp" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">2. Temperatura más alta</label>
+          <select id="fh-temp" class="mt-1.5 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
+            <option value="normal">Menos de 100.4°F (38.0°C) — Sin fiebre</option>
+            <option value="mild" selected>100.4°F – 102.2°F (38.0°C – 39.0°C)</option>
+            <option value="mod">102.3°F – 104.0°F (39.1°C – 40.0°C)</option>
+            <option value="high">Más de 104.0°F (40.0°C)</option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-sm font-semibold text-slate-800 dark:text-slate-200">3. Marque los síntomas que presenta ahora</p>
+        <div id="fh-flags" class="mt-2 grid gap-2 sm:grid-cols-2">
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="er" class="mt-0.5 h-4 w-4 rounded text-red-700" />
+            <span>Respira rápido o con dificultad, se le hunden las costillas o tiene los labios azulados</span>
+          </label>
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="er" class="mt-0.5 h-4 w-4 rounded text-red-700" />
+            <span>Cuesta despertarlo, está flácido, tiene rigidez de cuello o convulsiones</span>
+          </label>
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="er" class="mt-0.5 h-4 w-4 rounded text-red-700" />
+            <span>Manchas moradas o de color rojo intenso que no desaparecen al presionarlas</span>
+          </label>
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="doc" class="mt-0.5 h-4 w-4 rounded text-amber-700" />
+            <span>Moja muy pocos pañales, llora sin lágrimas o rechaza los líquidos</span>
+          </label>
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="doc" class="mt-0.5 h-4 w-4 rounded text-amber-700" />
+            <span>Fiebre durante más de 24 horas (menores de 2 años) o más de 3 días (desde los 2 años)</span>
+          </label>
+          <label class="flex items-start gap-2 rounded-lg border border-sand-200 bg-white p-3 text-sm dark:border-slate-700 dark:bg-slate-950">
+            <input type="checkbox" data-sev="doc" class="mt-0.5 h-4 w-4 rounded text-amber-700" />
+            <span>Se jala la oreja, está muy irritable o tiene fiebre sin síntomas de resfriado</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div id="fh-result" class="mt-6"></div>
+    <div id="fh-meds" class="mt-5"></div>
+
+    <div class="mt-6 flex flex-wrap gap-3 text-sm">
+      <a href="/stage-4-baby-0-to-3/acetaminophen-and-ibuprofen-dosing-safety-0-to-3/" class="font-semibold text-brand-700 underline dark:text-brand-300">Leer la guía de uso seguro de medicamentos para la fiebre →</a>
+      <a href="/stage-4-baby-0-to-3/fever-illness-and-milestones-0-to-3/" class="font-semibold text-brand-700 underline dark:text-brand-300">Leer la guía sobre fiebre y enfermedades →</a>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const ageEl = document.getElementById('fh-age');
+      const tempEl = document.getElementById('fh-temp');
+      const flagsEl = document.getElementById('fh-flags');
+      const resultEl = document.getElementById('fh-result');
+      const medsEl = document.getElementById('fh-meds');
+
+      function evaluate() {
+        const age = ageEl.value;
+        const temp = tempEl.value;
+        const erFlags = flagsEl.querySelectorAll('input[data-sev="er"]:checked').length;
+        const docFlags = flagsEl.querySelectorAll('input[data-sev="doc"]:checked').length;
+
+        let level = 'home';
+        let heading = 'Cuidados en casa y vigilancia estrecha';
+        let msg = 'Procure que su hijo esté cómodo, tome líquidos y descanse. No es necesario que la temperatura baje a 98.6°F. Póngale una sola capa de ropa ligera y vuelva a evaluar si empeora.';
+
+        if (erFlags > 0 || (age === 'u3' && temp !== 'normal')) {
+          level = 'er';
+          heading = age === 'u3' && temp !== 'normal'
+            ? 'URGENTE: fiebre en un bebé menor de 3 meses. Busque atención médica inmediata'
+            : 'EMERGENCIA: vaya a la sala de emergencias o llame al 911 ahora';
+          msg = age === 'u3' && temp !== 'normal'
+            ? 'Si un bebé menor de 12 semanas tiene 100.4°F (38.0°C) o más, debe recibir atención inmediata de un pediatra o en la sala de emergencias ANTES de darle medicamentos para bajar la fiebre.'
+            : 'Marcó una o más señales de emergencia. Vaya de inmediato a la sala de emergencias o llame al 911.';
+        } else if (docFlags > 0 || temp === 'high' || (age === '3to5' && temp === 'mod')) {
+          level = 'doc';
+          heading = 'Llame hoy al pediatra';
+          msg = 'Por la edad, la temperatura o los síntomas de su hijo, llame hoy al pediatra o a la línea de enfermería para recibir orientación personalizada y saber si necesita una evaluación hoy mismo.';
+        }
+
+        const boxClass = level === 'er'
+          ? 'border-red-700 bg-red-50 text-red-950 dark:border-red-500 dark:bg-red-950/50 dark:text-red-100'
+          : level === 'doc'
+            ? 'border-amber-600 bg-amber-50 text-amber-950 dark:border-amber-500 dark:bg-amber-950/40 dark:text-amber-100'
+            : 'border-emerald-700 bg-emerald-50 text-emerald-950 dark:border-emerald-500 dark:bg-emerald-950/40 dark:text-emerald-100';
+
+        resultEl.innerHTML = `
+          <div class="rounded-2xl border-l-4 p-5 ${boxClass}">
+            <h2 class="font-serif text-xl font-bold">${heading}</h2>
+            <p class="mt-2 text-sm leading-relaxed">${msg}</p>
+          </div>
+        `;
+
+        const canIbu = age === '6to23' || age === '24to36';
+        const acetRule = age === 'u3'
+          ? 'Menores de 12 semanas: NO dé acetaminofén salvo que un médico se lo indique expresamente después de evaluar al bebé.'
+          : 'Puede usarlo si es necesario para aliviar el malestar. Determine la dosis estrictamente según el PESO ACTUAL (líquido estándar en EE. UU. de 160 mg/5 mL) y use la jeringa oral incluida.';
+        const ibuRule = canIbu
+          ? 'Puede usarse a partir de los 6 meses. Determine la dosis según el PESO ACTUAL. Verifique la concentración en la etiqueta. Las gotas para bebés (50 mg/1.25 mL) son más concentradas que el líquido infantil (100 mg/5 mL).'
+          : 'NO ES SEGURO antes de los 6 meses. Nunca dé ibuprofeno (Motrin/Advil) a bebés menores de 6 meses.';
+
+        medsEl.innerHTML = `
+          <div class="rounded-2xl border border-sand-200 bg-white p-5 dark:border-slate-700 dark:bg-slate-900">
+            <h3 class="font-serif text-lg font-bold text-slate-900 dark:text-slate-50">Uso seguro de medicamentos a esta edad (AAP y FDA)</h3>
+            <ul class="mt-3 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+              <li><strong>Acetaminofén (Tylenol):</strong> ${acetRule}</li>
+              <li><strong>Ibuprofeno (Motrin / Advil):</strong> ${ibuRule}</li>
+              <li><strong>Advertencias de la FDA y la AAP:</strong> NUNCA dé aspirina (riesgo de síndrome de Reye). Evite los medicamentos de venta libre para la tos y el resfriado en menores de 2 años (la AAP indica menores de 4 años). Centro de Toxicología de EE. UU.: <strong>1-800-222-1222</strong>.</li>
+            </ul>
+          </div>
+        `;
+      }
+
+      ageEl.addEventListener('change', evaluate);
+      tempEl.addEventListener('change', evaluate);
+      flagsEl.addEventListener('change', evaluate);
+      evaluate();
+    })();
+  </script>
+</BaseLayout>

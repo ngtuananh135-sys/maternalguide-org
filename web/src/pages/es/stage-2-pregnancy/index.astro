@@ -1,0 +1,44 @@
+---
+import ToolDirectoryEs from '../../../components/tools/ToolDirectoryEs.astro';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import StageHero from '../../../components/StageHero.astro';
+import StageGuideLibrary from '../../../components/StageGuideLibrary.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import TranslationNotice from '../../../components/TranslationNotice.astro';
+import { SITE } from '../../../lib/site';
+
+const order = [
+  'prenatal-visit-schedule',
+  'first-trimester-weeks-1-to-13',
+  'second-trimester-weeks-14-to-27',
+  'third-trimester-weeks-28-to-40',
+  'pregnancy-red-flags-and-workplace-rights',
+];
+const guides = await getCollection('guidesEs', (e) => e.data.stage === 'stage-2');
+
+const title = 'Etapa 2: Embarazo (guía por trimestre y por semana en los EE. UU.)';
+const description = 'Atención prenatal en los EE. UU. semana a semana y por trimestre: calendario de consultas, pruebas de detección, ecografía anatómica, prueba de glucosa, vacunas Tdap y VSR, señales de alerta urgentes e inscripción del recién nacido.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITE.url}/es/` },
+    { '@type': 'ListItem', position: 2, name: title, item: `${SITE.url}/es/stage-2-pregnancy/` },
+  ],
+}];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd} locale="es">
+  <Breadcrumbs items={[{ name: 'Inicio', href: '/es/' }, { name: 'Etapa 2: Embarazo', href: '/es/stage-2-pregnancy/' }]} />
+  <StageHero stageId="stage-2" title={title} description={description} locale="es" />
+  <div class="mt-6 max-w-3xl"><Disclaimer compact locale="es" /></div>
+
+  <ToolDirectoryEs stage={2} />
+
+  {guides.length > 0 ? (
+    <StageGuideLibrary heading="Guías del embarazo (por trimestre y esenciales)" guides={guides} order={order} locale="es" />
+  ) : (
+    <TranslationNotice enHref="/stage-2-pregnancy/" cta="Leer las guías de la Etapa 2 en inglés" />
+  )}
+</BaseLayout>

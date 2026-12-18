@@ -12,10 +12,7 @@ const source = z.object({
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 
-const guides = defineCollection({
-  // Articles live outside web/ in d:\SucKhoe\content\ (owned by the editor).
-  loader: glob({ pattern: 'stage-*/*.mdx', base: '../content' }),
-  schema: z.object({
+const guideSchema = z.object({
     title: z.string().min(10).max(90),
     description: z.string().min(50).max(170),
     stage: z.enum(['stage-1', 'stage-2', 'stage-3', 'stage-4']),
@@ -31,7 +28,20 @@ const guides = defineCollection({
     cover_alt: z.string().min(10).max(160).optional(),
     age_bands: z.array(z.enum(['0-3m', '4-12m', '12-24m', '24-36m'])).optional(),
     sources: z.array(source).min(2),
-  }),
+});
+
+const guides = defineCollection({
+  // Articles live outside web/ in d:\SucKhoe\content\ (owned by the editor).
+  loader: glob({ pattern: 'stage-*/*.mdx', base: '../content' }),
+  schema: guideSchema,
+});
+
+// US Spanish (es-US) guides in content/es/stage-*/*.mdx. Same schema as `guides`.
+// The base stays at ../content (which always exists), so an empty or missing
+// content/es/ folder just yields zero entries: getCollection('guidesEs') returns [].
+const guidesEs = defineCollection({
+  loader: glob({ pattern: 'es/stage-*/*.mdx', base: '../content' }),
+  schema: guideSchema,
 });
 
 const updates = defineCollection({
@@ -55,4 +65,4 @@ const updates = defineCollection({
   }),
 });
 
-export const collections = { guides, updates };
+export const collections = { guides, guidesEs, updates };

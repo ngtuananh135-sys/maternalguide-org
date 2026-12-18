@@ -1,0 +1,117 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import Disclaimer from '../../../../components/Disclaimer.astro';
+import { SITE } from '../../../../lib/site';
+
+const title = 'Calendario de visitas de niño sano y vacunas en EE. UU. (del nacimiento a los 3 años)';
+const description = 'Ingrese la fecha de nacimiento de su hijo para calcular las fechas de las consultas de niño sano de la AAP, las vacunas de rutina de los CDC y las pruebas del desarrollo hasta los 3 años.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  inLanguage: 'es-US',
+  name: title,
+  url: `${SITE.url}/es/stage-4-baby-0-to-3/tools/well-child-tracker/`,
+  applicationCategory: 'HealthApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+}];
+---
+<BaseLayout locale="es" title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[
+    { name: 'Inicio', href: '/es/' },
+    { name: 'Etapa 4: Bebés y niños pequeños (0–3 años)', href: '/es/stage-4-baby-0-to-3/' },
+    { name: 'Consultas de niño sano', href: '/es/stage-4-baby-0-to-3/tools/well-child-tracker/' },
+  ]} />
+
+  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Herramienta de la etapa 4 · Los datos se guardan solo en su navegador</p>
+    <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+    <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
+    <div class="mt-5"><Disclaimer compact /></div>
+
+    <div class="no-print mt-6 rounded-md border border-sand-200 bg-sand-100 p-5 dark:border-slate-700 dark:bg-slate-900">
+      <label for="dob-input" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">Fecha de nacimiento del bebé</label>
+      <div class="mt-2 flex flex-wrap gap-3">
+        <input id="dob-input" type="date" class="rounded-md border border-sand-200 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100" />
+        <button id="dob-btn" type="button" class="rounded-md bg-brand-600 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-700 dark:text-slate-950">
+          Crear calendario de 0 a 3 años
+        </button>
+        <button type="button" onclick="window.print()" class="rounded-md border border-sand-200 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-sand-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100">
+          Imprimir / Guardar como PDF
+        </button>
+      </div>
+    </div>
+
+    <div id="wc-summary" class="mt-6 hidden rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/60 p-4 text-sm text-slate-800 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900 dark:text-slate-200"></div>
+
+    <div id="wc-table-wrap" class="mt-6 hidden overflow-x-auto rounded-md border border-sand-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+      <table class="w-full border-collapse text-left text-sm">
+        <thead class="border-b border-sand-200 bg-sand-100 text-slate-700 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300">
+          <tr>
+            <th class="px-4 py-3 font-semibold">Edad en la consulta</th>
+            <th class="px-4 py-3 font-semibold">Fecha prevista</th>
+            <th class="px-4 py-3 font-semibold">Controles y vacunas en EE. UU. (AAP / CDC)</th>
+          </tr>
+        </thead>
+        <tbody id="wc-body" class="divide-y divide-sand-200 dark:divide-slate-800"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const dobEl = document.getElementById('dob-input');
+      const btnEl = document.getElementById('dob-btn');
+      const sumEl = document.getElementById('wc-summary');
+      const wrapEl = document.getElementById('wc-table-wrap');
+      const bodyEl = document.getElementById('wc-body');
+
+      const defDob = new Date(Date.now() - 45 * 86400000);
+      dobEl.value = localStorage.getItem('mg_es_s4_dob') || defDob.toISOString().slice(0, 10);
+
+      function addMonths(base, m) {
+        const d = new Date(Date.UTC(base.getUTCFullYear(), base.getUTCMonth() + m, base.getUTCDate()));
+        return d;
+      }
+      function addDays(base, days) {
+        return new Date(base.getTime() + days * 86400000);
+      }
+      function fmt(d) {
+        return d.toLocaleDateString('es-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+      }
+      function render() {
+        if (!dobEl.value) return;
+        localStorage.setItem('mg_es_s4_dob', dobEl.value);
+        const [y, mo, da] = dobEl.value.split('-').map(Number);
+        const dob = new Date(Date.UTC(y, mo - 1, da));
+
+        const visits = [
+          { label: 'Primera semana (3–5 días)', date: addDays(dob, 4), desc: 'Control del peso y la alimentación, detección de ictericia y revisión de la dosis 1 de HepB (AAP / CDC).' },
+          { label: '1 mes', date: addMonths(dob, 1), desc: 'Control del crecimiento y la alimentación. Dosis 2 de HepB entre 1 y 2 meses (AAP / CDC).' },
+          { label: '2 meses', date: addMonths(dob, 2), desc: 'Vacunas básicas: DTaP, Hib, PCV, IPV y rotavirus, además de HepB si no se administró al mes (CDC).' },
+          { label: '4 meses', date: addMonths(dob, 4), desc: 'Segundas dosis de DTaP, Hib, PCV, IPV y rotavirus. Revisión del crecimiento y del sueño seguro (AAP / CDC).' },
+          { label: '6 meses', date: addMonths(dob, 6), desc: 'Terceras dosis de DTaP, PCV y rotavirus (Hib/HepB/IPV según el producto). Inicio de la vacunación contra la gripe estacional y revisión de sólidos y alérgenos (AAP / CDC).' },
+          { label: '9 meses', date: addMonths(dob, 9), desc: 'Cuestionario formal de detección de problemas del desarrollo (AAP). Control del crecimiento y la alimentación.' },
+          { label: '12 meses (1 año)', date: addMonths(dob, 12), desc: 'Primera dosis de MMR, varicela y HepA. Refuerzos de Hib y PCV. Cambio a leche entera y primera consulta dental recomendada a más tardar al cumplir 1 año (AAP / CDC).' },
+          { label: '15 meses', date: addMonths(dob, 15), desc: 'Dosis 4 de DTaP (15–18 meses) y vacunas pendientes de los 12–15 meses. Revisión de la seguridad y el habla (AAP / CDC).' },
+          { label: '18 meses', date: addMonths(dob, 18), desc: 'Pruebas formales de desarrollo general y autismo (AAP). Dosis 2 de HepA al menos 6 meses después de la primera (CDC).' },
+          { label: '24 meses (2 años)', date: addMonths(dob, 24), desc: 'Segunda prueba formal de autismo (AAP), vacuna anual contra la gripe y revisión del lenguaje y las habilidades motoras.' },
+          { label: '30 meses (2 años y medio)', date: addMonths(dob, 30), desc: 'Prueba formal de desarrollo general (AAP) y revisión del crecimiento y la conducta.' },
+          { label: '3 años (36 meses)', date: addMonths(dob, 36), desc: 'Consulta anual de niño sano, controles de visión y audición, vacuna anual contra la gripe y preparación para el preescolar (AAP / CDC).' }
+        ];
+
+        sumEl.innerHTML = `Calendario personalizado en EE. UU. para la fecha de nacimiento del <strong>${fmt(dob)}</strong>. Confirme siempre las fechas exactas de vacunación con su pediatra.`;
+        sumEl.classList.remove('hidden');
+
+        bodyEl.innerHTML = visits.map((v) =>
+          `<tr><td class="whitespace-nowrap px-4 py-3 font-semibold text-brand-700 dark:text-brand-300">${v.label}</td><td class="whitespace-nowrap px-4 py-3 text-slate-700 dark:text-slate-300">${fmt(v.date)}</td><td class="px-4 py-3 text-slate-700 dark:text-slate-300">${v.desc}</td></tr>`
+        ).join('');
+        wrapEl.classList.remove('hidden');
+      }
+
+      btnEl.addEventListener('click', render);
+      render();
+    })();
+  </script>
+</BaseLayout>

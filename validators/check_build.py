@@ -55,9 +55,23 @@ def check_html(dist):
             if parser.script is not None:
                 raise ValueError(f"Unclosed JSON-LD at line {parser.script}")
             rel = file.relative_to(dist).as_posix()
+            expected = "es-US" if rel.startswith("es/") else "en-US"
+            types = []
+            pending = parser.blocks.copy()
+            while pending:
+                block = pending.pop()
+                if isinstance(block, list):
+                    pending.extend(block)
+                elif isinstance(block, dict):
+                    pending.append(block.get("@graph"))
+                    kind = block.get("@type")
+                    kinds = kind if isinstance(kind, list) else [kind]
+                    types.extend(kinds)
+                    if "MedicalWebPage" in kinds and block.get("inLanguage") != expected:
+                        raise ValueError(f"MedicalWebPage requires inLanguage={expected}")
             if parser.article:
                 allowed = ("NewsArticle", "Article", "MedicalWebPage") if rel.startswith("updates/") else ("MedicalWebPage",)
-                if not any(b.get("@type") in allowed for b in parser.blocks):
+                if not any(kind in allowed for kind in types):
                     raise ValueError(f"Missing {'/'.join(allowed)} on article page")
         except ValueError as exc:
             raise ValueError(f"{file.relative_to(dist)}: {exc}") from exc

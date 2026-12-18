@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+
+const title = 'Política de privacidad y cookies';
+const description =
+  'Cómo MaternalGuide.org cuida su privacidad: Cloudflare Web Analytics sin cookies, cookies opcionales de Google Analytics y listas interactivas guardadas solo en su dispositivo.';
+---
+<BaseLayout title={title} description={description} locale="es">
+  <div class="prose prose-stone max-w-3xl prose-headings:font-serif dark:prose-invert">
+    <h1>{title}</h1>
+    <p class="lead">{description}</p>
+
+    <h2>Nuestros compromisos de privacidad</h2>
+    <ul>
+      <li><strong>Sin anuncios, sin intermediarios de datos y sin venta de datos.</strong> MaternalGuide.org es una referencia educativa sin fines de lucro.</li>
+      <li><strong>Sin cuentas y sin formularios de salud personales enviados a nuestros servidores.</strong> No le pedimos su nombre, correo electrónico, historial médico ni fecha probable de parto en ningún servidor.</li>
+      <li><strong>Las herramientas interactivas se quedan en su dispositivo.</strong> Las listas de verificación, las calculadoras de fecha de parto, los registros de hitos y la configuración del tema se guardan solo en el <code>localStorage</code> de su navegador y nunca se nos envían.</li>
+    </ul>
+
+    <h2>Análisis que usamos</h2>
+    <h3>1. Cloudflare Web Analytics (esencial, sin cookies)</h3>
+    <p>
+      Usamos Cloudflare Web Analytics para contar en conjunto las visitas a las páginas, la velocidad de carga y los
+      sitios desde los que llegan los visitantes. <strong>No</strong> usa cookies, <code>localStorage</code> ni rastreo
+      entre sitios, y no recopila datos que lo identifiquen a usted.
+    </p>
+
+    <h3>2. Google Analytics 4 (opcional, con su consentimiento)</h3>
+    <p>
+      Solo si usted hace clic en <strong>Aceptar análisis</strong> en nuestro aviso de cookies, cargamos Google
+      Analytics 4 (GA4) para saber qué guías de salud y herramientas interactivas son más útiles, y qué canales (como
+      YouTube o Pinterest) traen a las familias a nuestros recursos.
+    </p>
+    <ul>
+      <li>Google Signals, el almacenamiento de anuncios, los datos de usuario para anuncios y la personalización de anuncios están siempre en <strong>denegado</strong>.</li>
+      <li>Si elige <strong>Solo esenciales</strong>, Google Analytics no se carga y se borran las cookies de GA que ya existan.</li>
+    </ul>
+
+    <h2>Administre sus preferencias de cookies</h2>
+    <p>
+      Configuración actual de cookies de análisis: <strong id="privacy-consent-status">Comprobando…</strong>
+    </p>
+    <p class="not-prose mt-4 flex flex-wrap gap-3">
+      <button
+        type="button"
+        data-open-cookie-prefs
+        class="rounded-lg bg-brand-700 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-800 dark:bg-brand-600 dark:hover:bg-brand-500"
+      >
+        Cambiar preferencias de cookies
+      </button>
+    </p>
+    <p class="text-sm">
+      El aviso de cookies puede aparecer en inglés: <strong lang="en">Accept analytics</strong> = Aceptar análisis;
+      <strong lang="en">Essential only</strong> = Solo esenciales.
+    </p>
+  </div>
+  <div class="mt-8 max-w-3xl"><Disclaimer locale="es" /></div>
+</BaseLayout>
+
+<script is:inline>
+  (function () {
+    var statusEl = document.getElementById('privacy-consent-status');
+    function renderStatus() {
+      if (!statusEl) return;
+      var val = typeof window.mgGetCookieConsent === 'function' ? window.mgGetCookieConsent() : null;
+      if (val === 'accepted') {
+        statusEl.textContent = 'Aceptadas (Google Analytics activado)';
+      } else if (val === 'declined') {
+        statusEl.textContent = 'Solo esenciales (Google Analytics desactivado)';
+      } else {
+        statusEl.textContent = 'Aún sin elegir (Google Analytics desactivado hasta que usted acepte)';
+      }
+    }
+    renderStatus();
+    window.addEventListener('mg:consent-changed', renderStatus);
+  })();
+</script>

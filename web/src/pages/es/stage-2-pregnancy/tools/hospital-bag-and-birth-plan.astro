@@ -1,0 +1,139 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import Disclaimer from '../../../../components/Disclaimer.astro';
+import { SITE } from '../../../../lib/site';
+
+const title = 'Lista para el hospital y preferencias para el parto en EE. UU.';
+const description = 'Prepare su maleta e imprima esta lista privada para hablar sobre el alivio del dolor, el estreptococo del grupo B, el contacto piel con piel y la alimentación del recién nacido.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  inLanguage: 'es-US',
+  name: title,
+  url: `${SITE.url}/es/stage-2-pregnancy/tools/hospital-bag-and-birth-plan/`,
+  applicationCategory: 'HealthApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+}];
+---
+<BaseLayout locale="es" title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[
+    { name: 'Inicio', href: '/es/' },
+    { name: 'Etapa 2: Embarazo', href: '/es/stage-2-pregnancy/' },
+    { name: 'Maleta para el hospital y preferencias para el parto', href: '/es/stage-2-pregnancy/tools/hospital-bag-and-birth-plan/' },
+  ]} />
+
+  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Herramienta de la etapa 2 · Los datos se guardan en su dispositivo</p>
+    <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+    <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
+    <div class="mt-5"><Disclaimer compact /></div>
+
+    <div class="no-print mt-6 flex flex-wrap items-center justify-between gap-3 rounded-md border border-sand-200 bg-sand-100 p-4 dark:border-slate-700 dark:bg-slate-900">
+      <p id="hb-progress" class="text-sm font-bold text-slate-800 dark:text-slate-200">0 de 0 elementos marcados</p>
+      <div class="flex flex-wrap gap-2">
+        <button id="hb-reset" type="button" class="rounded-md border border-sand-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-sand-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">Restablecer</button>
+        <button type="button" onclick="window.print()" class="rounded-md bg-brand-600 px-4 py-1.5 text-xs font-semibold text-white hover:bg-brand-700 dark:text-slate-950">Imprimir / Guardar como PDF</button>
+      </div>
+    </div>
+
+    <div id="hb-sections" class="mt-6 space-y-6"></div>
+
+    <div class="mt-6 rounded-md border border-sand-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+      <label for="hb-notes" class="block text-base font-bold text-slate-900 dark:text-slate-50">Notas y preguntas para el equipo de parto</label>
+      <p class="mt-1 text-xs text-slate-600 dark:text-slate-400">Sus notas se guardan solo en este navegador. Lleve una copia impresa a la consulta de la semana 36.</p>
+      <textarea id="hb-notes" rows="4" placeholder="Ej.: preferencias para aliviar el dolor, alergias, nombre del pediatra, contacto de su acompañante…" class="mt-3 w-full rounded-md border border-sand-200 bg-sand-50 p-3 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"></textarea>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const KEY = 'mg_es_s2_hospital_bag_v1';
+      const sections = [
+        {
+          title: '1. Documentos e información médica esenciales en EE. UU.',
+          items: [
+            'Identificación con foto y tarjeta del seguro médico (ambos lados)',
+            'Confirmación del registro previo en el hospital y datos de contacto del obstetra y del pediatra',
+            'Lista impresa de medicamentos actuales, alergias a medicamentos y estado de la prueba del estreptococo del grupo B (GBS)',
+            'Cargador de teléfono con cable largo (10 pies) y batería portátil',
+          ],
+        },
+        {
+          title: '2. Para usted y su acompañante',
+          items: [
+            'Ropa holgada y cómoda para volver a casa, teniendo en cuenta las molestias vaginales o de la cesárea',
+            'Calcetines antideslizantes, zapatos sin cordones, bálsamo labial, ligas para el cabello y artículos de higiene',
+            'Sostén de lactancia o de buen soporte y camisa con botones al frente para el contacto piel con piel',
+            'Botella de agua reutilizable y refrigerios para su acompañante',
+          ],
+        },
+        {
+          title: '3. Para su recién nacido',
+          items: [
+            'Asiento de seguridad para bebés instalado correctamente a contramarcha en el asiento trasero (el hospital lo revisa antes del alta)',
+            'Ropa para volver a casa (tallas de recién nacido y de 0–3 meses) y manta adecuada para el clima',
+            'Confirme la primera cita con el pediatra (generalmente de 3 a 5 días después del nacimiento)',
+          ],
+        },
+        {
+          title: '4. Preferencias para comentar con su obstetra o partera',
+          items: [
+            'Medidas de comodidad y alivio del dolor (respiración, movimiento, anestesia epidural o raquídea, opciones intravenosas)',
+            'Contacto inmediato piel con piel y pinzamiento tardío del cordón si usted y el bebé están estables',
+            'Plan de alimentación del bebé (apoyo para la lactancia, fórmula o alimentación mixta)',
+            'Cuidados habituales en hospitales de EE. UU. (inyección de vitamina K, ungüento oftálmico de eritromicina y vacuna contra la hepatitis B al nacer)',
+          ],
+        },
+      ];
+
+      let state = {};
+      try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+      const container = document.getElementById('hb-sections');
+      const progressEl = document.getElementById('hb-progress');
+      const notesEl = document.getElementById('hb-notes');
+      notesEl.value = state.notes || '';
+
+      function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
+      function updateProgress() {
+        const total = sections.reduce((n, s) => n + s.items.length, 0);
+        const done = Object.keys(state).filter((k) => k.startsWith('i_') && state[k]).length;
+        progressEl.textContent = `${done} de ${total} elementos marcados`;
+      }
+
+      container.innerHTML = sections.map((sec, si) => `
+        <div class="rounded-md border border-sand-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="text-lg font-bold text-slate-900 dark:text-slate-50">${sec.title}</h2>
+          <ul class="mt-3 space-y-2.5">
+            ${sec.items.map((text, ii) => {
+              const id = `i_${si}_${ii}`;
+              const checked = state[id] ? 'checked' : '';
+              return `<li class="flex items-start gap-3">
+                <input id="${id}" data-key="${id}" type="checkbox" ${checked} class="mt-1 h-4 w-4 rounded border-slate-400 text-brand-600" />
+                <label for="${id}" class="text-sm text-slate-700 dark:text-slate-300">${text}</label>
+              </li>`;
+            }).join('')}
+          </ul>
+        </div>
+      `).join('');
+
+      container.addEventListener('change', (e) => {
+        const key = e.target && e.target.getAttribute('data-key');
+        if (!key) return;
+        state[key] = e.target.checked;
+        save();
+        updateProgress();
+      });
+      notesEl.addEventListener('input', () => { state.notes = notesEl.value; save(); });
+      document.getElementById('hb-reset').addEventListener('click', () => {
+        state = {};
+        save();
+        container.querySelectorAll('input[type=checkbox]').forEach((cb) => { cb.checked = false; });
+        notesEl.value = '';
+        updateProgress();
+      });
+      updateProgress();
+    })();
+  </script>
+</BaseLayout>

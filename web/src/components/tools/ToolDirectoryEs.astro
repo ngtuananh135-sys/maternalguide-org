@@ -1,0 +1,14 @@
+---
+import { toolRoutes } from '../../lib/tool-routes';
+interface Props { stage?: number }
+const { stage } = Astro.props;
+const links = toolRoutes.filter(({ path }) => !stage || path.startsWith('/stage-' + stage + '-'));
+---
+<section class="mt-8">
+  <h2 class="font-serif text-2xl font-bold">Herramientas interactivas</h2>
+  <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+    {links.map(({ path, titleEs }) => (
+      <li><a class="card-lift block h-full rounded-xl border border-sand-200 p-4 font-semibold text-brand-700 dark:border-slate-700 dark:text-brand-300" href={'/es' + path}>{titleEs} →</a></li>
+    ))}
+  </ul>
+</section>

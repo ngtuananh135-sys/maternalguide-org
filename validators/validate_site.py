@@ -11,7 +11,7 @@ import sys
 import yaml
 from jsonschema import Draft202012Validator, SchemaError
 
-from articles import SECTIONS, grade_level, inspect_body, layout_has_sources, split_article
+from articles import SECTIONS, grade_level, inspect_body, layout_has_sources, split_article, words_per_sentence
 from links import DOMAIN, approved_url, check_links, extract_urls
 
 
@@ -68,6 +68,8 @@ class Validator:
         self.root = root
         self.today = today or date.today()
         self.packs = {}
+        self.pack_keys = {}
+        self.articles = {}
         self.update_briefs = {}
         self.urls = {}
         self.update_urls = {}
@@ -173,6 +175,9 @@ class Validator:
             self.error(path, "duplicate_pack", f"Duplicate evidence_pack_id {pack_id}")
         else:
             self.packs[pack_id] = sources
+            self.pack_keys[pack_id] = (pack["stage"], pack["slug"])
+            if Path(path).parts[1] != pack["stage"]:
+                self.error(path, "pack_stage", "Evidence directory differs from stage")
         self.check_freshness(path, pack)
         claim_ids = set()
         for field in ("verified_claims", "red_flags"):
@@ -195,10 +200,18 @@ class Validator:
                 self.error(path, "missing_section", f"Missing section: {name}")
         for line, snippet in body.uncited:
             self.warn(path, "uncited_claim", f"Line {line}: possible uncited claim: {snippet}")
-        grade = grade_level(body.prose)
-        self.files[path].update(flesch_kincaid_grade=grade, citations=sorted(body.citations))
-        if grade is not None and grade > 10:
-            self.warn(path, "readability", f"Flesch-Kincaid grade {grade} exceeds 10")
+        locale = "es" if path.startswith("content/es/") else "en"
+        self.files[path].update(locale=locale, citations=sorted(body.citations))
+        if locale == "es":
+            average = words_per_sentence(body.prose)
+            self.files[path]["words_per_sentence"] = average
+            if average is not None and average > 25:
+                self.warn(path, "readability", f"Average sentence exceeds 25 words ({average})")
+        else:
+            grade = grade_level(body.prose)
+            self.files[path]["flesch_kincaid_grade"] = grade
+            if grade is not None and grade > 10:
+                self.warn(path, "readability", f"Flesch-Kincaid grade {grade} exceeds 10")
         if not self.check_schema(path, meta, self.article_schema):
             return
         if not meta["disclaimer_version"].strip():
@@ -208,6 +221,14 @@ class Validator:
         self.check_freshness(path, meta, article=True)
         sources = self.source_map(path, meta)
         pack_id = meta["evidence_pack_id"]
+        key = (locale, meta["stage"], meta["slug"])
+        if key in self.articles:
+            self.error(path, "duplicate_slug", f"Duplicate article {key}")
+        self.articles[key] = (path, pack_id, sources)
+        if Path(path).parent.name != meta["stage"]:
+            self.error(path, "article_stage", "Article directory differs from stage")
+        if pack_id in self.pack_keys and self.pack_keys[pack_id] != key[1:]:
+            self.error(path, "pack_mismatch", f"Stage or slug differs from {pack_id}")
         pack = self.packs.get(pack_id)
         if pack is None:
             self.error(path, "unknown_pack", f"No valid evidence pack for {pack_id}")
@@ -308,7 +329,7 @@ class Validator:
                 self.check_update_article(path, obj, article)
             elif suffix == ".mdx" and path.startswith("content/"):
                 obj, body, line = split_article(text)
-                article = inspect_body(body, line)
+                article = inspect_body(body, line, spanish=path.startswith("content/es/"))
                 urls = list(extract_urls(text))
                 urls.extend(url for url in article.links if url.startswith("//") or
                             re.match(r"^[A-Za-z][\w+.-]*:", url))
@@ -339,6 +360,10 @@ class Validator:
                 for file in sorted(folder.rglob("*")):
                     if file.is_file():
                         self.check_file(file)
+            for (locale, stage, slug), (path, pack_id, sources) in self.articles.items():
+                original = self.articles.get(("en", stage, slug))
+                if locale == "es" and original and original[1:] != (pack_id, sources):
+                    self.error(path, "translation_mismatch", "Pack or source IDs/URLs differ from EN")
             if not self.packs and not self.errors:
                 self.error("evidence/", "no_evidence", "No evidence packs found")
 

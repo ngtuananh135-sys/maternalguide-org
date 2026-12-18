@@ -1,0 +1,43 @@
+---
+import ToolDirectoryEs from '../../../components/tools/ToolDirectoryEs.astro';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import StageHero from '../../../components/StageHero.astro';
+import StageGuideLibrary from '../../../components/StageGuideLibrary.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import TranslationNotice from '../../../components/TranslationNotice.astro';
+import { SITE } from '../../../lib/site';
+
+const order = [
+  'postpartum-checkups-and-recovery',
+  'postpartum-warning-signs',
+  'postpartum-mental-health',
+  'breastfeeding-and-lactation-rights',
+];
+const guides = await getCollection('guidesEs', (e) => e.data.stage === 'stage-3');
+
+const title = 'Etapa 3: Posparto y cuarto trimestre (0–12 semanas)';
+const description = 'Recuperación de la mamá después del parto en los EE. UU.: chequeos de ACOG entre las 3 y 12 semanas, señales de alerta urgentes en el posparto, tristeza posparto frente a depresión posparto y apoyo para la lactancia.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITE.url}/es/` },
+    { '@type': 'ListItem', position: 2, name: title, item: `${SITE.url}/es/stage-3-postpartum/` },
+  ],
+}];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd} locale="es">
+  <Breadcrumbs items={[{ name: 'Inicio', href: '/es/' }, { name: 'Etapa 3: Posparto', href: '/es/stage-3-postpartum/' }]} />
+  <StageHero stageId="stage-3" title={title} description={description} locale="es" />
+  <div class="mt-6 max-w-3xl"><Disclaimer compact locale="es" /></div>
+
+  <ToolDirectoryEs stage={3} />
+
+  {guides.length > 0 ? (
+    <StageGuideLibrary heading="Guías del posparto para mamás" guides={guides} order={order} locale="es" />
+  ) : (
+    <TranslationNotice enHref="/stage-3-postpartum/" cta="Leer las guías de la Etapa 3 en inglés" />
+  )}
+</BaseLayout>

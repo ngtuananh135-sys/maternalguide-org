@@ -1,35 +1,49 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import GuideCard from './GuideCard.astro';
+import { type Locale, localeFromPath, t } from '../lib/i18n';
 
 interface Props {
   heading: string;
-  guides: CollectionEntry<'guides'>[];
+  guides: (CollectionEntry<'guides'> | CollectionEntry<'guidesEs'>)[];
   order?: string[];
   showAgeFilter?: boolean;
+  locale?: Locale;
 }
 
 const { heading, guides, order = [], showAgeFilter = false } = Astro.props;
+const locale: Locale = Astro.props.locale ?? localeFromPath(Astro.url.pathname);
 const rank = new Map(order.map((slug, index) => [slug, index]));
 const sorted = [...guides].sort(({ data: a }, { data: b }) =>
   (rank.get(a.slug) ?? order.length) - (rank.get(b.slug) ?? order.length)
-  || a.title.localeCompare(b.title, 'en')
+  || a.title.localeCompare(b.title, locale)
 );
 
-const AGE_TABS = [
-  { id: 'all', label: 'All (0–36m)' },
-  { id: '0-3m', label: 'Newborn (0–3m)' },
-  { id: '4-12m', label: 'Infant (4–12m)' },
-  { id: '12-24m', label: 'Young Toddler (12–24m)' },
-  { id: '24-36m', label: 'Older Toddler (24–36m)' },
-];
+const COPY = {
+  en: {
+    ageGroup: 'Filter by child age',
+    filter: 'Filter guides by keyword',
+    placeholder: 'e.g. fever, sleep, solids, milestones, ear infection...',
+    status: '{count} of {total} guides',
+    tabs: ['All (0–36m)', 'Newborn (0–3m)', 'Infant (4–12m)', 'Young Toddler (12–24m)', 'Older Toddler (24–36m)'],
+  },
+  es: {
+    ageGroup: 'Filtrar por edad del niño',
+    filter: 'Filtrar guías por palabra clave',
+    placeholder: 'p. ej., fiebre, sueño, sólidos, hitos, infección de oído...',
+    status: '{count} de {total} guías',
+    tabs: ['Todas (0–36 m)', 'Recién nacido (0–3 m)', 'Bebé (4–12 m)', 'Niño pequeño (12–24 m)', 'Niño mayor (24–36 m)'],
+  },
+}[locale];
+
+const AGE_TABS = ['all', '0-3m', '4-12m', '12-24m', '24-36m'].map((id, i) => ({ id, label: COPY.tabs[i] }));
 ---
-<section data-library aria-label={heading} class="mt-10">
+<section data-library data-status-template={COPY.status} aria-label={heading} class="mt-10">
   <h2 class="font-serif text-2xl font-bold text-stone-900 dark:text-stone-50">{heading}</h2>
   <div data-controls hidden>
     <div class="mt-4 space-y-3 rounded-2xl border border-sand-200 bg-sand-50 p-4 dark:border-stone-700 dark:bg-stone-900">
       {showAgeFilter && (
-        <div role="group" aria-label="Filter by child age" class="flex flex-wrap gap-2">
+        <div role="group" aria-label={COPY.ageGroup} class="flex flex-wrap gap-2">
           {AGE_TABS.map((tab, idx) => (
             <button
               type="button"
@@ -49,16 +63,16 @@ const AGE_TABS = [
       )}
       <div class="flex flex-wrap items-end gap-3">
         <label class="min-w-0 flex-auto text-sm font-semibold text-stone-800 dark:text-stone-100">
-          Filter guides by keyword
-          <input type="search" placeholder="e.g. fever, sleep, solids, milestones, ear infection..." class="mt-1 block w-full rounded-lg border border-stone-400 bg-white px-3 py-2 font-normal focus:outline-2 focus:outline-brand-600 dark:bg-stone-800 dark:focus:outline-brand-300" />
+          {COPY.filter}
+          <input type="search" placeholder={COPY.placeholder} class="mt-1 block w-full rounded-lg border border-stone-400 bg-white px-3 py-2 font-normal focus:outline-2 focus:outline-brand-600 dark:bg-stone-800 dark:focus:outline-brand-300" />
         </label>
-        <button type="button" data-clear class="btn-secondary">Clear</button>
+        <button type="button" data-clear class="btn-secondary">{t(locale, 'ui.clear')}</button>
         <p role="status" aria-atomic="true" class="py-2 text-sm font-medium text-stone-700 dark:text-stone-200"></p>
       </div>
     </div>
   </div>
   <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-    {sorted.map((entry) => <GuideCard entry={entry} />)}
+    {sorted.map((entry) => <GuideCard entry={entry} locale={locale} />)}
   </ul>
 </section>
 
@@ -70,6 +84,7 @@ const AGE_TABS = [
     const clearBtn = controls.querySelector('[data-clear]')!;
     const ageTabs = Array.from(controls.querySelectorAll<HTMLButtonElement>('[data-age-tab]'));
     let activeBand = 'all';
+    const statusTemplate = library.getAttribute('data-status-template') || '{count} of {total} guides';
 
     const cards = Array.from(library.querySelectorAll('li'), (card) => ({
       card,
@@ -96,7 +111,9 @@ const AGE_TABS = [
         card.hidden = !(matchesBand && matchesText);
         if (!card.hidden) count++;
       }
-      status.textContent = `${count} of ${cards.length} guides`;
+      status.textContent = statusTemplate
+        .replace('{count}', String(count))
+        .replace('{total}', String(cards.length));
     }
 
     for (const tab of ageTabs) {

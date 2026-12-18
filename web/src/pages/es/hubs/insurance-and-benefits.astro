@@ -1,0 +1,75 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import GuideCard from '../../../components/GuideCard.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import TranslationNotice from '../../../components/TranslationNotice.astro';
+import { SITE } from '../../../lib/site';
+
+const slugs = [
+  'us-maternity-insurance',
+  'financial-and-leave-planning',
+  'pregnancy-red-flags-and-workplace-rights',
+  'breastfeeding-and-lactation-rights',
+  'newborn-paperwork-insurance-30-days',
+];
+const all = await getCollection('guidesEs');
+const guides = slugs.flatMap((s) => all.filter((g) => g.data.slug === s));
+
+const tools = [
+  {
+    href: '/stage-1-before-pregnancy/tools/insurance-readiness/',
+    label: 'Etapa 1 · Hoja de trabajo interactiva',
+    title: 'Hoja de preparación del seguro de maternidad en los EE. UU.',
+  },
+  {
+    href: '/stage-3-postpartum/tools/newborn-30-day-checklist/',
+    label: 'Etapa 3 · Lista interactiva',
+    title: 'Lista de seguro y trámites del recién nacido en 30 días',
+  },
+];
+
+const title = 'Seguro de maternidad, licencias y beneficios en los EE. UU.';
+const description = 'Todas las guías sobre seguro médico, licencia FMLA, cuentas HSA/FSA, Ley PUMP, Medicaid e inscripción del recién nacido en 30 días, reunidas en un solo lugar.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITE.url}/es/` },
+    { '@type': 'ListItem', position: 2, name: 'Temas', item: `${SITE.url}/es/hubs/` },
+    { '@type': 'ListItem', position: 3, name: title, item: `${SITE.url}/es/hubs/insurance-and-benefits/` },
+  ],
+}];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd} locale="es">
+  <Breadcrumbs items={[
+    { name: 'Inicio', href: '/es/' },
+    { name: 'Temas', href: '/es/hubs/' },
+    { name: 'Seguros y beneficios', href: '/es/hubs/insurance-and-benefits/' },
+  ]} />
+  <p class="mt-4 text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Todas las etapas · HealthCare.gov · CMS/Medicaid · DOL · IRS</p>
+  <h1 class="mt-1 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+  <p class="mt-3 max-w-3xl text-lg text-slate-700 dark:text-slate-300">{description}</p>
+  <div class="mt-6 max-w-3xl"><Disclaimer compact locale="es" /></div>
+
+  <section class="mt-8 grid gap-4 sm:grid-cols-2">
+    {tools.map((tool) => (
+      <a href={tool.href} hreflang="en" class="rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/50 p-5 hover:bg-brand-50 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900">
+        <p class="text-xs font-bold uppercase text-brand-700 dark:text-brand-300">{tool.label} · <span lang="en">EN</span></p>
+        <p class="mt-1 font-bold text-slate-900 dark:text-slate-50">{tool.title} (en inglés) →</p>
+      </a>
+    ))}
+  </section>
+
+  {guides.length > 0 ? (
+    <>
+      <h2 class="mt-10 text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-50">Guías de este tema ({guides.length})</h2>
+      <ul class="mt-4 grid gap-4 sm:grid-cols-2">
+        {guides.map((g) => <GuideCard entry={g} locale="es" />)}
+      </ul>
+    </>
+  ) : (
+    <TranslationNotice enHref="/hubs/insurance-and-benefits/" />
+  )}
+</BaseLayout>

@@ -1,0 +1,147 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import Disclaimer from '../../../../components/Disclaimer.astro';
+import { SITE } from '../../../../lib/site';
+
+const title = 'Calculadora de fecha probable de parto y calendario prenatal en EE. UU.';
+const description = 'Calcule su semana de embarazo y las fechas estimadas de consultas, ecografías, análisis y vacunas según los calendarios del ACOG, los CDC y la OWH.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  inLanguage: 'es-US',
+  name: title,
+  url: `${SITE.url}/es/stage-2-pregnancy/tools/prenatal-timeline/`,
+  applicationCategory: 'HealthApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+}];
+---
+<BaseLayout locale="es" title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[
+    { name: 'Inicio', href: '/es/' },
+    { name: 'Etapa 2: Embarazo', href: '/es/stage-2-pregnancy/' },
+    { name: 'Calculadora del calendario prenatal', href: '/es/stage-2-pregnancy/tools/prenatal-timeline/' },
+  ]} />
+
+  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Herramienta de la etapa 2 · Sus datos se quedan en este navegador</p>
+    <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+    <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
+    <div class="mt-5"><Disclaimer compact /></div>
+
+    <div class="no-print mt-6 rounded-md border border-sand-200 bg-sand-100 p-5 dark:border-slate-700 dark:bg-slate-900">
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label for="calc-mode" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">Calcular a partir de</label>
+          <select id="calc-mode" class="mt-1.5 w-full rounded-md border border-sand-200 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
+            <option value="due">Fecha probable de parto (FPP)</option>
+            <option value="lmp">Primer día de la última menstruación (FUM)</option>
+          </select>
+        </div>
+        <div>
+          <label for="calc-date" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">Seleccione la fecha</label>
+          <input id="calc-date" type="date" class="mt-1.5 w-full rounded-md border border-sand-200 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100" />
+        </div>
+      </div>
+      <div class="mt-4 flex flex-wrap gap-3">
+        <button id="calc-btn" type="button" class="rounded-md bg-brand-600 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-700 dark:text-slate-950">
+          Crear mi calendario prenatal
+        </button>
+        <button type="button" onclick="window.print()" class="rounded-md border border-sand-200 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-sand-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100">
+          Imprimir / Guardar como PDF
+        </button>
+      </div>
+    </div>
+
+    <div id="timeline-summary" class="mt-6 hidden rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/60 p-5 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900"></div>
+
+    <div id="timeline-table-wrap" class="mt-6 hidden overflow-x-auto rounded-md border border-sand-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+      <table class="w-full border-collapse text-left text-sm">
+        <thead class="border-b border-sand-200 bg-sand-100 text-slate-700 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300">
+          <tr>
+            <th class="px-4 py-3 font-semibold">Semanas de embarazo</th>
+            <th class="px-4 py-3 font-semibold">Fechas estimadas</th>
+            <th class="px-4 py-3 font-semibold">Controles en EE. UU. (ACOG / CDC / OWH)</th>
+          </tr>
+        </thead>
+        <tbody id="timeline-body" class="divide-y divide-sand-200 dark:divide-slate-800"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const modeEl = document.getElementById('calc-mode');
+      const dateEl = document.getElementById('calc-date');
+      const btnEl = document.getElementById('calc-btn');
+      const sumEl = document.getElementById('timeline-summary');
+      const wrapEl = document.getElementById('timeline-table-wrap');
+      const bodyEl = document.getElementById('timeline-body');
+
+      // Default to ~20 weeks from today as an easy sample
+      const defDue = new Date(Date.now() + 140 * 86400000);
+      dateEl.value = localStorage.getItem('mg_es_s2_date') || defDue.toISOString().slice(0, 10);
+      modeEl.value = localStorage.getItem('mg_es_s2_mode') || 'due';
+
+      function addDays(base, days) {
+        const d = new Date(base.getTime() + days * 86400000);
+        return d;
+      }
+      function fmt(d) {
+        return d.toLocaleDateString('es-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+      }
+      function render() {
+        if (!dateEl.value) return;
+        localStorage.setItem('mg_es_s2_date', dateEl.value);
+        localStorage.setItem('mg_es_s2_mode', modeEl.value);
+
+        const parts = dateEl.value.split('-').map(Number);
+        const picked = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
+        const lmp = modeEl.value === 'lmp' ? picked : addDays(picked, -280);
+        const edd = addDays(lmp, 280);
+
+        const today = new Date();
+        const todayUtc = new Date(Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()));
+        const daysPreg = Math.floor((todayUtc - lmp) / 86400000);
+        const wks = Math.floor(daysPreg / 7);
+        const remDays = daysPreg % 7;
+
+        let statusText = '';
+        if (daysPreg >= 0 && daysPreg <= 294) {
+          const tri = wks < 14 ? 'Primer trimestre' : wks < 28 ? 'Segundo trimestre' : 'Tercer trimestre';
+          statusText = `Hoy está aproximadamente en la <strong>semana ${wks}, día ${remDays}</strong> (${tri}).`;
+        } else if (daysPreg < 0) {
+          statusText = 'El calendario seleccionado comienza en el futuro.';
+        } else {
+          statusText = 'Ya pasó la fecha probable de parto.';
+        }
+
+        sumEl.innerHTML = `<p class="text-sm text-slate-700 dark:text-slate-300">${statusText}</p><p class="mt-1 text-lg font-bold text-slate-900 dark:text-slate-50">Fecha probable de parto: ${fmt(edd)}</p><p class="mt-1 text-xs text-slate-600 dark:text-slate-400">Su obstetra o partera puede ajustar la fecha según los resultados de una ecografía temprana.</p>`;
+        sumEl.classList.remove('hidden');
+
+        const milestones = [
+          { w1: 8, w2: 10, label: 'Semanas 8–10', desc: 'Primera consulta prenatal. Análisis iniciales de sangre y orina, antecedentes médicos y confirmación de la fecha probable de parto (OWH / MedlinePlus).' },
+          { w1: 10, w2: 13, label: 'Semanas 10–13', desc: 'Detección genética opcional del primer trimestre mediante ADN libre circulante (NIPT desde la semana 10) o ecografía de translucencia nucal (NT). La biopsia de vellosidades coriónicas (CVS) es una opción diagnóstica (ACOG).' },
+          { w1: 15, w2: 22, label: 'Semanas 15–22', desc: 'Prueba cuádruple opcional del segundo trimestre (semanas 15–22) o amniocentesis (semanas 15–20) si está indicada (ACOG).' },
+          { w1: 18, w2: 22, label: 'Semanas 18–22', desc: 'Ecografía anatómica detallada para evaluar los órganos fetales, la ubicación de la placenta y el líquido amniótico (ACOG).' },
+          { w1: 24, w2: 28, label: 'Semanas 24–28', desc: 'Detección de diabetes gestacional con una prueba de glucosa de 1 hora. Si el valor es alto, se hace una prueba diagnóstica de 3 horas (ACOG).' },
+          { w1: 27, w2: 36, label: 'Semanas 27–36', desc: 'Vacuna Tdap (1 dosis en cada embarazo, idealmente al inicio del período de 27–36 semanas). Desde la semana 28, las consultas son cada 2 semanas (CDC / OWH).' },
+          { w1: 32, w2: 36, label: 'Semanas 32–36', desc: 'Vacuna materna estacional contra el VSR (Abrysvo) entre las semanas 32 0/7 y 36 6/7, de septiembre a enero en la mayor parte de EE. UU. continental (CDC).' },
+          { w1: 36, w2: 37, label: 'Semanas 36–37', desc: 'Prueba con hisopo para detectar estreptococos del grupo B (GBS) entre las semanas 36 0/7 y 37 6/7. Las consultas semanales comienzan en la semana 36 (ACOG / OWH).' },
+          { w1: 40, w2: 40, label: 'Semana 40', desc: 'Fecha probable de parto. Inscriba al bebé en el seguro de su empleador dentro de los 30 días del nacimiento o en el Mercado de Seguros Médicos dentro de los 60 días (DOL / HealthCare.gov).' }
+        ];
+
+        bodyEl.innerHTML = milestones.map((m) => {
+          const d1 = fmt(addDays(lmp, m.w1 * 7));
+          const d2 = m.w2 === m.w1 ? d1 : `${d1} – ${fmt(addDays(lmp, m.w2 * 7))}`;
+          return `<tr><td class="whitespace-nowrap px-4 py-3 font-semibold text-brand-700 dark:text-brand-300">${m.label}</td><td class="whitespace-nowrap px-4 py-3 text-slate-700 dark:text-slate-300">${d2}</td><td class="px-4 py-3 text-slate-700 dark:text-slate-300">${m.desc}</td></tr>`;
+        }).join('');
+        wrapEl.classList.remove('hidden');
+      }
+
+      btnEl.addEventListener('click', render);
+      render();
+    })();
+  </script>
+</BaseLayout>

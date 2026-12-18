@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Buscar" description="Busque en todas las guías de MaternalGuide.org. La búsqueda funciona en su navegador; nada de lo que escribe se envía a un servidor." locale="es">
+  <h1 class="font-serif text-3xl font-bold text-stone-900 dark:text-stone-50">Buscar guías</h1>
+  <p class="mt-2 text-stone-700 dark:text-stone-300">La búsqueda funciona en su dispositivo. Nada de lo que escribe se envía a ninguna parte.</p>
+  <p class="mt-1 text-sm text-stone-600 dark:text-stone-400">
+    ¿No encuentra lo que busca? Pruebe también la
+    <a class="underline" href="/search/" hreflang="en">búsqueda en inglés <span lang="en">(English)</span></a>.
+  </p>
+  <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+  <div id="search" class="mt-6"></div>
+  <noscript><p class="mt-4">La búsqueda necesita JavaScript. Puede ver <a class="underline" href="/es/stage-1-before-pregnancy/">todas las guías de la Etapa 1</a>.</p></noscript>
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (window.PagefindUI) {
+        new PagefindUI({ element: '#search', showSubResults: true, showImages: false });
+        var q = new URLSearchParams(location.search).get('q');
+        if (q) { var i = document.querySelector('#search input'); if (i) { i.value = q; i.dispatchEvent(new Event('input')); } }
+      }
+    });
+  </script>
+  <style is:global>
+    #search { --pagefind-ui-primary: #0f766e; --pagefind-ui-border-radius: 12px; --pagefind-ui-font: inherit; }
+    .dark #search { --pagefind-ui-primary: #5eead4; --pagefind-ui-text: #e7e5e4; --pagefind-ui-background: #1c1917; --pagefind-ui-border: #44403c; --pagefind-ui-tag: #292524; }
+  </style>
+</BaseLayout>

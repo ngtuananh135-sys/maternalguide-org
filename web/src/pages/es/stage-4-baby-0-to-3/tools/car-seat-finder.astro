@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import Disclaimer from '../../../../components/Disclaimer.astro';
+import { SITE } from '../../../../lib/site';
+
+const title = 'Selector de asiento para el auto y lista de seguridad en casa según la AAP (0–3 años)';
+const description = 'Consulte las recomendaciones de la AAP y los CDC para elegir entre un asiento orientado hacia atrás o hacia adelante con arnés de 5 puntos y revise la seguridad en casa.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  inLanguage: 'es-US',
+  name: title,
+  url: `${SITE.url}/es/stage-4-baby-0-to-3/tools/car-seat-finder/`,
+  applicationCategory: 'HealthApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+}];
+---
+<BaseLayout locale="es" title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[
+    { name: 'Inicio', href: '/es/' },
+    { name: 'Etapa 4: Bebés y niños pequeños (0–3 años)', href: '/es/stage-4-baby-0-to-3/' },
+    { name: 'Selector de asiento para el auto', href: '/es/stage-4-baby-0-to-3/tools/car-seat-finder/' },
+  ]} />
+
+  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Herramienta de la etapa 4 · Recomendaciones de seguridad de la AAP y los CDC</p>
+    <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+    <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
+    <div class="mt-5"><Disclaimer compact /></div>
+
+    <div class="no-print mt-6 rounded-md border border-sand-200 bg-sand-100 p-5 dark:border-slate-700 dark:bg-slate-900">
+      <div class="grid gap-4 sm:grid-cols-3">
+        <div>
+          <label for="cs-age" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">Edad (meses)</label>
+          <input id="cs-age" type="number" min="0" max="48" value="14" class="mt-1.5 w-full rounded-md border border-sand-200 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100" />
+        </div>
+        <div>
+          <label for="cs-wt" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">Peso (lb)</label>
+          <input id="cs-wt" type="number" min="4" max="65" value="22" class="mt-1.5 w-full rounded-md border border-sand-200 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100" />
+        </div>
+        <div>
+          <label for="cs-limit" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">¿Superó el límite para viajar mirando hacia atrás?</label>
+          <select id="cs-limit" class="mt-1.5 w-full rounded-md border border-sand-200 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
+            <option value="no">No (o no lo sé)</option>
+            <option value="yes">Sí (superó la estatura o el peso máximo del asiento)</option>
+          </select>
+        </div>
+      </div>
+      <div class="mt-4 flex flex-wrap gap-3">
+        <button id="cs-btn" type="button" class="rounded-md bg-brand-600 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-700 dark:text-slate-950">Consultar la orientación recomendada</button>
+        <button type="button" onclick="window.print()" class="rounded-md border border-sand-200 bg-white px-4 py-2 text-sm font-semibold text-slate-800 hover:bg-sand-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100">Imprimir / Guardar como PDF</button>
+      </div>
+    </div>
+
+    <div id="cs-result" class="mt-6 rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/60 p-5 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900"></div>
+
+    <div class="mt-6 rounded-md border border-sand-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+      <h2 class="text-lg font-bold text-slate-900 dark:text-slate-50">Medidas esenciales de seguridad en casa (0–3 años)</h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-slate-700 dark:text-slate-300">
+        <li><strong>Calentador de agua:</strong> Ajústelo a 120°F (49°C) o menos para evitar quemaduras.</li>
+        <li><strong>Prevención de ahogamientos:</strong> Mantenga al bebé al alcance de la mano en la bañera en todo momento. Rodee la piscina con una cerca de 4 lados y una puerta con pestillo automático.</li>
+        <li><strong>Productos tóxicos y pilas:</strong> Guarde bajo llave y fuera del alcance del niño medicamentos, cápsulas de detergente, limpiadores, pilas de botón e imanes.</li>
+        <li><strong>Vuelcos y escaleras:</strong> Fije las cómodas pesadas y los televisores a los montantes de la pared. Atornille barreras en la parte superior de las escaleras.</li>
+        <li><strong>Centro de Toxicología de EE. UU. (24/7):</strong> Guarde el <strong>1-800-222-1222</strong> en el teléfono de cada cuidador.</li>
+      </ul>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const ageEl = document.getElementById('cs-age');
+      const wtEl = document.getElementById('cs-wt');
+      const limEl = document.getElementById('cs-limit');
+      const resEl = document.getElementById('cs-result');
+
+      function update() {
+        const age = Number(ageEl.value || 0);
+        const wt = Number(wtEl.value || 0);
+        const outgrew = limEl.value === 'yes';
+
+        if (!outgrew || age < 24 || wt < 30) {
+          resEl.innerHTML = `
+            <p class="text-xs font-bold uppercase text-brand-700 dark:text-brand-300">Recomendación de la AAP y los CDC</p>
+            <h2 class="mt-1 text-xl font-bold text-slate-900 dark:text-slate-50">Mantenga el asiento orientado hacia atrás en la parte trasera del auto</h2>
+            <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Mantenga a su hijo mirando hacia atrás el mayor tiempo posible, hasta alcanzar la estatura o el peso máximo del asiento convertible en esa posición (a menudo 40–50 lb). Si usa un portabebés para el auto, cámbielo por un asiento convertible orientado hacia atrás cuando alcance el límite del portabebés.</p>
+          `;
+        } else {
+          resEl.innerHTML = `
+            <p class="text-xs font-bold uppercase text-brand-700 dark:text-brand-300">Recomendación de la AAP y los CDC</p>
+            <h2 class="mt-1 text-xl font-bold text-slate-900 dark:text-slate-50">Asiento orientado hacia adelante con arnés de 5 puntos y correa de anclaje superior</h2>
+            <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Cuando su hijo supere el límite de estatura o peso del asiento convertible orientado hacia atrás, use un asiento orientado hacia adelante con arnés de 5 puntos. Fije siempre la correa superior a su anclaje. Todos los niños deben viajar atrás hasta los 13 años.</p>
+          `;
+        }
+      }
+      document.getElementById('cs-btn').addEventListener('click', update);
+      ageEl.addEventListener('input', update);
+      wtEl.addEventListener('input', update);
+      limEl.addEventListener('change', update);
+      update();
+    })();
+  </script>
+</BaseLayout>

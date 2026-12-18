@@ -1,0 +1,142 @@
+{
+  "slug": "preconception-checklist",
+  "title": "Lista de preparación para el embarazo",
+  "description": "Adapte estos pasos a su situación para prepararse para el embarazo. Empiece por donde le convenga y lleve la lista a su próxima consulta.",
+  "last_verified": "2026-12-18",
+  "next_review_due": "2027-06-18",
+  "disclaimer_version": "1.0",
+  "sources": [
+    {
+      "id": "S1",
+      "label": "CDC",
+      "title": "Planificación del embarazo",
+      "url": "https://www.cdc.gov/pregnancy/about/index.html"
+    },
+    {
+      "id": "S2",
+      "label": "CDC",
+      "title": "Antecedentes familiares de salud y embarazo",
+      "url": "https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-pregnancy.html"
+    },
+    {
+      "id": "S3",
+      "label": "CDC",
+      "title": "Medicamentos y embarazo",
+      "url": "https://www.cdc.gov/medicine-and-pregnancy/about/index.html"
+    },
+    {
+      "id": "S4",
+      "label": "CDC",
+      "title": "Embarazo y vacunas",
+      "url": "https://www.cdc.gov/vaccine-safety/about/pregnancy.html"
+    },
+    {
+      "id": "S5",
+      "label": "CDC",
+      "title": "Información sobre el ácido fólico",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html"
+    },
+    {
+      "id": "S6",
+      "label": "HealthCare.gov",
+      "title": "Cobertura médica antes y durante el embarazo",
+      "url": "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/"
+    },
+    {
+      "id": "S7",
+      "label": "CDC",
+      "title": "Pautas de vacunación durante el embarazo",
+      "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html"
+    }
+  ],
+  "groups": [
+    {
+      "id": "12m",
+      "title": "12 meses antes",
+      "subtitle": "Reúna sus documentos",
+      "items": [
+        {
+          "id": "visit",
+          "text": "Programe una consulta para hablar sobre su salud y sus planes de embarazo.",
+          "source": "S1"
+        },
+        {
+          "id": "family",
+          "text": "Reúna los antecedentes médicos de ambas familias y anote preguntas sobre asesoramiento genético.",
+          "source": "S2"
+        },
+        {
+          "id": "coverage",
+          "text": "Consulte la cobertura de maternidad y las fechas de inscripción de su plan de salud.",
+          "source": "S6"
+        }
+      ]
+    },
+    {
+      "id": "6m",
+      "title": "6 meses antes",
+      "subtitle": "Revise su salud con un profesional",
+      "items": [
+        {
+          "id": "conditions",
+          "text": "Prepare con su profesional de salud un plan de atención para cualquier afección crónica.",
+          "source": "S1"
+        },
+        {
+          "id": "meds",
+          "text": "Haga una lista de sus medicamentos, vitaminas y suplementos. Consulte antes de empezar o dejar de tomar cualquier medicamento.",
+          "source": "S3"
+        },
+        {
+          "id": "vaccines",
+          "text": "Lleve su registro de vacunas y pregunte cuáles necesita antes del embarazo.",
+          "source": "S4"
+        }
+      ]
+    },
+    {
+      "id": "3m",
+      "title": "3 meses antes",
+      "subtitle": "Prepare su rutina diaria",
+      "items": [
+        {
+          "id": "folate",
+          "text": "Pregunte qué dosis de ácido fólico necesita y cuándo empezar a tomarla.",
+          "source": "S5"
+        },
+        {
+          "id": "exposure",
+          "text": "Identifique posibles exposiciones a sustancias químicas en casa o en el trabajo y consulte cómo reducirlas.",
+          "source": "S1"
+        },
+        {
+          "id": "support",
+          "text": "Busque a quién acudir si necesita apoyo de salud mental o ayuda para dejar el tabaco o el alcohol.",
+          "source": "S1"
+        }
+      ]
+    },
+    {
+      "id": "1m",
+      "title": "1 mes antes",
+      "subtitle": "Confirme su plan",
+      "items": [
+        {
+          "id": "timing",
+          "text": "Si recibió la vacuna triple viral (MMR) o contra la varicela, confirme cuándo puede empezar a intentar quedar embarazada.",
+          "source": "S7"
+        },
+        {
+          "id": "routine",
+          "text": "Verifique que su rutina diaria de ácido fólico coincida con el plan acordado.",
+          "source": "S5"
+        },
+        {
+          "id": "next-visit",
+          "text": "Anote sus preguntas pendientes y confirme a quién llamar cuando quede embarazada.",
+          "source": "S1"
+        }
+      ]
+    }
+  ]
+}

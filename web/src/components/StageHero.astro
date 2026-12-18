@@ -1,14 +1,17 @@
 ---
-import { stageById } from '../lib/site';
+import { type Locale, localeFromPath } from '../lib/i18n';
+import { localizedStage } from '../lib/i18n-site';
 
 interface Props {
   stageId: string;
   title: string;
   description: string;
+  locale?: Locale;
 }
 
 const { stageId, title, description } = Astro.props;
-const stage = stageById(stageId)!;
+const locale: Locale = Astro.props.locale ?? localeFromPath(Astro.url.pathname);
+const stage = localizedStage(stageId, locale)!;
 ---
 <section class="mt-4 overflow-hidden rounded-3xl border border-sand-200 bg-white shadow-xs dark:border-stone-700/80 dark:bg-stone-900">
   <div class:list={['h-1.5 w-full', stage.accentBar]} aria-hidden="true"></div>

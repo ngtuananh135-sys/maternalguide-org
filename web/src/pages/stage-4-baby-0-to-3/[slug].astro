@@ -8,11 +8,16 @@ import ProviderQuestions from '../../components/ProviderQuestions.astro';
 
 export async function getStaticPaths() {
   const guides = await getCollection('guides', (e) => e.data.stage === 'stage-4');
-  return guides.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+  // A Spanish version with the same slug turns on hreflang alternates.
+  const esSlugs = new Set((await getCollection('guidesEs', (e) => e.data.stage === 'stage-4')).map((e) => e.data.slug));
+  return guides.map((entry) => ({
+    params: { slug: entry.data.slug },
+    props: { entry, hasAlternate: esSlugs.has(entry.data.slug) },
+  }));
 }
-const { entry } = Astro.props;
+const { entry, hasAlternate } = Astro.props;
 const { Content } = await render(entry);
 ---
-<ArticleLayout entry={entry}>
+<ArticleLayout entry={entry} locale="en" hasAlternate={hasAlternate}>
   <Content components={{ AtAGlance, RedFlags, Callout, ProviderQuestions }} />
 </ArticleLayout>

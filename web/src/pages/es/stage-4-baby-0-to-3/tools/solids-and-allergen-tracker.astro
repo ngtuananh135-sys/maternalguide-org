@@ -1,0 +1,125 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import Disclaimer from '../../../../components/Disclaimer.astro';
+import { SITE } from '../../../../lib/site';
+
+const title = 'Registro de primeros sólidos y 9 alérgenos principales (de 6 a 12 meses en adelante)';
+const description = 'Registre la introducción segura de los 9 alérgenos principales según la FDA y la AAP, los alimentos ricos en hierro y las nuevas texturas. Los datos se guardan solo en este navegador.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  inLanguage: 'es-US',
+  name: title,
+  url: `${SITE.url}/es/stage-4-baby-0-to-3/tools/solids-and-allergen-tracker/`,
+  applicationCategory: 'HealthApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+}];
+---
+<BaseLayout locale="es" title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[
+    { name: 'Inicio', href: '/es/' },
+    { name: 'Etapa 4: Bebés y niños pequeños (0–3 años)', href: '/es/stage-4-baby-0-to-3/' },
+    { name: 'Registro de sólidos y alérgenos', href: '/es/stage-4-baby-0-to-3/tools/solids-and-allergen-tracker/' },
+  ]} />
+
+  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Herramienta de la etapa 4 · Nutrición infantil según los CDC y la AAP</p>
+    <h1 class="mt-2 font-serif text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+    <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
+    <div class="mt-5"><Disclaimer compact /></div>
+
+    <div class="mt-6 rounded-2xl border border-red-200 border-l-4 border-l-red-700 bg-red-50/70 p-4 text-sm text-red-950 dark:border-red-800 dark:bg-red-950/40 dark:text-red-100">
+      <strong>Seguridad antes de los 12 meses:</strong> <strong>NADA de miel</strong> (cruda o cocida, por el riesgo de botulismo infantil). Antes de los 12 meses, nunca ofrezca frutos secos enteros, pegotes de crema de maní, uvas enteras ni leche de vaca como bebida principal. Diluya siempre las cremas de frutos secos con agua tibia, leche materna, fórmula o puré.
+    </div>
+
+    <div class="no-print mt-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-sand-200 bg-sand-50 p-4 dark:border-slate-700 dark:bg-slate-900">
+      <p id="sa-progress" class="text-sm font-semibold text-slate-800 dark:text-slate-100"></p>
+      <div class="flex gap-2">
+        <button type="button" id="sa-reset" class="btn-secondary text-xs">Restablecer</button>
+        <button type="button" onclick="window.print()" class="btn-primary text-xs">Imprimir / Guardar como PDF</button>
+      </div>
+    </div>
+
+    <h2 class="mt-8 font-serif text-2xl font-bold text-slate-900 dark:text-slate-50">Los 9 alérgenos principales en EE. UU. y cómo ofrecerlos al bebé</h2>
+    <p class="mt-1 text-sm text-slate-600 dark:text-slate-400">Introduzca un solo alérgeno nuevo a la vez durante el día y observe si aparecen ronchas, hinchazón o vómitos. Si su bebé tiene eccema grave, consulte primero al pediatra.</p>
+    <div id="sa-allergens" class="mt-4 space-y-2.5"></div>
+
+    <h2 class="mt-8 font-serif text-2xl font-bold text-slate-900 dark:text-slate-50">Alimentación y texturas</h2>
+    <div id="sa-checks" class="mt-4 space-y-2.5"></div>
+
+    <div class="mt-6 flex flex-wrap gap-3 text-sm">
+      <a href="/stage-4-baby-0-to-3/feeding-solids-and-allergens/" class="font-semibold text-brand-700 underline dark:text-brand-300">Leer la guía sobre primeros sólidos y alérgenos →</a>
+      <a href="/stage-4-baby-0-to-3/choking-hazards-and-safe-food-prep-0-to-3/" class="font-semibold text-brand-700 underline dark:text-brand-300">Leer sobre riesgos de atragantamiento y preparación segura →</a>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const KEY = 'mg_es_s4_solids_allergens_v1';
+      let state = {};
+      try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+
+      const allergens = [
+        { id: 'peanut', name: 'Maní (cacahuate)', safe: 'Crema de maní suave diluida con agua tibia o puré, o bocaditos inflados de maní (nunca maní entero ni cucharadas espesas)' },
+        { id: 'egg', name: 'Huevo', safe: 'Huevo revuelto bien cocido y machacado o tiras de tortilla de huevo' },
+        { id: 'dairy', name: 'Lácteos de leche de vaca (desde los 6 meses)', safe: 'Yogur natural de leche entera o queso pasteurizado rallado (espere hasta los 12 meses para ofrecer leche entera como bebida)' },
+        { id: 'treenut', name: 'Frutos secos de árbol (almendra, anacardo, nuez)', safe: 'Crema suave de frutos secos diluida en avena o puré' },
+        { id: 'soy', name: 'Soya', safe: 'Cubitos de tofu blando o edamame machacado' },
+        { id: 'wheat', name: 'Trigo', safe: 'Cereal infantil de trigo fortificado con hierro, pasta blanda o tiras de pan tostado' },
+        { id: 'sesame', name: 'Sésamo (ajonjolí)', safe: 'Tahini diluido o hummus suave' },
+        { id: 'fish', name: 'Pescado con poco mercurio', safe: 'Salmón, bacalao o sardinas cocidos y desmenuzados, sin espinas' },
+        { id: 'shellfish', name: 'Mariscos', safe: 'Camarón o cangrejo bien cocido y finamente picado' },
+      ];
+
+      const checks = [
+        { id: 'readiness', text: 'Señales de preparación (alrededor de 6 meses): se sienta con poco apoyo, mantiene la cabeza firme y se lleva comida a la boca' },
+        { id: 'iron', text: 'Se ofrecen a diario alimentos ricos en hierro (cereal fortificado, lentejas, frijoles, carnes blandas o en puré)' },
+        { id: 'water', text: 'Empieza a practicar con un vaso abierto o con popote alrededor de los 6 meses, con sorbitos de agua sola' },
+        { id: 'pincer', text: 'Entre los 8 y 10 meses, al desarrollar el agarre de pinza, prueba trocitos blandos del tamaño de un chícharo' },
+        { id: 'choking', text: 'Uvas, tomates cherry y salchichas cortados en cuartos a lo largo. Zanahorias y manzanas cocidas al vapor hasta que estén blandas' },
+        { id: 'milk12', text: 'A los 12 meses: cambio a leche entera de vaca (máximo de 16–24 oz al día) o leche de soya fortificada sin azúcar' },
+      ];
+
+      const aEl = document.getElementById('sa-allergens');
+      const cEl = document.getElementById('sa-checks');
+      const pEl = document.getElementById('sa-progress');
+
+      function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
+      function render() {
+        const doneA = allergens.filter((x) => state['a_' + x.id]).length;
+        const doneC = checks.filter((x) => state['c_' + x.id]).length;
+        pEl.textContent = `Alérgenos probados: ${doneA}/${allergens.length} · Preparación y texturas: ${doneC}/${checks.length}`;
+
+        aEl.innerHTML = allergens.map((a) => `
+          <label class="flex items-start gap-3 rounded-xl border border-sand-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900">
+            <input type="checkbox" data-k="a_${a.id}" ${state['a_' + a.id] ? 'checked' : ''} class="mt-1 h-4 w-4 rounded text-brand-600" />
+            <span class="text-sm"><strong class="text-slate-900 dark:text-slate-50">${a.name}:</strong> <span class="text-slate-700 dark:text-slate-300">${a.safe}</span></span>
+          </label>
+        `).join('');
+
+        cEl.innerHTML = checks.map((c) => `
+          <label class="flex items-start gap-3 rounded-xl border border-sand-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900">
+            <input type="checkbox" data-k="c_${c.id}" ${state['c_' + c.id] ? 'checked' : ''} class="mt-1 h-4 w-4 rounded text-brand-600" />
+            <span class="text-sm text-slate-800 dark:text-slate-200">${c.text}</span>
+          </label>
+        `).join('');
+      }
+
+      document.addEventListener('change', (e) => {
+        const k = e.target && e.target.getAttribute && e.target.getAttribute('data-k');
+        if (!k) return;
+        state[k] = e.target.checked;
+        save();
+        render();
+      });
+      document.getElementById('sa-reset').addEventListener('click', () => {
+        state = {};
+        save();
+        render();
+      });
+      render();
+    })();
+  </script>
+</BaseLayout>

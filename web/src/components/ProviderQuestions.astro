@@ -1,10 +1,12 @@
 ---
+import { localeFromPath, t } from '../lib/i18n';
 interface Props { title?: string }
-const { title = 'Questions to Ask Your Provider' } = Astro.props;
+const locale = localeFromPath(Astro.url.pathname);
+const { title = t(locale, 'article.providerQuestions') } = Astro.props;
 ---
 <section aria-labelledby="provider-questions" class="not-prose my-10 rounded-2xl border border-sand-200 bg-sand-100 p-6 dark:border-stone-700 dark:bg-stone-900">
   <h2 id="provider-questions" class="font-serif text-xl font-semibold text-stone-900 dark:text-stone-100">{title}</h2>
-  <p class="mt-1 text-sm text-stone-600 dark:text-stone-400">Print this page or save it to your phone to bring to your visit.</p>
+  <p class="mt-1 text-sm text-stone-600 dark:text-stone-400">{t(locale, 'article.providerQuestionsHint')}</p>
   <div class="mt-3 leading-relaxed [&_li]:mt-2 [&_ol]:list-decimal [&_ol]:pl-6 [&_ul]:list-decimal [&_ul]:pl-6 [&_li::marker]:font-semibold [&_li::marker]:text-brand-700">
     <slot />
   </div>

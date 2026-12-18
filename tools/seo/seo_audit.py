@@ -18,7 +18,7 @@ import gsc_ingest
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "validators"))
-from articles import split_article, grade_level, inspect_body
+from articles import split_article, grade_level, inspect_body, words_per_sentence
 from check_build import reject_constant
 
 SITE = "https://maternalguide.org"
@@ -30,6 +30,8 @@ class Page(HTMLParser):
     def __init__(self, path, html):
         super().__init__()
         self.path = path
+        self.spanish = path.startswith("/es/")
+        self.alternates = []
         self.meta = {}
         self.titles, self.canonicals, self.headings = [], [], []
         self.hrefs, self.assets, self.blocks = set(), set(), []
@@ -45,8 +47,8 @@ class Page(HTMLParser):
         self.title = self.titles[0].strip() if self.titles else ""
         self.description = self.meta.get("description", "")
         self.guide = (self.meta.get("og:type") == "article" or
-                      bool(re.match(r"^/(?:guides?|stage-\d[^/]*)/[^/]+/$", path))
-                      or path.startswith("/guides/"))
+                      bool(re.match(r"^/(?:es/)?(?:guides?|stage-\d[^/]*)/[^/]+/$", path))
+                      or path.startswith(("/guides/", "/es/guides/")))
 
     def handle_starttag(self, tag, attrs):
         a = {k: (v or "").strip() for k, v in attrs}
@@ -66,6 +68,8 @@ class Page(HTMLParser):
             self.meta[a.get("property") or a.get("name")] = a.get("content", "")
         if tag == "link":
             rel = a.get("rel", "").lower().split()
+            if "alternate" in rel and "hreflang" in a:
+                self.alternates.append((a["hreflang"].lower(), a.get("href", "")))
             if "canonical" in rel:
                 self.canonicals.append(a.get("href"))
             if "stylesheet" in rel or "icon" in rel:
@@ -103,6 +107,10 @@ def local(path, href):
         return "/invalid-url/"
 
 
+def route(path):
+    return path[3:] if path.startswith("/es/") else path
+
+
 def technical(pages, files, dist, r):
     error, warn = r["errors"].append, r["warnings"].append
     for name, root in [("sitemap-index.xml", "sitemapindex"), ("sitemap-0.xml", "urlset")]:
@@ -127,8 +135,20 @@ def technical(pages, files, dist, r):
         error("Missing 404.html")
     seen = {}
     for path, p in pages.items():
-        if not re.fullmatch(r"en(?:-[A-Za-z]{2})?", p.lang or "", re.I):
+        if p.spanish:
+            if p.lang != "es-US":
+                error(f"{path} expected es-US html lang")
+        elif not re.fullmatch(r"en(?:-[A-Za-z]{2})?", p.lang or "", re.I):
             warn(f"{path} expected English html lang")
+        languages = set()
+        for lang, href in p.alternates:
+            target = local(path, href)
+            if (not href or target not in pages or href != SITE + target
+                    or lang in languages or lang not in {"en", "en-us", "es", "es-us", "x-default"}
+                    or (lang != "x-default" and route(target) != route(path))
+                    or (lang != "x-default" and lang.startswith("es") != target.startswith("/es/"))):
+                error(f"{path} invalid hreflang {lang} -> {href}")
+            languages.add(lang)
         canonical = SITE + path
         if p.canonicals != [canonical] and not (path == "/404.html" and p.canonicals == [SITE + "/404/"]):
             error(f"{path} expected one canonical {canonical}")
@@ -138,7 +158,7 @@ def technical(pages, files, dist, r):
             if not p.meta.get(key):
                 error(f"{path} missing {key}")
         for key, value in (("title", p.title), ("description", p.description)):
-            token = key, " ".join(value.lower().split())
+            token = p.spanish, key, " ".join(value.lower().split())
             if value and token in seen:
                 warn(f"{path} duplicate {key} with {seen[token]}")
             seen[token] = path
@@ -209,6 +229,7 @@ def schema(pages, r):
 def onpage(pages, content, r):
     warn = r["warnings"].append
     r["grades"] = {}
+    r["words_per_sentence"] = {}
     for path, p in pages.items():
         for key, n, low, high in [("title", len(p.title), 25, 70),
                                   ("description", len(p.description), 80, 170)]:
@@ -225,10 +246,17 @@ def onpage(pages, content, r):
     for file in sorted(content.rglob("*.mdx")):
         try:
             meta, body, line = split_article(file.read_text(encoding="utf-8-sig"))
-            grade = grade_level(inspect_body(body, line).prose)
-            r["grades"][file.as_posix()] = grade
-            if grade is not None and grade > 10:
-                warn(f"{file} readability grade {grade}")
+            prose = inspect_body(body, line).prose
+            if file.relative_to(content).parts[0] == "es":
+                average = words_per_sentence(prose)
+                r["words_per_sentence"][file.as_posix()] = average
+                if average is not None and average > 25:
+                    warn(f"{file} readability {average} words per sentence")
+            else:
+                grade = grade_level(prose)
+                r["grades"][file.as_posix()] = grade
+                if grade is not None and grade > 10:
+                    warn(f"{file} readability grade {grade}")
             due = date.fromisoformat(str(meta.get("next_review_due") if isinstance(meta, dict) else None))
             days = (due - date.today()).days
             if days <= 30:
@@ -303,8 +331,8 @@ def links(pages, edges, context, r):
 
 def cluster(pages, edges, r):
     guides = {s: tokens(p) for s, p in pages.items() if p.guide}
-    r["stages"] = dict(Counter(s.split("/")[1] for s in guides))
-    r["hubs"] = {s: len(edges[s] & guides.keys()) for s in pages if s.startswith("/hubs/")}
+    r["stages"] = dict(Counter(s.strip("/").rsplit("/", 1)[0] for s in guides))
+    r["hubs"] = {s: len(edges[s] & guides.keys()) for s in pages if route(s).startswith("/hubs/")}
     r["tools"] = {s: sum(s in edges[g] for g in guides) for s in pages if "/tools/" in s}
     covered = set().union(*(edges[s] for s in r["hubs"]))
     for stage in r["stages"]:
@@ -314,6 +342,8 @@ def cluster(pages, edges, r):
         if not any(edges[g].intersection(r["tools"]) for g in group):
             r["warnings"].append(f"{stage} no guide-to-tool links")
     for a, b in combinations(guides, 2):
+        if pages[a].spanish != pages[b].spanish:
+            continue
         score = len(guides[a] & guides[b]) / max(1, len(guides[a] | guides[b]))
         if score >= .55:
             r["warnings"].append(f"Possible cannibalization {score:.2f} {a} and {b}")
@@ -355,7 +385,8 @@ def audit(args, selected):
         except (ValueError, OSError, csv.Error) as exc:
             g["errors"].append(str(exc))
     counts = dict(html=len(pages), guides=sum(p.guide for p in pages.values()),
-                  mdx=len(results["onpage"].get("grades", {})), gsc_rows=results["gsc"].get("rows", 0))
+                  mdx=sum(len(results["onpage"].get(k, {})) for k in ("grades", "words_per_sentence")),
+                  gsc_rows=results["gsc"].get("rows", 0))
     return dict(timestamp=datetime.now(timezone.utc).isoformat(), counts=counts, modules=results)
 
 

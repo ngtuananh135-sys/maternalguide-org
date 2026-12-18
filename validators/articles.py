@@ -42,13 +42,18 @@ CLAIM = re.compile(
     r"recommend\w*|contraindicated|safe|unsafe|risk|dose|dosage|"
     r"vaccinat\w*|seek care|call your|can cause|can prevent)\b", re.I
 )
+SPANISH_CLAIM = re.compile(
+    r"\b(?:debe[ns]?|evit[ae]r?|nunca|recomienda[n]?|riesgos?|dosis|"
+    r"contraindicad[oa]s?|puede causar|busque atención|llame al)\b", re.I
+)
 SECTIONS = {
-    "At a Glance": r"\bat a glance\b",
+    "At a Glance": r"\b(?:at a glance|en resumen|resumen rápido|de un vistazo)\b",
     "When to Talk to a Doctor / Red Flags": (
+        r"\b(?:señales de alerta|signos de alarma|cuándo (?:hablar con|consultar a|llamar a) (?:un |su |tu )?médico)\b|"
         r"\bred flags\b|\bwhen to (?:talk to|call|contact|see) (?:a |your )?"
         r"(?:doctor|provider)\b|\bwhen to seek (?:urgent |medical )?care\b"
     ),
-    "Official Sources": r"\bofficial sources\b",
+    "Official Sources": r"\b(?:official sources|fuentes oficiales)\b",
 }
 COMPONENT_HEADINGS = {
     "AtAGlance": "At a Glance",
@@ -66,9 +71,18 @@ def layout_has_sources(root):
         return False
     template = COMMENTS.sub("", layout.read_text(encoding="utf-8"))
     component = COMMENTS.sub("", log.read_text(encoding="utf-8"))
+    i18n = web / "lib/i18n.ts"
+    i18n_text = i18n.read_text(encoding="utf-8") if i18n.is_file() else ""
+    has_heading = bool(
+        re.search(r"<h[1-6]\b[^>]*>\s*Official Sources\b", component, re.I)
+        or (
+            re.search(r"<h[1-6]\b[^>]*>[^<]*(?:sources\.heading|article\.sourcesLog)[^<]*</h[1-6]>", component)
+            and re.search(r"Official Sources", i18n_text, re.I)
+        )
+    )
     return bool(
         re.search(r"<SourcesLog\b[^>]*\bsources=\{fm\.sources\}", template)
-        and re.search(r"<h[1-6]\b[^>]*>\s*Official Sources\b", component, re.I)
+        and has_heading
     )
 
 
@@ -94,6 +108,14 @@ def grade_level(paragraphs):
     return round(0.39 * words / sentences + 11.8 * total_syllables / words - 15.59, 2)
 
 
+def words_per_sentence(paragraphs):
+    counts = [len(re.findall(r"[^\W_]+(?:[.,]\d+)*", sentence))
+              for paragraph in paragraphs
+              for sentence in re.split(r"[.!?]+(?:\s+|$)", paragraph)]
+    counts = [n for n in counts if n]
+    return round(sum(counts) / len(counts), 2) if counts else None
+
+
 @dataclass
 class ArticleBody:
     headings: list = field(default_factory=list)
@@ -101,6 +123,7 @@ class ArticleBody:
     uncited: list = field(default_factory=list)
     prose: list = field(default_factory=list)
     links: list = field(default_factory=list)
+    spanish: bool = False
 
     def inspect_block(self, text, line, *, table=False, heading=False, references=False):
         for source_id in CITATION.findall(text):
@@ -116,13 +139,14 @@ class ArticleBody:
             sentence = sentence.strip()
             if sentence.endswith(("?", ":")):
                 continue
-            if CLAIM.search(sentence) and not CITATION.search(sentence):
+            claim = CLAIM.search(sentence) or (self.spanish and SPANISH_CLAIM.search(sentence))
+            if claim and not CITATION.search(sentence):
                 self.uncited.append((line, shorten(sentence, width=160)))
         if not table:
             self.prose.append(CITATION.sub("", text))
 
 
-def inspect_body(body, first_line):
+def inspect_body(body, first_line, *, spanish=False):
     body = COMMENTS.sub(lambda m: "\n" * m[0].count("\n"), body)
     body = re.sub(r"(?im)^[ \t]*(?:import|export)\s+.*$", "", body)
     body = re.sub(r"(?i)<h([1-6])\b[^>]*>(.*?)</h\1>", r"## \2", body)
@@ -132,7 +156,7 @@ def inspect_body(body, first_line):
         body,
     )
     body = TAG.sub(lambda m: "\n" * m[0].count("\n"), body)
-    result = ArticleBody()
+    result = ArticleBody(spanish=spanish)
     references = False
     row = None
     tokens = MARKDOWN.parse(body)

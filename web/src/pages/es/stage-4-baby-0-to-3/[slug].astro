@@ -1,0 +1,25 @@
+---
+// US Spanish (es-US) guides from content/es/stage-4/*.mdx.
+// With no Spanish guides yet, getStaticPaths() returns [] and nothing is built.
+import { getCollection, render } from 'astro:content';
+import ArticleLayout from '../../../layouts/ArticleLayout.astro';
+import AtAGlance from '../../../components/AtAGlance.astro';
+import RedFlags from '../../../components/RedFlags.astro';
+import Callout from '../../../components/Callout.astro';
+import ProviderQuestions from '../../../components/ProviderQuestions.astro';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guidesEs', (e) => e.data.stage === 'stage-4');
+  if (guides.length === 0) return [];
+  const enSlugs = new Set((await getCollection('guides', (e) => e.data.stage === 'stage-4')).map((e) => e.data.slug));
+  return guides.map((entry) => ({
+    params: { slug: entry.data.slug },
+    props: { entry, hasAlternate: enSlugs.has(entry.data.slug) },
+  }));
+}
+const { entry, hasAlternate } = Astro.props;
+const { Content } = await render(entry);
+---
+<ArticleLayout entry={entry} locale="es" hasAlternate={hasAlternate}>
+  <Content components={{ AtAGlance, RedFlags, Callout, ProviderQuestions }} />
+</ArticleLayout>
