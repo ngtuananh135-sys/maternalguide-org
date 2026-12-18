@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T06:14:14.965530+00:00",
+  "generated_at": "2026-12-18T10:02:26.740768+00:00",
   "scope": "site",
   "status": "PASS",
   "summary": {
-    "files": 8,
+    "files": 12,
     "evidence_packs": 5,
-    "articles": 1,
+    "articles": 5,
     "unique_urls": 39,
     "errors": 0,
     "warnings": 0
@@ -46,6 +46,55 @@
       "verified_claims": 5,
       "red_flags": 2
     },
+    "content/stage-1/genetic-carrier-screening.mdx": {
+      "flesch_kincaid_grade": 8.92,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-genetic-carrier-screening",
+      "sources": 3
+    },
+    "content/stage-1/nutrition-and-medications.mdx": {
+      "flesch_kincaid_grade": 8.21,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-nutrition-and-medications",
+      "sources": 5
+    },
+    "content/stage-1/preconception-checkup.mdx": {
+      "flesch_kincaid_grade": 7.75,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-preconception-checkup",
+      "sources": 4
+    },
+    "content/stage-1/us-maternity-insurance.mdx": {
+      "flesch_kincaid_grade": 8.06,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s1-us-maternity-insurance",
+      "sources": 5
+    },
     "content/stage-1/vaccines-before-pregnancy.mdx": {
       "flesch_kincaid_grade": 7.63,
       "citations": [
@@ -79,11 +128,11 @@
   "links": {
     "https://medlineplus.gov/genetics/understanding/testing/uses/": {
       "status": 200,
-      "cached": false
+      "cached": true
     },
     "https://medlineplus.gov/preconceptioncare.html": {
       "status": 200,
-      "cached": false
+      "cached": true
     },
     "https://webapps.dol.gov/elaws/ebsa/health/67.asp": {
       "status": 200,
@@ -91,11 +140,11 @@
     },
     "https://womenshealth.gov/pregnancy/you-get-pregnant/preconception-health": {
       "status": 200,
-      "cached": false
+      "cached": true
     },
     "https://www.acog.org/womens-health/faqs/carrier-screening": {
       "status": 200,
-      "cached": false
+      "cached": true
     },
     "https://www.cdc.gov/chickenpox/hcp/clinical-guidance/index.html": {
       "status": 200,
@@ -155,7 +204,7 @@
     },
     "https://www.cdc.gov/std/treatment-guidelines/pregnant.htm": {
       "status": 200,
-      "cached": false
+      "cached": true
     },
     "https://www.cdc.gov/vaccine-safety/about/pregnancy.html": {
       "status": 200,
@@ -183,7 +232,7 @@
     },
     "https://www.fda.gov/food/consumers/questions-answers-fdaepa-advice-about-eating-fish-those-who-might-become-or-are-pregnant-or": {
       "status": 200,
-      "cached": false
+      "cached": true
     },
     "https://www.healthcare.gov/choose-a-plan/plan-types/": {
       "status": 200,
@@ -195,7 +244,7 @@
     },
     "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/": {
       "status": 200,
-      "cached": false
+      "cached": true
     },
     "https://www.healthcare.gov/glossary/preauthorization/": {
       "status": 200,
@@ -207,7 +256,7 @@
     },
     "https://www.healthcare.gov/medicaid-chip/": {
       "status": 200,
-      "cached": false
+      "cached": true
     },
     "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/": {
       "status": 200,
@@ -215,7 +264,7 @@
     },
     "https://www.irs.gov/publications/p502": {
       "status": 200,
-      "cached": false
+      "cached": true
     },
     "https://www.irs.gov/publications/p969": {
       "status": 200,
@@ -223,7 +272,7 @@
     },
     "https://www.medicaid.gov/medicaid/quality-of-care/quality-improvement/maternal-infant-health-care-quality/postpartum-care": {
       "status": 200,
-      "cached": false
+      "cached": true
     },
     "https://www.ncbi.nlm.nih.gov/books/NBK583013/": {
       "status": 200,
@@ -231,7 +280,7 @@
     },
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication": {
       "status": 200,
-      "cached": false
+      "cached": true
     }
   }
 }
