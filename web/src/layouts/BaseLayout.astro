@@ -62,6 +62,7 @@ const alternateHref = alternates?.[otherLocale];
       href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <noscript><style is:inline>@media (max-width: 1023px) { #site-menu { display: block; } [data-menu-toggle] { display: none; } }</style></noscript>
     <script is:inline>
       (function () {
         try {
@@ -108,5 +109,17 @@ const alternateHref = alternates?.[otherLocale];
     <Footer locale={locale} />
     <CookieConsent />
     <EngagementTracker />
+    <script>
+      // Show the "swipe" hint only on tables that are really wider than the screen.
+      const boxes = document.querySelectorAll<HTMLElement>('.table-scroll');
+      const sync = (box: HTMLElement) => {
+        const wide = box.scrollWidth > box.clientWidth + 2;
+        box.parentElement!.toggleAttribute('data-wide', wide);
+        if (wide) box.tabIndex = 0;
+        else box.removeAttribute('tabindex');
+      };
+      const observer = new ResizeObserver((entries) => entries.forEach((e) => sync(e.target as HTMLElement)));
+      boxes.forEach((box) => observer.observe(box));
+    </script>
   </body>
 </html>

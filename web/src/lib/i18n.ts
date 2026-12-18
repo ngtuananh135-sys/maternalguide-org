@@ -61,6 +61,7 @@ const en = {
   // Navigation
   'nav.skip': 'Skip to content',
   'nav.main': 'Main',
+  'nav.menu': 'Menu',
   'nav.home': 'Home',
   'nav.stage1': 'Before Pregnancy',
   'nav.stage2': 'Pregnancy',
@@ -148,6 +149,7 @@ const es: Record<UIKey, string> = {
   // Navegación
   'nav.skip': 'Saltar al contenido',
   'nav.main': 'Principal',
+  'nav.menu': 'Menú',
   'nav.home': 'Inicio',
   'nav.stage1': 'Antes del embarazo',
   'nav.stage2': 'Embarazo',

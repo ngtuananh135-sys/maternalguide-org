@@ -12,6 +12,8 @@
   --color-brand-100: #d5e8f6;
   --color-brand-200: #a6cdec;
   --color-brand-300: #64a8df;
+  --color-brand-400: #4597d3;
+  --color-brand-500: #1f79bd;
   --color-brand-600: #005ea2;
   --color-brand-700: #00477a;
   --color-brand-800: #003862;
@@ -38,7 +40,7 @@
 }
 
 html {
-  scroll-padding-top: 5.5rem;
+  scroll-padding-top: 9.5rem;
   scroll-behavior: smooth;
 }
 
@@ -292,9 +294,60 @@ a:hover > .arrow-glide {
 .dark .prose a.cite { color: var(--color-brand-300); }
 .prose a.cite:hover { text-decoration: underline; }
 
-/* Tables scroll on small screens */
-.prose table { display: block; overflow-x: auto; font-size: 0.95em; }
-.prose thead th { white-space: nowrap; }
+/* Article tables: wrapped by remark-table-scroll.mjs; BaseLayout sets data-wide when they overflow */
+.table-box { margin-block: 1.75em; }
+.table-scroll { overflow-x: auto; }
+.prose .table-scroll table { margin-block: 0; font-size: 0.95em; }
+.prose .table-scroll :is(th, td) { min-width: 8.5rem; }
+.prose .table-scroll th { padding-top: 0.57em; }
+.table-box[data-wide] .table-scroll {
+  border: 1px solid var(--color-sand-200);
+  border-radius: 0.5rem;
+}
+.table-box[data-wide]::before {
+  content: '\2194\00a0\00a0' attr(data-hint);
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.875rem;
+  color: #57534e;
+}
+.dark .table-box[data-wide]::before { color: var(--color-stone-300); }
+
+/* Site menu: a panel behind the menu button on phones and tablets, inline from 1024px */
+.site-menu { display: none; }
+@media (max-width: 1023px) {
+  .site-menu[data-open] {
+    display: block;
+    flex-basis: 100%;
+    max-height: calc(100dvh - 4rem);
+    overflow-y: auto;
+    padding-block: 0.5rem 0.75rem;
+  }
+  .site-menu .nav-link { display: flex; min-height: 2.75rem; }
+  .site-menu .nav-link::after { display: none; }
+  .site-menu .nav-link[aria-current='page'] { background-color: var(--color-brand-50); }
+  .dark .site-menu .nav-link[aria-current='page'] { background-color: var(--color-brand-900); }
+}
+@media (min-width: 1024px) {
+  .site-menu { display: contents; }
+}
+
+/* Touch screens: comfortable targets, no iOS zoom on focus, no tiny labels */
+@media screen and (max-width: 1023px) {
+  html { scroll-padding-top: 5rem; }
+  input:not([type='checkbox'], [type='radio']), select, textarea { min-height: 2.75rem; font-size: 1rem; }
+  main button, main summary, .btn-primary, .btn-secondary, .btn-soft { min-height: 2.75rem; }
+  .btn-soft { font-size: 0.875rem; }
+  .footer-links :is(a, button) { display: inline-flex; min-height: 2.75rem; min-width: 2.75rem; align-items: center; }
+  .text-xs { font-size: 0.8125rem; }
+  main [class*='text-[0.6'], main [class*='text-[0.7'] { font-size: 0.75rem; }
+  main input:is([type='checkbox'], [type='radio']) { width: 1.375rem; height: 1.375rem; flex-shrink: 0; }
+  main label:has(> input:is([type='checkbox'], [type='radio'])) { min-height: 2.75rem; }
+  main a[class*='bg-brand-600'][class*='py-2'] { padding-block: 0.75rem; }
+  /* Grow the tap area of inline links without moving the text */
+  a[href^='tel:'], a.cite { padding-block: 0.6em; }
+  .prose a.cite { font-size: 0.8em; padding-inline: 0.2em; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

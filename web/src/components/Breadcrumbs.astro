@@ -7,11 +7,11 @@ const locale: Locale = Astro.props.locale ?? localeFromPath(Astro.url.pathname);
 <nav aria-label={t(locale, 'nav.breadcrumb')} class="text-sm text-stone-600 dark:text-stone-400">
   <ol class="flex flex-wrap items-center gap-1">
     {items.map((it, i) => (
-      <li class="flex items-center gap-1">
+      <li class:list={['flex items-center gap-1', i > 0 && i === items.length - 1 && 'max-sm:hidden']}>
         {i > 0 && <span aria-hidden="true">›</span>}
         {i === items.length - 1
           ? <span aria-current="page" class="text-stone-800 dark:text-stone-200">{it.name}</span>
-          : <a class="underline-offset-2 hover:underline" href={it.href}>{it.name}</a>}
+          : <a class="inline-flex min-h-11 items-center underline-offset-2 hover:underline lg:min-h-0" href={it.href}>{it.name}</a>}
       </li>
     ))}
   </ol>
