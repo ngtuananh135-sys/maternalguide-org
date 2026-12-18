@@ -27,6 +27,8 @@ const guides = defineCollection({
     review_interval_months: z.union([z.literal(6), z.literal(12)]),
     next_review_due: date,
     audit_status: z.enum(['draft', 'cross_audited', 'verified']),
+    cover_image: z.string().regex(/^\/images\/[a-z0-9-]+\.(jpg|jpeg|png|webp)$/).optional(),
+    cover_alt: z.string().min(10).max(160).optional(),
     sources: z.array(source).min(2),
   }),
 });

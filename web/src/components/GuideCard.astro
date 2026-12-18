@@ -10,7 +10,10 @@ interface Props {
 const { entry, showImage = true } = Astro.props;
 const fm = entry.data;
 const stage = stageById(fm.stage);
-const img = guideImage(fm.stage, fm.slug);
+const fallbackImg = guideImage(fm.stage, fm.slug);
+const img = fm.cover_image
+  ? { src: fm.cover_image, alt: fm.cover_alt ?? fm.title }
+  : fallbackImg;
 ---
 <li
   data-stage={fm.stage}

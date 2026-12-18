@@ -10,7 +10,10 @@ interface Props { entry: CollectionEntry<'guides'> }
 const { entry } = Astro.props;
 const fm = entry.data;
 const stage = stageById(fm.stage)!;
-const coverImg = guideImage(fm.stage, fm.slug);
+const fallbackImg = guideImage(fm.stage, fm.slug);
+const coverImg = fm.cover_image
+  ? { src: fm.cover_image, alt: fm.cover_alt ?? fm.title }
+  : fallbackImg;
 const url = new URL(guideUrl(fm.stage, fm.slug), SITE.url).href;
 
 const crumbs = [
