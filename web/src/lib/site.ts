@@ -15,7 +15,14 @@ export const STAGES = [
     blurb: 'Checkups, vaccines, carrier screening, insurance, nutrition and medicines to sort out before you try to conceive.',
     live: true,
   },
-  { id: 'stage-2', path: null, name: 'Pregnancy', short: 'Stage 2', blurb: 'Trimester-by-trimester prenatal care, screenings and red flags.', live: false },
+  {
+    id: 'stage-2',
+    path: '/stage-2-pregnancy/',
+    name: 'Pregnancy',
+    short: 'Stage 2',
+    blurb: 'Trimester-by-trimester and week-by-week US prenatal visits, screenings, vaccines (Tdap & RSV), urgent warning signs, and leave rights.',
+    live: true,
+  },
   { id: 'stage-3', path: null, name: 'Postpartum (0–12 weeks)', short: 'Stage 3', blurb: 'Physical and mental recovery in the fourth trimester.', live: false },
   { id: 'stage-4', path: null, name: 'Baby & Toddler (0–3 years)', short: 'Stage 4', blurb: 'Well-child visits, vaccines, milestones and illness guides.', live: false },
 ] as const;

@@ -1,0 +1,92 @@
+{
+  "evidence_pack_id": "ep-s2-pregnancy-red-flags-and-workplace-rights",
+  "stage": "stage-2",
+  "slug": "pregnancy-red-flags-and-workplace-rights",
+  "title": "Urgent Pregnancy Warning Signs (CDC HEAR HER) & US Workplace Leave Rights",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "HEAR HER Campaign — Urgent Maternal Warning Signs (PDF)",
+      "url": "https://www.cdc.gov/hearher/resources/download-share/docs/pdf/Warning-Signs-Poster-LTR-English.pdf",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Preeclampsia and High Blood Pressure During Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "U.S. Department of Labor (DOL)",
+      "title": "Childbirth and Adoption — Health Coverage & Employee Rights (EBSA)",
+      "url": "https://www.dol.gov/agencies/ebsa/workers-and-families/childbirth-and-adoption",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "U.S. Department of Labor (DOL)",
+      "title": "Special Enrollment Opportunity After Birth or Adoption (elaws)",
+      "url": "https://webapps.dol.gov/elaws/ebsa/health/67.asp",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "CDC HEAR HER urgent maternal warning signs (head, vision, fever, breathing)",
+      "statement": "CDC's HEAR HER campaign advises seeking medical care immediately during pregnancy—or within 1 year after pregnancy—for a headache that won't go away or gets worse, dizziness or fainting, changes in vision, a fever of 100.4°F or higher, trouble breathing, chest pain or fast-beating heart, or extreme swelling of the hands or face.",
+      "key_numbers_or_timeframes": "Fever >= 100.4°F; applies during pregnancy and up to 1 year after pregnancy",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "CDC HEAR HER urgent warning signs (belly, bleeding, movement, clots, mental health)",
+      "statement": "Additional CDC HEAR HER urgent warning signs include severe belly pain that doesn't go away, severe nausea and throwing up (unlike typical morning sickness), vaginal bleeding or fluid leaking during pregnancy, baby's movement stopping or slowing down, swelling/redness/pain in a leg or arm, overwhelming tiredness, or thoughts about harming yourself or your baby.",
+      "key_numbers_or_timeframes": "Seek immediate medical care or call 911; for urgent mental health support call/text 988",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "How to speak up in urgent care or the ER",
+      "statement": "CDC advises telling every emergency or urgent care clinician clearly: 'I am pregnant' (or 'I was pregnant within the last year'), and trusting your instincts if something feels wrong even if it is not on the poster list.",
+      "key_numbers_or_timeframes": "State pregnancy status immediately at triage",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "US employer health plan rights around childbirth (DOL)",
+      "statement": "Under federal rules explained by the U.S. Department of Labor (EBSA), having a baby triggers a special enrollment opportunity to add your newborn (and eligible family members) to an employer-sponsored group health plan—request enrollment within 30 days of the birth so coverage applies from the date of birth.",
+      "key_numbers_or_timeframes": "Request special enrollment in an employer plan within 30 days of birth",
+      "source_ids": ["S3", "S4"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Chest pain, trouble breathing, fainting, seizure, severe uncontrolled bleeding, or thoughts of harming yourself or your baby.",
+      "action": "Call 911 or go to the nearest emergency room immediately. For urgent mental health support in the US, call or text 988 or call 1-833-TLC-MAMA (1-833-852-6262).",
+      "source_ids": ["S1"]
+    },
+    {
+      "warning": "Fever of 100.4°F or higher, severe headache, vision changes, severe belly pain, leg swelling/redness, or baby's movement slowing down or stopping.",
+      "action": "Contact your OB-GYN or go to urgent/emergency care right away and state immediately that you are pregnant.",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "provider_questions": [
+    "Which hospital emergency room or obstetric triage unit should I go to if I have an urgent warning sign at night?",
+    "When should I submit my maternity leave and Short-Term Disability paperwork to HR, and what medical form does your office need to sign?",
+    "What is my employer's exact deadline (at least 30 days under federal rules) and required documentation to add my newborn to our health insurance plan?",
+    "Who should I call if I notice mood changes, severe anxiety, or depressive symptoms during pregnancy?"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "evidence_pack_id": "ep-s2-third-trimester-weeks-28-to-40",
+  "stage": "stage-2",
+  "slug": "third-trimester-weeks-28-to-40",
+  "title": "Third Trimester (Weeks 28–40): Vaccines (Tdap, RSV), GBS Test & Labor Signs",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Vaccinating Pregnant Patients (Whooping Cough / Tdap)",
+      "url": "https://www.cdc.gov/pertussis/hcp/vaccine-recommendations/vaccinating-pregnant-patients.html",
+      "published_or_updated": "2025-12-02",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "RSV Vaccine Clinical Guidance for Pregnant People",
+      "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/pregnant-people.html",
+      "published_or_updated": "2024-08-30",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Flu Vaccine Safety and Pregnancy",
+      "url": "https://www.cdc.gov/flu/vaccine-safety/vaccine-pregnant.html",
+      "published_or_updated": "2024-09-17",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Group B Strep and Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/group-b-strep-and-pregnancy",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "How to Tell When Labor Begins",
+      "url": "https://www.acog.org/womens-health/faqs/how-to-tell-when-labor-begins",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S6",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Preeclampsia and High Blood Pressure During Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Tdap vaccine in every pregnancy (weeks 27–36)",
+      "statement": "CDC recommends 1 dose of Tdap vaccine during every pregnancy, ideally during the earlier part of weeks 27 through 36, to pass protective whooping cough (pertussis) antibodies to the newborn before birth.",
+      "key_numbers_or_timeframes": "Weeks 27 through 36 (1 dose in every pregnancy)",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Seasonal maternal RSV vaccine (Abrysvo, weeks 32–36)",
+      "statement": "In most of the continental United States, CDC recommends 1 dose of the maternal RSV vaccine (Abrysvo) given seasonally from September through January during weeks 32 0/7 through 36 6/7 of pregnancy to protect the baby against severe RSV during the first 6 months of life. Pregnant patients past 36 weeks and 6 days should not receive the maternal vaccine; instead, the newborn can receive an RSV antibody immunization (such as nirsevimab) after birth.",
+      "key_numbers_or_timeframes": "Weeks 32 0/7 through 36 6/7, seasonally September through January (continental US)",
+      "source_ids": ["S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Seasonal flu shot in any trimester",
+      "statement": "If you have not yet received this season's flu shot, an inactivated or recombinant flu shot is safe and recommended during any trimester of pregnancy (avoid the live nasal spray).",
+      "key_numbers_or_timeframes": "Once per flu season, any trimester",
+      "source_ids": ["S3"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Group B Strep (GBS) screening at weeks 36–37",
+      "statement": "ACOG recommends routine screening for Group B Streptococcus (GBS) bacteria between 36 0/7 and 37 6/7 weeks of pregnancy using a quick vaginal and rectal swab. If you test positive, you receive IV antibiotics during labor to prevent passing GBS infection to your baby.",
+      "key_numbers_or_timeframes": "Swab between 36 0/7 and 37 6/7 weeks; IV antibiotics during labor if positive",
+      "source_ids": ["S4"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "True labor vs. false labor (Braxton Hicks)",
+      "statement": "True labor contractions become regular, grow stronger and closer together over time, and do not stop when you walk, rest, or change positions. False labor (Braxton Hicks) contractions are irregular, do not get steadily stronger, and often ease with rest or changing position.",
+      "key_numbers_or_timeframes": "Follow your provider's specific contraction-timing rule for when to head to the hospital",
+      "source_ids": ["S5"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Your baby's movements slow down noticeably or stop, or you have vaginal bleeding or your water breaks (a gush or steady trickle of fluid).",
+      "action": "Call your OB-GYN or labor and delivery unit immediately for evaluation.",
+      "source_ids": ["S5"]
+    },
+    {
+      "warning": "Severe headache that won't go away, vision changes, upper right belly pain, chest pain, trouble breathing, or sudden swelling of the face or hands.",
+      "action": "Seek immediate emergency medical care to rule out preeclampsia or severe pregnancy complications.",
+      "source_ids": ["S6"]
+    }
+  ],
+  "provider_questions": [
+    "Which weeks should I schedule my Tdap shot and, if I am due in fall or winter, my maternal RSV vaccine (Abrysvo)?",
+    "If I test positive for Group B Strep at 36 to 37 weeks, how early should I come to the hospital once labor starts or my water breaks?",
+    "How do you want me to track my baby's movements in the third trimester, and what contraction pattern means I should come to labor and delivery?",
+    "When should I choose a pediatrician for my newborn's first checkup after hospital discharge?"
+  ]
+}

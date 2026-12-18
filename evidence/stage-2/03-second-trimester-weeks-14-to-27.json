@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s2-second-trimester-weeks-14-to-27",
+  "stage": "stage-2",
+  "slug": "second-trimester-weeks-14-to-27",
+  "title": "Second Trimester (Weeks 14–27): Anatomy Ultrasound, Glucose Test & Key Milestones",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Stages of Pregnancy",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Ultrasound Exams",
+      "url": "https://www.acog.org/womens-health/faqs/ultrasound-exams",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Gestational Diabetes",
+      "url": "https://www.acog.org/womens-health/faqs/gestational-diabetes",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Prenatal Genetic Screening Tests",
+      "url": "https://www.acog.org/womens-health/faqs/prenatal-genetic-screening-tests",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Preeclampsia and High Blood Pressure During Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Second trimester timeframe and fetal movement",
+      "statement": "The second trimester spans weeks 13 or 14 through week 27 or 28. Many people find early nausea and fatigue ease during these months, the belly begins to show clearly, and most feel their baby's first movements (flutters) around the middle of pregnancy.",
+      "key_numbers_or_timeframes": "Weeks 14–27 (second trimester)",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Anatomy ultrasound exam (weeks 18–22)",
+      "statement": "ACOG identifies 18 to 22 weeks as the standard window for a detailed fetal anatomy ultrasound. This scan evaluates the baby's brain, spine, heart, face, chest, abdomen, and limbs, and also checks the placenta location and amniotic fluid volume.",
+      "key_numbers_or_timeframes": "Weeks 18 through 22",
+      "source_ids": ["S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Second-trimester genetic screening (quad screen) and amniocentesis",
+      "statement": "A second-trimester blood test called the quad screen can be performed between 15 and 22 weeks to screen for Down syndrome, trisomy 18, and open neural tube defects. Diagnostic amniocentesis is also an option in the second trimester (typically weeks 15 to 20) if diagnostic confirmation is needed.",
+      "key_numbers_or_timeframes": "Quad screen: weeks 15–22; Amniocentesis: weeks 15–20",
+      "source_ids": ["S4"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Gestational diabetes screening (weeks 24–28)",
+      "statement": "ACOG recommends routine gestational diabetes screening between 24 and 28 weeks of pregnancy for patients without prior diabetes (earlier if high risk). Screening usually starts with a 1-hour glucose challenge test; if blood sugar is elevated, a 3-hour diagnostic glucose tolerance test confirms whether gestational diabetes is present.",
+      "key_numbers_or_timeframes": "Weeks 24 through 28 (1-hour screening test; 3-hour follow-up test if needed)",
+      "source_ids": ["S3"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Preeclampsia monitoring starting after 20 weeks",
+      "statement": "Preeclampsia is a serious blood pressure disorder of pregnancy that typically develops after 20 weeks of gestation. Clinicians check blood pressure at every prenatal visit and evaluate high-risk patients early (around 12 to 16 weeks) for preventive low-dose aspirin.",
+      "key_numbers_or_timeframes": "Preeclampsia typically develops after 20 weeks; low-dose aspirin for high-risk patients starts around 12–16 weeks",
+      "source_ids": ["S5"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Regular contractions or pelvic pressure before 37 weeks, vaginal bleeding, or a gush/trickle of watery fluid.",
+      "action": "Contact your OB-GYN or labor and delivery unit right away—these can be warning signs of preterm labor or ruptured membranes.",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "warning": "After 20 weeks: severe headache that does not go away, vision changes, upper right belly pain, or sudden swelling of the face or hands.",
+      "action": "Seek urgent medical evaluation right away to check your blood pressure and evaluate for preeclampsia.",
+      "source_ids": ["S5"]
+    }
+  ],
+  "provider_questions": [
+    "When should I schedule my 18-to-22-week anatomy ultrasound, and who will review the results with me?",
+    "Do I have risk factors for gestational diabetes or preeclampsia that require earlier screening or low-dose aspirin?",
+    "Do I need to fast before my 1-hour glucose screening test at 24 to 28 weeks?",
+    "If my blood type is Rh-negative, will I receive an Rh immunoglobulin (Rhogam) shot around week 28?"
+  ]
+}

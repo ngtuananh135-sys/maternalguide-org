@@ -1,0 +1,99 @@
+{
+  "evidence_pack_id": "ep-s2-first-trimester-weeks-1-to-13",
+  "stage": "stage-2",
+  "slug": "first-trimester-weeks-1-to-13",
+  "title": "First Trimester (Weeks 1–13): Baseline Labs, Genetic Screening & Early Symptoms",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Stages of Pregnancy",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Prenatal Care and Tests",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/prenatal-care-and-tests",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Prenatal Genetic Screening Tests",
+      "url": "https://www.acog.org/womens-health/faqs/prenatal-genetic-screening-tests",
+      "published_or_updated": "2024-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Prenatal Testing",
+      "url": "https://medlineplus.gov/prenataltesting.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "First trimester timeframe and common body changes",
+      "statement": "The first trimester spans weeks 1 through 12 or 13 of pregnancy. Common early symptoms include extreme tiredness, tender or swollen breasts, nausea with or without vomiting ('morning sickness'), frequent urination, and mood changes. Most people see nausea improve by the second trimester.",
+      "key_numbers_or_timeframes": "Weeks 1–12/13 (first trimester)",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Routine first-trimester blood and urine tests",
+      "statement": "Early prenatal lab work typically checks blood type and Rh factor, complete blood count (for anemia), immunity to rubella (German measles), and screening for infections including HIV, hepatitis B, syphilis, chlamydia, and gonorrhea, along with a urine test for infection or protein.",
+      "key_numbers_or_timeframes": "Ordered at the first prenatal visit",
+      "source_ids": ["S2", "S4"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Cell-free DNA (cfDNA / NIPT) screening",
+      "statement": "ACOG recommends that all pregnant patients, regardless of age, be offered prenatal genetic screening. Cell-free DNA (cfDNA, often called NIPT) is a maternal blood test that can be done starting at 10 weeks of pregnancy to screen for common chromosomal conditions such as Down syndrome (trisomy 21), trisomy 18, and trisomy 13.",
+      "key_numbers_or_timeframes": "Starting at 10 weeks of pregnancy",
+      "source_ids": ["S3", "S4"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "First-trimester combined screening & nuchal translucency (NT)",
+      "statement": "First-trimester screening combines a maternal blood test with an ultrasound that measures the fluid at the back of the fetus's neck (nuchal translucency), typically performed between 10 and 13 weeks of pregnancy.",
+      "key_numbers_or_timeframes": "Weeks 10 through 13",
+      "source_ids": ["S3", "S4"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Screening vs. diagnostic tests (CVS)",
+      "statement": "Genetic screening tests estimate the chance that a fetus has a condition, but they cannot confirm a diagnosis. If a screening result is positive—or if a patient prefers a definitive answer—diagnostic testing such as chorionic villus sampling (CVS) is offered in the first trimester (typically weeks 10 to 13).",
+      "key_numbers_or_timeframes": "CVS diagnostic option: weeks 10 through 13",
+      "source_ids": ["S3", "S4"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Severe nausea and vomiting where you cannot keep fluids down, feel dizzy when standing, or urinate very little.",
+      "action": "Contact your healthcare provider promptly—you may need treatment for dehydration or hyperemesis gravidarum.",
+      "source_ids": ["S1"]
+    },
+    {
+      "warning": "Heavy vaginal bleeding, severe one-sided or worsening belly/pelvic pain, shoulder pain, or fainting in early pregnancy.",
+      "action": "Seek immediate emergency medical evaluation to rule out ectopic pregnancy or miscarriage complications.",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "provider_questions": [
+    "Which baseline blood and urine tests are included in my first prenatal panel, and when will I get my results?",
+    "What are the pros, cons, and insurance coverage differences between cell-free DNA (NIPT) and first-trimester combined screening?",
+    "If my Rh blood type is negative, what steps will we take later in pregnancy?",
+    "What safe options do you recommend if my morning sickness interferes with eating or drinking?"
+  ]
+}

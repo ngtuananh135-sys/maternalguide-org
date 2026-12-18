@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T10:02:26.740768+00:00",
+  "generated_at": "2026-12-18T10:22:37.536358+00:00",
   "scope": "site",
   "status": "PASS",
   "summary": {
-    "files": 12,
-    "evidence_packs": 5,
-    "articles": 5,
-    "unique_urls": 39,
+    "files": 22,
+    "evidence_packs": 10,
+    "articles": 10,
+    "unique_urls": 52,
     "errors": 0,
     "warnings": 0
   },
@@ -44,6 +44,41 @@
       "sources": 5,
       "next_review_due": "2027-12-18",
       "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/01-prenatal-visit-schedule.json": {
+      "evidence_pack_id": "ep-s2-prenatal-visit-schedule",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 4,
+      "red_flags": 2
+    },
+    "evidence/stage-2/02-first-trimester-weeks-1-to-13.json": {
+      "evidence_pack_id": "ep-s2-first-trimester-weeks-1-to-13",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/03-second-trimester-weeks-14-to-27.json": {
+      "evidence_pack_id": "ep-s2-second-trimester-weeks-14-to-27",
+      "sources": 5,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/04-third-trimester-weeks-28-to-40.json": {
+      "evidence_pack_id": "ep-s2-third-trimester-weeks-28-to-40",
+      "sources": 6,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/05-pregnancy-red-flags-and-workplace-rights.json": {
+      "evidence_pack_id": "ep-s2-pregnancy-red-flags-and-workplace-rights",
+      "sources": 4,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 4,
       "red_flags": 2
     },
     "content/stage-1/genetic-carrier-screening.mdx": {
@@ -119,6 +154,68 @@
       "evidence_pack_id": "ep-s1-vaccines-before-pregnancy",
       "sources": 16
     },
+    "content/stage-2/first-trimester-weeks-1-to-13.mdx": {
+      "flesch_kincaid_grade": 7.01,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-first-trimester-weeks-1-to-13",
+      "sources": 4
+    },
+    "content/stage-2/pregnancy-red-flags-and-workplace-rights.mdx": {
+      "flesch_kincaid_grade": 6.31,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s2-pregnancy-red-flags-and-workplace-rights",
+      "sources": 4
+    },
+    "content/stage-2/prenatal-visit-schedule.mdx": {
+      "flesch_kincaid_grade": 6.11,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-prenatal-visit-schedule",
+      "sources": 3
+    },
+    "content/stage-2/second-trimester-weeks-14-to-27.mdx": {
+      "flesch_kincaid_grade": 7.0,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-second-trimester-weeks-14-to-27",
+      "sources": 5
+    },
+    "content/stage-2/third-trimester-weeks-28-to-40.mdx": {
+      "flesch_kincaid_grade": 7.38,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s2-third-trimester-weeks-28-to-40",
+      "sources": 6
+    },
     "content/tools/insurance-readiness.json": {},
     "content/tools/preconception-checklist.json": {}
   },
@@ -134,7 +231,19 @@
       "status": 200,
       "cached": true
     },
+    "https://medlineplus.gov/prenatalcare.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://medlineplus.gov/prenataltesting.html": {
+      "status": 200,
+      "cached": true
+    },
     "https://webapps.dol.gov/elaws/ebsa/health/67.asp": {
+      "status": 200,
+      "cached": true
+    },
+    "https://womenshealth.gov/a-z-topics/prenatal-care": {
       "status": 200,
       "cached": true
     },
@@ -143,6 +252,30 @@
       "cached": true
     },
     "https://www.acog.org/womens-health/faqs/carrier-screening": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/womens-health/faqs/gestational-diabetes": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/womens-health/faqs/group-b-strep-and-pregnancy": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/womens-health/faqs/how-to-tell-when-labor-begins": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/womens-health/faqs/prenatal-genetic-screening-tests": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/womens-health/faqs/ultrasound-exams": {
       "status": 200,
       "cached": true
     },
@@ -163,6 +296,10 @@
       "cached": true
     },
     "https://www.cdc.gov/folic-acid/about/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/hearher/resources/download-share/docs/pdf/Warning-Signs-Poster-LTR-English.pdf": {
       "status": 200,
       "cached": true
     },
@@ -191,6 +328,10 @@
       "cached": true
     },
     "https://www.cdc.gov/pregnancy/about/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/pregnant-people.html": {
       "status": 200,
       "cached": true
     },
@@ -279,6 +420,14 @@
       "cached": true
     },
     "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/prenatal-care-and-tests": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy": {
       "status": 200,
       "cached": true
     }

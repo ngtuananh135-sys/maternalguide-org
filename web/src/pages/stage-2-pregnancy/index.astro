@@ -1,0 +1,50 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { SITE } from '../../lib/site';
+
+const order = [
+  'prenatal-visit-schedule',
+  'first-trimester-weeks-1-to-13',
+  'second-trimester-weeks-14-to-27',
+  'third-trimester-weeks-28-to-40',
+  'pregnancy-red-flags-and-workplace-rights',
+];
+const guides = (await getCollection('guides', (e) => e.data.stage === 'stage-2'))
+  .sort((a, b) => order.indexOf(a.data.slug) - order.indexOf(b.data.slug));
+
+const title = 'Stage 2: Pregnancy (Trimester & Week-by-Week US Guide)';
+const description = 'Week-by-week and trimester-by-trimester US prenatal care: visit schedules, screenings, anatomy scan, glucose test, Tdap & RSV vaccines, urgent warning signs, and newborn enrollment rules.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE.url}/` },
+    { '@type': 'ListItem', position: 2, name: title, item: `${SITE.url}/stage-2-pregnancy/` },
+  ],
+}];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Stage 2: Pregnancy', href: '/stage-2-pregnancy/' }]} />
+  <h1 class="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+  <p class="mt-3 max-w-3xl text-lg text-slate-700 dark:text-slate-300">{description}</p>
+  <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
+
+  <section aria-labelledby="stage2-tool" class="mt-8 rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/50 p-5 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900">
+    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Interactive Tool · Runs Privately on Your Device</p>
+    <h2 id="stage2-tool" class="mt-1 text-xl font-bold text-slate-900 dark:text-slate-50">
+      <a href="/stage-2-pregnancy/tools/prenatal-timeline/" class="hover:text-brand-600 dark:hover:text-brand-300">
+        US Due Date &amp; Prenatal Care Timeline Calculator →
+      </a>
+    </h2>
+    <p class="mt-1.5 text-sm text-slate-700 dark:text-slate-300">
+      Enter your last menstrual period or due date to see your current pregnancy week and personalized US milestone dates (NIPT/NT, 18–22w anatomy scan, 24–28w glucose test, Tdap, RSV, GBS swab) with 1-click Print / Save PDF.
+    </p>
+  </section>
+
+  <h2 class="mt-10 text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-50">Pregnancy Guides (Trimester &amp; Essentials)</h2>
+  <ul class="mt-4 grid gap-4 sm:grid-cols-2">{guides.map((g) => <GuideCard entry={g} />)}</ul>
+</BaseLayout>

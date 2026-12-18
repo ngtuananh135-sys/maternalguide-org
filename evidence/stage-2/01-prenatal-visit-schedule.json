@@ -1,0 +1,84 @@
+{
+  "evidence_pack_id": "ep-s2-prenatal-visit-schedule",
+  "stage": "stage-2",
+  "slug": "prenatal-visit-schedule",
+  "title": "US Prenatal Visit Schedule: How Often You Go and What Happens at Each Visit",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Prenatal Care",
+      "url": "https://womenshealth.gov/a-z-topics/prenatal-care",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Prenatal Care and Tests",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/prenatal-care-and-tests",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Prenatal Care",
+      "url": "https://medlineplus.gov/prenatalcare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Standard US prenatal visit frequency",
+      "statement": "For an uncomplicated pregnancy in the United States, routine prenatal visits typically follow a 3-step schedule: about once a month (every 4 weeks) from weeks 4 through 28, twice a month (every 2 weeks) from weeks 28 through 36, and once a week from week 36 until delivery.",
+      "key_numbers_or_timeframes": "Weeks 4–28: monthly; Weeks 28–36: twice a month; Weeks 36–birth: weekly",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "More frequent visits for higher-risk pregnancies",
+      "statement": "If you are older than 35 or have a high-risk pregnancy (such as chronic high blood pressure, diabetes, twins, or prior pregnancy complications), your healthcare provider will likely schedule prenatal visits more frequently.",
+      "key_numbers_or_timeframes": "More frequent schedule if age > 35 or high-risk conditions are present",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "What happens at the first prenatal visit",
+      "statement": "The first prenatal appointment is usually the longest visit. Your provider confirms the pregnancy, calculates your estimated due date, reviews your full medical and family history, checks blood pressure and weight, performs a physical exam, and orders baseline blood and urine lab tests.",
+      "key_numbers_or_timeframes": "Call your OB-GYN or midwife as soon as you think you are pregnant to schedule your first visit",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Routine checks at every follow-up visit",
+      "statement": "Follow-up prenatal visits are shorter and typically include checking your blood pressure, weight, and urine (when indicated), measuring your belly (fundal height) to track fetal growth later in pregnancy, and listening to the baby's heartbeat.",
+      "key_numbers_or_timeframes": "Checked routinely at follow-up prenatal visits",
+      "source_ids": ["S2", "S3"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "You have a positive pregnancy test and have not yet scheduled prenatal care, or you have a chronic condition like diabetes or high blood pressure.",
+      "action": "Call an OB-GYN, certified nurse-midwife, or family physician promptly to book your first prenatal visit early in the first trimester.",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "warning": "You develop severe headache, vision changes, severe belly pain, vaginal bleeding, or fluid leaking between scheduled appointments.",
+      "action": "Do not wait for your next routine prenatal visit—contact your provider right away or go to urgent/emergency care.",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "provider_questions": [
+    "Who will I see at my routine visits, and who delivers babies at the hospital when I go into labor?",
+    "How do I reach the on-call clinician after hours or on weekends if I have an urgent symptom?",
+    "Based on my age and medical history, will I follow the standard prenatal schedule or need extra visits?",
+    "Which hospital or birth center is your practice affiliated with, and when should I pre-register?"
+  ]
+}
