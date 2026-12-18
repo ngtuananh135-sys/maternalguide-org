@@ -1,0 +1,106 @@
+{
+  "evidence_pack_id": "ep-s4-vitamin-d-and-iron-supplements-for-babies",
+  "stage": "stage-4",
+  "slug": "vitamin-d-and-iron-supplements-for-babies",
+  "title": "Vitamin D (400 IU) and Iron Drops for Babies (CDC & AAP Rules)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Vitamin D for Infants and Toddlers",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Iron for Infants and Toddlers",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "400 IU daily Vitamin D for breastfed and mixed-fed babies",
+      "statement": "Breast milk alone does not provide enough vitamin D. The CDC and AAP recommend giving 400 IU (10 mcg) of liquid vitamin D drops every day starting soon after birth to all exclusively or partially breastfed infants.",
+      "key_numbers_or_timeframes": "400 IU daily liquid vitamin D for breastfed/mixed-fed babies starting after birth",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Formula-fed babies drinking under 32 oz/day",
+      "statement": "Infant formula is fortified with vitamin D. Babies drinking less than 32 ounces of commercial infant formula per day also need a 400 IU vitamin D supplement until they reach 32 oz/day (or switch to fortified whole milk at 12 months).",
+      "key_numbers_or_timeframes": "Supplement 400 IU vitamin D if taking <32 oz formula/day",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Iron drops starting at 4 months for breastfed babies",
+      "statement": "Full-term babies are born with iron stores that begin to run low around 4 to 6 months. The AAP and CDC recommend 1 mg/kg/day of liquid iron starting at 4 months for exclusively breastfed babies until they eat iron-rich solid foods (like fortified infant cereal, pureed meat, or beans) at 6 months.",
+      "key_numbers_or_timeframes": "1 mg/kg/day iron starting at 4 months for breastfed babies until iron-rich solids",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Preterm babies need iron earlier",
+      "statement": "Babies born prematurely have smaller iron stores and typically need iron supplementation starting at 1 month of age per pediatric guidance.",
+      "key_numbers_or_timeframes": "Preterm babies often need iron starting at 1 month",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Anemia check around 12 months",
+      "statement": "Pediatricians routinely screen toddlers for iron-deficiency anemia around 12 months of age—and limit cow's milk after age 1 to no more than 16–24 oz/day because too much cow's milk blocks iron absorption.",
+      "key_numbers_or_timeframes": "Routine anemia check at ~12m; limit cow's milk after age 1",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Accidental swallowing of adult or children's iron pills/bottles.",
+      "action": "Call US Poison Control (1-800-222-1222) or 911 immediately—iron overdose is a life-threatening emergency in young children.",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "warning": "Using high-dose adult vitamin D drops instead of 400 IU infant drops.",
+      "action": "Double-check the infant dropper concentration carefully; call your pediatrician if an excess dose was given.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Should my baby take 400 IU of vitamin D daily based on our current mix of breast milk and formula?",
+    "At our 4-month visit, do you recommend liquid iron drops until my baby eats iron-rich solids?",
+    "What are the best iron-rich first foods to serve alongside vitamin C foods at 6 months?",
+    "Will we check my baby's hemoglobin at the 12-month well-child visit?"
+  ]
+}

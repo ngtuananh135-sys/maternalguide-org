@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s4-diaper-rash-cradle-cap-and-baby-eczema",
+  "stage": "stage-4",
+  "slug": "diaper-rash-cradle-cap-and-baby-eczema",
+  "title": "Baby Skin Care: Diaper Rash, Cradle Cap, and Baby Eczema",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Diaper Rash",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/diapers-clothing/Pages/Diaper-Rash.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Diaper Rash",
+      "url": "https://medlineplus.gov/ency/article/000964.htm",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Eczema",
+      "url": "https://medlineplus.gov/eczema.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Treating common irritant diaper rash",
+      "statement": "Most diaper rashes are caused by wetness and stool irritation. Change wet/soiled diapers promptly, clean gently with water or fragrance-free wipes, pat dry (allow brief diaper-free air time), and apply a thick layer of zinc oxide or petroleum jelly barrier paste.",
+      "key_numbers_or_timeframes": "Frequent changes, gentle water/pat dry, air time, thick zinc oxide barrier",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Spotting a yeast diaper rash",
+      "statement": "If a diaper rash is bright red with small raised red dots ('satellite spots') around the edges and sits deep in the skin creases—and does not improve after 2–3 days of zinc oxide—it may be a yeast infection needing an antifungal cream.",
+      "key_numbers_or_timeframes": "Bright red rash in folds + outer dots lasting >3 days = ask about yeast cream",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Cradle cap is harmless and temporary",
+      "statement": "Cradle cap (yellowish, scaly or crusty patches on a baby's scalp) is common, not contagious, and not caused by poor hygiene. Gently wash with mild baby shampoo and loosen flakes softly with a baby brush; never pick aggressively.",
+      "key_numbers_or_timeframes": "Harmless scaly scalp patches; mild shampoo + soft brush",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Managing baby eczema (dry, itchy red patches)",
+      "statement": "Eczema causes dry, red, itchy patches (often on cheeks, arms, and behind knees). Give brief lukewarm baths with fragrance-free gentle cleanser, pat dry, and lock in moisture within 3 minutes using thick fragrance-free ointment or cream (not thin lotions).",
+      "key_numbers_or_timeframes": "Lukewarm baths + thick fragrance-free ointment/cream within 3 minutes",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Avoid talcum powder and unprescribed steroid creams",
+      "statement": "Never use baby powder (inhalation risk) on diaper rashes, and ask your pediatrician before using hydrocortisone or antifungal creams on infants.",
+      "key_numbers_or_timeframes": "Never use talcum/baby powder; confirm medicated creams with pediatrician",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Diaper rash or eczema develops pus-filled blisters, honey-colored oozing crusts, spreading warmth/swelling, or fever.",
+      "action": "Contact your pediatrician promptly—skin can develop a secondary bacterial infection.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Severe diaper rash does not improve after 3 days of thick barrier cream.",
+      "action": "Have your pediatrician check for yeast or another skin condition.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does this diaper rash look like simple irritation or a yeast infection needing an antifungal cream?",
+    "Which fragrance-free thick ointment and mild prescription cream (if needed) do you recommend for my baby's eczema?",
+    "Should we adjust laundry detergent or bath frequency to calm eczema flares?",
+    "Does my baby's moderate-to-severe eczema mean we should introduce peanut foods earlier around 4–6 months?"
+  ]
+}

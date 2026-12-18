@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StageHero from '../../components/StageHero.astro';
-import GuideCard from '../../components/GuideCard.astro';
+import StageGuideLibrary from '../../components/StageGuideLibrary.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
 
@@ -13,8 +13,7 @@ const order = [
   'postpartum-mental-health',
   'breastfeeding-and-lactation-rights',
 ];
-const guides = (await getCollection('guides', (e) => e.data.stage === 'stage-3'))
-  .sort((a, b) => order.indexOf(a.data.slug) - order.indexOf(b.data.slug));
+const guides = await getCollection('guides', (e) => e.data.stage === 'stage-3');
 
 const title = 'Stage 3: Postpartum & 4th Trimester (0–12 Weeks)';
 const description = 'Maternal recovery after childbirth in the US: ACOG 3-to-12-week checkups, urgent postpartum warning signs, baby blues vs. postpartum depression, and breastfeeding support.';
@@ -32,6 +31,5 @@ const jsonLd = [{
   <StageHero stageId="stage-3" title={title} description={description} />
   <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
 
-  <h2 class="mt-10 font-serif text-2xl font-bold text-slate-900 dark:text-slate-50">Postpartum Guides for Mothers</h2>
-  <ul class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{guides.map((g) => <GuideCard entry={g} />)}</ul>
+  <StageGuideLibrary heading="Postpartum Guides for Mothers" guides={guides} order={order} />
 </BaseLayout>

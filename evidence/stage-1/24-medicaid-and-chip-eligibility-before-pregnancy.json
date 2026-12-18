@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s1-medicaid-and-chip-eligibility-before-pregnancy",
+  "stage": "stage-1",
+  "slug": "medicaid-and-chip-eligibility-before-pregnancy",
+  "title": "Medicaid and CHIP Pregnancy Coverage in the US",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Medicaid & CHIP Coverage",
+      "url": "https://www.healthcare.gov/medicaid-chip/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Medicaid.gov (CMS)",
+      "title": "Postpartum Care & 12-Month Continuous Postpartum Coverage",
+      "url": "https://www.medicaid.gov/medicaid/quality-of-care/quality-improvement/maternal-infant-health-care-quality/postpartum-care",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Health Coverage If You're Pregnant or Plan to Get Pregnant",
+      "url": "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Higher income limits for pregnant people",
+      "statement": "Medicaid and the Children's Health Insurance Program (CHIP) provide free or low-cost health coverage to millions of US families. Every state sets higher household income limits for pregnant people than for other adults, and the unborn baby counts toward your household size.",
+      "key_numbers_or_timeframes": "Higher income limits during pregnancy; unborn baby counts in household size",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Enroll any time of year—no Open Enrollment wait",
+      "statement": "Unlike Marketplace plans, Medicaid and CHIP accept applications 365 days a year. If you qualify, coverage can often start immediately (and sometimes cover unpaid medical bills from up to 3 months earlier).",
+      "key_numbers_or_timeframes": "Apply year-round; no Open Enrollment deadline",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Comprehensive maternity and newborn coverage",
+      "statement": "Medicaid covers prenatal visits, lab tests, hospital delivery, prescription medicines, and postpartum care with little to no out-of-pocket cost. Babies born to mothers on Medicaid at delivery are automatically eligible for deemed newborn coverage through age 1.",
+      "key_numbers_or_timeframes": "Covers prenatal, delivery, and newborn care through age 1",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "12-month continuous postpartum Medicaid in most US states",
+      "statement": "Under federal law, states can extend postpartum Medicaid and CHIP coverage from 60 days to a full 12 months after pregnancy ends—and the vast majority of US states now provide this 12-month coverage.",
+      "key_numbers_or_timeframes": "12 months continuous postpartum coverage in most US states",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "How to check eligibility before or after conceiving",
+      "statement": "You can apply through HealthCare.gov or directly through your state Medicaid agency. If your income is slightly above Medicaid limits, you may still qualify for subsidized ACA Marketplace coverage.",
+      "key_numbers_or_timeframes": "Apply via HealthCare.gov or your state Medicaid agency",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Delaying prenatal care because you are uninsured or waiting for annual Open Enrollment.",
+      "action": "Apply for pregnancy Medicaid or CHIP immediately—there is no waiting period for Open Enrollment.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Assuming Medicaid ends automatically at 60 days postpartum without checking your state's 12-month extension.",
+      "action": "Confirm your state's 12-month postpartum coverage and keep your mailing address updated with Medicaid.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does my OB-GYN and preferred delivery hospital accept my state's Medicaid or CHIP managed care plan?",
+    "What is my state's household income limit for pregnancy Medicaid when counting my unborn baby?",
+    "Does my state offer 12 months of continuous postpartum Medicaid coverage?",
+    "Do I need to submit any paperwork after delivery to activate my newborn's deemed Medicaid coverage?"
+  ]
+}

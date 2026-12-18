@@ -1,0 +1,122 @@
+{
+  "evidence_pack_id": "ep-s2-heartburn-constipation-and-hemorrhoids-pregnancy",
+  "stage": "stage-2",
+  "slug": "heartburn-constipation-and-hemorrhoids-pregnancy",
+  "title": "Safe Relief for Heartburn, Constipation, and Hemorrhoids in Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Heartburn",
+      "url": "https://medlineplus.gov/heartburn.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Constipation",
+      "url": "https://medlineplus.gov/constipation.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Hemorrhoids",
+      "url": "https://medlineplus.gov/hemorrhoids.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Stages of Pregnancy",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why heartburn and constipation happen so often",
+      "statement": "Progesterone relaxes smooth muscle throughout the digestive tract, slowing digestion and loosening the valve at the top of the stomach, while the growing uterus presses upward on the stomach and downward on the bowel.",
+      "key_numbers_or_timeframes": "Progesterone + uterine pressure cause reflux and slow digestion",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Everyday steps for pregnancy heartburn",
+      "statement": "Eat smaller, more frequent meals, avoid lying flat for 2 to 3 hours after eating, prop up your upper body with pillows at night, and limit spicy, greasy, acidic, or caffeinated triggers.",
+      "key_numbers_or_timeframes": "Small meals; stay upright 2–3 hours after eating; elevate head of bed",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Preventing constipation and hemorrhoids",
+      "statement": "Drink plenty of water (8–12 cups daily), eat high-fiber foods (fruits, vegetables, whole grains, beans), stay active, and avoid straining on the toilet—since straining triggers swollen rectal veins (hemorrhoids).",
+      "key_numbers_or_timeframes": "Hydration, fiber, walking, and no straining prevent constipation & hemorrhoids",
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Pregnancy-compatible OTC options to ask your provider about",
+      "statement": "Many providers approve calcium carbonate antacids (Tums) or famotidine for heartburn, fiber supplements (psyllium) or stool softeners (docusate) for constipation, and witch hazel pads or warm sitz baths for hemorrhoids. Always confirm products and doses with your OB-GYN.",
+      "key_numbers_or_timeframes": "Confirm OTC antacids, stool softeners, and topical hemorrhoid relief with OB-GYN",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Separating calcium antacids from iron pills",
+      "statement": "If you take calcium-based antacids for heartburn, space them at least 2 hours apart from your prenatal vitamin or iron supplement so calcium does not block iron absorption.",
+      "key_numbers_or_timeframes": "Space calcium antacids 2+ hours from iron pills",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Severe upper right belly pain that feels like intense 'heartburn' that will not go away—especially after 20 weeks.",
+      "action": "Call your OB-GYN immediately; upper right abdominal pain can be a warning sign of severe preeclampsia, not ordinary heartburn.",
+      "source_ids": [
+        "S4"
+      ]
+    },
+    {
+      "warning": "Heavy rectal bleeding, severe rectal pain, or inability to pass gas or stool for several days.",
+      "action": "Contact your healthcare provider promptly.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Which over-the-counter heartburn and constipation medicines are on your approved pregnancy list?",
+    "Could my iron supplement be worsening my constipation, and is there a gentler form?",
+    "How can I tell ordinary heartburn apart from preeclampsia upper-belly pain?",
+    "When do hemorrhoids need a prescription cream or medical exam?"
+  ]
+}

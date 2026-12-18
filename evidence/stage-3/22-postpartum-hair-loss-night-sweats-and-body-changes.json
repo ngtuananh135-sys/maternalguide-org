@@ -1,0 +1,121 @@
+{
+  "evidence_pack_id": "ep-s3-postpartum-hair-loss-night-sweats-and-body-changes",
+  "stage": "stage-3",
+  "slug": "postpartum-hair-loss-night-sweats-and-body-changes",
+  "title": "Postpartum Hair Loss, Night Sweats, Afterpains, and Constipation",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Recovering from Birth",
+      "url": "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Postpartum Care",
+      "url": "https://medlineplus.gov/postpartumcare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Constipation",
+      "url": "https://medlineplus.gov/constipation.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Hemorrhoids",
+      "url": "https://medlineplus.gov/hemorrhoids.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Postpartum night sweats and hormone drop",
+      "statement": "A steep drop in estrogen and progesterone right after delivery triggers heavy sweating—especially at night—for the first 2 to 6 weeks as your body sheds extra pregnancy fluid. Stay hydrated and sleep on a cotton towel.",
+      "key_numbers_or_timeframes": "Night sweats are normal in weeks 1–6 as hormones drop and fluid clears",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Afterpains (uterine cramping) are stronger during breastfeeding",
+      "statement": "Belly cramps ('afterpains') happen as oxytocin shrinks your uterus back to pre-pregnancy size over the first week or two, and they often feel stronger while nursing or after a second or third baby.",
+      "key_numbers_or_timeframes": "Uterine cramps peak in week 1, especially during nursing",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Postpartum hair shedding peaks around 3 to 4 months",
+      "statement": "High pregnancy hormones paused normal hair shedding; around 2 to 4 months postpartum, hair enters a temporary shedding phase (telogen effluvium). Hair growth usually normalizes by your baby's first birthday.",
+      "key_numbers_or_timeframes": "Hair shedding peaks around 3–4 months; usually recovers by 12 months",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Postpartum constipation and hemorrhoids",
+      "statement": "Slowed digestion, pain medicines, iron pills, and fear of straining stitches make postpartum constipation and hemorrhoids very common. Hydration, fiber, stool softeners, sitz baths, and witch hazel pads relieve symptoms safely.",
+      "key_numbers_or_timeframes": "Hydration, fiber, stool softeners, and sitz baths ease constipation & hemorrhoids",
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Checking iron and thyroid if hair loss or fatigue is extreme",
+      "statement": "If hair shedding continues heavily past 12 months or comes with severe fatigue, ask your doctor to check ferritin (iron stores) and thyroid (TSH).",
+      "key_numbers_or_timeframes": "Check iron/ferritin and TSH if heavy shedding lasts past 12 months",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Night sweats accompanied by fever of 100.4°F or higher, shaking chills, or foul-smelling discharge.",
+      "action": "Take your temperature—normal hormone sweats do NOT cause a fever; fever requires prompt infection evaluation.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "No bowel movement for 4+ days with severe belly cramping, vomiting, or heavy rectal bleeding.",
+      "action": "Contact your OB-GYN right away.",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Are my night sweats normal hormone shifts, or should I check for fever and infection?",
+    "Which stool softener and hemorrhoid relief options are safe while breastfeeding?",
+    "If my hair shedding is still heavy at 9 to 12 months, should we test my iron and thyroid levels?",
+    "How long is it normal for my belly cramps (afterpains) to last?"
+  ]
+}

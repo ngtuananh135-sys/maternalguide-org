@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s2-anemia-and-iron-deficiency-in-pregnancy",
+  "stage": "stage-2",
+  "slug": "anemia-and-iron-deficiency-in-pregnancy",
+  "title": "Iron-Deficiency Anemia in Pregnancy: Screening, Diet, and Supplements",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Anemia",
+      "url": "https://medlineplus.gov/anemia.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Pregnancy Complications",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/pregnancy-complications",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Health Problems in Pregnancy",
+      "url": "https://medlineplus.gov/healthproblemsinpregnancy.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Pregnancy",
+      "url": "https://www.nichd.nih.gov/health/topics/pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why iron needs rise sharply during pregnancy",
+      "statement": "During pregnancy, your blood volume expands dramatically to supply oxygen to you and your growing baby, increasing your daily iron requirement (typically 27 mg/day in pregnancy) and making iron-deficiency anemia common.",
+      "key_numbers_or_timeframes": "Blood volume expands; typical prenatal iron need is ~27 mg/day",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Routine blood screening in US prenatal care",
+      "statement": "US providers routinely check a complete blood count (CBC) for hemoglobin and hematocrit at your first prenatal visit and again in the late second or early third trimester (often around 24–28 weeks).",
+      "key_numbers_or_timeframes": "Routine CBC screening at first visit and again around 24–28 weeks",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Common symptoms of anemia",
+      "statement": "Mild anemia may have no obvious symptoms, while moderate anemia can cause extreme fatigue, weakness, pale skin, shortness of breath, dizziness, or cravings for ice (pica).",
+      "key_numbers_or_timeframes": "Fatigue, weakness, pale skin, dizziness, shortness of breath",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Boosting iron absorption from food and supplements",
+      "statement": "Iron-rich foods include lean red meat, poultry, cooked seafood, beans, lentils, spinach, and fortified cereals. Taking iron supplements with vitamin C (like orange juice) improves absorption, while calcium, dairy, tea, and coffee can block absorption if taken at the same time.",
+      "key_numbers_or_timeframes": "Pair iron with vitamin C; separate from calcium/dairy/tea/coffee",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Treating severe anemia protects delivery safety",
+      "statement": "Untreated severe anemia raises the risk of preterm birth, low birth weight, and needing a blood transfusion if heavy bleeding occurs at delivery. If oral pills cause severe stomach upset or fail to raise levels, IV iron infusions are a safe option.",
+      "key_numbers_or_timeframes": "Oral iron or IV iron if severe or poorly tolerated",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Chest pain, fainting, severe shortness of breath at rest, or a rapid pounding heartbeat.",
+      "action": "Seek immediate medical evaluation.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Black, tarry stools accompanied by severe stomach pain (note: dark green/black stools alone are a normal side effect of iron pills).",
+      "action": "Call your OB-GYN to clarify whether it is normal iron coloring or bleeding.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "What were my hemoglobin, hematocrit, and ferritin results on my prenatal blood work?",
+    "Does my prenatal vitamin have enough iron, or do I need a separate iron supplement (and how often—daily or every other day)?",
+    "How can I manage constipation or nausea if I need extra iron pills?",
+    "At what level would you recommend an IV iron infusion before delivery?"
+  ]
+}

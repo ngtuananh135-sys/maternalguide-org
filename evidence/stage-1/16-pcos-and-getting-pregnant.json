@@ -1,0 +1,121 @@
+{
+  "evidence_pack_id": "ep-s1-pcos-and-getting-pregnant",
+  "stage": "stage-1",
+  "slug": "pcos-and-getting-pregnant",
+  "title": "PCOS (Polycystic Ovary Syndrome) and Planning a Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Polycystic Ovary Syndrome (PCOS)",
+      "url": "https://www.acog.org/womens-health/faqs/polycystic-ovary-syndrome-pcos",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Polycystic Ovary Syndrome",
+      "url": "https://www.womenshealth.gov/a-z-topics/polycystic-ovary-syndrome",
+      "published_or_updated": "2024-02-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Evaluating Infertility",
+      "url": "https://www.acog.org/womens-health/faqs/evaluating-infertility",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "PCOS is a common, treatable cause of irregular ovulation",
+      "statement": "Polycystic ovary syndrome (PCOS) is one of the most common—and very treatable—causes of female infertility, primarily because hormone imbalances prevent regular monthly ovulation.",
+      "key_numbers_or_timeframes": "Common, treatable cause of ovulation-related infertility",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Higher pregnancy risks to screen for early",
+      "statement": "People with PCOS have a higher risk of gestational diabetes, high blood pressure during pregnancy, preeclampsia, and early pregnancy loss, so checking baseline blood sugar (A1C) and blood pressure before conception is important.",
+      "key_numbers_or_timeframes": "Screen baseline A1C and blood pressure before pregnancy",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Healthy lifestyle steps can restore ovulation",
+      "statement": "For people with PCOS and higher body weight, balanced nutrition, regular physical activity, and even modest weight reduction can improve insulin sensitivity and help restore regular ovulation.",
+      "key_numbers_or_timeframes": "Lifestyle changes improve insulin sensitivity and ovulation",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "First-line medical options to help you ovulate",
+      "statement": "If you are not ovulating on your own, an OB-GYN or fertility specialist can prescribe oral ovulation-inducing medications (such as letrozole or clomiphene) and discuss whether insulin-sensitizing medicine like metformin fits your case.",
+      "key_numbers_or_timeframes": "Oral ovulation medications can effectively induce ovulation",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Do not wait a full year if you rarely get periods",
+      "statement": "If you have PCOS and irregular or absent periods, see an OB-GYN as soon as you decide to try for a baby rather than waiting 6 to 12 months.",
+      "key_numbers_or_timeframes": "Seek OB-GYN care right away if periods are absent or irregular",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Going 3 or more months without a menstrual period when not on hormonal birth control.",
+      "action": "See your OB-GYN to protect your uterine lining and plan safe ovulation support.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Elevated baseline blood sugar or blood pressure alongside PCOS symptoms.",
+      "action": "Address insulin resistance and blood pressure before trying to conceive.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Should we check my A1C, cholesterol, and blood pressure before I try to conceive?",
+    "Since my cycles are irregular, should we start ovulation-inducing medicine soon rather than waiting 6 to 12 months?",
+    "Would metformin or a referral to a dietitian help my insulin resistance before pregnancy?",
+    "Once I become pregnant, will I be screened earlier than 24 weeks for gestational diabetes?"
+  ]
+}

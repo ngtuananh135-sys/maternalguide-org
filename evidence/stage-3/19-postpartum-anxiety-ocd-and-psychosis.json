@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s3-postpartum-anxiety-ocd-and-psychosis",
+  "stage": "stage-3",
+  "slug": "postpartum-anxiety-ocd-and-psychosis",
+  "title": "Postpartum Anxiety, Intrusive Thoughts, and Postpartum Psychosis",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Postpartum Depression",
+      "url": "https://www.womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Committee Opinion No. 736: Optimizing Postpartum Care",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care",
+      "published_or_updated": "2018-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Postpartum Care",
+      "url": "https://medlineplus.gov/postpartumcare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Perinatal mood disorders go beyond depression alone",
+      "statement": "Alongside postpartum depression, many new parents experience postpartum anxiety (constant racing worry, panic attacks, inability to sleep even when baby sleeps) or postpartum OCD (unwanted, distressing intrusive thoughts about accidental harm to the baby).",
+      "key_numbers_or_timeframes": "Postpartum anxiety and intrusive thoughts are common and highly treatable",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Scary intrusive thoughts vs. postpartum psychosis",
+      "statement": "Parents with postpartum anxiety/OCD are horrified by unwanted 'what-if' thoughts and have NO desire to act on them—they remain grounded in reality. By contrast, postpartum psychosis is a rare medical emergency (1–2 in 1,000 births) involving hallucinations, delusions, severe confusion, or beliefs detached from reality.",
+      "key_numbers_or_timeframes": "Intrusive thoughts (grounded, horrified) vs. psychosis (delusions/hallucinations = 911 emergency)",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Postpartum psychosis usually strikes fast in the first 2 weeks",
+      "statement": "Postpartum psychosis often develops rapidly within the first days to 2 weeks after delivery (especially in people with a history of bipolar disorder) and requires immediate emergency hospital treatment to keep parent and baby safe.",
+      "key_numbers_or_timeframes": "Psychosis often starts within first 2 weeks; medical emergency",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Effective treatment is available—therapy and safe medicines",
+      "statement": "Cognitive behavioral therapy (CBT), sleep protection, and breastfeeding-compatible medications effectively treat postpartum anxiety and OCD. You do not have to wait for your 6-week checkup to call your OB-GYN.",
+      "key_numbers_or_timeframes": "CBT and breastfeeding-compatible medicines work well; call anytime",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Free 24/7 confidential US maternal mental health hotlines",
+      "statement": "Call or text the National Maternal Mental Health Hotline at 1-833-TLC-MAMA (1-833-852-6262) in English or Spanish, or call/text 988 for immediate crisis support.",
+      "key_numbers_or_timeframes": "1-833-TLC-MAMA (1-833-852-6262) and 988 available 24/7 free",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Hearing voices, seeing things others do not see, paranoid delusions, severe confusion, extreme agitation, or thoughts of harming yourself or your baby.",
+      "action": "Call 911 or go to the nearest emergency room IMMEDIATELY—postpartum psychosis is a treatable medical emergency.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Severe panic attacks, inability to sleep for days, or distressing intrusive thoughts interfering with daily life.",
+      "action": "Call your OB-GYN today or call/text 1-833-TLC-MAMA (1-833-852-6262).",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can you screen me for postpartum anxiety and depression today rather than waiting for my 6-week visit?",
+    "Which anxiety or depression medicines are compatible with breastfeeding?",
+    "Can you refer me to a perinatal mental health therapist (PMH-C) who accepts my insurance?",
+    "Because I have a history of bipolar disorder or severe anxiety, what early postpartum safety plan should my partner know?"
+  ]
+}

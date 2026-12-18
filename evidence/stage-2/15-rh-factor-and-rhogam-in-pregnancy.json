@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s2-rh-factor-and-rhogam-in-pregnancy",
+  "stage": "stage-2",
+  "slug": "rh-factor-and-rhogam-in-pregnancy",
+  "title": "Rh Negative Blood Type and RhoGAM Shots During Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "The Rh Factor: How It Can Affect Your Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/the-rh-factor-how-it-can-affect-your-pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Pregnancy Complications",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/pregnancy-complications",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Health Problems in Pregnancy",
+      "url": "https://medlineplus.gov/healthproblemsinpregnancy.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What the Rh factor is",
+      "statement": "The Rh factor is a protein on red blood cells. Most people are Rh-positive; if you lack the protein, you are Rh-negative. A routine blood test at your first prenatal visit checks your blood type, Rh status, and antibodies.",
+      "key_numbers_or_timeframes": "Routine blood type and Rh antibody screen at first prenatal visit",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "When Rh incompatibility matters",
+      "statement": "Rh incompatibility can only occur if the pregnant parent is Rh-negative and the baby inherits an Rh-positive blood type from the other parent. Without prevention, the parent's immune system could make antibodies against Rh-positive blood cells, which can harm future Rh-positive pregnancies.",
+      "key_numbers_or_timeframes": "Matters only when pregnant parent is Rh-negative and fetus may be Rh-positive",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Standard 28-week and postpartum RhoGAM timing",
+      "statement": "To prevent sensitization, Rh-negative pregnant people who have not already made antibodies receive an injection of Rh immune globulin (RhoGAM) around 28 weeks of pregnancy, and a second dose within 72 hours after delivery if the newborn tests Rh-positive.",
+      "key_numbers_or_timeframes": "RhoGAM around 28 weeks + within 72 hours after birth if baby is Rh-positive",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Other times an extra RhoGAM shot is needed",
+      "statement": "An Rh-negative pregnant person may also need RhoGAM after vaginal bleeding, abdominal trauma, amniocentesis, CVS, external cephalic version (ECV), ectopic pregnancy, or miscarriage.",
+      "key_numbers_or_timeframes": "Also given after bleeding, trauma, invasive tests, or pregnancy loss",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "RhoGAM is safe and highly effective",
+      "statement": "Rh immune globulin is a safe, well-established blood product that prevents Rh sensitization in over 99% of cases when given on time.",
+      "key_numbers_or_timeframes": "Prevents Rh sensitization in >99% of cases",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "You are Rh-negative and experience vaginal bleeding, a fall, or a car accident during pregnancy.",
+      "action": "Call your OB-GYN right away to ask whether you need an extra dose of Rh immune globulin within 72 hours.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Your antibody screen shows you are already Rh-sensitized.",
+      "action": "Your OB-GYN and an MFM specialist will closely monitor the baby with specialized ultrasounds.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Am I Rh-positive or Rh-negative on my first-trimester blood work?",
+    "If I am Rh-negative, when is my 28-week Rh immune globulin shot scheduled?",
+    "If my partner is also confirmed Rh-negative, do I still need RhoGAM?",
+    "What situations during pregnancy require calling right away for an extra dose within 72 hours?"
+  ]
+}

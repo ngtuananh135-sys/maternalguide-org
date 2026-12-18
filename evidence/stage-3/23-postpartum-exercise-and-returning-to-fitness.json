@@ -1,0 +1,112 @@
+{
+  "evidence_pack_id": "ep-s3-postpartum-exercise-and-returning-to-fitness",
+  "stage": "stage-3",
+  "slug": "postpartum-exercise-and-returning-to-fitness",
+  "title": "Safely Returning to Walking, Core Work, and Exercise After Birth",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Physical Activity Recommendations for Pregnant and Postpartum Women",
+      "url": "https://www.cdc.gov/physical-activity-basics/guidelines/healthy-pregnant-or-postpartum-women.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Exercise During Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/exercise-during-pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Recovering from Birth",
+      "url": "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Start gently with short walks once you feel ready",
+      "statement": "After an uncomplicated vaginal birth, gentle walking and pelvic floor breathing can often begin within days as your energy allows. After a C-section or complicated birth, wait for your provider's clearance before anything beyond short, slow household walks.",
+      "key_numbers_or_timeframes": "Uncomplicated vaginal: gentle walking early; C-section: follow surgical limits first",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Long-term goal: 150 minutes of moderate activity per week",
+      "statement": "Once medically cleared, the CDC recommends working back up gradually to 150 minutes per week of moderate aerobic activity plus gentle muscle strengthening.",
+      "key_numbers_or_timeframes": "Work gradually toward 150 min/week moderate activity once cleared",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Exercise does NOT harm breast milk supply",
+      "statement": "Moderate physical activity does not reduce breast milk volume or quality. Nurse or pump right before working out for comfort, wear a supportive bra, and drink plenty of water.",
+      "key_numbers_or_timeframes": "Moderate exercise does not lower milk supply; nurse/pump before workouts",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Signs you are pushing too hard too soon",
+      "statement": "If vaginal bleeding suddenly turns bright red and heavier, you feel pelvic heaviness/bulging, leak urine, or have C-section incision pain, scale back immediately and tell your provider.",
+      "key_numbers_or_timeframes": "Heavier bright red bleeding, leaking, or incision pain = scale back",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Wait before high-impact running or heavy lifting",
+      "statement": "Because ligaments stay loose and pelvic floor muscles need time to rebuild, most providers and physical therapists recommend gradual progression before returning to running or heavy lifting (often around 12 weeks postpartum if symptom-free).",
+      "key_numbers_or_timeframes": "Rebuild core and pelvic floor before high-impact running",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Sudden bright red bleeding soaking pads, severe incision pain, chest pain, or dizziness during exercise.",
+      "action": "Stop immediately and seek medical evaluation.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Ongoing urine leakage or pelvic pressure whenever you exercise.",
+      "action": "Pause high-impact workouts and request a pelvic floor physical therapy referral.",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "At my postpartum checkup, am I cleared for moderate cardio, strength training, and swimming?",
+    "Because I had a C-section or tear, what lifting limits should I follow for the first 6 weeks?",
+    "What warning signs mean I am progressing my workouts too quickly?",
+    "Would a pelvic floor physical therapist checkup help me safely return to running?"
+  ]
+}

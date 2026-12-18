@@ -1,0 +1,116 @@
+{
+  "evidence_pack_id": "ep-s3-alcohol-caffeine-and-diet-while-breastfeeding",
+  "stage": "stage-3",
+  "slug": "alcohol-caffeine-and-diet-while-breastfeeding",
+  "title": "Alcohol, Caffeine, Fish, and Nutrition While Breastfeeding",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Maternal Diet While Breastfeeding",
+      "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/maternal-diet.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Breastfeeding and Special Circumstances: Maternal Exposures",
+      "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/exposures/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "title": "Advice About Eating Fish",
+      "url": "https://www.fda.gov/food/consumers/advice-about-eating-fish",
+      "published_or_updated": "2024-03-05",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Breastfeeding",
+      "url": "https://www.womenshealth.gov/breastfeeding",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Alcohol while breastfeeding: the 2-hour rule per standard drink",
+      "statement": "Not drinking alcohol is the safest option while breastfeeding. However, according to the CDC, moderate intake (up to 1 standard drink per day) is not known to harm a baby if you wait at least 2 hours after a single drink before nursing. Pumping and dumping does NOT clear alcohol from milk faster—only time does.",
+      "key_numbers_or_timeframes": "Wait at least 2 hours per standard drink; pumping does not speed clearance",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Caffeine limits while nursing",
+      "statement": "Most breastfeeding parents can safely consume moderate caffeine—up to about 300 mg per day (roughly 2 to 3 cups of coffee). Very high caffeine intake can make some newborns (especially preterm babies) fussy or wakeful.",
+      "key_numbers_or_timeframes": "Moderate caffeine up to ~300 mg/day is generally compatible",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Extra calorie, iodine, and choline needs",
+      "statement": "Breastfeeding parents generally need about 330 to 400 extra nutrient-dense calories per day, plenty of fluids (drink to thirst), and adequate iodine (290 mcg/day) and choline (550 mg/day)—continuing a prenatal vitamin can help fill gaps.",
+      "key_numbers_or_timeframes": "~330–400 extra calories/day; keep up iodine, choline, and hydration",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Low-mercury fish (2–3 servings/week) supports baby's brain",
+      "statement": "The FDA and EPA recommend eating 2 to 3 servings (8–12 oz) per week of low-mercury 'Best Choices' fish (salmon, sardines, shrimp, light tuna) while avoiding the 7 high-mercury fish (shark, swordfish, king mackerel, bigeye tuna, marlin, orange roughy, Gulf tilefish).",
+      "key_numbers_or_timeframes": "2–3 servings/wk low-mercury fish; avoid 7 high-mercury species",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Special considerations for vegan/vegetarian diets",
+      "statement": "Parents following a strict vegan or vegetarian diet should take a reliable vitamin B12 supplement so breast milk contains enough B12 for the baby's neurological development.",
+      "key_numbers_or_timeframes": "Vegan/vegetarian nursing parents need vitamin B12 supplementation",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Consuming multiple alcoholic drinks and feeling impaired while caring for or holding a baby.",
+      "action": "Never bed-share or care for a newborn while impaired; arrange a sober caregiver and wait at least 2 hours per drink.",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "warning": "A nursing parent on a strict vegan diet without B12 supplementation notices poor infant growth or lethargy.",
+      "action": "Tell your pediatrician and OB-GYN right away to check B12 levels.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Should I keep taking my prenatal vitamin while breastfeeding, and do I need extra vitamin D or B12?",
+    "Could my caffeine intake or any food in my diet be affecting my newborn's sleep or reflux?",
+    "Should I avoid all dairy or other foods, or only if my pediatrician suspects a true cow's milk protein allergy?",
+    "Where can I verify any herbal tea or lactation supplement before taking it?"
+  ]
+}

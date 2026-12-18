@@ -3,13 +3,13 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StageHero from '../../components/StageHero.astro';
-import GuideCard from '../../components/GuideCard.astro';
+import StageGuideLibrary from '../../components/StageGuideLibrary.astro';
 import ToolLinks from '../../components/tools/ToolLinks.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
 
-const guides = (await getCollection('guides', (e) => e.data.stage === 'stage-1'))
-  .sort((a, b) => a.data.title.localeCompare(b.data.title));
+const order = ['preconception-checkup', 'nutrition-and-medications', 'genetic-carrier-screening', 'us-maternity-insurance'];
+const guides = await getCollection('guides', (e) => e.data.stage === 'stage-1');
 const planned = [
   { slug: 'preconception-checkup', title: 'Your Preconception Checkup' },
   { slug: 'genetic-carrier-screening', title: 'Genetic Carrier Screening' },
@@ -32,8 +32,7 @@ const jsonLd = [{
   <StageHero stageId="stage-1" title={title} description={description} />
   <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
   <ToolLinks />
-  <h2 class="mt-10 font-serif text-2xl font-bold text-stone-900 dark:text-stone-50">Before Pregnancy Guides</h2>
-  <ul class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{guides.map((g) => <GuideCard entry={g} />)}</ul>
+  <StageGuideLibrary heading="Before Pregnancy Guides" guides={guides} order={order} />
   {planned.length > 0 && (
     <>
       <h2 class="mt-10 font-serif text-xl font-semibold text-stone-900 dark:text-stone-50">Coming soon</h2>

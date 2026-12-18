@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s1-high-risk-pregnancy-mfm-preconception",
+  "stage": "stage-1",
+  "slug": "high-risk-pregnancy-mfm-preconception",
+  "title": "When to See a Maternal-Fetal Medicine (MFM) Specialist Before Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Pregnancy",
+      "url": "https://www.nichd.nih.gov/health/topics/pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Health Problems in Pregnancy",
+      "url": "https://medlineplus.gov/healthproblemsinpregnancy.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Preconception Health",
+      "url": "https://www.womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+      "published_or_updated": "2024-03-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What a Maternal-Fetal Medicine (MFM) specialist does",
+      "statement": "A Maternal-Fetal Medicine (MFM) specialist is an OB-GYN with extra fellowship training in high-risk pregnancies. They often work alongside your regular OB-GYN to plan care before conception and monitor complex pregnancies.",
+      "key_numbers_or_timeframes": "MFM = OB-GYN subspecialist in high-risk pregnancy",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Who benefits from a preconception MFM consult",
+      "statement": "Consider a preconception MFM consultation if you have pre-existing diabetes, chronic hypertension, heart or kidney disease, autoimmune disorders (like lupus), clotting disorders, epilepsy, prior severe preeclampsia, prior preterm birth, or recurrent pregnancy loss.",
+      "key_numbers_or_timeframes": "Recommended for complex chronic illness or prior severe pregnancy complications",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "What happens at a preconception MFM visit",
+      "statement": "The MFM reviews your medical records, optimizes medications to pregnancy-safe options, recommends baseline organ-function labs (like kidney or heart checks), and outlines a pregnancy monitoring plan—including whether low-dose aspirin or extra ultrasounds will be needed.",
+      "key_numbers_or_timeframes": "Medication optimization, baseline organ labs, and custom pregnancy roadmap",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Co-management vs. full transfer of care",
+      "statement": "Many patients continue routine visits and delivery with their regular OB-GYN while seeing the MFM for specialized ultrasounds and consults; others with very complex conditions receive full prenatal care from the MFM team.",
+      "key_numbers_or_timeframes": "Can co-manage with your OB-GYN or transfer full care",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Checking insurance referral requirements",
+      "statement": "In the US, HMO and some PPO plans require a referral from your OB-GYN or primary care doctor to see an MFM specialist. Request the referral several months before you plan to conceive.",
+      "key_numbers_or_timeframes": "Check if your insurance requires a referral for an MFM visit",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "History of heart disease, pulmonary hypertension, severe kidney disease, or prior peripartum cardiomyopathy.",
+      "action": "Do not stop birth control until a cardiologist/nephrologist and MFM specialist evaluate pregnancy safety.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Prior pregnancy complicated by severe early preeclampsia, stillbirth, or preterm delivery before 34 weeks.",
+      "action": "Book a preconception MFM review to discuss prevention strategies before conceiving again.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Given my medical or prior pregnancy history, should I schedule a preconception MFM consultation?",
+    "Will you co-manage my pregnancy with my regular OB-GYN, or should I deliver at a tertiary hospital with a Level III/IV NICU?",
+    "What baseline tests (echocardiogram, kidney panel, A1C, antibody screen) should I complete before conceiving?",
+    "What preventive steps—like low-dose aspirin or medication changes—would start as soon as I am pregnant?"
+  ]
+}

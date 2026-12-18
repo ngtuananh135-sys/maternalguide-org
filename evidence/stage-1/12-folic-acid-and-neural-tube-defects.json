@@ -1,0 +1,121 @@
+{
+  "evidence_pack_id": "ep-s1-folic-acid-and-neural-tube-defects",
+  "stage": "stage-1",
+  "slug": "folic-acid-and-neural-tube-defects",
+  "title": "Folic Acid Before Pregnancy: 400 mcg vs. 4,000 mcg High-Risk Rules",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "U.S. Preventive Services Task Force (USPSTF)",
+      "title": "Folic Acid Supplementation to Prevent Neural Tube Defects",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
+      "published_or_updated": "2023-08-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Folic Acid",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Preconception Health",
+      "url": "https://www.womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+      "published_or_updated": "2024-03-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Standard daily dose for all people who could become pregnant",
+      "statement": "The USPSTF (Grade A recommendation) and CDC recommend taking a daily supplement containing 400 to 800 micrograms (0.4 to 0.8 mg) of folic acid—at least 1 month before conception and through the first trimester—to prevent major neural tube defects like spina bifida and anencephaly.",
+      "key_numbers_or_timeframes": "400 to 800 mcg daily starting at least 1 month before pregnancy",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Why timing before a missed period is critical",
+      "statement": "The neural tube forms and closes very early—by 28 days (4 weeks) after conception—often before a person even knows they are pregnant.",
+      "key_numbers_or_timeframes": "Neural tube closes by ~28 days after conception",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "High-dose 4,000 mcg rule for prior neural tube defect",
+      "statement": "People who have had a previous pregnancy affected by a neural tube defect are generally advised to take a higher prescription dose of 4,000 mcg (4 mg) of folic acid daily starting 1 to 3 months before conception under a doctor's supervision.",
+      "key_numbers_or_timeframes": "4,000 mcg (4 mg) daily if prior NTD-affected pregnancy, under medical care",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Folic acid vs. dietary folate",
+      "statement": "Folic acid is the only form of folate proven in clinical trials to prevent neural tube defects. Food sources (leafy greens, beans, fortified grains) are healthy, but supplements ensure a reliable daily dose.",
+      "key_numbers_or_timeframes": "Folic acid is the clinically proven form for NTD prevention",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Do not double up on multivitamins to reach high doses",
+      "statement": "Never take multiple standard prenatal vitamins to get 4,000 mcg of folic acid, because that can cause toxic levels of other vitamins such as vitamin A. Use a separate doctor-prescribed folic acid tablet instead.",
+      "key_numbers_or_timeframes": "Never multiply prenatal vitamins; use separate prescribed folic acid",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "You take certain anti-seizure medicines or have a personal/family history of spina bifida or anencephaly.",
+      "action": "Ask your OB-GYN before conceiving whether you need prescription-strength 4,000 mcg folic acid.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "You are pregnant and realize you were not taking folic acid beforehand.",
+      "action": "Start a 400–800 mcg folic acid supplement today and let your OB-GYN know at your first visit.",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Is 400 to 800 mcg of folic acid right for me, or do I have risk factors that require 4,000 mcg?",
+    "Does my current prenatal vitamin contain folic acid rather than only unstudied folate forms?",
+    "Do any of my chronic medications interfere with how my body absorbs folic acid?",
+    "What other nutrients—like iron, iodine, or choline—should I check on my prenatal label?"
+  ]
+}

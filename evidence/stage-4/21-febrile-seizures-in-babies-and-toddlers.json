@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s4-febrile-seizures-in-babies-and-toddlers",
+  "stage": "stage-4",
+  "slug": "febrile-seizures-in-babies-and-toddlers",
+  "title": "Febrile Seizures (Ages 6 Months–5 Years): What to Do & When to Call 911",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Febrile Seizures",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/Febrile-Seizures.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Febrile Seizures",
+      "url": "https://medlineplus.gov/ency/article/000980.htm",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Fever and Your Baby / When to Call the Pediatrician",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What a febrile seizure is—and why it is frightening but usually harmless",
+      "statement": "A febrile seizure is a convulsion triggered by a rapid rise in fever in a healthy child between 6 months and 5 years of age (affecting about 2% to 5% of young children). Simple febrile seizures last less than 15 minutes (usually 1–3 minutes), do NOT cause brain damage, and do NOT mean your child has epilepsy.",
+      "key_numbers_or_timeframes": "Ages 6m–5y (2–5% of kids); simple seizures <15 min do NOT cause brain damage",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Exact first-aid steps during a seizure",
+      "statement": "Stay calm, gently place your child on their side on a safe flat floor, loosen tight clothing around the neck, time the seizure on your phone, and NEVER put anything in their mouth or try to restrain their movements.",
+      "key_numbers_or_timeframes": "Place on side on safe floor; time it; NEVER put anything in mouth",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "When to call 911 immediately",
+      "statement": "Call 911 right away if the seizure lasts LONGER than 5 minutes, if your child has trouble breathing or turns blue, if it is their first seizure and they are very hard to wake afterward, or if they have a second seizure within 24 hours.",
+      "key_numbers_or_timeframes": "Call 911 if seizure lasts >5 minutes, breathing trouble, or repeat seizure",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Always have a pediatrician evaluate a first febrile seizure",
+      "statement": "Even after a brief 1-minute seizure ends, have your child evaluated by their pediatrician (or urgent/ER care) the same day to find the source of the fever and rule out meningitis.",
+      "key_numbers_or_timeframes": "Same-day medical evaluation for any first febrile seizure",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Fever medicine helps comfort, not seizure prevention",
+      "statement": "Giving acetaminophen or ibuprofen makes a feverish child more comfortable, but studies show routine fever medicine does NOT reliably prevent febrile seizures.",
+      "key_numbers_or_timeframes": "Fever medicine improves comfort but does not reliably prevent febrile seizures",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Seizure lasts more than 5 minutes, child turns blue or stops breathing, only one side of the body shakes, or child has a stiff neck/extreme lethargy.",
+      "action": "Call 911 immediately.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "First-ever seizure in a child under 6 months or without a fever.",
+      "action": "Seek immediate emergency evaluation.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Was my child's seizure a simple febrile seizure, and do they need any further tests like an EEG?",
+    "What is the chance of another febrile seizure with future fevers (roughly 30%–35%)?",
+    "Are routine childhood vaccines still safe and recommended after a febrile seizure?",
+    "Under what exact circumstances should we call 911 versus calling your office?"
+  ]
+}

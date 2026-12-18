@@ -1,0 +1,117 @@
+{
+  "evidence_pack_id": "ep-s2-tdap-flu-rsv-covid-vaccines-in-pregnancy",
+  "stage": "stage-2",
+  "slug": "tdap-flu-rsv-covid-vaccines-in-pregnancy",
+  "title": "Vaccines During Pregnancy: Tdap (27–36w), RSV (32–36w), and Flu",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Guidelines for Vaccinating Pregnant Women",
+      "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html",
+      "published_or_updated": "2024-08-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Vaccinating Pregnant Patients (Tdap)",
+      "url": "https://www.cdc.gov/pertussis/hcp/vaccine-recommendations/vaccinating-pregnant-patients.html",
+      "published_or_updated": "2024-08-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Flu Vaccine Safety and Pregnancy",
+      "url": "https://www.cdc.gov/flu/vaccine-safety/vaccine-pregnant.html",
+      "published_or_updated": "2024-08-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Immunizations to Protect Infants (RSV)",
+      "url": "https://www.cdc.gov/rsv/vaccines/protect-infants.html",
+      "published_or_updated": "2024-08-30",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Tdap vaccine in every pregnancy (27–36 weeks)",
+      "statement": "The CDC recommends 1 dose of Tdap vaccine during every pregnancy—ideally early in weeks 27 through 36—to pass protective antibodies across the placenta that shield newborns from whooping cough (pertussis) before their own shots start at 2 months.",
+      "key_numbers_or_timeframes": "Tdap: 1 dose every pregnancy at 27–36 weeks",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Seasonal inactivated flu shot in any trimester",
+      "statement": "Pregnant people are at higher risk of severe influenza hospitalization. Get the inactivated seasonal flu shot (NOT the live nasal spray) during any trimester as soon as flu vaccine is available each fall.",
+      "key_numbers_or_timeframes": "Inactivated flu shot (not nasal spray) in any trimester",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Seasonal maternal RSV vaccine (32–36 weeks) vs. infant nirsevimab",
+      "statement": "To protect newborns from severe RSV, US families have two options (most babies only need one, not both): the maternal RSV vaccine (Abrysvo) given at 32 0/7 through 36 6/7 weeks of pregnancy during September–January in most of the continental US, OR the infant RSV antibody shot (nirsevimab) given to the baby after birth.",
+      "key_numbers_or_timeframes": "Maternal RSV vaccine at 32–36w (Sept–Jan) OR infant nirsevimab—usually choose one",
+      "source_ids": [
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Live vaccines to avoid until after birth",
+      "statement": "Live attenuated vaccines—including MMR, varicella (chickenpox), and the live nasal spray flu vaccine—should not be given during pregnancy; if you lack immunity, get them right after delivery before leaving the hospital.",
+      "key_numbers_or_timeframes": "Avoid live vaccines (MMR, varicella, nasal flu) during pregnancy",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Checking current seasonal respiratory vaccine updates",
+      "statement": "Because seasonal respiratory vaccine recommendations (such as flu, RSV, and COVID-19) are reviewed annually by the CDC, confirm the current season's exact timing with your OB-GYN.",
+      "key_numbers_or_timeframes": "Confirm current season's respiratory vaccine updates with your OB-GYN",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Fever of 100.4°F or higher, difficulty breathing, or severe flu-like illness during pregnancy.",
+      "action": "Call your OB-GYN promptly—early antiviral treatment for flu works best within 48 hours of symptoms.",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "warning": "History of severe allergic reaction (anaphylaxis) to a prior vaccine component.",
+      "action": "Tell your provider before receiving any vaccine.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can I receive my Tdap and seasonal flu shots directly at your office, or should I go to a pharmacy?",
+    "Based on my due date, should I get the maternal RSV vaccine at 32–36 weeks or plan for infant nirsevimab after birth?",
+    "What are the latest CDC recommendations for COVID-19 vaccination during pregnancy this season?",
+    "Should my partner and newborn caregivers also update their Tdap and flu shots at least 2 weeks before birth?"
+  ]
+}

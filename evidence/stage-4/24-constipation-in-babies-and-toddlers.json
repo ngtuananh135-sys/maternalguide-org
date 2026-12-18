@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s4-constipation-in-babies-and-toddlers",
+  "stage": "stage-4",
+  "slug": "constipation-in-babies-and-toddlers",
+  "title": "Infant and Toddler Constipation: Normal Stools vs. Safe Remedies",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Constipation",
+      "url": "https://medlineplus.gov/constipation.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Feeding & Nutrition: Your One-Year-Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/Feeding-and-Nutrition-Your-One-Year-Old.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Toddler Health & Development",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/default.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Normal stool frequency varies widely in babies",
+      "statement": "Exclusively breastfed babies older than 6 weeks can normally go several days between soft stools without being constipated. True constipation is defined by hard, dry, pellet-like stools or painful straining—not just skipping a day or grunting with soft stool.",
+      "key_numbers_or_timeframes": "Constipation = hard dry pellets or pain, not simply infrequent soft stools",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Common triggers: starting solids, cow's milk, and potty training",
+      "statement": "Constipation often peaks when starting solid foods around 6 months, transitioning to excessive cow's milk at 12 months, or withholding stool during potty training.",
+      "key_numbers_or_timeframes": "Common peaks: starting solids (6m), excess milk (12m), potty training",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Gentle dietary fixes (6 months and older)",
+      "statement": "Offer 'P' fruits—pureed or chopped prunes, pears, peaches, and plums—plus peas, beans, oatmeal, and plenty of water. Scale back binding foods (excess dairy, white bread) temporarily and cap whole milk at 16 oz/day after age 1.",
+      "key_numbers_or_timeframes": "P-fruits (prunes, pears, peaches, plums), fiber, water, cap milk <=16 oz",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Safe physical movement for babies",
+      "statement": "Gentle 'bicycle legs' exercises and warm baths can help relax abdominal muscles in infants.",
+      "key_numbers_or_timeframes": "Bicycle legs and warm baths help infants pass stool comfortably",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Ask your pediatrician before giving laxatives or suppositories",
+      "statement": "Never give adult laxatives, mineral oil, or enemas to a baby or toddler. If diet changes are not enough, your pediatrician can advise safe pediatric options (such as a small amount of 100% prune/pear juice for infants >1–4 months or pediatric polyethylene glycol for toddlers).",
+      "key_numbers_or_timeframes": "Consult pediatrician before using juices, suppositories, or stool softeners",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A newborn under 1 month has hard stools or fails to pass stool, or any baby has a swollen tight belly, green/yellow vomiting, blood in stool, or severe crying.",
+      "action": "Call your pediatrician right away or seek urgent care.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "A toddler withholds stool for days, cries in pain during bowel movements, or leaks watery stool around a hard blockage.",
+      "action": "Schedule a prompt pediatric visit to break the pain-withholding cycle early.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Is my baby's stool pattern normal for breast milk/formula, or are they truly constipated?",
+    "What daily amount of water, fiber, or 100% prune/pear juice is safe for my child's exact age?",
+    "If my toddler is withholding stool because of painful poops, what safe pediatric stool softener do you recommend?",
+    "Could excess cow's milk be causing my toddler's hard stools?"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "evidence_pack_id": "ep-s1-autoimmune-conditions-before-pregnancy",
+  "stage": "stage-1",
+  "slug": "autoimmune-conditions-before-pregnancy",
+  "title": "Autoimmune Conditions (Lupus, RA) and Preconception Planning",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Lupus",
+      "url": "https://www.cdc.gov/lupus/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Lupus",
+      "url": "https://medlineplus.gov/lupus.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Autoimmune Diseases",
+      "url": "https://medlineplus.gov/autoimmunediseases.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Aim for 6 months of quiet disease (remission) before conceiving",
+      "statement": "For autoimmune conditions such as lupus (SLE) or rheumatoid arthritis, conceiving when your disease has been well controlled (in remission) for at least 6 months significantly lowers the risk of flares, miscarriage, preeclampsia, and preterm birth.",
+      "key_numbers_or_timeframes": "Aim for at least 6 months of stable/quiet disease before conception",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Switch teratogenic medications months in advance",
+      "statement": "Certain autoimmune drugs—such as methotrexate, mycophenolate (CellCept), and leflunomide—can cause severe birth defects and must be stopped (and switched to pregnancy-compatible options like hydroxychloroquine or azathioprine) months before trying to conceive.",
+      "key_numbers_or_timeframes": "Stop methotrexate/mycophenolate months ahead under rheumatologist care",
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Hydroxychloroquine is generally continued in lupus",
+      "statement": "For people with lupus, continuing pregnancy-compatible medicines such as hydroxychloroquine helps prevent dangerous disease flares during pregnancy. Never stop autoimmune drugs without specialist approval.",
+      "key_numbers_or_timeframes": "Do not stop safe maintenance medicines without specialist guidance",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Specialized antibody screening before pregnancy",
+      "statement": "Your rheumatologist and OB-GYN may check specific antibodies (such as anti-Ro/SSA, anti-La/SSB, and antiphospholipid antibodies) and kidney function before conception to guide fetal monitoring and whether low-dose aspirin or blood thinners are needed.",
+      "key_numbers_or_timeframes": "Check SSA/SSB, antiphospholipid antibodies, and kidney function before pregnancy",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Joint care between rheumatologist and OB-GYN/MFM",
+      "statement": "Build a shared plan between your rheumatologist and OB-GYN or MFM specialist so flares can be distinguished from pregnancy complications like preeclampsia.",
+      "key_numbers_or_timeframes": "Coordinated rheumatology + OB-GYN/MFM care plan",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Taking methotrexate, mycophenolate, or cyclophosphamide without reliable contraception.",
+      "action": "Use effective birth control until your rheumatologist completes a safe medication switch and washout period.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Active lupus kidney flare (lupus nephritis) or severe uncontrolled hypertension.",
+      "action": "Delay pregnancy until kidney inflammation and blood pressure are stabilized.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Has my autoimmune condition been stable long enough (ideally 6 months) to start trying safely?",
+    "Which of my current medications must be switched before conception, and how long is the washout period?",
+    "Should we test for antiphospholipid or anti-SSA/SSB antibodies before I stop birth control?",
+    "Will I need low-dose aspirin or extra ultrasounds once I become pregnant?"
+  ]
+}

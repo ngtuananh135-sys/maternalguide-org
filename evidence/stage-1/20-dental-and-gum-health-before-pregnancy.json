@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s1-dental-and-gum-health-before-pregnancy",
+  "stage": "stage-1",
+  "slug": "dental-and-gum-health-before-pregnancy",
+  "title": "Dental Care, Gum Disease, and X-Rays Before Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Oral Health",
+      "url": "https://www.cdc.gov/oral-health/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Preconception Health",
+      "url": "https://www.womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+      "published_or_updated": "2024-03-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Preconception Care",
+      "url": "https://medlineplus.gov/preconceptioncare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Schedule a dental cleaning and exam before conceiving",
+      "statement": "Hormone changes in pregnancy make gums more sensitive to plaque, increasing the risk of pregnancy gingivitis and gum disease (periodontitis). Getting cavities filled and gum inflammation treated beforehand gives you a clean start.",
+      "key_numbers_or_timeframes": "Treat cavities and gum disease before pregnancy",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Routine dental care is safe both before and during pregnancy",
+      "statement": "Regular cleanings, exams, local anesthesia, and necessary dental X-rays (with proper shielding) are safe before and during pregnancy—never skip urgent dental infections.",
+      "key_numbers_or_timeframes": "Cleanings, exams, and urgent dental work are safe",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Untreated cavities can spread cavity-causing bacteria to baby",
+      "statement": "Treating active tooth decay in parents before birth lowers the amount of cavity-causing bacteria in the mouth that can later be passed to a baby through shared spoons or pacifiers.",
+      "key_numbers_or_timeframes": "Treating parent cavities protects future infant oral health",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Daily brushing and flossing habits",
+      "statement": "Brush twice a day with fluoride toothpaste, floss daily, and limit sugary drinks to keep gums healthy before and throughout pregnancy.",
+      "key_numbers_or_timeframes": "Brush twice daily with fluoride toothpaste and floss daily",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Check US dental insurance coverage early",
+      "statement": "Standard US medical plans rarely cover adult dental care. Review your separate dental plan's annual maximum and waiting periods so major work (crowns, root canals) is completed before pregnancy.",
+      "key_numbers_or_timeframes": "Complete major dental work before pregnancy when possible",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Bleeding, swollen, or receding gums, loose teeth, severe toothache, or facial swelling.",
+      "action": "See a dentist promptly—untreated dental abscesses can spread infection.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Skipping dental visits because you think dental care is unsafe when trying to conceive.",
+      "action": "Tell your dentist you are planning pregnancy; routine care is encouraged and safe.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Do I have any cavities, gum disease, or wisdom tooth issues that we should treat before I try to conceive?",
+    "Are all recommended dental X-rays and local numbing medicines safe while trying to get pregnant?",
+    "How often should I schedule cleanings once I become pregnant?",
+    "What daily oral care products do you recommend if I develop sensitive gums?"
+  ]
+}

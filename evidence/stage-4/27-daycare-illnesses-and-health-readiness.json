@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s4-daycare-illnesses-and-health-readiness",
+  "stage": "stage-4",
+  "slug": "daycare-illnesses-and-health-readiness",
+  "title": "Starting Daycare: First-Year Illnesses, Vaccines, and Health Rules",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Child and Adolescent Immunization Schedule by Age",
+      "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+      "published_or_updated": "2024-11-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Flu & Young Children",
+      "url": "https://www.cdc.gov/flu/highrisk/children.html",
+      "published_or_updated": "2024-08-30",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Expect 6 to 12 mild viral colds in the first year of group care",
+      "statement": "When babies and toddlers start daycare, it is completely normal—though exhausting—to catch 6 to 12 minor viral illnesses (colds, stomach bugs, HFMD) in the first year as their immune system builds protection.",
+      "key_numbers_or_timeframes": "6 to 12 mild viral illnesses in year 1 of daycare is normal",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Up-to-date immunization records and annual flu shot",
+      "statement": "US states require current vaccination records for licensed childcare entry. Staying on schedule with CDC routine vaccines plus the annual seasonal flu shot (starting at 6 months) prevents the most dangerous daycare infections.",
+      "key_numbers_or_timeframes": "Keep CDC routine vaccines and annual flu shot (6m+) up to date",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Common daycare exclusion and return rules",
+      "statement": "Most US daycares require children to stay home for fever (typically 100.4°F–101°F+), vomiting/uncontained diarrhea, trouble breathing, or inability to participate comfortably—and allow return once fever-free for 24 hours without fever-reducing medicine.",
+      "key_numbers_or_timeframes": "Usually stay home for fever/vomiting; return when fever-free 24h without meds",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Verify safe sleep and medication policies before day 1",
+      "statement": "Tour your daycare to confirm they follow AAP safe sleep rules (alone, on back, bare crib—no blankets or sleeping in swings), check handwashing routines, and complete signed forms for any prescription medicine or allergy action plan.",
+      "key_numbers_or_timeframes": "Verify AAP safe sleep compliance and signed allergy/medication forms",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Simple home habits cut illness spread",
+      "statement": "Wash your child's hands right when arriving home from daycare, sanitize pacifiers/bottles daily, and keep a backup sick-day care plan ready with your partner or family.",
+      "key_numbers_or_timeframes": "Wash hands right after pickup; plan backup sick-day care",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Daycare reports a fever of 100.4°F+ in a baby under 3 months, breathing distress, severe lethargy, or an allergic reaction.",
+      "action": "Pick up immediately and seek urgent or emergency medical care.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Seeing unsafe sleep practices (blankets, bumpers, stomach sleeping) in an infant daycare room.",
+      "action": "Address it with the director immediately—safe sleep is a non-negotiable licensing standard.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can you fill out and sign our state's required childcare health exam and immunization form?",
+    "Does our child need a written Food Allergy or Asthma Action Plan for daycare?",
+    "How can I tell when frequent daycare colds are normal versus a sign of an underlying issue?",
+    "When does my child need a doctor's note to return to daycare versus just being fever-free for 24 hours?"
+  ]
+}

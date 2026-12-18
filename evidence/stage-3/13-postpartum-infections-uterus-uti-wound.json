@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s3-postpartum-infections-uterus-uti-wound",
+  "stage": "stage-3",
+  "slug": "postpartum-infections-uterus-uti-wound",
+  "title": "Postpartum Infections: Endometritis, C-Section Wound, and UTIs",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Recovering from Birth",
+      "url": "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Postpartum Care",
+      "url": "https://medlineplus.gov/postpartumcare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Urinary Tract Infections",
+      "url": "https://medlineplus.gov/urinarytractinfections.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Committee Opinion No. 736: Optimizing Postpartum Care",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care",
+      "published_or_updated": "2018-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Common types of postpartum infections",
+      "statement": "The most common infections in the first 6 weeks after birth are uterine lining infection (endometritis), C-section or perineal wound infections, urinary tract infections (UTIs), and breast infection (mastitis).",
+      "key_numbers_or_timeframes": "Uterus (endometritis), incision/tear wound, UTI, and mastitis",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Warning signs of uterine infection (endometritis)",
+      "statement": "Endometritis causes fever (100.4°F / 38°C or higher), lower belly tenderness or pain, chills, and foul-smelling vaginal bleeding or discharge—more common after a C-section or prolonged ruptured membranes.",
+      "key_numbers_or_timeframes": "Fever 100.4°F+, tender lower belly, foul-smelling lochia",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Signs of a C-section or perineal wound infection",
+      "statement": "Watch for spreading redness, warmth, swelling, worsening pain, pus or cloudy drainage, or edges of the incision pulling apart.",
+      "key_numbers_or_timeframes": "Spreading redness, warmth, pus, or opening incision",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Postpartum urinary tract infections (UTIs)",
+      "statement": "Catheters used during labor or epidurals can increase postpartum UTI risk. Burning with urination, frequent urgent urination, cloudy urine, or fever/back pain need a urine test and antibiotics.",
+      "key_numbers_or_timeframes": "Burning/urgency with urination or flank pain -> urine test & antibiotics",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Prompt antibiotics clear most infections safely while breastfeeding",
+      "statement": "Early antibiotic treatment resolves most postpartum infections quickly and prevents sepsis. Most prescribed postpartum antibiotics are compatible with breastfeeding.",
+      "key_numbers_or_timeframes": "Early antibiotics prevent sepsis; most are breastfeeding-compatible",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Fever of 100.4°F (38°C) or higher, shaking chills, confusion, rapid heartbeat, or severe abdominal/back pain.",
+      "action": "Seek urgent or emergency care right away and state that you gave birth recently—fast treatment prevents postpartum sepsis.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "C-section incision oozing pus, opening up, or rapidly reddening.",
+      "action": "Call your OB-GYN or go to urgent care the same day.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "What temperature threshold (typically 100.4°F) means I should call your office right away?",
+    "How should I clean and dry my C-section incision or stitches to lower infection risk?",
+    "If I need antibiotics for a UTI or uterine infection, are they compatible with breastfeeding?",
+    "Should I be seen in person if I have foul-smelling discharge even without a fever?"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "evidence_pack_id": "ep-s4-sunscreen-bug-spray-and-heat-safety-babies",
+  "stage": "stage-4",
+  "slug": "sunscreen-bug-spray-and-heat-safety-babies",
+  "title": "Sunscreen, Insect Repellent, and Hot Car Safety (Ages 0–3)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "title": "Should You Put Sunscreen on Infants? Not Usually",
+      "url": "https://www.fda.gov/consumers/consumer-updates/should-you-put-sunscreen-infants-not-usually",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Child Safety",
+      "url": "https://medlineplus.gov/childsafety.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Toddler Health & Development",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/default.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Babies under 6 months: shade and clothing first—not routine sunscreen",
+      "statement": "The FDA and AAP advise keeping infants under 6 months out of direct sunlight using stroller canopies, shade, wide-brimmed hats, and lightweight long sleeves/pants rather than applying sunscreen. If shade is impossible, a tiny dab of mineral (zinc oxide/titanium dioxide) sunscreen on small exposed areas like cheeks or backs of hands may be used per pediatric advice.",
+      "key_numbers_or_timeframes": "Under 6 months: shade, hats, and light clothing first",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Babies 6 months and older: broad-spectrum SPF 30+ mineral sunscreen",
+      "statement": "At 6 months and older, apply broad-spectrum SPF 30 or higher sunscreen (mineral zinc oxide or titanium dioxide is gentlest on baby skin) 15–30 minutes before sun exposure and reapply every 2 hours or after swimming/sweating.",
+      "key_numbers_or_timeframes": "6m+: SPF 30+ broad-spectrum (mineral preferred), reapply every 2 hours",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Insect repellent rules: none under 2 months",
+      "statement": "Never use insect repellent on babies under 2 months old—use mosquito netting over strollers/carriers instead. For children 2 months and older, EPA-registered DEET (10%–30%) or picaridin can be applied lightly once daily (avoid hands, eyes, and mouth; avoid oil of lemon eucalyptus under age 3).",
+      "key_numbers_or_timeframes": "No bug spray <2m; DEET (10–30%) or picaridin OK from 2m+; no lemon eucalyptus <3y",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Hot car safety: Look Before You Lock every single time",
+      "statement": "A parked car's interior can jump 20°F in just 10 minutes, causing fatal heatstroke in minutes—even on mild 60–70°F days. Never leave a child alone in a car for even 1 minute, and place your purse, phone, or left shoe in the back seat as a routine reminder.",
+      "key_numbers_or_timeframes": "NEVER leave a child in a car even 1 minute; place purse/phone in back seat",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Preventing heat exhaustion in strollers",
+      "statement": "Never drape a blanket tightly over a stroller or infant car seat in hot weather—it traps heat rapidly. Dress babies in one breathable light layer and offer extra breast milk, formula, or water (6m+).",
+      "key_numbers_or_timeframes": "Never drape blankets over strollers in heat; offer extra fluids",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A baby under 1 year gets a sunburn, or any child shows heat exhaustion/heatstroke signs (hot flushed skin, dizziness, vomiting, confusion, no wet diapers).",
+      "action": "Move to cool air/shade immediately and call your pediatrician—call 911 for heatstroke or fainting.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Child is accidentally locked inside a parked car.",
+      "action": "Call 911 immediately and get the child out right away.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Which mineral sunscreen brand or ingredients are gentlest for my baby's sensitive or eczema-prone skin?",
+    "What concentration of DEET or picaridin do you recommend for our child's age during summer travel?",
+    "How much extra breast milk, formula, or water should we offer on very hot days?",
+    "How should we treat a mild sunburn if it happens?"
+  ]
+}

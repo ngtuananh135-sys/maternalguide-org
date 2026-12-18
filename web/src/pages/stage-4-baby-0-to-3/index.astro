@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StageHero from '../../components/StageHero.astro';
-import GuideCard from '../../components/GuideCard.astro';
+import StageGuideLibrary from '../../components/StageGuideLibrary.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
 
@@ -14,8 +14,7 @@ const order = [
   'feeding-solids-and-allergens',
   'fever-illness-and-milestones-0-to-3',
 ];
-const guides = (await getCollection('guides', (e) => e.data.stage === 'stage-4'))
-  .sort((a, b) => order.indexOf(a.data.slug) - order.indexOf(b.data.slug));
+const guides = await getCollection('guides', (e) => e.data.stage === 'stage-4');
 
 const title = 'Stage 4: Baby & Toddler Health (0–3 Years)';
 const description = 'Evidence-based US infant and toddler care from birth to age 3: AAP safe sleep, well-child visits, CDC vaccine schedule, starting solids & allergens, fever rules, and milestones.';
@@ -48,6 +47,5 @@ const jsonLd = [{
     </div>
   </section>
 
-  <h2 class="mt-10 font-serif text-2xl font-bold text-slate-900 dark:text-slate-50">Infant &amp; Toddler Guides (0–36 Months)</h2>
-  <ul class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{guides.map((g) => <GuideCard entry={g} />)}</ul>
+  <StageGuideLibrary heading="Infant & Toddler Guides (0–36 Months)" guides={guides} order={order} />
 </BaseLayout>

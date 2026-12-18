@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s3-gestational-diabetes-postpartum-glucose-test",
+  "stage": "stage-3",
+  "slug": "gestational-diabetes-postpartum-glucose-test",
+  "title": "4-to-12-Week Postpartum Glucose Test After Gestational Diabetes",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Gestational Diabetes",
+      "url": "https://www.cdc.gov/diabetes/about/gestational-diabetes.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Gestational Diabetes",
+      "url": "https://www.acog.org/womens-health/faqs/gestational-diabetes",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Committee Opinion No. 736: Optimizing Postpartum Care",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care",
+      "published_or_updated": "2018-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why the 4-to-12-week postpartum glucose test is essential",
+      "statement": "Although gestational diabetes usually goes away right after delivery, about 50% of women who had gestational diabetes go on to develop type 2 diabetes later in life. The CDC and ACOG recommend a 2-hour oral glucose tolerance test (OGTT) at 4 to 12 weeks postpartum to check if blood sugar has returned to normal.",
+      "key_numbers_or_timeframes": "2-hour glucose test at 4 to 12 weeks postpartum; ~50% lifetime T2D risk",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Ongoing screening every 1 to 3 years",
+      "statement": "Even if your 4-to-12-week postpartum glucose test is completely normal, you should be screened for diabetes (with A1C or fasting glucose) every 1 to 3 years for life—and before any future pregnancy.",
+      "key_numbers_or_timeframes": "Repeat diabetes screening every 1 to 3 years even if initial test is normal",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Breastfeeding lowers your future type 2 diabetes risk",
+      "statement": "Breastfeeding helps improve maternal insulin sensitivity and is linked to a lower risk of developing type 2 diabetes after gestational diabetes.",
+      "key_numbers_or_timeframes": "Breastfeeding helps lower future type 2 diabetes risk",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Lifestyle habits cut diabetes risk sharply",
+      "statement": "Balanced meals, gradual return to healthy weight, and 150 minutes per week of physical activity can prevent or significantly delay type 2 diabetes.",
+      "key_numbers_or_timeframes": "Healthy eating, activity, and weight goals cut future diabetes risk",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Why a 2-hour OGTT—not just an A1C—is preferred at 4–12 weeks",
+      "statement": "At 4 to 12 weeks postpartum, an A1C test can be artificially inaccurate due to recent pregnancy blood turnover, which is why the 2-hour fasting oral glucose tolerance test is recommended first.",
+      "key_numbers_or_timeframes": "2-hour fasting OGTT is more accurate than A1C at 4–12 weeks postpartum",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Skipping the 4-to-12-week postpartum glucose test because you feel fine.",
+      "action": "Book the 2-hour test before your 12-week postpartum visit—prediabetes and early type 2 diabetes rarely cause symptoms.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Extreme thirst, frequent urination, blurred vision, or unexplained weight loss after birth.",
+      "action": "Ask your doctor for an immediate blood glucose check.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can we order my 2-hour postpartum oral glucose tolerance test now so I complete it between 4 and 12 weeks?",
+    "Should I keep checking my fingerstick blood sugars at home for a few days after leaving the hospital?",
+    "If my postpartum test shows prediabetes, what prevention program or medication options do you recommend?",
+    "How do we make sure my primary care doctor knows I had gestational diabetes so I get screened every 1 to 3 years?"
+  ]
+}

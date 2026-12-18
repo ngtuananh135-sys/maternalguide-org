@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s3-postpartum-hemorrhage-and-normal-lochia",
+  "stage": "stage-3",
+  "slug": "postpartum-hemorrhage-and-normal-lochia",
+  "title": "Normal Postpartum Bleeding (Lochia) vs. Postpartum Hemorrhage",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Recovering from Birth",
+      "url": "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Postpartum Care",
+      "url": "https://medlineplus.gov/postpartumcare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Committee Opinion No. 736: Optimizing Postpartum Care",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care",
+      "published_or_updated": "2018-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "How normal postpartum bleeding (lochia) changes over 4–6 weeks",
+      "statement": "After both vaginal and C-section births, normal bleeding (lochia) starts bright red and heavy for the first few days, shifts to pinkish-brown over weeks 1 to 2, and tapers to yellowish-white discharge over 4 to 6 weeks.",
+      "key_numbers_or_timeframes": "Bright red -> pink/brown -> light yellow-white over 4 to 6 weeks",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Use pads only—no tampons or menstrual cups",
+      "statement": "Use thick sanitary pads (never tampons or menstrual cups) until your provider clears you at your postpartum visit, to prevent uterine infection.",
+      "key_numbers_or_timeframes": "Pads only; no tampons until cleared by OB-GYN",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Brief uptick in bleeding with overexertion",
+      "statement": "A slight temporary increase in red bleeding can happen if you walk too much or lift heavy objects too soon—rest and watch whether it slows back down.",
+      "key_numbers_or_timeframes": "Rest if bleeding picks up slightly; call if it stays heavy",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "What late (secondary) postpartum hemorrhage is",
+      "statement": "While most postpartum hemorrhages happen within 24 hours of birth in the hospital, late postpartum hemorrhage can occur between 24 hours and 12 weeks after delivery, often due to retained placental tissue or uterine infection.",
+      "key_numbers_or_timeframes": "Late hemorrhage can occur from 24 hours up to 12 weeks postpartum",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Exact pad-soaking and clot thresholds",
+      "statement": "Soaking through 1 or more large sanitary pads in an hour for 2 hours in a row—or passing blood clots larger than an egg (or golf ball)—is NEVER normal lochia.",
+      "key_numbers_or_timeframes": "1+ pad/hour or clots larger than an egg = urgent care",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Soaking through 1 or more pads per hour, passing clots larger than an egg, feeling dizzy, faint, pale, or having a racing heartbeat.",
+      "action": "Call 911 or go to the nearest emergency room right away and tell them you gave birth recently.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Foul-smelling vaginal discharge, fever of 100.4°F or higher, or worsening lower belly tenderness.",
+      "action": "Contact your OB-GYN or seek urgent care for possible uterine infection.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "How heavy is normal bleeding during my first week home, and when should it lighten up?",
+    "If my bleeding temporarily gets brighter red when I increase activity, what should I do?",
+    "Should I have my iron/hemoglobin rechecked if I had heavier blood loss at delivery?",
+    "What exact pad count or clot size means I should go straight to the ER?"
+  ]
+}

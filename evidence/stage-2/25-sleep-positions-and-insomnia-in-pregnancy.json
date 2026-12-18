@@ -1,0 +1,112 @@
+{
+  "evidence_pack_id": "ep-s2-sleep-positions-and-insomnia-in-pregnancy",
+  "stage": "stage-2",
+  "slug": "sleep-positions-and-insomnia-in-pregnancy",
+  "title": "Safe Sleep Positions, Side Sleeping, and Insomnia in Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Insomnia",
+      "url": "https://medlineplus.gov/insomnia.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Stages of Pregnancy",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Pregnancy",
+      "url": "https://www.nichd.nih.gov/health/topics/pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Side sleeping is safest in the second and third trimesters",
+      "statement": "Starting around 20 to 28 weeks, sleeping on your side (left or right, with pillows supporting your knees and belly) is recommended instead of lying flat on your back, which can compress a major blood vessel (inferior vena cava) and reduce blood flow.",
+      "key_numbers_or_timeframes": "Side sleeping (left or right) recommended after ~20–28 weeks",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Do not panic if you wake up on your back",
+      "statement": "If you fall asleep on your side and occasionally roll onto your back during the night, simply roll back onto your side—tucking a pillow behind your back helps keep you tilted comfortably.",
+      "key_numbers_or_timeframes": "If you wake on your back, simply roll back to your side",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Common causes of pregnancy insomnia",
+      "statement": "Frequent urination, heartburn, leg cramps, restless legs, congestion, and anxiety commonly disrupt sleep in pregnancy. Good sleep hygiene—a cool dark room, consistent bedtime, limiting fluids right before bed, and avoiding screens—helps.",
+      "key_numbers_or_timeframes": "Consistent routine, side-support pillows, and limiting late caffeine/screens",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Check iron levels for restless legs and report loud snoring",
+      "statement": "Restless legs syndrome (an urge to move your legs at night) is sometimes linked to low iron/ferritin. Loud snoring or gasping during sleep can signal pregnancy sleep apnea, which increases blood pressure risks and should be evaluated.",
+      "key_numbers_or_timeframes": "Report restless legs (check iron) and loud snoring/gasping (sleep apnea)",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Ask before taking sleep aids or melatonin",
+      "statement": "Never take over-the-counter sleep pills, herbal teas, or melatonin without checking with your OB-GYN first; cognitive behavioral strategies and provider-approved options are safest.",
+      "key_numbers_or_timeframes": "Ask your OB-GYN before using any sleep aid or supplement",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Loud snoring with pauses in breathing, gasping awake, or extreme daytime sleepiness.",
+      "action": "Tell your OB-GYN—treating sleep apnea lowers high blood pressure risks.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Waking up short of breath while lying flat, chest pain, or severe swelling.",
+      "action": "Seek urgent medical evaluation right away.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "When should I start focusing on side sleeping, and does left vs. right side matter for me?",
+    "Should we check my iron and ferritin levels if I have restless legs at night?",
+    "What non-drug strategies or safe OTC options do you recommend for pregnancy insomnia?",
+    "Should I be evaluated for sleep apnea if my partner notices loud snoring?"
+  ]
+}

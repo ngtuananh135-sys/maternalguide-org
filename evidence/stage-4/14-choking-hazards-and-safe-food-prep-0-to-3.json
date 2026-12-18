@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s4-choking-hazards-and-safe-food-prep-0-to-3",
+  "stage": "stage-4",
+  "slug": "choking-hazards-and-safe-food-prep-0-to-3",
+  "title": "Top Choking Hazards Under Age 4 and How to Cut Foods Safely",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Choking Hazards",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Feeding & Nutrition: Your One-Year-Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/Feeding-and-Nutrition-Your-One-Year-Old.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Child Safety",
+      "url": "https://medlineplus.gov/childsafety.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Foods to avoid or modify until age 4",
+      "statement": "Children under age 4 have narrow airways and are still learning to grind food with molars. Avoid whole grapes, cherry tomatoes, whole hot dogs, popcorn, whole nuts and seeds, chunks of raw carrot or apple, marshmallows, hard candy, and thick globs of peanut butter.",
+      "key_numbers_or_timeframes": "High-risk foods under age 4: whole grapes, hot dogs, popcorn, nuts, raw veggies, globs of nut butter",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Exact safe-cutting rules",
+      "statement": "Quarter grapes and cherry tomatoes lengthwise (never into coin slices), slice hot dogs lengthwise into narrow strips then small pieces, cook hard veggies until fork-soft, grate or thinly slice raw apples, and thin nut butters smoothly into oatmeal or thinly on toast.",
+      "key_numbers_or_timeframes": "Quarter grapes lengthwise; slice hot dogs lengthwise; cook hard veggies soft",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Safe eating posture prevents choking",
+      "statement": "Always have babies and toddlers eat sitting upright in a high chair or at a table—never walking, running, lying down, or riding in a moving car or stroller—and stay within arm's reach to supervise.",
+      "key_numbers_or_timeframes": "Always seated upright; never eat while walking, running, or in the car",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Gagging vs. true choking",
+      "statement": "Gagging (loud coughing, sputtering, watery eyes) is a normal protective reflex as babies learn to eat. True choking is SILENT or high-pitched gasping with inability to cough, cry, or breathe—requiring immediate emergency action.",
+      "key_numbers_or_timeframes": "Gagging is loud and protective; true choking is silent and an emergency",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Learn Infant/Child CPR and check toy sizes",
+      "statement": "Keep small non-food hazards (coins, button batteries, latex balloons, small magnets, marbles) out of reach, and take an infant/child CPR and choking first-aid class.",
+      "key_numbers_or_timeframes": "Keep balloons, coins, and small objects away; learn Infant/Child CPR",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Child cannot cough, cry, or make sound, clutches throat, or turns bluish/gray while eating or playing.",
+      "action": "Call 911 immediately and perform infant back blows/chest thrusts (under age 1) or child abdominal thrusts (age 1+) right away.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Persistent wheezing or coughing hours after a possible choking episode with a small food or toy.",
+      "action": "Seek prompt medical evaluation—a small object can lodge in the airway.",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can you demonstrate or recommend a local Infant & Child CPR and choking first-aid course?",
+    "How should I modify foods like grapes, berries, and meats for my child's current age and number of teeth?",
+    "How can I tell normal gagging apart from true choking when starting finger foods?",
+    "What non-food choking hazards should we remove as my baby starts crawling?"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s3-partner-support-sleep-shifts-and-visitor-safety",
+  "stage": "stage-3",
+  "slug": "partner-support-sleep-shifts-and-visitor-safety",
+  "title": "Partner Support, Safe Sleep Shifts, and Protecting Newborns From Illness",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "A Parent's Guide to Safe Sleep",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "RSV in Infants and Young Children",
+      "url": "https://www.cdc.gov/rsv/infants-young-children/index.html",
+      "published_or_updated": "2024-08-30",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Postpartum Depression",
+      "url": "https://www.womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Protecting at least one 4-to-5-hour sleep stretch reduces risk",
+      "statement": "Extreme sleep deprivation worsens postpartum depression and raises accidental infant suffocation risks. Splitting night duties into planned shifts (so each parent gets an uninterrupted 4-to-5-hour block) helps both parents recover safely.",
+      "key_numbers_or_timeframes": "Plan sleep shifts to protect a 4–5 hour uninterrupted block",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Safe sleep when exhausted: never doze on a sofa or armchair",
+      "statement": "Sofas, couches, and armchairs are among the highest-risk places for sleep-related infant death. If you feel yourself nodding off while feeding, move baby to their firm, flat, empty crib or bassinet immediately.",
+      "key_numbers_or_timeframes": "Never fall asleep with baby on a sofa, couch, or recliner",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Protecting newborns under 2–3 months from RSV, flu, and pertussis",
+      "statement": "A newborn's immune system is still immature—a mild adult cold or RSV can send a young baby to the hospital. Ask visitors to wash hands before holding baby, skip visits if they have ANY cold/cough/fever symptoms, and avoid kissing baby's face or hands.",
+      "key_numbers_or_timeframes": "Require handwashing, zero sick visitors, and no face/hand kisses for newborns",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Family 'cocooning' vaccines before meeting the baby",
+      "statement": "Parents, grandparents, and regular caregivers should be up to date on Tdap (whooping cough) and seasonal flu shots at least 2 weeks before meeting the newborn.",
+      "key_numbers_or_timeframes": "Caregivers should get Tdap and flu shots at least 2 weeks before visiting",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Partners can experience postpartum depression too",
+      "statement": "About 1 in 10 fathers and non-birthing partners experience postpartum depression or anxiety—especially when the birthing parent is also struggling. Support and counseling help both partners.",
+      "key_numbers_or_timeframes": "Partners can also develop postpartum depression; seek support early",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A newborn under 3 months develops a fever of 100.4°F (38°C) or higher after a visitor exposure, or shows fast breathing/retractions.",
+      "action": "Seek immediate medical care—do not wait overnight.",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "warning": "Either parent feels overwhelmed, hopeless, or worried about losing control from severe sleep deprivation.",
+      "action": "Place the baby safely on their back in an empty crib, step away for a breather, call a trusted helper, or call/text 1-833-TLC-MAMA.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "How long should we limit crowded indoor gatherings before our newborn's first 2-month vaccines?",
+    "Which vaccines (Tdap, seasonal flu, RSV/COVID) do you recommend for grandparents and caregivers?",
+    "What safe overnight feeding and sleep-shift strategies work well while establishing breastfeeding?",
+    "What postpartum mental health resources are available for partners as well as birthing parents?"
+  ]
+}

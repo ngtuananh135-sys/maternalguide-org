@@ -1,0 +1,110 @@
+{
+  "evidence_pack_id": "ep-s2-morning-sickness-and-hyperemesis-gravidarum",
+  "stage": "stage-2",
+  "slug": "morning-sickness-and-hyperemesis-gravidarum",
+  "title": "Morning Sickness vs. Hyperemesis Gravidarum: Safe Relief and Red Flags",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Morning Sickness: Nausea and Vomiting of Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/morning-sickness-nausea-and-vomiting-of-pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Pregnancy Complications",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/pregnancy-complications",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Health Problems in Pregnancy",
+      "url": "https://medlineplus.gov/healthproblemsinpregnancy.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Typical timeline of morning sickness",
+      "statement": "Nausea and vomiting of pregnancy ('morning sickness') can happen any time of day, typically starts before 9 weeks of pregnancy, and improves for most people by 14 to 20 weeks.",
+      "key_numbers_or_timeframes": "Starts before 9 weeks; usually improves by 14–20 weeks",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Safe first-line diet and OTC relief",
+      "statement": "Eating small, frequent bland meals, sipping fluids slowly, trying ginger, and asking your OB-GYN about vitamin B6 (pyridoxine) with or without doxylamine are ACOG-recommended first-line treatments.",
+      "key_numbers_or_timeframes": "Small meals, ginger, vitamin B6 +/- doxylamine per OB-GYN",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "What Hyperemesis Gravidarum (HG) is",
+      "statement": "Hyperemesis gravidarum is a severe form of pregnancy nausea and vomiting that causes persistent vomiting, dehydration, and loss of more than 5% of pre-pregnancy body weight, often requiring prescription anti-nausea medicines or IV fluids.",
+      "key_numbers_or_timeframes": "HG = severe vomiting, dehydration, >5% body weight loss",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Early treatment prevents hospitalization",
+      "statement": "Treating nausea early—before dehydration sets in—helps keep symptoms from escalating into hyperemesis gravidarum. Talk to your OB-GYN as soon as nausea interferes with eating or daily life.",
+      "key_numbers_or_timeframes": "Early treatment reduces risk of severe dehydration",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Switching prenatal vitamin timing if iron upsets your stomach",
+      "statement": "If your prenatal vitamin worsens nausea, ask your provider about taking it at bedtime or temporarily switching to folic acid alone until severe nausea eases.",
+      "key_numbers_or_timeframes": "Try bedtime dosing or ask about temporary folic acid switch",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Unable to keep liquids down for 24 hours, dark or very little urine, dizziness when standing, or racing heart.",
+      "action": "Call your OB-GYN right away or go to urgent/emergency care for IV fluids and anti-nausea medication.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Vomiting blood, severe belly pain, or fever alongside vomiting.",
+      "action": "Seek immediate emergency evaluation.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can I start vitamin B6 and doxylamine, and what exact dose and schedule do you recommend?",
+    "If first-line options do not help, what prescription anti-nausea medicines are safe in my trimester?",
+    "How much weight loss or how many hours without keeping fluids down means I should come in for IV fluids?",
+    "Could my iron-containing prenatal vitamin be making my nausea worse?"
+  ]
+}

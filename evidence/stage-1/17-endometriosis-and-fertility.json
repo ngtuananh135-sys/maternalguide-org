@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s1-endometriosis-and-fertility",
+  "stage": "stage-1",
+  "slug": "endometriosis-and-fertility",
+  "title": "Endometriosis, Fertility, and Preconception Planning",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Endometriosis",
+      "url": "https://www.acog.org/womens-health/faqs/endometriosis",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Endometriosis",
+      "url": "https://www.womenshealth.gov/a-z-topics/endometriosis",
+      "published_or_updated": "2024-02-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Evaluating Infertility",
+      "url": "https://www.acog.org/womens-health/faqs/evaluating-infertility",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Treating Infertility",
+      "url": "https://www.acog.org/womens-health/faqs/treating-infertility",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "How endometriosis can affect fertility",
+      "statement": "Endometriosis occurs when tissue similar to the uterine lining grows outside the uterus, causing inflammation or scar tissue around the ovaries and fallopian tubes. Many people with endometriosis conceive naturally, while up to 30% to 50% may experience fertility challenges.",
+      "key_numbers_or_timeframes": "Many conceive naturally; 30–50% may face fertility challenges",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Seek earlier evaluation instead of waiting a full year",
+      "statement": "If you have diagnosed endometriosis—or severe period pain and pelvic pain—talk to an OB-GYN before stopping birth control or after 6 months of trying rather than waiting 12 months.",
+      "key_numbers_or_timeframes": "Discuss early evaluation rather than waiting 12 months",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Stopping hormone suppression before conceiving",
+      "statement": "Hormonal treatments that control endometriosis pain (such as birth control pills, progestins, or GnRH medications) prevent pregnancy and must be stopped to conceive. Plan a pain-management strategy with your doctor before stopping them.",
+      "key_numbers_or_timeframes": "Plan safe pain management before stopping hormone therapy",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Role of surgery vs. fertility treatments",
+      "statement": "Depending on your age, pain level, ovarian reserve, and disease severity, your specialist may discuss laparoscopic surgery to remove lesions or moving directly to fertility treatments like IUI or IVF.",
+      "key_numbers_or_timeframes": "Options range from natural conception to laparoscopy, IUI, or IVF",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Confirming tubal health and partner semen analysis",
+      "statement": "A complete preconception workup with endometriosis often includes checking fallopian tube openness, ovarian reserve, and a partner's semen analysis so you do not lose time.",
+      "key_numbers_or_timeframes": "Evaluate tubes, ovarian reserve, and partner semen early",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Severe, worsening one-sided pelvic pain, fever, or sudden faintness.",
+      "action": "Seek urgent medical evaluation to rule out ovarian torsion, ruptured cyst, or ectopic pregnancy.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Debilitating period pain returning right after stopping hormonal suppression.",
+      "action": "Contact your OB-GYN or reproductive endocrinologist to adjust your timeline and safe pain options.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "How does my stage of endometriosis affect my chances of conceiving naturally versus needing IUI or IVF?",
+    "Which pain medicines are safe to use while I am actively trying to conceive (and which NSAIDs should I avoid around ovulation)?",
+    "Should we check my ovarian reserve or fallopian tubes before trying for 6 months?",
+    "Would laparoscopic surgery help my fertility, or could it lower my ovarian reserve?"
+  ]
+}

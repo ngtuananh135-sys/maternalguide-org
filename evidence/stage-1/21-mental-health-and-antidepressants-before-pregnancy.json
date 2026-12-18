@@ -1,0 +1,122 @@
+{
+  "evidence_pack_id": "ep-s1-mental-health-and-antidepressants-before-pregnancy",
+  "stage": "stage-1",
+  "slug": "mental-health-and-antidepressants-before-pregnancy",
+  "title": "Mental Health, Anxiety, and Antidepressants Before Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Depression During Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/depression-during-pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Pregnancy and Medicines",
+      "url": "https://medlineplus.gov/pregnancyandmedicines.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Preconception Health",
+      "url": "https://www.womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+      "published_or_updated": "2024-03-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Mental health is a core part of preconception care",
+      "statement": "Depression, anxiety, bipolar disorder, and other mental health conditions are common and treatable. Planning your emotional and medical support before pregnancy helps protect both you and your future baby.",
+      "key_numbers_or_timeframes": "Mental health stability before conception protects parent and baby",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Never stop psychiatric medicines abruptly on your own",
+      "statement": "Stopping antidepressants or mood stabilizers suddenly when trying to conceive or after a positive pregnancy test can trigger severe relapse and withdrawal symptoms. Untreated depression during pregnancy carries real risks including poor nutrition, preterm birth, and postpartum depression.",
+      "key_numbers_or_timeframes": "Never stop psychiatric meds abruptly; relapse carries real risks",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Many antidepressants can be continued safely in pregnancy",
+      "statement": "Many commonly used SSRIs and SNRIs have reassuring safety data during pregnancy. A preconception visit with your OB-GYN and psychiatrist lets you weigh the benefits of your current medication against any known risks or switch to a better-studied option before conceiving.",
+      "key_numbers_or_timeframes": "Review specific meds with OB-GYN + psychiatrist before conceiving",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Special caution with certain mood stabilizers",
+      "statement": "Some mood stabilizers—particularly valproate (valproic acid)—carry high risks of birth defects and should usually be switched to safer alternatives well before stopping birth control.",
+      "key_numbers_or_timeframes": "Certain mood stabilizers like valproate require switching before pregnancy",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Build therapy and US crisis support contacts early",
+      "statement": "Talk therapy (such as CBT) works well alone or alongside medicine. Save free 24/7 US resources: call or text 988 (Suicide & Crisis Lifeline) and 1-833-TLC-MAMA (1-833-852-6262, National Maternal Mental Health Hotline).",
+      "key_numbers_or_timeframes": "988 and 1-833-TLC-MAMA (1-833-852-6262) are free 24/7 US hotlines",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Thoughts of harming yourself, feeling unable to stay safe, or severe panic/mania.",
+      "action": "Call or text 988, call 911, or go to the nearest emergency room right away.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "warning": "Taking valproate, lithium, or multiple psychiatric prescriptions while planning pregnancy.",
+      "action": "Schedule a joint preconception consult with your psychiatrist and OB-GYN before stopping birth control.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Is my current antidepressant or anxiety medication well studied and compatible with pregnancy and breastfeeding?",
+    "If we need to switch medications before I conceive, how many months should we allow to make sure I feel stable on the new plan?",
+    "Can you coordinate directly with my psychiatrist or therapist during pregnancy and postpartum?",
+    "What early warning signs of relapse should my partner and I watch for?"
+  ]
+}

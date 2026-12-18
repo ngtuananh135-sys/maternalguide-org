@@ -1,0 +1,108 @@
+{
+  "evidence_pack_id": "ep-s2-travel-flying-and-seatbelt-safety-pregnancy",
+  "stage": "stage-2",
+  "slug": "travel-flying-and-seatbelt-safety-pregnancy",
+  "title": "Flying, Road Trips, and Seatbelt Safety During Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Travel During Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/travel-during-pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Blood Clots and Pregnancy",
+      "url": "https://www.cdc.gov/blood-clots/risk-factors/pregnancy.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Zika",
+      "url": "https://www.cdc.gov/zika/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Best window for travel and airline cutoffs",
+      "statement": "For an uncomplicated pregnancy, occasional air travel is generally safe up to 36 weeks for domestic US flights (often earlier, around 28–35 weeks, for international flights). Always check your specific airline's medical note policy before booking.",
+      "key_numbers_or_timeframes": "Domestic flying generally safe up to 36 weeks in uncomplicated pregnancy",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Preventing blood clots (DVT) on long trips",
+      "statement": "Pregnancy increases blood clot risk, and sitting still for 4+ hours raises it further. On flights or long drives, walk or stretch every 1 to 2 hours, flex your ankles in your seat, wear loose clothing or compression stockings, and stay well hydrated.",
+      "key_numbers_or_timeframes": "Walk/stretch every 1–2 hours on trips over 4 hours; stay hydrated",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Proper 3-point seatbelt placement saves lives",
+      "statement": "Always wear a 3-point lap-and-shoulder seatbelt on every car ride. Place the lap belt LOW and snug across your hip bones UNDER your belly (never across the bump) and the shoulder belt between your breasts and off to the side of your belly.",
+      "key_numbers_or_timeframes": "Lap belt LOW under belly across hips; shoulder belt between breasts",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Destination health checks and medical records",
+      "statement": "Before international or remote travel, check CDC travel notices (such as Zika or malaria risks), confirm whether your health insurance covers care at your destination, and carry a copy of your prenatal summary.",
+      "key_numbers_or_timeframes": "Check CDC travel alerts, insurance coverage, and carry prenatal summary",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "When to stay close to home",
+      "statement": "Avoid non-essential travel if you have placenta previa, preterm labor signs, preeclampsia, cervical insufficiency, or high-risk multiple pregnancy.",
+      "key_numbers_or_timeframes": "Avoid travel with high-risk complications like previa or preterm labor",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "One-sided calf swelling, pain, warmth, or redness, or sudden shortness of breath/chest pain during or after travel.",
+      "action": "Call 911 or go to the nearest ER immediately—these are emergency signs of a blood clot (DVT/PE).",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Any car accident (even a minor fender bender) while pregnant.",
+      "action": "Call your OB-GYN or go to labor and delivery to be checked, even if you feel fine.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Is it safe for me to fly or take a road trip at my planned week of pregnancy?",
+    "Do I need a signed 'fit-to-fly' medical letter for my airline?",
+    "Should I wear graduated compression stockings on a long flight?",
+    "Can I get a printed or portal summary of my prenatal record and blood type to take with me?"
+  ]
+}

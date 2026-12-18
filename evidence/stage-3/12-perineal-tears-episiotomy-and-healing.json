@@ -1,0 +1,113 @@
+{
+  "evidence_pack_id": "ep-s3-perineal-tears-episiotomy-and-healing",
+  "stage": "stage-3",
+  "slug": "perineal-tears-episiotomy-and-healing",
+  "title": "Healing After Vaginal Tears (1st–4th Degree) and Episiotomy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Recovering from Birth",
+      "url": "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Postpartum Care",
+      "url": "https://medlineplus.gov/postpartumcare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Committee Opinion No. 736: Optimizing Postpartum Care",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care",
+      "published_or_updated": "2018-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Understanding tear degrees and healing time",
+      "statement": "Vaginal tears range from 1st-degree (shallow skin only) and 2nd-degree (perineal muscle—most common) to 3rd- and 4th-degree tears (involving the anal sphincter). Most 1st- and 2nd-degree tears heal within 2 to 6 weeks using dissolvable stitches; 3rd- and 4th-degree tears take longer and benefit from closer follow-up.",
+      "key_numbers_or_timeframes": "Most 1st–2nd degree tears heal in 2–6 weeks; stitches dissolve on their own",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Gentle home care for soreness and swelling",
+      "statement": "Use cold ice packs during the first 24 hours, rinse with warm water from a squirt bottle (peri bottle) instead of wiping dry, sit in warm shallow sitz baths for 15–20 minutes, and use witch hazel pads as directed.",
+      "key_numbers_or_timeframes": "Ice packs (first 24h), warm peri-bottle rinses, sitz baths, witch hazel",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Preventing painful bowel movements",
+      "statement": "Take a provider-approved stool softener, drink plenty of water, and eat high-fiber foods so your first bowel movements do not strain stitches.",
+      "key_numbers_or_timeframes": "Stool softeners, hydration, and fiber protect stitches",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Safe pain relief while breastfeeding",
+      "statement": "Alternating acetaminophen and ibuprofen (if you have no kidney, stomach, or severe preeclampsia restrictions) is commonly recommended for perineal pain and is compatible with breastfeeding.",
+      "key_numbers_or_timeframes": "Confirm acetaminophen/ibuprofen schedule with your provider",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Pelvic floor physical therapy for 3rd/4th-degree tears",
+      "statement": "If you had a 3rd- or 4th-degree tear or experience ongoing pain, accidental stool/gas leakage, or urinary leakage, ask your OB-GYN for a referral to a pelvic floor physical therapist.",
+      "key_numbers_or_timeframes": "Pelvic floor PT supports recovery after deeper tears",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Increasing redness, swelling, pus, foul odor, or opening/separation of stitches, or fever of 100.4°F or higher.",
+      "action": "Contact your OB-GYN promptly for a wound check.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Severe throbbing rectal or vaginal pain that suddenly worsens or new inability to control bowel movements.",
+      "action": "Seek same-day medical evaluation.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "What degree of vaginal tear or episiotomy did I have, and how long will my stitches take to dissolve?",
+    "Which stool softener and pain reliever schedule do you recommend for my first 2 weeks home?",
+    "Should I have an earlier wound check within 1 to 2 weeks if I had a 3rd- or 4th-degree tear?",
+    "When is it safe to resume sex or start pelvic floor physical therapy?"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "evidence_pack_id": "ep-s2-breech-baby-and-ecv-options",
+  "stage": "stage-2",
+  "slug": "breech-baby-and-ecv-options",
+  "title": "Breech Baby Late in Pregnancy: ECV and Delivery Options",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "If Your Baby Is Breech",
+      "url": "https://www.acog.org/womens-health/faqs/if-your-baby-is-breech",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Ultrasound Exams",
+      "url": "https://www.acog.org/womens-health/faqs/ultrasound-exams",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Pregnancy",
+      "url": "https://www.nichd.nih.gov/health/topics/pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What breech presentation means",
+      "statement": "Most babies turn head-down (vertex) by 36 weeks. About 3% to 4% of full-term babies remain breech—positioned buttocks-first or feet-first—near delivery.",
+      "key_numbers_or_timeframes": "3% to 4% of full-term babies are breech at delivery",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "External Cephalic Version (ECV) around 37 weeks",
+      "statement": "If your baby is still breech at 36 to 37 weeks and you have no contraindications, ACOG recommends offering External Cephalic Version (ECV)—a hospital procedure where an OB-GYN gently presses on your belly to turn the baby head-down while monitoring the baby's heart rate.",
+      "key_numbers_or_timeframes": "ECV offered around 37 weeks in the hospital with fetal monitoring",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "ECV success rate and safety",
+      "statement": "ECV succeeds in roughly half of attempts (higher if you have had a previous vaginal birth). A medication to relax the uterus and optional pain relief can improve comfort and success, and serious complications are rare.",
+      "key_numbers_or_timeframes": "Succeeds in ~50%+ of cases; performed in hospital for safety",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Planned C-section vs. vaginal breech delivery in the US",
+      "statement": "If a baby stays breech at term, a planned cesarean birth is the standard, safest recommendation in most US hospitals because vaginal breech birth carries higher risks of cord compression or head entrapment unless performed by a specially experienced team.",
+      "key_numbers_or_timeframes": "Planned C-section is standard for persistent term breech in the US",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Ultrasound confirms position before any decision",
+      "statement": "Providers verify breech position by ultrasound before scheduling ECV or a planned C-section—and re-check right before surgery because babies can occasionally turn on their own.",
+      "key_numbers_or_timeframes": "Ultrasound confirms position before ECV or planned C-section",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Your baby is known to be breech and your water breaks or regular contractions start before your scheduled C-section.",
+      "action": "Go straight to labor and delivery right away so your team can check the baby's position and umbilical cord.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Vaginal bleeding, strong contractions, or decreased baby movement after an ECV procedure.",
+      "action": "Call labor and delivery immediately.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "At what week will we confirm my baby's position by ultrasound?",
+    "Am I a good candidate for an External Cephalic Version (ECV) around 37 weeks, and do you offer uterine relaxants or epidural pain relief for it?",
+    "If I am Rh-negative, will I need a RhoGAM shot with an ECV?",
+    "If my baby stays breech, at what week would we schedule a planned C-section?"
+  ]
+}

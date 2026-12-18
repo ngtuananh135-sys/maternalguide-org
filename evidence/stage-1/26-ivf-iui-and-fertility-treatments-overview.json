@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s1-ivf-iui-and-fertility-treatments-overview",
+  "stage": "stage-1",
+  "slug": "ivf-iui-and-fertility-treatments-overview",
+  "title": "Fertility Treatments Overview: Medications, IUI, and IVF in the US",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "What is Assisted Reproductive Technology?",
+      "url": "https://www.cdc.gov/art/whatis.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Treating Infertility",
+      "url": "https://www.acog.org/womens-health/faqs/treating-infertility",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Infertility and Fertility",
+      "url": "https://www.nichd.nih.gov/health/topics/infertility",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Infertility",
+      "url": "https://www.womenshealth.gov/a-z-topics/infertility",
+      "published_or_updated": "2024-02-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Treatment starts with the least invasive option that fits your diagnosis",
+      "statement": "Fertility treatment depends on the underlying cause, age, and test results. Many couples start with oral ovulation medications or intrauterine insemination (IUI) before considering in vitro fertilization (IVF).",
+      "key_numbers_or_timeframes": "Stepwise care: lifestyle/medications -> IUI -> IVF when indicated",
+      "source_ids": [
+        "S2",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "How Intrauterine Insemination (IUI) works",
+      "statement": "In IUI, washed and concentrated sperm are placed directly into the uterus around the time of ovulation. It is often used for mild male factor infertility, cervical issues, unexplained infertility, or donor sperm.",
+      "key_numbers_or_timeframes": "IUI places concentrated sperm into the uterus at ovulation",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "How In Vitro Fertilization (IVF) works",
+      "statement": "IVF is the most common type of Assisted Reproductive Technology (ART). Eggs are retrieved from the ovaries after hormone stimulation, fertilized with sperm in a lab, and one (or occasionally more) resulting embryos are transferred into the uterus.",
+      "key_numbers_or_timeframes": "IVF: egg retrieval, lab fertilization, embryo transfer",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Single embryo transfer lowers twin/triplet risks",
+      "statement": "Modern US fertility guidelines strongly favor transferring one healthy embryo at a time (elective single embryo transfer) whenever appropriate to lower the risks of twin or triplet pregnancy, such as preterm birth.",
+      "key_numbers_or_timeframes": "Single embryo transfer reduces multiple-pregnancy risks",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Checking US clinic success rates and insurance mandates",
+      "statement": "The CDC publishes verified national and clinic-by-clinic ART success rates each year. Insurance coverage for IUI and IVF varies widely by US state and employer plan, so verify benefits before starting cycles.",
+      "key_numbers_or_timeframes": "Verify clinic data via CDC ART reports and check state/employer insurance rules",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Severe belly bloating, rapid weight gain, nausea, or shortness of breath during ovarian stimulation for IVF.",
+      "action": "Contact your fertility clinic immediately—these can be signs of Ovarian Hyperstimulation Syndrome (OHSS).",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Severe pelvic pain or fever after an egg retrieval or IUI procedure.",
+      "action": "Seek prompt medical evaluation from your clinic or emergency care.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Based on our diagnosis and age, what is our estimated per-cycle success rate for ovulation meds, IUI, and IVF?",
+    "How does your clinic minimize the risk of multiple pregnancy (twins or triplets) and OHSS?",
+    "Does my insurance plan cover fertility diagnostics, medications, IUI, or IVF, and what is the estimated out-of-pocket cost?",
+    "Would preimplantation genetic testing (PGT) of embryos make sense for our medical history?"
+  ]
+}

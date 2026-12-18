@@ -1,0 +1,110 @@
+{
+  "evidence_pack_id": "ep-s2-ultrasounds-in-pregnancy-what-to-expect",
+  "stage": "stage-2",
+  "slug": "ultrasounds-in-pregnancy-what-to-expect",
+  "title": "Pregnancy Ultrasounds: Dating Scan, NT Scan, and 20-Week Anatomy Scan",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Ultrasound Exams",
+      "url": "https://www.acog.org/womens-health/faqs/ultrasound-exams",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Fetal Health and Development",
+      "url": "https://medlineplus.gov/fetalhealthanddevelopment.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Pregnancy",
+      "url": "https://www.nichd.nih.gov/health/topics/pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "How ultrasound works and its safety record",
+      "statement": "Prenatal ultrasound uses high-frequency sound waves—not ionizing radiation—to create images of the fetus, placenta, and amniotic fluid. When performed for medical reasons by trained professionals, it has a strong safety record.",
+      "key_numbers_or_timeframes": "Uses sound waves (no radiation); safe for medical prenatal use",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "First-trimester dating and NT ultrasounds",
+      "statement": "An early first-trimester ultrasound (often 7–10 weeks) confirms the pregnancy is inside the uterus, checks fetal heartbeat, counts the number of fetuses, and establishes the most accurate estimated due date. Between 11 and 14 weeks, an optional nuchal translucency (NT) scan can screen for chromosomal conditions.",
+      "key_numbers_or_timeframes": "Early dating scan ~7–10w; optional NT scan 11–14w",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "The 18-to-22-week detailed anatomy scan",
+      "statement": "The standard second-trimester anatomy ultrasound (typically at 18 to 22 weeks) checks the baby's brain, heart, spine, kidneys, limbs, growth, amniotic fluid volume, and placenta location.",
+      "key_numbers_or_timeframes": "Detailed anatomy scan at 18 to 22 weeks",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Why some pregnancies need third-trimester growth scans",
+      "statement": "In a low-risk pregnancy, you may only need 1 to 2 ultrasounds total. Extra third-trimester scans (growth scans or biophysical profiles) are ordered if you have twins, diabetes, high blood pressure, low-lying placenta, or size concerns.",
+      "key_numbers_or_timeframes": "1–2 scans typical for low-risk; extra scans if medically indicated",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Avoid non-medical 'keepsake' commercial ultrasounds",
+      "statement": "ACOG advises against non-medical commercial 3D/4D 'keepsake' ultrasound boutiques, because scans should only be done by trained clinicians for medical purposes.",
+      "key_numbers_or_timeframes": "Avoid non-medical keepsake ultrasound boutiques",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "An ultrasound shows placenta previa, low amniotic fluid, or slow fetal growth.",
+      "action": "Ask your OB-GYN about the follow-up scan schedule and any activity or warning signs to watch.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Sudden vaginal bleeding, severe pain, or decreased fetal movement—even if you recently had a normal ultrasound.",
+      "action": "Call your OB-GYN or go to labor and delivery right away.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "How many ultrasounds are typically included in my prenatal care plan, and when is my anatomy scan?",
+    "Should I come with a full bladder for my upcoming scan?",
+    "Will my insurance cover every planned ultrasound, or do any need prior authorization?",
+    "If the sonographer cannot see a view (like part of the heart) because of baby's position, will I return for a quick repeat scan?"
+  ]
+}

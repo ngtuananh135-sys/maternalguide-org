@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s1-seizure-disorders-and-epilepsy-before-pregnancy",
+  "stage": "stage-1",
+  "slug": "seizure-disorders-and-epilepsy-before-pregnancy",
+  "title": "Epilepsy, Seizure Medicines, and Folic Acid Before Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Epilepsy",
+      "url": "https://medlineplus.gov/epilepsy.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Pregnancy and Medicines",
+      "url": "https://medlineplus.gov/pregnancyandmedicines.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Folic Acid",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Most people with epilepsy have healthy babies with advance planning",
+      "statement": "Over 90% of people with epilepsy who plan ahead with their neurologist and OB-GYN have healthy pregnancies and healthy babies.",
+      "key_numbers_or_timeframes": "Careful preconception planning leads to healthy outcomes for most",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Review anti-seizure medications BEFORE conceiving",
+      "statement": "Some anti-seizure medicines—especially valproate (valproic acid)—carry a higher risk of neural tube defects and developmental effects, while others (like lamotrigine or levetiracetam) have lower known risks. Any medication switch should happen months before trying to conceive.",
+      "key_numbers_or_timeframes": "Review and optimize anti-seizure medicines months before pregnancy",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Never stop seizure medications suddenly",
+      "statement": "Stopping epilepsy medicines abruptly can trigger severe, uncontrolled seizures (status epilepticus), which deprive both parent and fetus of oxygen and can be life-threatening.",
+      "key_numbers_or_timeframes": "Never stop anti-seizure drugs abruptly",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Discuss folic acid dosing with your neurologist and OB-GYN",
+      "statement": "People taking anti-seizure medications need daily folic acid starting before conception; ask your neurologist and OB-GYN whether standard 400–800 mcg or a higher prescription dose is recommended for your specific drug.",
+      "key_numbers_or_timeframes": "Start daily folic acid before conception; confirm exact dose with doctor",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Expect blood-level drug monitoring during pregnancy",
+      "statement": "Pregnancy changes how quickly your body clears many anti-seizure drugs (especially lamotrigine), so your neurologist will likely check baseline drug levels before pregnancy and repeat them regularly during pregnancy to prevent breakthrough seizures.",
+      "key_numbers_or_timeframes": "Check baseline drug levels before pregnancy; monitor closely during pregnancy",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Taking valproate (valproic acid) while trying to conceive or without effective contraception.",
+      "action": "See your neurologist urgently to discuss safer preconception alternatives before stopping birth control.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Breakthrough seizures or stopping medication after a positive pregnancy test.",
+      "action": "Contact your neurologist and OB-GYN immediately—call 911 for a seizure lasting over 5 minutes.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Am I on the safest, lowest effective single anti-seizure medication for pregnancy right now?",
+    "What exact daily dose of folic acid should I take before conceiving and during the first trimester?",
+    "Should we check my baseline medication blood level now so we can track it during pregnancy?",
+    "Will my seizure medicine be compatible with breastfeeding, and how can we protect my sleep postpartum?"
+  ]
+}

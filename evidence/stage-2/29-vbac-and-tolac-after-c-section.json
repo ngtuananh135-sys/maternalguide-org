@@ -1,0 +1,106 @@
+{
+  "evidence_pack_id": "ep-s2-vbac-and-tolac-after-c-section",
+  "stage": "stage-2",
+  "slug": "vbac-and-tolac-after-c-section",
+  "title": "VBAC (Vaginal Birth After Cesarean): Eligibility, Benefits, and Risks",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Vaginal Birth After Cesarean Delivery (VBAC)",
+      "url": "https://www.acog.org/womens-health/faqs/vaginal-birth-after-cesarean-delivery",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Stages of Pregnancy",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Pregnancy",
+      "url": "https://www.nichd.nih.gov/health/topics/pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "TOLAC vs. VBAC defined",
+      "statement": "Trial of Labor After Cesarean (TOLAC) is the planned attempt to give birth vaginally after a prior C-section; a successful vaginal delivery is called a VBAC. Roughly 60% to 80% of people who attempt TOLAC achieve a VBAC.",
+      "key_numbers_or_timeframes": "60% to 80% of eligible TOLAC attempts result in a successful VBAC",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Who is a good candidate for VBAC",
+      "statement": "According to ACOG, most people with 1 (and many with 2) prior low-transverse ('bikini-line' on the uterus) C-sections—and no other contraindications—are good candidates for TOLAC.",
+      "key_numbers_or_timeframes": "1–2 prior low-transverse uterine incisions are generally eligible",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Benefits of a successful VBAC",
+      "statement": "Compared with a repeat C-section, a successful VBAC avoids major abdominal surgery, usually has less blood loss, lower infection risk, faster recovery, and lowers placenta risks in future pregnancies.",
+      "key_numbers_or_timeframes": "Avoids major surgery, faster recovery, lower future placenta risks",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Main risk: uterine rupture (<1% with 1 low-transverse scar)",
+      "statement": "The most serious risk of TOLAC is uterine rupture along the old scar, which occurs in less than 1% (roughly 0.5%–0.9%) of patients with one prior low-transverse incision. Prior vertical ('classical') uterine scars carry much higher risk and require repeat C-section.",
+      "key_numbers_or_timeframes": "Uterine rupture risk <1% with 1 prior low-transverse scar; classical scar = repeat C-section",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Deliver at a hospital equipped for emergency C-section",
+      "statement": "ACOG advises attempting TOLAC at a hospital capable of providing an immediate emergency cesarean delivery if needed, and obtaining your prior surgical operative note early in pregnancy.",
+      "key_numbers_or_timeframes": "Deliver at hospital with immediate C-section capability; get prior operative note",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Sudden sharp pain over your old C-section scar, vaginal bleeding, or sudden change in contractions during labor.",
+      "action": "Alert your labor team immediately—these can be signs of uterine rupture.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Prior classical (vertical) uterine incision or prior uterine rupture.",
+      "action": "A planned repeat C-section is required; do not attempt TOLAC.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can we request my prior C-section operative report to confirm the exact type of incision on my uterus?",
+    "Based on my history, what is my personal likelihood of a successful VBAC?",
+    "Does my delivery hospital support TOLAC with 24/7 anesthesia and OB coverage?",
+    "If I do not go into labor on my own, which induction methods are safe (and which prostaglandins are avoided) with a uterine scar?"
+  ]
+}

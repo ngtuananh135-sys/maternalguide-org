@@ -1,0 +1,110 @@
+{
+  "evidence_pack_id": "ep-s3-pumping-and-breast-milk-storage-cdc-rules",
+  "stage": "stage-3",
+  "slug": "pumping-and-breast-milk-storage-cdc-rules",
+  "title": "Pumping and CDC Breast Milk Storage Rules (4 Hours / 4 Days / 6 Months)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Proper Storage and Preparation of Breast Milk",
+      "url": "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Pumping and Storing Breastmilk",
+      "url": "https://www.womenshealth.gov/breastfeeding/pumping-and-storing-breastmilk",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Breastfeeding",
+      "url": "https://www.cdc.gov/breastfeeding/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "CDC storage limits for freshly expressed breast milk",
+      "statement": "The CDC rule of thumb for healthy full-term babies: freshly expressed breast milk can stay at room temperature (up to 77°F / 25°C) for up to 4 hours, in the refrigerator (40°F / 4°C) for up to 4 days, and in the freezer (0°F / -18°C) for best quality within 6 months (acceptable up to 12 months).",
+      "key_numbers_or_timeframes": "Fresh milk: 4 hours room temp, 4 days fridge, 6 months best in freezer (up to 12m)",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Rules for thawed and leftover milk",
+      "statement": "Once frozen milk is thawed, use it within 2 hours at room temperature or within 24 hours in the refrigerator—never refreeze thawed breast milk. Once a baby starts drinking from a bottle, discard any leftover milk after 2 hours.",
+      "key_numbers_or_timeframes": "Thawed milk: 24h in fridge (never refreeze); leftover bottle: discard after 2 hours",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Safe thawing and warming (never microwave)",
+      "statement": "Thaw frozen milk overnight in the fridge or under lukewarm running water—never microwave breast milk, which destroys immune properties and creates dangerous hot spots.",
+      "key_numbers_or_timeframes": "Thaw in fridge or warm water; never microwave",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Cleaning pump parts safely (especially under 2 months)",
+      "statement": "Wash pump parts that touch milk after every use in a dedicated wash basin (not directly in the sink) with warm soapy water and air-dry completely. Sanitize daily for babies under 2 months, premature, or immunocompromised.",
+      "key_numbers_or_timeframes": "Wash pump parts in dedicated basin after each use; sanitize daily if baby <2 months",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Labeling and storing in small portions",
+      "statement": "Store milk in food-grade breast milk bags or clean BPA-free bottles in 2-to-4-ounce portions labeled with the date so less milk goes to waste, and place containers in the back of the fridge/freezer rather than the door.",
+      "key_numbers_or_timeframes": "Store in 2–4 oz dated portions in the back of fridge/freezer",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Breast milk smells sour/spoiled, sat out over 4 hours at room temperature, or was left in a bottle more than 2 hours after a feeding started.",
+      "action": "Discard the milk rather than feeding it to your baby.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "A baby under 2 months develops fever (100.4°F+) or poor feeding after possible contaminated pump parts.",
+      "action": "Seek immediate medical evaluation.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Do my baby's prematurity or health conditions require stricter breast milk storage or pump sanitizing rules?",
+    "How do I measure the right breast pump flange size to prevent nipple pain and improve output?",
+    "When is the best time to start pumping if I plan to return to work?",
+    "How should I safely transport pumped milk in an insulated cooler with ice packs (up to 24 hours per CDC)?"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s3-umbilical-cord-and-newborn-bath-care",
+  "stage": "stage-3",
+  "slug": "umbilical-cord-and-newborn-bath-care",
+  "title": "Umbilical Cord Stump Care and Newborn Sponge Baths",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Umbilical Cord Care",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/bathing-skin-care/Pages/Umbilical-Cord-Care.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Newborn Screening and Newborn Care",
+      "url": "https://www.nichd.nih.gov/health/topics/newborn",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "A Parent's Guide to Safe Sleep",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Keep the umbilical cord stump clean and dry—no alcohol needed",
+      "statement": "The AAP recommends 'dry cord care': keep the umbilical cord stump clean, dry, and exposed to air. Do NOT use rubbing alcohol, powders, or ointments, which can actually slow healing and irritate skin.",
+      "key_numbers_or_timeframes": "Keep cord clean and dry; do NOT apply rubbing alcohol",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Fold the diaper below the stump",
+      "statement": "Fold the front top edge of your baby's diaper down below the cord stump so urine does not soak it and air can circulate. The stump usually dries, darkens, and falls off on its own within 1 to 2 weeks (sometimes up to 3 weeks).",
+      "key_numbers_or_timeframes": "Fold diaper under stump; falls off naturally in 1–2 weeks",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Sponge baths only until the cord falls off and heals",
+      "statement": "Give gentle sponge baths with warm water (not full tub immersion) until the umbilical cord stump has completely fallen off and the belly button looks healed (and any circumcision has healed).",
+      "key_numbers_or_timeframes": "Sponge baths until cord stump falls off and heals",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Never pull the cord stump—even if hanging by a thread",
+      "statement": "Let the stump detach completely on its own. A tiny spot of dried blood on the diaper or onesie right when it falls off is normal.",
+      "key_numbers_or_timeframes": "Never pull the stump; a tiny spot of blood when it falls off is normal",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Safe water temperature and never leave baby unattended",
+      "statement": "Newborns only need baths 2 to 3 times per week to avoid dry skin. Always check bathwater temperature with your wrist (warm, around 100°F / 38°C; keep home water heater at 120°F or lower) and keep one hand on baby at all times.",
+      "key_numbers_or_timeframes": "2–3 baths/week; warm water (~100°F); never leave baby unattended for 1 second",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Redness or swelling spreading onto the skin around the belly button, foul-smelling yellow/green pus, crying when you touch the skin around the cord, or fever of 100.4°F+.",
+      "action": "Call your pediatrician right away—these are signs of an umbilical cord infection (omphalitis).",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Active bleeding from the cord area that does not stop with gentle pressure.",
+      "action": "Contact your pediatrician immediately.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does my baby's umbilical cord stump look like it is healing normally?",
+    "If the stump has not fallen off by 3 weeks, should we come in for a quick check?",
+    "If my baby had a circumcision, how should I care for it alongside sponge baths?",
+    "What fragrance-free soap or moisturizer do you recommend for dry newborn skin?"
+  ]
+}

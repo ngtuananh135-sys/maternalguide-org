@@ -1,0 +1,106 @@
+{
+  "evidence_pack_id": "ep-s3-breast-pumps-and-lactation-coverage-under-aca",
+  "stage": "stage-3",
+  "slug": "breast-pumps-and-lactation-coverage-under-aca",
+  "title": "Free Breast Pumps and Lactation Counseling Under the ACA",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Breastfeeding Benefits Under the ACA",
+      "url": "https://www.healthcare.gov/coverage/breast-feeding-benefits/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Internal Revenue Service (IRS)",
+      "title": "Publication 502: Medical and Dental Expenses",
+      "url": "https://www.irs.gov/publications/p502",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Pumping and Storing Breastmilk",
+      "url": "https://www.womenshealth.gov/breastfeeding/pumping-and-storing-breastmilk",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Most US health plans must cover breast pumps and lactation support",
+      "statement": "Under the Affordable Care Act (ACA), most Marketplace and employer health plans must cover breastfeeding support, lactation counseling (by a trained provider), and a breast pump at $0 out-of-pocket cost when you use in-network providers/suppliers.",
+      "key_numbers_or_timeframes": "ACA requires $0 cost-sharing for in-network lactation counseling & breast pump",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Check your plan's exact rules on electric vs. manual pumps",
+      "statement": "Plans can set guidelines on whether they cover a standard double-electric pump or rental, whether you need a doctor's prescription, and which durable medical equipment (DME) suppliers are in-network. Call your insurer in the third trimester to verify.",
+      "key_numbers_or_timeframes": "Confirm electric vs. manual rules, prescription need, and in-network DME supplier",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Grandfathered plans and Medicaid rules",
+      "statement": "A small number of older 'grandfathered' plans are exempt from ACA preventive rules; Medicaid and WIC programs also provide breast pumps and peer breastfeeding support in most states.",
+      "key_numbers_or_timeframes": "Check Medicaid/WIC if not on an ACA plan",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "HSA and FSA funds cover extra pumping supplies",
+      "statement": "Under IRS Publication 502, breast pumps and lactation supplies that assist lactation (such as extra flanges, storage bags, tubing, and pump upgrades beyond insurance coverage) are eligible tax-free HSA and Health FSA expenses.",
+      "key_numbers_or_timeframes": "Extra pumps, flanges, and storage bags are HSA/FSA eligible under IRS Pub 502",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Lactation visits are covered both before and after birth",
+      "statement": "ACA breastfeeding counseling applies both during pregnancy (prenatal prep) and throughout the postpartum period—confirm in-network IBCLCs with your insurer before delivery.",
+      "key_numbers_or_timeframes": "Covers prenatal and postpartum in-network lactation counseling",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Buying a breast pump at a retail store before checking your insurer's approved DME supplier list.",
+      "action": "Verify in-network DME suppliers first—many plans will not reimburse out-of-network retail receipts.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Being wrongly charged a copay for in-network preventive lactation counseling.",
+      "action": "Ask the billing office to check preventive breastfeeding billing codes and appeal if needed.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Which durable medical equipment (DME) suppliers are in-network for my free ACA breast pump, and how many weeks before my due date can I order it?",
+    "Do I need a written prescription from my OB-GYN for a double-electric breast pump?",
+    "Which local lactation consultants (IBCLCs) are in-network under my plan's $0 preventive breastfeeding benefit?",
+    "Can I use my HSA or FSA card to pay for extra storage bags, spare flanges, or a wearable pump upgrade?"
+  ]
+}

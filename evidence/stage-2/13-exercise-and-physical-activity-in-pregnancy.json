@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s2-exercise-and-physical-activity-in-pregnancy",
+  "stage": "stage-2",
+  "slug": "exercise-and-physical-activity-in-pregnancy",
+  "title": "Safe Exercise During Pregnancy: 150-Minute Rule and Warning Signs",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Exercise During Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/exercise-during-pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Physical Activity Recommendations for Pregnant and Postpartum Women",
+      "url": "https://www.cdc.gov/physical-activity-basics/guidelines/healthy-pregnant-or-postpartum-women.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Stages of Pregnancy",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "150 minutes of moderate aerobic activity per week",
+      "statement": "The CDC and ACOG recommend at least 150 minutes per week of moderate-intensity aerobic activity (such as brisk walking, swimming, stationary cycling, or prenatal yoga) spread across the week during an uncomplicated pregnancy.",
+      "key_numbers_or_timeframes": "At least 150 minutes/week of moderate aerobic activity",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Use the 'talk test' to gauge safe intensity",
+      "statement": "During moderate activity, your heart rate rises and you sweat lightly, but you should still be able to carry on a conversation without gasping for breath.",
+      "key_numbers_or_timeframes": "Talk test: able to talk comfortably while moving",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Proven health benefits of staying active",
+      "statement": "Regular exercise during pregnancy lowers the risk of gestational diabetes, preeclampsia, and cesarean delivery, eases back pain and constipation, and supports healthy weight gain and mood.",
+      "key_numbers_or_timeframes": "Lowers GDM, preeclampsia, and C-section risk; eases back pain",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Activities to avoid during pregnancy",
+      "statement": "Avoid contact sports (ice hockey, soccer, basketball), high-fall-risk activities (downhill skiing, horseback riding, gymnastics), scuba diving, and hot yoga or exercising in extreme heat.",
+      "key_numbers_or_timeframes": "Avoid contact sports, high fall risk, scuba diving, and hot yoga",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Modify flat-on-back exercises after the first trimester",
+      "statement": "After the first trimester, avoid lying flat on your back for long periods during exercises because the growing uterus can press on a major blood vessel and cause dizziness.",
+      "key_numbers_or_timeframes": "Avoid prolonged flat-on-back exercises after 1st trimester",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Vaginal bleeding, fluid leaking from the vagina, regular painful contractions, dizziness, chest pain, headache, or calf pain/swelling during or after exercise.",
+      "action": "Stop exercising immediately and call your OB-GYN or seek urgent care.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "You have placenta previa after 26 weeks, incompetent cervix, preterm labor, or preeclampsia.",
+      "action": "Ask your OB-GYN before exercising—certain conditions require medical activity limits.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Is my current workout routine safe to continue, and what modifications should I make in each trimester?",
+    "Do I have any pregnancy conditions that limit exercise?",
+    "If I was not exercising before pregnancy, how should I safely build up to 150 minutes per week?",
+    "What core or pelvic floor exercises are safest as my belly grows?"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "evidence_pack_id": "ep-s4-potty-training-readiness-signs-18-to-36-months",
+  "stage": "stage-4",
+  "slug": "potty-training-readiness-signs-18-to-36-months",
+  "title": "Potty Training Readiness Signs (18–36 Months) and Stress-Free Steps",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Toilet Training",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/default.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Toilet Training",
+      "url": "https://medlineplus.gov/toilettraining.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Positive Parenting Tips: Toddlers (2–3 Years)",
+      "url": "https://www.cdc.gov/child-development/positive-parenting-tips/toddlers-2-3-years.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Readiness matters more than a specific birthday",
+      "statement": "Most US children show signs of potty-training readiness between 18 and 36 months (average completion is often around 2.5 to 3 years). Starting before a child is physically and emotionally ready usually leads to longer training and power struggles.",
+      "key_numbers_or_timeframes": "Typical readiness window: 18 to 36 months; follow child's cues",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Key readiness signs to look for",
+      "statement": "Signs include staying dry for 2+ hours at a time, hiding or telling you when their diaper is wet/soiled, pulling pants up and down, following simple 2-step instructions, and showing curiosity about the toilet.",
+      "key_numbers_or_timeframes": "Dry 2+ hours, hides/tells when soiled, pulls pants down, shows interest",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Start positive and pressure-free",
+      "statement": "Introduce a child-sized potty chair (or secure toilet seat with a footstool so knees are supported), read potty books, celebrate effort (not just results), and avoid punishment or shaming for accidents.",
+      "key_numbers_or_timeframes": "Use footstool/potty chair, praise effort, never punish accidents",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Daytime dryness comes long before nighttime dryness",
+      "statement": "Staying dry overnight depends on bladder size and hormone maturity and often takes months or years longer than daytime training—pull-ups at night are completely normal past age 3.",
+      "key_numbers_or_timeframes": "Nighttime dryness develops later than daytime training",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Pause during big life changes or constipation",
+      "statement": "Do not start potty training during a move, new baby arrival, or while your toddler is constipated—soft, painless stools are essential for potty success.",
+      "key_numbers_or_timeframes": "Treat constipation first; avoid starting during major family transitions",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Painful bowel movements, blood on toilet paper, holding stool for days, or refusing to pee for many hours during potty training.",
+      "action": "Pause potty training pressure and call your pediatrician to treat constipation or check for a UTI.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Sudden regression with frequent painful urination, strong-smelling urine, or fever.",
+      "action": "Have your pediatrician check for a urinary tract infection.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does my toddler show enough readiness signs to start potty training now, or should we wait a few months?",
+    "My toddler pees on the potty but asks for a diaper to poop—how should we handle that gently?",
+    "How should we coordinate potty training consistently with our daycare teachers?",
+    "What if my child is still not interested in the potty at age 3?"
+  ]
+}

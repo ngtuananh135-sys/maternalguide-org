@@ -1,0 +1,118 @@
+{
+  "evidence_pack_id": "ep-s1-choosing-an-obgyn-or-midwife-us",
+  "stage": "stage-1",
+  "slug": "choosing-an-obgyn-or-midwife-us",
+  "title": "Choosing an OB-GYN, Certified Nurse-Midwife, or Family Doctor in the US",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Prenatal Care and Tests",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/prenatal-care-and-tests",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Health Coverage If You're Pregnant or Plan to Get Pregnant",
+      "url": "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Preconception Care",
+      "url": "https://medlineplus.gov/preconceptioncare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Three main licensed maternity providers in the US",
+      "statement": "In the United States, prenatal care and birth are typically provided by an OB-GYN (physician trained in pregnancy and surgery including C-sections), a Certified Nurse-Midwife (CNM, advanced-practice nurse specializing in low-risk pregnancy and birth), or a Family Medicine physician.",
+      "key_numbers_or_timeframes": "OB-GYN, Certified Nurse-Midwife (CNM), or Family Medicine doctor",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "When an OB-GYN or MFM specialist is needed",
+      "statement": "If you have a high-risk medical condition (such as pre-existing diabetes, chronic hypertension, twins, or prior C-section complications), an OB-GYN—sometimes alongside a Maternal-Fetal Medicine (MFM) specialist—is recommended.",
+      "key_numbers_or_timeframes": "OB-GYN / MFM recommended for high-risk pregnancies or C-sections",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Verify hospital affiliation and in-network insurance status",
+      "statement": "Your choice of provider usually determines which hospital or birth center you deliver at. Always verify that BOTH your provider and their affiliated delivery hospital are in-network with your US health insurance plan.",
+      "key_numbers_or_timeframes": "Confirm BOTH provider and delivery hospital are in-network",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Solo vs. group practice call schedules",
+      "statement": "Ask whether your provider attends their own deliveries or shares an on-call rotation with other doctors or midwives in the practice so you know who might deliver your baby.",
+      "key_numbers_or_timeframes": "Ask about on-call rotation and who attends delivery",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Checking hospital level of newborn care (NICU)",
+      "statement": "Ask what level of nursery or Neonatal Intensive Care Unit (NICU) your delivery hospital has, how they support breastfeeding (lactation consultants), and their C-section and VBAC policies.",
+      "key_numbers_or_timeframes": "Check hospital NICU level, lactation support, and C-section policies",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Your preferred OB-GYN or delivery hospital is out-of-network with your insurance.",
+      "action": "Confirm out-of-network costs in writing before conceiving or switch plans during Open Enrollment.",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "warning": "Considering an unassisted or non-certified birth attendant despite high-risk health conditions.",
+      "action": "Choose a licensed provider with clear hospital transfer protocols for safety.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Which hospital(s) do you deliver at, and are both your practice and that hospital in-network with my insurance?",
+    "Do you share delivery call with a group of providers, and will I meet the whole team during prenatal visits?",
+    "What is your practice's approach to pain relief, labor induction, C-sections, and breastfeeding support?",
+    "If my pregnancy becomes high risk, how do you collaborate with Maternal-Fetal Medicine (MFM) specialists?"
+  ]
+}

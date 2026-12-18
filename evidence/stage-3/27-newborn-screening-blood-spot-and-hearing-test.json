@@ -1,0 +1,113 @@
+{
+  "evidence_pack_id": "ep-s3-newborn-screening-blood-spot-and-hearing-test",
+  "stage": "stage-3",
+  "slug": "newborn-screening-blood-spot-and-hearing-test",
+  "title": "US Newborn Screening: Blood Spot, Hearing, and Heart (CCHD) Tests",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Newborn Screening",
+      "url": "https://www.cdc.gov/newborn-screening/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Newborn Screening",
+      "url": "https://medlineplus.gov/newbornscreening.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Newborn Screening and Newborn Care",
+      "url": "https://www.nichd.nih.gov/health/topics/newborn",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Three quick tests before leaving the US hospital",
+      "statement": "Every US state runs a public health Newborn Screening program consisting of three painless or brief checks done before hospital discharge (usually 24 to 48 hours after birth): a heel-prick blood spot test, a hearing screen, and a pulse oximetry heart test (CCHD).",
+      "key_numbers_or_timeframes": "3 checks at 24–48 hours: heel-prick blood spot, hearing screen, pulse ox heart screen",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Why screening catches rare conditions before symptoms appear",
+      "statement": "The heel-prick blood spot screens for dozens of rare but serious metabolic, endocrine, blood, and genetic disorders (such as PKU, congenital hypothyroidism, sickle cell disease, and cystic fibrosis) where early treatment prevents disability or saves lives.",
+      "key_numbers_or_timeframes": "Detects dozens of treatable rare conditions before symptoms start",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Pulse oximetry checks for Critical Congenital Heart Disease (CCHD)",
+      "statement": "A painless light sensor placed on the baby's hand and foot measures blood oxygen levels to detect serious heart defects early.",
+      "key_numbers_or_timeframes": "Painless hand/foot oxygen sensor screens for critical heart defects",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "What an 'out-of-range' or 'refer' result means",
+      "statement": "An abnormal newborn screen is NOT a final diagnosis—it means your baby needs a prompt repeat or confirmatory test. Follow up immediately if your pediatrician or state health department calls.",
+      "key_numbers_or_timeframes": "Abnormal screen is a flag for fast confirmatory testing, not a final diagnosis",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Some states require a routine second blood spot at 1–2 weeks",
+      "statement": "Several US states routinely collect a second heel-prick sample at your 1-to-2-week pediatrician visit—and babies born at home still need newborn screening arranged through a midwife or pediatrician.",
+      "key_numbers_or_timeframes": "Check if your state requires a routine 2nd blood spot at 1–2 weeks",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Your pediatrician or state newborn screening office calls with an out-of-range blood spot result.",
+      "action": "Follow their instructions the same day—some metabolic conditions require immediate specialized formula or medicine.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Your baby does not pass ('refers') the newborn hearing screen in one or both ears.",
+      "action": "Schedule a formal pediatric audiology follow-up before 3 months of age so any hearing support can start early.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Have all of my baby's state newborn blood spot results come back normal in our pediatric chart?",
+    "Does our state require a routine second newborn blood spot test at the 2-week checkup?",
+    "Did my baby pass both the newborn hearing screen and the CCHD pulse oximetry check before discharge?",
+    "If we had a home birth or early hospital discharge (<24 hours), how do we complete all 3 newborn screens?"
+  ]
+}

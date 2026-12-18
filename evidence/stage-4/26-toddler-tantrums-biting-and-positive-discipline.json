@@ -1,0 +1,112 @@
+{
+  "evidence_pack_id": "ep-s4-toddler-tantrums-biting-and-positive-discipline",
+  "stage": "stage-4",
+  "slug": "toddler-tantrums-biting-and-positive-discipline",
+  "title": "Toddler Tantrums, Biting, and Positive Discipline Basics (Ages 1–3)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Positive Parenting Tips: Toddlers (1–2 Years)",
+      "url": "https://www.cdc.gov/child-development/positive-parenting-tips/toddlers-1-2-years.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Positive Parenting Tips: Toddlers (2–3 Years)",
+      "url": "https://www.cdc.gov/child-development/positive-parenting-tips/toddlers-2-3-years.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Toddler Health & Development",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/default.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why tantrums peak between ages 1 and 3",
+      "statement": "Toddlers have big feelings, strong desires for independence, and still-developing language and self-control. Meltdowns are a normal developmental phase—especially when tired, hungry, or transitioning activities.",
+      "key_numbers_or_timeframes": "Normal peak ages 1–3 driven by big emotions + limited language",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Stay calm, keep safe, and validate feelings without giving in",
+      "statement": "During a tantrum, keep your voice calm and low, ensure physical safety (move hard objects away), acknowledge the feeling briefly ('You are mad the park is over'), and hold the boundary steadily without yelling or rewarding hitting.",
+      "key_numbers_or_timeframes": "Calm parent voice + steady boundary + safety first",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Handling hitting and biting immediately and calmly",
+      "statement": "Respond right away with a short, firm rule ('No biting. Biting hurts.'), tend to the hurt person first, and redirect your toddler to safe words or a teether/pillow. Never bite or spank back—the AAP strongly advises against physical punishment.",
+      "key_numbers_or_timeframes": "Firm short boundary ('No biting'), redirect, never spank or bite back",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Preventing meltdowns with routines and simple choices",
+      "statement": "Predictable meal/nap schedules, 2-minute transition warnings, and offering two acceptable choices ('Red cup or blue cup?') cut daily power struggles dramatically.",
+      "key_numbers_or_timeframes": "Routines, transition warnings, and 2 acceptable choices prevent meltdowns",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Praise specific positive behavior",
+      "statement": "Give warm, immediate attention when your toddler shares, uses gentle hands, or listens—toddlers repeat behaviors that earn positive parent attention.",
+      "key_numbers_or_timeframes": "Catch and praise specific calm/gentle behaviors daily",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Tantrums routinely last over 15–20 minutes, happen many times daily past age 3–4, involve self-injury (head banging until bruised), or your child cannot calm down with help.",
+      "action": "Discuss with your pediatrician to check sleep, language delays, sensory needs, or behavioral support.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "A toddler bite breaks the skin of another child or adult.",
+      "action": "Wash thoroughly with soap and water and contact a healthcare provider—human bites that break skin can get infected.",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Are our toddler's tantrum frequency and intensity typical for their age?",
+    "Could frustration from a speech delay be fueling our toddler's hitting or biting?",
+    "What age-appropriate quiet-time or redirection strategies do you recommend for a 2-year-old?",
+    "Can you recommend local positive parenting classes or evidence-based resources?"
+  ]
+}

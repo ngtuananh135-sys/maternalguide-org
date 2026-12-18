@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T10:58:56.830957+00:00",
+  "generated_at": "2026-12-18T11:29:42.378913+00:00",
   "scope": "site",
   "status": "PASS",
   "summary": {
-    "files": 76,
-    "evidence_packs": 37,
-    "articles": 37,
-    "unique_urls": 127,
+    "files": 246,
+    "evidence_packs": 122,
+    "articles": 122,
+    "unique_urls": 231,
     "errors": 0,
-    "warnings": 0
+    "warnings": 1
   },
   "files": {
     "evidence/stage-1/01-vaccines-before-pregnancy.json": {
@@ -69,6 +69,153 @@
     },
     "evidence/stage-1/09-lifestyle-and-workplace-hazards.json": {
       "evidence_pack_id": "ep-s1-lifestyle-and-workplace-hazards",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/10-stopping-birth-control-to-conceive.json": {
+      "evidence_pack_id": "ep-s1-stopping-birth-control-to-conceive",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/11-ovulation-tracking-and-fertile-window.json": {
+      "evidence_pack_id": "ep-s1-ovulation-tracking-and-fertile-window",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/12-folic-acid-and-neural-tube-defects.json": {
+      "evidence_pack_id": "ep-s1-folic-acid-and-neural-tube-defects",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/13-healthy-weight-and-bmi-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-healthy-weight-and-bmi-before-pregnancy",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/14-male-fertility-and-partner-health.json": {
+      "evidence_pack_id": "ep-s1-male-fertility-and-partner-health",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/15-thyroid-health-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-thyroid-health-before-pregnancy",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/16-pcos-and-getting-pregnant.json": {
+      "evidence_pack_id": "ep-s1-pcos-and-getting-pregnant",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/17-endometriosis-and-fertility.json": {
+      "evidence_pack_id": "ep-s1-endometriosis-and-fertility",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/18-fibroids-and-pregnancy-planning.json": {
+      "evidence_pack_id": "ep-s1-fibroids-and-pregnancy-planning",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/19-sti-testing-and-treatment-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-sti-testing-and-treatment-before-pregnancy",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/20-dental-and-gum-health-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-dental-and-gum-health-before-pregnancy",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/21-mental-health-and-antidepressants-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-mental-health-and-antidepressants-before-pregnancy",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/22-age-35-and-older-pregnancy-planning.json": {
+      "evidence_pack_id": "ep-s1-age-35-and-older-pregnancy-planning",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/23-choosing-an-obgyn-or-midwife-us.json": {
+      "evidence_pack_id": "ep-s1-choosing-an-obgyn-or-midwife-us",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/24-medicaid-and-chip-eligibility-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-medicaid-and-chip-eligibility-before-pregnancy",
+      "sources": 3,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/25-short-term-disability-and-paid-family-leave-us.json": {
+      "evidence_pack_id": "ep-s1-short-term-disability-and-paid-family-leave-us",
+      "sources": 3,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/26-ivf-iui-and-fertility-treatments-overview.json": {
+      "evidence_pack_id": "ep-s1-ivf-iui-and-fertility-treatments-overview",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/27-high-risk-pregnancy-mfm-preconception.json": {
+      "evidence_pack_id": "ep-s1-high-risk-pregnancy-mfm-preconception",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/28-autoimmune-conditions-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-autoimmune-conditions-before-pregnancy",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/29-seizure-disorders-and-epilepsy-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-seizure-disorders-and-epilepsy-before-pregnancy",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/30-travel-zika-and-infections-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-travel-zika-and-infections-before-pregnancy",
       "sources": 4,
       "next_review_due": "2027-12-18",
       "verified_claims": 5,
@@ -144,6 +291,153 @@
       "verified_claims": 5,
       "red_flags": 2
     },
+    "evidence/stage-2/11-morning-sickness-and-hyperemesis-gravidarum.json": {
+      "evidence_pack_id": "ep-s2-morning-sickness-and-hyperemesis-gravidarum",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/12-pregnancy-weight-gain-guidelines.json": {
+      "evidence_pack_id": "ep-s2-pregnancy-weight-gain-guidelines",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/13-exercise-and-physical-activity-in-pregnancy.json": {
+      "evidence_pack_id": "ep-s2-exercise-and-physical-activity-in-pregnancy",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/14-anemia-and-iron-deficiency-in-pregnancy.json": {
+      "evidence_pack_id": "ep-s2-anemia-and-iron-deficiency-in-pregnancy",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/15-rh-factor-and-rhogam-in-pregnancy.json": {
+      "evidence_pack_id": "ep-s2-rh-factor-and-rhogam-in-pregnancy",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/16-ultrasounds-in-pregnancy-what-to-expect.json": {
+      "evidence_pack_id": "ep-s2-ultrasounds-in-pregnancy-what-to-expect",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/17-tdap-flu-rsv-covid-vaccines-in-pregnancy.json": {
+      "evidence_pack_id": "ep-s2-tdap-flu-rsv-covid-vaccines-in-pregnancy",
+      "sources": 4,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/18-kick-counts-and-fetal-movement.json": {
+      "evidence_pack_id": "ep-s2-kick-counts-and-fetal-movement",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/19-placenta-previa-and-placental-abruption.json": {
+      "evidence_pack_id": "ep-s2-placenta-previa-and-placental-abruption",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/20-preterm-labor-and-cervical-insufficiency.json": {
+      "evidence_pack_id": "ep-s2-preterm-labor-and-cervical-insufficiency",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/21-multiple-pregnancy-twins-and-triplets.json": {
+      "evidence_pack_id": "ep-s2-multiple-pregnancy-twins-and-triplets",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/22-cholestasis-of-pregnancy-icp.json": {
+      "evidence_pack_id": "ep-s2-cholestasis-of-pregnancy-icp",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/23-utis-yeast-and-bv-infections-in-pregnancy.json": {
+      "evidence_pack_id": "ep-s2-utis-yeast-and-bv-infections-in-pregnancy",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/24-heartburn-constipation-and-hemorrhoids-pregnancy.json": {
+      "evidence_pack_id": "ep-s2-heartburn-constipation-and-hemorrhoids-pregnancy",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/25-sleep-positions-and-insomnia-in-pregnancy.json": {
+      "evidence_pack_id": "ep-s2-sleep-positions-and-insomnia-in-pregnancy",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/26-travel-flying-and-seatbelt-safety-pregnancy.json": {
+      "evidence_pack_id": "ep-s2-travel-flying-and-seatbelt-safety-pregnancy",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/27-breech-baby-and-ecv-options.json": {
+      "evidence_pack_id": "ep-s2-breech-baby-and-ecv-options",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/28-labor-induction-reasons-and-methods.json": {
+      "evidence_pack_id": "ep-s2-labor-induction-reasons-and-methods",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/29-vbac-and-tolac-after-c-section.json": {
+      "evidence_pack_id": "ep-s2-vbac-and-tolac-after-c-section",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/30-blood-clots-dvt-and-pe-in-pregnancy-and-postpartum.json": {
+      "evidence_pack_id": "ep-s2-blood-clots-dvt-and-pe-in-pregnancy-and-postpartum",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/31-workplace-accommodations-pwfa-and-fmla.json": {
+      "evidence_pack_id": "ep-s2-workplace-accommodations-pwfa-and-fmla",
+      "sources": 3,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
     "evidence/stage-3/01-postpartum-checkups-and-recovery.json": {
       "evidence_pack_id": "ep-s3-postpartum-checkups-and-recovery",
       "sources": 3,
@@ -202,6 +496,153 @@
     },
     "evidence/stage-3/09-postpartum-contraception-and-spacing.json": {
       "evidence_pack_id": "ep-s3-postpartum-contraception-and-spacing",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/10-postpartum-preeclampsia-and-blood-pressure.json": {
+      "evidence_pack_id": "ep-s3-postpartum-preeclampsia-and-blood-pressure",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/11-postpartum-hemorrhage-and-normal-lochia.json": {
+      "evidence_pack_id": "ep-s3-postpartum-hemorrhage-and-normal-lochia",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/12-perineal-tears-episiotomy-and-healing.json": {
+      "evidence_pack_id": "ep-s3-perineal-tears-episiotomy-and-healing",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/13-postpartum-infections-uterus-uti-wound.json": {
+      "evidence_pack_id": "ep-s3-postpartum-infections-uterus-uti-wound",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/14-mastitis-engorgement-and-clogged-ducts.json": {
+      "evidence_pack_id": "ep-s3-mastitis-engorgement-and-clogged-ducts",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/15-breastfeeding-latch-milk-supply-and-cluster-feeding.json": {
+      "evidence_pack_id": "ep-s3-breastfeeding-latch-milk-supply-and-cluster-feeding",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/16-pumping-and-breast-milk-storage-cdc-rules.json": {
+      "evidence_pack_id": "ep-s3-pumping-and-breast-milk-storage-cdc-rules",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/17-alcohol-caffeine-and-diet-while-breastfeeding.json": {
+      "evidence_pack_id": "ep-s3-alcohol-caffeine-and-diet-while-breastfeeding",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/18-returning-to-work-pump-act-and-pumping-plan.json": {
+      "evidence_pack_id": "ep-s3-returning-to-work-pump-act-and-pumping-plan",
+      "sources": 3,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/19-postpartum-anxiety-ocd-and-psychosis.json": {
+      "evidence_pack_id": "ep-s3-postpartum-anxiety-ocd-and-psychosis",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/20-postpartum-thyroiditis-and-fatigue.json": {
+      "evidence_pack_id": "ep-s3-postpartum-thyroiditis-and-fatigue",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/21-diastasis-recti-and-pelvic-floor-recovery.json": {
+      "evidence_pack_id": "ep-s3-diastasis-recti-and-pelvic-floor-recovery",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/22-postpartum-hair-loss-night-sweats-and-body-changes.json": {
+      "evidence_pack_id": "ep-s3-postpartum-hair-loss-night-sweats-and-body-changes",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/23-postpartum-exercise-and-returning-to-fitness.json": {
+      "evidence_pack_id": "ep-s3-postpartum-exercise-and-returning-to-fitness",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/24-gestational-diabetes-postpartum-glucose-test.json": {
+      "evidence_pack_id": "ep-s3-gestational-diabetes-postpartum-glucose-test",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/25-newborn-jaundice-weight-loss-and-diaper-counts.json": {
+      "evidence_pack_id": "ep-s3-newborn-jaundice-weight-loss-and-diaper-counts",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/26-umbilical-cord-and-newborn-bath-care.json": {
+      "evidence_pack_id": "ep-s3-umbilical-cord-and-newborn-bath-care",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/27-newborn-screening-blood-spot-and-hearing-test.json": {
+      "evidence_pack_id": "ep-s3-newborn-screening-blood-spot-and-hearing-test",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/28-breast-pumps-and-lactation-coverage-under-aca.json": {
+      "evidence_pack_id": "ep-s3-breast-pumps-and-lactation-coverage-under-aca",
+      "sources": 3,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/29-partner-support-sleep-shifts-and-visitor-safety.json": {
+      "evidence_pack_id": "ep-s3-partner-support-sleep-shifts-and-visitor-safety",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/30-recovery-after-miscarriage-or-pregnancy-loss.json": {
+      "evidence_pack_id": "ep-s3-recovery-after-miscarriage-or-pregnancy-loss",
       "sources": 3,
       "next_review_due": "2027-12-18",
       "verified_claims": 5,
@@ -270,6 +711,196 @@
       "verified_claims": 5,
       "red_flags": 2
     },
+    "evidence/stage-4/10-tummy-time-and-flat-head-prevention.json": {
+      "evidence_pack_id": "ep-s4-tummy-time-and-flat-head-prevention",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/11-colic-reflux-spit-up-and-soothing-crying.json": {
+      "evidence_pack_id": "ep-s4-colic-reflux-spit-up-and-soothing-crying",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/12-vitamin-d-and-iron-supplements-for-babies.json": {
+      "evidence_pack_id": "ep-s4-vitamin-d-and-iron-supplements-for-babies",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/13-transitioning-to-whole-milk-and-cups-at-12-months.json": {
+      "evidence_pack_id": "ep-s4-transitioning-to-whole-milk-and-cups-at-12-months",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/14-choking-hazards-and-safe-food-prep-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-choking-hazards-and-safe-food-prep-0-to-3",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/15-picky-eating-and-toddler-nutrition-1-to-3.json": {
+      "evidence_pack_id": "ep-s4-picky-eating-and-toddler-nutrition-1-to-3",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/16-diaper-rash-cradle-cap-and-baby-eczema.json": {
+      "evidence_pack_id": "ep-s4-diaper-rash-cradle-cap-and-baby-eczema",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/17-ear-infections-in-babies-and-toddlers.json": {
+      "evidence_pack_id": "ep-s4-ear-infections-in-babies-and-toddlers",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/18-croup-bronchiolitis-and-barking-cough.json": {
+      "evidence_pack_id": "ep-s4-croup-bronchiolitis-and-barking-cough",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/19-stomach-flu-vomiting-diarrhea-and-dehydration.json": {
+      "evidence_pack_id": "ep-s4-stomach-flu-vomiting-diarrhea-and-dehydration",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/20-hand-foot-and-mouth-and-roseola-rashes.json": {
+      "evidence_pack_id": "ep-s4-hand-foot-and-mouth-and-roseola-rashes",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/21-febrile-seizures-in-babies-and-toddlers.json": {
+      "evidence_pack_id": "ep-s4-febrile-seizures-in-babies-and-toddlers",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/22-teething-relief-and-unsafe-teething-products.json": {
+      "evidence_pack_id": "ep-s4-teething-relief-and-unsafe-teething-products",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/23-sunscreen-bug-spray-and-heat-safety-babies.json": {
+      "evidence_pack_id": "ep-s4-sunscreen-bug-spray-and-heat-safety-babies",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/24-constipation-in-babies-and-toddlers.json": {
+      "evidence_pack_id": "ep-s4-constipation-in-babies-and-toddlers",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/25-potty-training-readiness-signs-18-to-36-months.json": {
+      "evidence_pack_id": "ep-s4-potty-training-readiness-signs-18-to-36-months",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/26-toddler-tantrums-biting-and-positive-discipline.json": {
+      "evidence_pack_id": "ep-s4-toddler-tantrums-biting-and-positive-discipline",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/27-daycare-illnesses-and-health-readiness.json": {
+      "evidence_pack_id": "ep-s4-daycare-illnesses-and-health-readiness",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/28-food-allergies-and-anaphylaxis-in-babies.json": {
+      "evidence_pack_id": "ep-s4-food-allergies-and-anaphylaxis-in-babies",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/29-rsv-antibody-nirsevimab-and-flu-shots-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-rsv-antibody-nirsevimab-and-flu-shots-0-to-3",
+      "sources": 3,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/30-water-safety-and-swim-lessons-toddlers.json": {
+      "evidence_pack_id": "ep-s4-water-safety-and-swim-lessons-toddlers",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/31-vision-and-hearing-checks-0-to-3.json": {
+      "evidence_pack_id": "ep-s4-vision-and-hearing-checks-0-to-3",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "content/stage-1/age-35-and-older-pregnancy-planning.mdx": {
+      "flesch_kincaid_grade": 7.46,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-age-35-and-older-pregnancy-planning",
+      "sources": 4
+    },
+    "content/stage-1/autoimmune-conditions-before-pregnancy.mdx": {
+      "flesch_kincaid_grade": 8.8,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-autoimmune-conditions-before-pregnancy",
+      "sources": 4
+    },
+    "content/stage-1/choosing-an-obgyn-or-midwife-us.mdx": {
+      "flesch_kincaid_grade": 8.41,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-choosing-an-obgyn-or-midwife-us",
+      "sources": 4
+    },
     "content/stage-1/chronic-conditions-before-pregnancy.mdx": {
       "flesch_kincaid_grade": 7.37,
       "citations": [
@@ -283,6 +914,30 @@
       "evidence_pack_id": "ep-s1-chronic-conditions-before-pregnancy",
       "sources": 5
     },
+    "content/stage-1/dental-and-gum-health-before-pregnancy.mdx": {
+      "flesch_kincaid_grade": 7.62,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-dental-and-gum-health-before-pregnancy",
+      "sources": 4
+    },
+    "content/stage-1/endometriosis-and-fertility.mdx": {
+      "flesch_kincaid_grade": 8.91,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-endometriosis-and-fertility",
+      "sources": 4
+    },
     "content/stage-1/fertility-and-when-to-seek-help.mdx": {
       "flesch_kincaid_grade": 8.1,
       "citations": [
@@ -293,6 +948,18 @@
       ],
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s1-fertility-and-when-to-seek-help",
+      "sources": 4
+    },
+    "content/stage-1/fibroids-and-pregnancy-planning.mdx": {
+      "flesch_kincaid_grade": 8.01,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-fibroids-and-pregnancy-planning",
       "sources": 4
     },
     "content/stage-1/financial-and-leave-planning.mdx": {
@@ -308,6 +975,18 @@
       "evidence_pack_id": "ep-s1-financial-and-leave-planning",
       "sources": 5
     },
+    "content/stage-1/folic-acid-and-neural-tube-defects.mdx": {
+      "flesch_kincaid_grade": 7.46,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-folic-acid-and-neural-tube-defects",
+      "sources": 4
+    },
     "content/stage-1/genetic-carrier-screening.mdx": {
       "flesch_kincaid_grade": 8.92,
       "citations": [
@@ -319,6 +998,42 @@
       "evidence_pack_id": "ep-s1-genetic-carrier-screening",
       "sources": 3
     },
+    "content/stage-1/healthy-weight-and-bmi-before-pregnancy.mdx": {
+      "flesch_kincaid_grade": 9.06,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-healthy-weight-and-bmi-before-pregnancy",
+      "sources": 4
+    },
+    "content/stage-1/high-risk-pregnancy-mfm-preconception.mdx": {
+      "flesch_kincaid_grade": 7.38,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-high-risk-pregnancy-mfm-preconception",
+      "sources": 4
+    },
+    "content/stage-1/ivf-iui-and-fertility-treatments-overview.mdx": {
+      "flesch_kincaid_grade": 8.79,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-ivf-iui-and-fertility-treatments-overview",
+      "sources": 4
+    },
     "content/stage-1/lifestyle-and-workplace-hazards.mdx": {
       "flesch_kincaid_grade": 7.46,
       "citations": [
@@ -329,6 +1044,41 @@
       ],
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s1-lifestyle-and-workplace-hazards",
+      "sources": 4
+    },
+    "content/stage-1/male-fertility-and-partner-health.mdx": {
+      "flesch_kincaid_grade": 8.93,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-male-fertility-and-partner-health",
+      "sources": 4
+    },
+    "content/stage-1/medicaid-and-chip-eligibility-before-pregnancy.mdx": {
+      "flesch_kincaid_grade": 7.7,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s1-medicaid-and-chip-eligibility-before-pregnancy",
+      "sources": 3
+    },
+    "content/stage-1/mental-health-and-antidepressants-before-pregnancy.mdx": {
+      "flesch_kincaid_grade": 8.0,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-mental-health-and-antidepressants-before-pregnancy",
       "sources": 4
     },
     "content/stage-1/nutrition-and-medications.mdx": {
@@ -344,6 +1094,30 @@
       "evidence_pack_id": "ep-s1-nutrition-and-medications",
       "sources": 5
     },
+    "content/stage-1/ovulation-tracking-and-fertile-window.mdx": {
+      "flesch_kincaid_grade": 7.79,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-ovulation-tracking-and-fertile-window",
+      "sources": 4
+    },
+    "content/stage-1/pcos-and-getting-pregnant.mdx": {
+      "flesch_kincaid_grade": 7.64,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-pcos-and-getting-pregnant",
+      "sources": 4
+    },
     "content/stage-1/preconception-checkup.mdx": {
       "flesch_kincaid_grade": 7.75,
       "citations": [
@@ -354,6 +1128,77 @@
       ],
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s1-preconception-checkup",
+      "sources": 4
+    },
+    "content/stage-1/seizure-disorders-and-epilepsy-before-pregnancy.mdx": {
+      "flesch_kincaid_grade": 9.2,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-seizure-disorders-and-epilepsy-before-pregnancy",
+      "sources": 4
+    },
+    "content/stage-1/short-term-disability-and-paid-family-leave-us.mdx": {
+      "flesch_kincaid_grade": 7.72,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s1-short-term-disability-and-paid-family-leave-us",
+      "sources": 3
+    },
+    "content/stage-1/sti-testing-and-treatment-before-pregnancy.mdx": {
+      "flesch_kincaid_grade": 8.67,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-sti-testing-and-treatment-before-pregnancy",
+      "sources": 4
+    },
+    "content/stage-1/stopping-birth-control-to-conceive.mdx": {
+      "flesch_kincaid_grade": 7.2,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-stopping-birth-control-to-conceive",
+      "sources": 4
+    },
+    "content/stage-1/thyroid-health-before-pregnancy.mdx": {
+      "flesch_kincaid_grade": 8.04,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-thyroid-health-before-pregnancy",
+      "sources": 4
+    },
+    "content/stage-1/travel-zika-and-infections-before-pregnancy.mdx": {
+      "flesch_kincaid_grade": 7.46,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-travel-zika-and-infections-before-pregnancy",
       "sources": 4
     },
     "content/stage-1/us-maternity-insurance.mdx": {
@@ -393,6 +1238,61 @@
       "evidence_pack_id": "ep-s1-vaccines-before-pregnancy",
       "sources": 16
     },
+    "content/stage-2/anemia-and-iron-deficiency-in-pregnancy.mdx": {
+      "flesch_kincaid_grade": 6.48,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-anemia-and-iron-deficiency-in-pregnancy",
+      "sources": 4
+    },
+    "content/stage-2/blood-clots-dvt-and-pe-in-pregnancy-and-postpartum.mdx": {
+      "flesch_kincaid_grade": 5.95,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-blood-clots-dvt-and-pe-in-pregnancy-and-postpartum",
+      "sources": 3
+    },
+    "content/stage-2/breech-baby-and-ecv-options.mdx": {
+      "flesch_kincaid_grade": 7.41,
+      "citations": [
+        "S1",
+        "S2"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-breech-baby-and-ecv-options",
+      "sources": 3
+    },
+    "content/stage-2/cholestasis-of-pregnancy-icp.mdx": {
+      "flesch_kincaid_grade": 6.42,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-cholestasis-of-pregnancy-icp",
+      "sources": 3
+    },
+    "content/stage-2/exercise-and-physical-activity-in-pregnancy.mdx": {
+      "flesch_kincaid_grade": 8.11,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-exercise-and-physical-activity-in-pregnancy",
+      "sources": 3
+    },
     "content/stage-2/first-trimester-weeks-1-to-13.mdx": {
       "flesch_kincaid_grade": 7.01,
       "citations": [
@@ -431,6 +1331,30 @@
       "evidence_pack_id": "ep-s2-gestational-diabetes-and-preeclampsia",
       "sources": 5
     },
+    "content/stage-2/heartburn-constipation-and-hemorrhoids-pregnancy.mdx": {
+      "flesch_kincaid_grade": 6.68,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-heartburn-constipation-and-hemorrhoids-pregnancy",
+      "sources": 4
+    },
+    "content/stage-2/kick-counts-and-fetal-movement.mdx": {
+      "flesch_kincaid_grade": 5.92,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-kick-counts-and-fetal-movement",
+      "sources": 4
+    },
     "content/stage-2/labor-delivery-and-birth-options.mdx": {
       "flesch_kincaid_grade": 7.3,
       "citations": [
@@ -441,6 +1365,51 @@
       ],
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s2-labor-delivery-and-birth-options",
+      "sources": 4
+    },
+    "content/stage-2/labor-induction-reasons-and-methods.mdx": {
+      "flesch_kincaid_grade": 8.13,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-labor-induction-reasons-and-methods",
+      "sources": 3
+    },
+    "content/stage-2/morning-sickness-and-hyperemesis-gravidarum.mdx": {
+      "flesch_kincaid_grade": 7.16,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-morning-sickness-and-hyperemesis-gravidarum",
+      "sources": 3
+    },
+    "content/stage-2/multiple-pregnancy-twins-and-triplets.mdx": {
+      "flesch_kincaid_grade": 7.17,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-multiple-pregnancy-twins-and-triplets",
+      "sources": 3
+    },
+    "content/stage-2/placenta-previa-and-placental-abruption.mdx": {
+      "flesch_kincaid_grade": 7.37,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-placenta-previa-and-placental-abruption",
       "sources": 4
     },
     "content/stage-2/pregnancy-loss-and-ectopic-pregnancy.mdx": {
@@ -467,6 +1436,17 @@
       "evidence_pack_id": "ep-s2-pregnancy-red-flags-and-workplace-rights",
       "sources": 4
     },
+    "content/stage-2/pregnancy-weight-gain-guidelines.mdx": {
+      "flesch_kincaid_grade": 6.98,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-pregnancy-weight-gain-guidelines",
+      "sources": 3
+    },
     "content/stage-2/prenatal-genetic-testing.mdx": {
       "flesch_kincaid_grade": 8.15,
       "citations": [
@@ -489,6 +1469,28 @@
       "evidence_pack_id": "ep-s2-prenatal-visit-schedule",
       "sources": 3
     },
+    "content/stage-2/preterm-labor-and-cervical-insufficiency.mdx": {
+      "flesch_kincaid_grade": 5.76,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-preterm-labor-and-cervical-insufficiency",
+      "sources": 3
+    },
+    "content/stage-2/rh-factor-and-rhogam-in-pregnancy.mdx": {
+      "flesch_kincaid_grade": 8.31,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-rh-factor-and-rhogam-in-pregnancy",
+      "sources": 3
+    },
     "content/stage-2/second-trimester-weeks-14-to-27.mdx": {
       "flesch_kincaid_grade": 7.0,
       "citations": [
@@ -501,6 +1503,29 @@
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s2-second-trimester-weeks-14-to-27",
       "sources": 5
+    },
+    "content/stage-2/sleep-positions-and-insomnia-in-pregnancy.mdx": {
+      "flesch_kincaid_grade": 5.14,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-sleep-positions-and-insomnia-in-pregnancy",
+      "sources": 3
+    },
+    "content/stage-2/tdap-flu-rsv-covid-vaccines-in-pregnancy.mdx": {
+      "flesch_kincaid_grade": 7.74,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s2-tdap-flu-rsv-covid-vaccines-in-pregnancy",
+      "sources": 4
     },
     "content/stage-2/third-trimester-weeks-28-to-40.mdx": {
       "flesch_kincaid_grade": 7.38,
@@ -516,6 +1541,83 @@
       "evidence_pack_id": "ep-s2-third-trimester-weeks-28-to-40",
       "sources": 6
     },
+    "content/stage-2/travel-flying-and-seatbelt-safety-pregnancy.mdx": {
+      "flesch_kincaid_grade": 6.04,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-travel-flying-and-seatbelt-safety-pregnancy",
+      "sources": 3
+    },
+    "content/stage-2/ultrasounds-in-pregnancy-what-to-expect.mdx": {
+      "flesch_kincaid_grade": 7.58,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-ultrasounds-in-pregnancy-what-to-expect",
+      "sources": 3
+    },
+    "content/stage-2/utis-yeast-and-bv-infections-in-pregnancy.mdx": {
+      "flesch_kincaid_grade": 8.83,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-utis-yeast-and-bv-infections-in-pregnancy",
+      "sources": 3
+    },
+    "content/stage-2/vbac-and-tolac-after-c-section.mdx": {
+      "flesch_kincaid_grade": 7.57,
+      "citations": [
+        "S1",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-vbac-and-tolac-after-c-section",
+      "sources": 3
+    },
+    "content/stage-2/workplace-accommodations-pwfa-and-fmla.mdx": {
+      "flesch_kincaid_grade": 8.51,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s2-workplace-accommodations-pwfa-and-fmla",
+      "sources": 3
+    },
+    "content/stage-3/alcohol-caffeine-and-diet-while-breastfeeding.mdx": {
+      "flesch_kincaid_grade": 7.15,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-alcohol-caffeine-and-diet-while-breastfeeding",
+      "sources": 4
+    },
+    "content/stage-3/breast-pumps-and-lactation-coverage-under-aca.mdx": {
+      "flesch_kincaid_grade": 7.75,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s3-breast-pumps-and-lactation-coverage-under-aca",
+      "sources": 3
+    },
     "content/stage-3/breastfeeding-and-lactation-rights.mdx": {
       "flesch_kincaid_grade": 7.22,
       "citations": [
@@ -527,6 +1629,17 @@
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s3-breastfeeding-and-lactation-rights",
       "sources": 4
+    },
+    "content/stage-3/breastfeeding-latch-milk-supply-and-cluster-feeding.mdx": {
+      "flesch_kincaid_grade": 5.19,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-breastfeeding-latch-milk-supply-and-cluster-feeding",
+      "sources": 3
     },
     "content/stage-3/c-section-and-vaginal-recovery.mdx": {
       "flesch_kincaid_grade": 6.49,
@@ -540,6 +1653,17 @@
       "evidence_pack_id": "ep-s3-c-section-and-vaginal-recovery",
       "sources": 4
     },
+    "content/stage-3/diastasis-recti-and-pelvic-floor-recovery.mdx": {
+      "flesch_kincaid_grade": 7.97,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-diastasis-recti-and-pelvic-floor-recovery",
+      "sources": 3
+    },
     "content/stage-3/formula-feeding-and-safe-preparation.mdx": {
       "flesch_kincaid_grade": 6.52,
       "citations": [
@@ -551,6 +1675,28 @@
       "evidence_pack_id": "ep-s3-formula-feeding-and-safe-preparation",
       "sources": 3
     },
+    "content/stage-3/gestational-diabetes-postpartum-glucose-test.mdx": {
+      "flesch_kincaid_grade": 8.45,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-gestational-diabetes-postpartum-glucose-test",
+      "sources": 3
+    },
+    "content/stage-3/mastitis-engorgement-and-clogged-ducts.mdx": {
+      "flesch_kincaid_grade": 6.63,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-mastitis-engorgement-and-clogged-ducts",
+      "sources": 3
+    },
     "content/stage-3/medications-while-breastfeeding.mdx": {
       "flesch_kincaid_grade": 8.06,
       "citations": [
@@ -560,6 +1706,17 @@
       ],
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s3-medications-while-breastfeeding",
+      "sources": 3
+    },
+    "content/stage-3/newborn-jaundice-weight-loss-and-diaper-counts.mdx": {
+      "flesch_kincaid_grade": 6.28,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-newborn-jaundice-weight-loss-and-diaper-counts",
       "sources": 3
     },
     "content/stage-3/newborn-paperwork-insurance-30-days.mdx": {
@@ -574,6 +1731,50 @@
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s3-newborn-paperwork-insurance-30-days",
       "sources": 5
+    },
+    "content/stage-3/newborn-screening-blood-spot-and-hearing-test.mdx": {
+      "flesch_kincaid_grade": 6.78,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-newborn-screening-blood-spot-and-hearing-test",
+      "sources": 3
+    },
+    "content/stage-3/partner-support-sleep-shifts-and-visitor-safety.mdx": {
+      "flesch_kincaid_grade": 7.0,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-partner-support-sleep-shifts-and-visitor-safety",
+      "sources": 3
+    },
+    "content/stage-3/perineal-tears-episiotomy-and-healing.mdx": {
+      "flesch_kincaid_grade": 5.78,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-perineal-tears-episiotomy-and-healing",
+      "sources": 3
+    },
+    "content/stage-3/postpartum-anxiety-ocd-and-psychosis.mdx": {
+      "flesch_kincaid_grade": 8.35,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-postpartum-anxiety-ocd-and-psychosis",
+      "sources": 3
     },
     "content/stage-3/postpartum-checkups-and-recovery.mdx": {
       "flesch_kincaid_grade": 6.24,
@@ -597,6 +1798,52 @@
       "evidence_pack_id": "ep-s3-postpartum-contraception-and-spacing",
       "sources": 3
     },
+    "content/stage-3/postpartum-exercise-and-returning-to-fitness.mdx": {
+      "flesch_kincaid_grade": 7.27,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-postpartum-exercise-and-returning-to-fitness",
+      "sources": 3
+    },
+    "content/stage-3/postpartum-hair-loss-night-sweats-and-body-changes.mdx": {
+      "flesch_kincaid_grade": 6.72,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-postpartum-hair-loss-night-sweats-and-body-changes",
+      "sources": 4
+    },
+    "content/stage-3/postpartum-hemorrhage-and-normal-lochia.mdx": {
+      "flesch_kincaid_grade": 6.55,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-postpartum-hemorrhage-and-normal-lochia",
+      "sources": 3
+    },
+    "content/stage-3/postpartum-infections-uterus-uti-wound.mdx": {
+      "flesch_kincaid_grade": 6.32,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-postpartum-infections-uterus-uti-wound",
+      "sources": 4
+    },
     "content/stage-3/postpartum-mental-health.mdx": {
       "flesch_kincaid_grade": 6.49,
       "citations": [
@@ -608,6 +1855,28 @@
       "evidence_pack_id": "ep-s3-postpartum-mental-health",
       "sources": 3
     },
+    "content/stage-3/postpartum-preeclampsia-and-blood-pressure.mdx": {
+      "flesch_kincaid_grade": 6.8,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-postpartum-preeclampsia-and-blood-pressure",
+      "sources": 3
+    },
+    "content/stage-3/postpartum-thyroiditis-and-fatigue.mdx": {
+      "flesch_kincaid_grade": 8.12,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-postpartum-thyroiditis-and-fatigue",
+      "sources": 3
+    },
     "content/stage-3/postpartum-warning-signs.mdx": {
       "flesch_kincaid_grade": 5.5,
       "citations": [
@@ -617,6 +1886,49 @@
       ],
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s3-postpartum-warning-signs",
+      "sources": 3
+    },
+    "content/stage-3/pumping-and-breast-milk-storage-cdc-rules.mdx": {
+      "flesch_kincaid_grade": 5.56,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-pumping-and-breast-milk-storage-cdc-rules",
+      "sources": 3
+    },
+    "content/stage-3/recovery-after-miscarriage-or-pregnancy-loss.mdx": {
+      "flesch_kincaid_grade": 6.44,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-recovery-after-miscarriage-or-pregnancy-loss",
+      "sources": 3
+    },
+    "content/stage-3/returning-to-work-pump-act-and-pumping-plan.mdx": {
+      "flesch_kincaid_grade": 6.41,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s3-returning-to-work-pump-act-and-pumping-plan",
+      "sources": 3
+    },
+    "content/stage-3/umbilical-cord-and-newborn-bath-care.mdx": {
+      "flesch_kincaid_grade": 5.45,
+      "citations": [
+        "S1",
+        "S2"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-umbilical-cord-and-newborn-bath-care",
       "sources": 3
     },
     "content/stage-4/autism-speech-and-early-intervention.mdx": {
@@ -654,6 +1966,28 @@
       "evidence_pack_id": "ep-s4-child-vaccine-schedule-0-to-3",
       "sources": 3
     },
+    "content/stage-4/choking-hazards-and-safe-food-prep-0-to-3.mdx": {
+      "flesch_kincaid_grade": 5.15,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-choking-hazards-and-safe-food-prep-0-to-3",
+      "sources": 3
+    },
+    "content/stage-4/colic-reflux-spit-up-and-soothing-crying.mdx": {
+      "flesch_kincaid_grade": 6.13,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-colic-reflux-spit-up-and-soothing-crying",
+      "sources": 3
+    },
     "content/stage-4/common-childhood-illnesses-and-er.mdx": {
       "flesch_kincaid_grade": 6.27,
       "citations": [
@@ -665,6 +1999,39 @@
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-common-childhood-illnesses-and-er",
       "sources": 4
+    },
+    "content/stage-4/constipation-in-babies-and-toddlers.mdx": {
+      "flesch_kincaid_grade": 7.0,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-constipation-in-babies-and-toddlers",
+      "sources": 3
+    },
+    "content/stage-4/croup-bronchiolitis-and-barking-cough.mdx": {
+      "flesch_kincaid_grade": 5.36,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-croup-bronchiolitis-and-barking-cough",
+      "sources": 3
+    },
+    "content/stage-4/daycare-illnesses-and-health-readiness.mdx": {
+      "flesch_kincaid_grade": 7.38,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-daycare-illnesses-and-health-readiness",
+      "sources": 3
     },
     "content/stage-4/dental-screen-time-and-sleep-transitions.mdx": {
       "flesch_kincaid_grade": 5.79,
@@ -678,6 +2045,39 @@
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-dental-screen-time-and-sleep-transitions",
       "sources": 5
+    },
+    "content/stage-4/diaper-rash-cradle-cap-and-baby-eczema.mdx": {
+      "flesch_kincaid_grade": 7.0,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-diaper-rash-cradle-cap-and-baby-eczema",
+      "sources": 3
+    },
+    "content/stage-4/ear-infections-in-babies-and-toddlers.mdx": {
+      "flesch_kincaid_grade": 5.92,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-ear-infections-in-babies-and-toddlers",
+      "sources": 3
+    },
+    "content/stage-4/febrile-seizures-in-babies-and-toddlers.mdx": {
+      "flesch_kincaid_grade": 5.51,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-febrile-seizures-in-babies-and-toddlers",
+      "sources": 3
     },
     "content/stage-4/feeding-solids-and-allergens.mdx": {
       "flesch_kincaid_grade": 5.8,
@@ -700,6 +2100,61 @@
       "evidence_pack_id": "ep-s4-fever-illness-and-milestones-0-to-3",
       "sources": 3
     },
+    "content/stage-4/food-allergies-and-anaphylaxis-in-babies.mdx": {
+      "flesch_kincaid_grade": 8.39,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-food-allergies-and-anaphylaxis-in-babies",
+      "sources": 3
+    },
+    "content/stage-4/hand-foot-and-mouth-and-roseola-rashes.mdx": {
+      "flesch_kincaid_grade": 5.97,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-hand-foot-and-mouth-and-roseola-rashes",
+      "sources": 3
+    },
+    "content/stage-4/picky-eating-and-toddler-nutrition-1-to-3.mdx": {
+      "flesch_kincaid_grade": 6.48,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-picky-eating-and-toddler-nutrition-1-to-3",
+      "sources": 3
+    },
+    "content/stage-4/potty-training-readiness-signs-18-to-36-months.mdx": {
+      "flesch_kincaid_grade": 6.2,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-potty-training-readiness-signs-18-to-36-months",
+      "sources": 3
+    },
+    "content/stage-4/rsv-antibody-nirsevimab-and-flu-shots-0-to-3.mdx": {
+      "flesch_kincaid_grade": 8.74,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s4-rsv-antibody-nirsevimab-and-flu-shots-0-to-3",
+      "sources": 3
+    },
     "content/stage-4/safe-sleep-and-newborn-care.mdx": {
       "flesch_kincaid_grade": 5.0,
       "citations": [
@@ -711,6 +2166,105 @@
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-safe-sleep-and-newborn-care",
       "sources": 4
+    },
+    "content/stage-4/stomach-flu-vomiting-diarrhea-and-dehydration.mdx": {
+      "flesch_kincaid_grade": 6.48,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-stomach-flu-vomiting-diarrhea-and-dehydration",
+      "sources": 3
+    },
+    "content/stage-4/sunscreen-bug-spray-and-heat-safety-babies.mdx": {
+      "flesch_kincaid_grade": 5.26,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-sunscreen-bug-spray-and-heat-safety-babies",
+      "sources": 3
+    },
+    "content/stage-4/teething-relief-and-unsafe-teething-products.mdx": {
+      "flesch_kincaid_grade": 5.48,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-teething-relief-and-unsafe-teething-products",
+      "sources": 3
+    },
+    "content/stage-4/toddler-tantrums-biting-and-positive-discipline.mdx": {
+      "flesch_kincaid_grade": 6.9,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-toddler-tantrums-biting-and-positive-discipline",
+      "sources": 3
+    },
+    "content/stage-4/transitioning-to-whole-milk-and-cups-at-12-months.mdx": {
+      "flesch_kincaid_grade": 5.65,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-transitioning-to-whole-milk-and-cups-at-12-months",
+      "sources": 3
+    },
+    "content/stage-4/tummy-time-and-flat-head-prevention.mdx": {
+      "flesch_kincaid_grade": 5.94,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-tummy-time-and-flat-head-prevention",
+      "sources": 3
+    },
+    "content/stage-4/vision-and-hearing-checks-0-to-3.mdx": {
+      "flesch_kincaid_grade": 8.36,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-vision-and-hearing-checks-0-to-3",
+      "sources": 3
+    },
+    "content/stage-4/vitamin-d-and-iron-supplements-for-babies.mdx": {
+      "flesch_kincaid_grade": 6.86,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-vitamin-d-and-iron-supplements-for-babies",
+      "sources": 3
+    },
+    "content/stage-4/water-safety-and-swim-lessons-toddlers.mdx": {
+      "flesch_kincaid_grade": 6.92,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-water-safety-and-swim-lessons-toddlers",
+      "sources": 3
     },
     "content/stage-4/well-child-visits-0-to-3.mdx": {
       "flesch_kincaid_grade": 6.13,
@@ -727,516 +2281,13 @@
     "content/tools/preconception-checklist.json": {}
   },
   "errors": [],
-  "warnings": [],
-  "check_links": true,
-  "links": {
-    "https://medlineplus.gov/autismspectrumdisorder.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/breastfeeding.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/cesareansection.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/childhoodvaccines.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/childsafety.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/diabetesandpregnancy.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/ectopicpregnancy.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/genetics/understanding/testing/uses/": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/healthproblemsinpregnancy.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/infantandnewborncare.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/infertility.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/miscarriage.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/postpartumcare.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/postpartumdepression.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/preconceptioncare.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/pregnancyandmedicines.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/prenatalcare.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/prenataltesting.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://medlineplus.gov/toddlerdevelopment.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://safetosleep.nichd.nih.gov/reduce-risk/safe-sleep-environment": {
-      "status": 200,
-      "cached": true
-    },
-    "https://webapps.dol.gov/elaws/ebsa/health/67.asp": {
-      "status": 200,
-      "cached": true
-    },
-    "https://womenshealth.gov/a-z-topics/prenatal-care": {
-      "status": 200,
-      "cached": true
-    },
-    "https://womenshealth.gov/pregnancy/you-get-pregnant/preconception-health": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/breastfeeding-your-baby": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/carrier-screening": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/cesarean-birth": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/early-pregnancy-loss": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/ectopic-pregnancy": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/evaluating-infertility": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/gestational-diabetes": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/group-b-strep-and-pregnancy": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/how-to-tell-when-labor-begins": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/postpartum-birth-control": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/postpartum-depression": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/prenatal-genetic-diagnostic-tests": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/prenatal-genetic-screening-tests": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/tobacco-alcohol-drugs-and-pregnancy": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.acog.org/womens-health/faqs/ultrasound-exams": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/act-early/milestones/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/alcohol-pregnancy/about/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/autism/hcp/diagnosis/screening.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/exposures/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/chickenpox/hcp/clinical-guidance/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/child-passenger-safety/about/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/contraception/hcp/usmec/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/cronobacter/prevention/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/diabetes/about/gestational-diabetes.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/drowning/prevention/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-pregnancy.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/flu/vaccine-safety/vaccine-pregnant.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/folic-acid/about/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/group-b-strep/about/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/hearher/resources/download-share/docs/pdf/Warning-Signs-Poster-LTR-English.pdf": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/hepatitis-b/hcp/vaccine-administration/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/high-blood-pressure/about/high-blood-pressure-during-pregnancy.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/hpv/hcp/vaccination-considerations/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/lead-prevention/about/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/listeria/prevention/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/medicine-and-pregnancy/about/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/mmwr/volumes/73/wr/mm7348a3.htm": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/niosh/reproductive-health/about/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-children.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/pertussis/hcp/vaccine-recommendations/vaccinating-pregnant-patients.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-11-human-papillomavirus.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/pregnancy/about/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/reproductive-health/infertility-faq/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/pregnant-people.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/rsv/infants-young-children/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/rubella/hcp/vaccine-considerations/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/rubella/pregnancy/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/std/treatment-guidelines/pregnant.htm": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/tobacco/campaign/tips/diseases/pregnancy.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/vaccine-safety/about/pregnancy.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/vaccines-pregnancy/media/files/immunizations-preg-chart.pdf": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/vaccines-pregnancy/moms-to-be/index.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.dol.gov/agencies/ebsa/workers-and-families/childbirth-and-adoption": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.dol.gov/agencies/whd/fmla": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.dol.gov/agencies/whd/fmla/faq": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.fda.gov/consumers/consumer-updates/infant-formula-safety-dos-and-donts": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.fda.gov/food/consumers/advice-about-eating-fish": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.fda.gov/food/consumers/questions-answers-fdaepa-advice-about-eating-fish-those-who-might-become-or-are-pregnant-or": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.fda.gov/food/people-risk-foodborne-illness/food-safety-pregnant-women-and-their-unborn-babies": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthcare.gov/choose-a-plan/plan-types/": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthcare.gov/choose-a-plan/your-total-costs/": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthcare.gov/glossary/preauthorization/": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthcare.gov/glossary/qualifying-life-event/": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthcare.gov/glossary/summary-of-benefits-and-coverage/": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthcare.gov/medicaid-chip/": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Getting-Your-Baby-to-Sleep.aspx": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthychildren.org/English/family-life/Media/Pages/default.aspx": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthychildren.org/English/health-issues/conditions/Autism/Pages/Early-Signs-of-Autism-Spectrum-Disorders.aspx": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brushing-Up-on-Oral-Health-Never-Too-Early-to-Start.aspx": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Acetaminophen-for-Fever-and-Pain.aspx": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Ibuprofen-for-Fever-and-Pain.aspx": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.irs.gov/publications/p502": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.irs.gov/publications/p969": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.medicaid.gov/medicaid/quality-of-care/quality-improvement/maternal-infant-health-care-quality/postpartum-care": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.ncbi.nlm.nih.gov/books/NBK501922/": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.ncbi.nlm.nih.gov/books/NBK583013/": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/gestational-diabetes-screening": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.womenshealth.gov/a-z-topics/birth-control-methods": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.womenshealth.gov/a-z-topics/infertility": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.womenshealth.gov/breastfeeding": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/labor-and-birth": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.womenshealth.gov/pregnancy/you-get-pregnant/preconception-health": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/prenatal-care-and-tests": {
-      "status": 200,
-      "cached": true
-    },
-    "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy": {
-      "status": 200,
-      "cached": true
+  "warnings": [
+    {
+      "file": "content/stage-4/toddler-tantrums-biting-and-positive-discipline.mdx",
+      "code": "uncited_claim",
+      "message": "Line 63: possible uncited claim: Step 1: Set the rule Use a short, firm rule: \"No biting."
     }
-  }
+  ],
+  "check_links": false,
+  "links": {}
 }

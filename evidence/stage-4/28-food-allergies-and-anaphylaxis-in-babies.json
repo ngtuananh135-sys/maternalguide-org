@@ -1,0 +1,110 @@
+{
+  "evidence_pack_id": "ep-s4-food-allergies-and-anaphylaxis-in-babies",
+  "stage": "stage-4",
+  "slug": "food-allergies-and-anaphylaxis-in-babies",
+  "title": "Infant Food Allergies, Hives vs. Anaphylaxis, and Emergency Action Plan",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Food Allergies in Children",
+      "url": "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Food-Allergies-in-Children.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Food Allergy",
+      "url": "https://medlineplus.gov/foodallergy.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "The top US food allergens in babies and toddlers",
+      "statement": "The most common childhood food allergens in the US are cow's milk, eggs, peanuts, tree nuts, soy, wheat, sesame, fish, and shellfish—with milk, egg, and peanut being the top triggers in infants.",
+      "key_numbers_or_timeframes": "Top infant allergens: milk, egg, peanut, tree nuts, soy, wheat, sesame, fish, shellfish",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Mild allergic reaction vs. life-threatening anaphylaxis",
+      "statement": "A mild reaction may cause a few localized hives around the mouth or mild redness. Anaphylaxis is a severe emergency involving TWO or more body systems—or ANY breathing/swallowing symptom (wheezing, coughing, swelling of lips/tongue, repeated vomiting, pale/floppy baby).",
+      "key_numbers_or_timeframes": "Anaphylaxis: breathing/throat swelling, repeated vomiting, limpness, or 2+ body systems",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Epinephrine auto-injector is the ONLY first-line treatment for anaphylaxis",
+      "statement": "Antihistamines (like diphenhydramine or cetirizine) do NOT stop anaphylaxis. If your child has a diagnosed severe food allergy, carry two prescribed epinephrine auto-injectors everywhere and use epinephrine FIRST, then call 911.",
+      "key_numbers_or_timeframes": "Use epinephrine FIRST for anaphylaxis, then call 911—antihistamines are not enough",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Do not confuse harmless contact rashes with true allergy",
+      "statement": "Acidic foods like tomatoes, strawberries, or citrus often cause temporary pink skin irritation right where food touched the chin without swelling or hives—a true food allergy needs confirmation by a pediatrician or pediatric allergist before cutting major food groups.",
+      "key_numbers_or_timeframes": "Confirm suspected food allergies with a doctor before eliminating food groups",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Share a written Food Allergy Action Plan with every caregiver",
+      "statement": "Give a signed pediatric Allergy & Anaphylaxis Emergency Plan—and train grandparents, babysitters, and daycare staff on how to use the epinephrine auto-injector.",
+      "key_numbers_or_timeframes": "Provide written Allergy Action Plan & epinephrine training to all caregivers",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Swollen lips, tongue, or face; wheezing, hoarse voice, or trouble breathing; repeated vomiting; sudden pale/limp appearance; or widespread hives after eating a food.",
+      "action": "Give prescribed epinephrine auto-injector immediately (if you have one) and CALL 911 right away.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Even a mild hive reaction after trying a new allergen like peanut or egg.",
+      "action": "Stop feeding that food and call your pediatrician to decide on allergy testing before offering it again.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Based on this reaction, should we see a pediatric allergist for skin-prick or blood allergy testing?",
+    "Does my child need a prescription for infant/junior epinephrine auto-injectors (0.1 mg or 0.15 mg) based on their weight?",
+    "Can you complete a written Food Allergy & Anaphylaxis Emergency Plan for our daycare and babysitters?",
+    "Which allergies (like milk or egg) are many toddlers likely to outgrow, and how often will we retest?"
+  ]
+}

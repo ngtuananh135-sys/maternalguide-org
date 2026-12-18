@@ -1,0 +1,122 @@
+{
+  "evidence_pack_id": "ep-s1-male-fertility-and-partner-health",
+  "stage": "stage-1",
+  "slug": "male-fertility-and-partner-health",
+  "title": "Partner Health, Sperm Quality, and Preconception Tips for Men",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Infertility FAQs",
+      "url": "https://www.cdc.gov/reproductive-health/infertility-faq/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Male Infertility",
+      "url": "https://medlineplus.gov/maleinfertility.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Infertility and Fertility",
+      "url": "https://www.nichd.nih.gov/health/topics/infertility",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Evaluating Infertility",
+      "url": "https://www.acog.org/womens-health/faqs/evaluating-infertility",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Male factors play a major role in conception",
+      "statement": "In couples experiencing infertility, male factors are a sole or contributing cause in roughly one-third to one-half of cases, making partner health just as important as maternal health.",
+      "key_numbers_or_timeframes": "Male factor involved in roughly 1/3 to 1/2 of infertility cases",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Sperm take about 2 to 3 months to mature",
+      "statement": "Because new sperm take roughly 60 to 90 days (2 to 3 months) to develop, healthy lifestyle changes made 3 months before trying to conceive directly benefit sperm count, movement, and shape.",
+      "key_numbers_or_timeframes": "Sperm development cycle takes about 2 to 3 months",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Avoid tobacco, heavy alcohol, cannabis, and anabolic steroids",
+      "statement": "Smoking, heavy alcohol use, marijuana, and testosterone replacement therapy or anabolic steroids can sharply reduce sperm count and motility. Testosterone supplements can even shut down natural sperm production.",
+      "key_numbers_or_timeframes": "Testosterone/steroids, smoking, heavy alcohol, and cannabis lower sperm count",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Limit excess heat and workplace toxin exposures",
+      "statement": "Frequent hot tubs, saunas, or workplace exposure to lead, pesticides, heavy metals, or radiation can impair sperm quality and DNA integrity.",
+      "key_numbers_or_timeframes": "Avoid frequent hot tubs/saunas and review workplace toxin exposures",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Simple, noninvasive semen analysis",
+      "statement": "A semen analysis is an inexpensive, noninvasive first test that checks sperm count, motility (swimming), and morphology (shape) and should be part of any fertility workup.",
+      "key_numbers_or_timeframes": "Semen analysis checks count, motility, and shape",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A male partner is taking prescribed testosterone replacement therapy or anabolic steroids while trying to conceive.",
+      "action": "Talk to a urologist or doctor before stopping or switching to fertility-preserving options.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "History of undescended testicles, groin/testicular injury, chemotherapy, or painful varicocele.",
+      "action": "Ask for an early semen analysis rather than waiting a full year.",
+      "source_ids": [
+        "S2",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Do any of my partner's current medications—including hair-loss drugs, antidepressants, or testosterone—affect sperm quality?",
+    "Should my partner get a preconception checkup, STI screening, and genetic carrier screening too?",
+    "How early can we order a semen analysis if we want baseline reassurance?",
+    "What workplace exposures or habits should my partner change at least 3 months before we try?"
+  ]
+}

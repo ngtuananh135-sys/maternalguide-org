@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s4-hand-foot-and-mouth-and-roseola-rashes",
+  "stage": "stage-4",
+  "slug": "hand-foot-and-mouth-and-roseola-rashes",
+  "title": "Hand, Foot, and Mouth Disease (HFMD) and Roseola Rashes",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Hand, Foot, and Mouth Disease",
+      "url": "https://www.cdc.gov/hand-foot-mouth/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Fever and Your Baby / When to Call the Pediatrician",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Treating Dehydration with Electrolyte Solution",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Treating-Dehydration-with-Electrolyte-Solution.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Recognizing Hand, Foot, and Mouth Disease (HFMD)",
+      "statement": "HFMD is a very common, contagious viral illness in children under 5 (often caught at daycare). It typically starts with fever, reduced appetite, and sore throat, followed 1–2 days later by painful mouth sores and flat red spots or small blisters on the palms, soles, and sometimes diaper area.",
+      "key_numbers_or_timeframes": "Fever -> painful mouth sores + spots/blisters on hands, feet, and diaper area",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Hydration and pain relief are the main treatments for HFMD",
+      "statement": "Because HFMD is caused by a virus (coxsackievirus), antibiotics do not help. Focus on keeping your child hydrated with cool fluids (milk, cold water, popsicles) and weight-based acetaminophen or ibuprofen (if 6m+) for mouth pain. Most children recover in 7 to 10 days.",
+      "key_numbers_or_timeframes": "Supportive care: cool fluids + weight-based pain relief; resolves in 7–10 days",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Recognizing Roseola (high fever then sudden pink rash)",
+      "statement": "Roseola is another common viral illness in ages 6 months to 2 years: it causes 3 to 5 days of sudden high fever (often 102–104°F) while the child otherwise acts fairly alert, followed by the fever abruptly breaking and a flat pink blotchy rash appearing on the trunk.",
+      "key_numbers_or_timeframes": "Roseola: 3–5 days high fever -> fever breaks -> pink rash on trunk",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Contagiousness and daycare return",
+      "statement": "HFMD spreads through saliva, blister fluid, and stool—wash hands thoroughly after diaper changes. Many daycares allow return once fever-free for 24 hours without medicine, drooling/mouth sores are manageable, and child feels well enough to participate.",
+      "key_numbers_or_timeframes": "Wash hands after diapers; return to daycare when fever-free 24h & comfortable",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Non-blanching purple spots are NEVER a normal viral rash",
+      "statement": "Always press a clear glass against a suspicious rash: normal viral rashes fade briefly (blanch). Purple or dark red spots that do NOT fade (petechiae) with fever require emergency care.",
+      "key_numbers_or_timeframes": "Non-blanching purple rash + fever = immediate ER",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Child refuses all liquids due to painful mouth sores and has no wet diaper for 6–8 hours.",
+      "action": "Call your pediatrician promptly to prevent dehydration.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Purple/dark red rash spots that do not fade when pressed, stiff neck, trouble breathing, or extreme drowsiness.",
+      "action": "Go to the nearest emergency room or call 911 immediately.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can you confirm whether this rash is HFMD, roseola, or another illness needing specific care?",
+    "What is my child's safe weight-based dose of acetaminophen or ibuprofen to help them drink comfortably?",
+    "When is my child no longer contagious and safe to return to daycare?",
+    "Can pregnant caregivers catch HFMD, and what hygiene precautions should we take at home?"
+  ]
+}

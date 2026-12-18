@@ -1,0 +1,113 @@
+{
+  "evidence_pack_id": "ep-s1-travel-zika-and-infections-before-pregnancy",
+  "stage": "stage-1",
+  "slug": "travel-zika-and-infections-before-pregnancy",
+  "title": "Preconception Travel, Zika, Toxoplasmosis, and CMV Prevention",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Zika",
+      "url": "https://www.cdc.gov/zika/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Cytomegalovirus (CMV)",
+      "url": "https://www.cdc.gov/cytomegalovirus/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Toxoplasmosis",
+      "url": "https://www.cdc.gov/toxoplasmosis/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Check CDC travel notices and Zika waiting windows",
+      "statement": "Zika virus can cause severe brain birth defects (microcephaly) and can be spread by mosquitoes or sex. If you or your partner travel to an area with a current CDC Zika risk, follow CDC waiting times before trying to conceive (2 months for women; 3 months for men after exposure or return).",
+      "key_numbers_or_timeframes": "Check CDC travel alerts; Zika wait: 2 months (women), 3 months (men)",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Preventing Cytomegalovirus (CMV) before and during pregnancy",
+      "statement": "CMV is a common virus spread through saliva and urine of young children (especially in daycare). Reduce your risk by washing hands after diaper changes or wiping noses, and avoiding sharing cups, utensils, or pacifiers with toddlers.",
+      "key_numbers_or_timeframes": "Wash hands after diapers/noses; do not share utensils or cups with toddlers",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Preventing Toxoplasmosis from cat litter and raw meat",
+      "statement": "Toxoplasmosis is a parasite found in undercooked meat, unwashed garden soil, and cat feces. Wear gloves when gardening, cook meat thoroughly, and have someone else change the cat litter box daily (or wear gloves and wash hands well).",
+      "key_numbers_or_timeframes": "Cook meat thoroughly; wear gardening gloves; avoid changing cat litter",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Update routine and travel vaccines before conceiving",
+      "statement": "Some travel vaccines (such as yellow fever or live typhoid) and routine live vaccines (MMR, varicella) are best completed at least 1 month before trying to conceive.",
+      "key_numbers_or_timeframes": "Complete needed travel and live vaccines at least 1 month before trying",
+      "source_ids": [
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Mosquito bite protection when traveling",
+      "statement": "Use EPA-registered insect repellents (such as DEET, picaridin, or IR3535) and wear long sleeves when traveling to areas with mosquito-borne illnesses like Zika, dengue, or malaria.",
+      "key_numbers_or_timeframes": "Use EPA-registered insect repellent (DEET, picaridin, IR3535)",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Fever, rash, joint pain, or red eyes within 2 weeks of returning from a Zika-affected region.",
+      "action": "Tell your healthcare provider before trying to conceive and ask about Zika testing.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Unexplained fever or flu-like symptoms after handling cat litter or raw meat while trying to conceive.",
+      "action": "Contact your provider to discuss whether testing is needed.",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Are any of our upcoming travel destinations flagged by the CDC for Zika, malaria, or other pregnancy risks?",
+    "Do we need any travel vaccines before conceiving, and how long should we wait after receiving them?",
+    "I work with young children or have a toddler at home—what simple habits best lower my CMV risk?",
+    "Are my indoor cats a toxoplasmosis risk, and what practical precautions should we take?"
+  ]
+}

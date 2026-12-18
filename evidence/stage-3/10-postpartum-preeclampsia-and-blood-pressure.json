@@ -1,0 +1,108 @@
+{
+  "evidence_pack_id": "ep-s3-postpartum-preeclampsia-and-blood-pressure",
+  "stage": "stage-3",
+  "slug": "postpartum-preeclampsia-and-blood-pressure",
+  "title": "Postpartum Preeclampsia: Why Blood Pressure Can Spike After Birth",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Preeclampsia and High Blood Pressure During Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Committee Opinion No. 736: Optimizing Postpartum Care",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care",
+      "published_or_updated": "2018-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Preeclampsia and Eclampsia",
+      "url": "https://www.nichd.nih.gov/health/topics/preeclampsia",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Preeclampsia can start AFTER delivery—even with a normal pregnancy",
+      "statement": "Postpartum preeclampsia is a serious high blood pressure emergency that usually appears within 48 hours of delivery but can develop up to 6 weeks after birth—even if your blood pressure was completely normal during pregnancy.",
+      "key_numbers_or_timeframes": "Most common within 48 hours, but can occur up to 6 weeks postpartum",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Early blood pressure check within 3 to 10 days",
+      "statement": "ACOG recommends that anyone who had high blood pressure or preeclampsia during pregnancy have a blood pressure check within 3 days (if severe) to 7–10 days after delivery.",
+      "key_numbers_or_timeframes": "Blood pressure check within 3–10 days of birth if hypertensive",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Exact blood pressure danger numbers",
+      "statement": "A blood pressure reading of 140/90 mmHg or higher after birth warrants a prompt call to your OB-GYN; 160/110 mmHg or higher is a severe emergency requiring immediate ER care.",
+      "key_numbers_or_timeframes": "140/90+ = call OB-GYN right away; 160/110+ = emergency care",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Safe treatment while breastfeeding",
+      "statement": "Postpartum preeclampsia is treated with blood pressure medicines (many of which are compatible with breastfeeding) and, if severe, IV magnesium sulfate to prevent seizures.",
+      "key_numbers_or_timeframes": "Treated with breastfeeding-compatible BP medicines or IV magnesium sulfate",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Long-term heart health follow-up",
+      "statement": "Having preeclampsia raises future risk of chronic high blood pressure and heart disease, so follow up with a primary care doctor after your 12-week postpartum transition.",
+      "key_numbers_or_timeframes": "Follow up with primary care long-term after preeclampsia",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Blood pressure 160/110 mmHg or higher, severe headache that won't go away, blurred vision/spots, upper right belly pain, shortness of breath, or seizure.",
+      "action": "Call 911 or go to the nearest emergency room immediately and say you recently gave birth.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Blood pressure 140/90 to 159/109 mmHg or sudden swelling of your face or hands.",
+      "action": "Call your OB-GYN right away for same-day evaluation.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Should I monitor my blood pressure at home with an upper-arm cuff for the first 2 weeks after birth?",
+    "What exact blood pressure numbers mean I should call your office versus go straight to the ER?",
+    "Are my blood pressure prescriptions safe while breastfeeding?",
+    "When should I schedule my early blood pressure check within the first 3 to 10 days?"
+  ]
+}

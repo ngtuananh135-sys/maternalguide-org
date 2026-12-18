@@ -1,0 +1,110 @@
+{
+  "evidence_pack_id": "ep-s2-workplace-accommodations-pwfa-and-fmla",
+  "stage": "stage-2",
+  "slug": "workplace-accommodations-pwfa-and-fmla",
+  "title": "Pregnancy Workplace Rights, Accommodations, and FMLA in the US",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "U.S. Department of Labor (DOL)",
+      "title": "Family and Medical Leave Act (FMLA)",
+      "url": "https://www.dol.gov/agencies/whd/fmla",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "U.S. Department of Labor (DOL)",
+      "title": "FMLA Frequently Asked Questions",
+      "url": "https://www.dol.gov/agencies/whd/fmla/faq",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC) — NIOSH",
+      "title": "About Reproductive Health and the Workplace",
+      "url": "https://www.cdc.gov/niosh/reproductive-health/about/index.html",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Federal FMLA covers prenatal appointments and pregnancy complications",
+      "statement": "Under the federal Family and Medical Leave Act (FMLA), eligible employees (12 months tenure, 1,250 hours, employer with 50+ employees within 75 miles) can take up to 12 workweeks of unpaid, job-protected leave—including intermittent leave for prenatal visits, severe morning sickness, or medically ordered bed rest.",
+      "key_numbers_or_timeframes": "FMLA covers intermittent prenatal leave and up to 12 weeks total",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Requesting reasonable workplace adjustments early",
+      "statement": "Under US federal pregnancy accommodation laws (including the Pregnant Workers Fairness Act for employers with 15+ employees) and state laws, workers can request reasonable adjustments such as extra restroom breaks, sitting stools, water bottles, lighter lifting limits, or schedule flexibility for prenatal visits.",
+      "key_numbers_or_timeframes": "Request practical adjustments (breaks, seating, lighter lifting, prenatal visits)",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Protecting yourself from workplace hazards (NIOSH)",
+      "statement": "If your job involves chemicals, lead, radiation, infectious exposures, extreme heat, or prolonged heavy lifting, NIOSH recommends bringing workplace Safety Data Sheets (SDS) to your OB-GYN so they can write a clear medical note for temporary duty modifications.",
+      "key_numbers_or_timeframes": "Bring Safety Data Sheets (SDS) to OB-GYN for safe duty modification notes",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Give 30 days' notice for foreseeable FMLA leave",
+      "statement": "When leave is foreseeable (such as your expected due date), federal FMLA rules require giving your employer at least 30 days' advance notice—or as soon as practicable if medical complications arise unexpectedly.",
+      "key_numbers_or_timeframes": "Provide at least 30 days' advance notice for planned FMLA leave",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Document requests in writing",
+      "statement": "Submit accommodation and leave requests in writing to HR with a brief provider note specifying functional limits (e.g., lifting cap or break needs) without having to share unnecessary private medical details.",
+      "key_numbers_or_timeframes": "Keep accommodation and leave requests in writing with provider note",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Your job exposes you to hazardous chemicals, radiation, or unsafe physical strain and your employer refuses adjustments.",
+      "action": "Ask your OB-GYN for a formal written work-restriction letter and review federal DOL/EEOC or state pregnancy protection rules.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Medical complications force you off work early before your due date.",
+      "action": "Notify HR immediately to activate FMLA or Short-Term Disability so your job and health insurance remain protected.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can you write a short workplace accommodation note for lifting limits, sitting breaks, or prenatal visit time off?",
+    "Based on my job duties and Safety Data Sheets, are there specific exposures I should avoid right now?",
+    "How do we handle FMLA medical certification paperwork if I need intermittent leave for severe nausea or extra monitoring?",
+    "How many weeks before my due date do you recommend I stop working if my job is physically demanding?"
+  ]
+}

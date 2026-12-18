@@ -3,11 +3,14 @@
 import json
 import re
 import time
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from html import unescape
 from http.client import HTTPException
+from threading import BoundedSemaphore
 from urllib.error import HTTPError
 from urllib.parse import urldefrag, urlsplit
-from urllib.request import HTTPRedirectHandler, Request, build_opener
+from urllib.request import HTTPHandler, HTTPRedirectHandler, HTTPSHandler, Request, build_opener
 
 
 DOMAIN = re.compile(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}")
@@ -84,15 +87,50 @@ def check_links(urls, domains, cache_path):
     now = time.time()
     if not isinstance(cache, dict):
         cache = {}
-    opener = build_opener(ApprovedRedirects(domains))
     results = {}
     successes = {url: stamp for url, stamp in cache.items()
                  if isinstance(stamp, (int, float)) and now - CACHE_SECONDS < stamp <= now}
-    for url in sorted(urls):
-        cached = url in successes
-        result = {"status": 200} if cached else probe(opener, url)
-        results[url] = {**result, "cached": cached}
-        if result.get("status") == 200 and not cached:
-            successes[url] = time.time()
+    def domain_for(url):
+        host = urlsplit(url).hostname.rstrip(".")
+        return min((d for d in domains if host == d or host.endswith("." + d)),
+                   key=len, default=host)
+
+    # Redirects from different batches can converge on the same destination.
+    limits = {domain: BoundedSemaphore(2) for domain in domains}
+
+    class LimitedRequests:
+        def do_open(self, http_class, req, **kwargs):
+            with limits[domain_for(req.full_url)]:
+                return super().do_open(http_class, req, **kwargs)
+
+    class LimitedHTTP(LimitedRequests, HTTPHandler):
+        pass
+
+    class LimitedHTTPS(LimitedRequests, HTTPSHandler):
+        pass
+
+    pending = defaultdict(list)
+    for url in sorted(set(urls)):
+        if url in successes:
+            results[url] = {"status": 200, "cached": True}
+        else:
+            pending[domain_for(url)].append(url)
+
+    def check_batch(batch):
+        opener = build_opener(LimitedHTTP(), LimitedHTTPS(), ApprovedRedirects(domains))
+        checked = []
+        for url in batch:
+            result = probe(opener, url)
+            checked.append((url, result, time.time()))
+        return checked
+
+    # Two sequential batches per domain keep workers free for other domains.
+    batches = [group[i::2] for i in range(2) for group in pending.values() if len(group) > i]
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for batch in pool.map(check_batch, batches):
+            for url, result, stamp in batch:
+                results[url] = {**result, "cached": False}
+                if result.get("status") == 200:
+                    successes[url] = stamp
     cache_path.write_text(json.dumps(successes, indent=2) + "\n", encoding="utf-8")
-    return results
+    return dict(sorted(results.items()))

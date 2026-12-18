@@ -1,0 +1,110 @@
+{
+  "evidence_pack_id": "ep-s2-pregnancy-weight-gain-guidelines",
+  "stage": "stage-2",
+  "slug": "pregnancy-weight-gain-guidelines",
+  "title": "Healthy Pregnancy Weight Gain Guidelines by Pre-Pregnancy BMI",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Weight Gain During Pregnancy",
+      "url": "https://www.cdc.gov/maternal-infant-health/pregnancy-weight/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Stages of Pregnancy",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Pregnancy",
+      "url": "https://www.nichd.nih.gov/health/topics/pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "US recommended weight gain ranges for a single baby",
+      "statement": "The CDC follows Institute of Medicine guidelines based on pre-pregnancy BMI for a singleton pregnancy: Underweight (BMI <18.5): 28–40 lbs; Normal weight (BMI 18.5–24.9): 25–35 lbs; Overweight (BMI 25–29.9): 15–25 lbs; Obesity (BMI 30+): 11–20 lbs.",
+      "key_numbers_or_timeframes": "BMI <18.5: 28–40 lb; 18.5–24.9: 25–35 lb; 25–29.9: 15–25 lb; 30+: 11–20 lb",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Weight gain ranges for twin pregnancies",
+      "statement": "For twins, recommended total gain is higher: Normal BMI: 37–54 lbs; Overweight BMI: 31–50 lbs; Obesity BMI: 25–42 lbs.",
+      "key_numbers_or_timeframes": "Twins: 37–54 lb (normal), 31–50 lb (overweight), 25–42 lb (obesity)",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Calorie needs change by trimester—not 'eating for two'",
+      "statement": "Most pregnant people need no extra calories in the first trimester, about 340 extra calories per day in the second trimester, and about 450 extra calories per day in the third trimester.",
+      "key_numbers_or_timeframes": "0 extra cal (1st tri), ~340 cal/day (2nd tri), ~450 cal/day (3rd tri)",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Pace of weight gain across trimesters",
+      "statement": "Most people gain only 1 to 4 pounds total during the first trimester, followed by steady weekly gain in the second and third trimesters (roughly 0.5 to 1 pound per week depending on starting BMI).",
+      "key_numbers_or_timeframes": "1–4 lbs in 1st trimester; ~0.5–1 lb/week in 2nd and 3rd trimesters",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Do not try to diet or lose weight during pregnancy",
+      "statement": "Even if you start pregnancy at a higher BMI, pregnancy is not the time for restrictive weight-loss dieting; focus on nutrient-dense foods and safe movement while tracking trends with your provider.",
+      "key_numbers_or_timeframes": "Focus on steady nutrition; avoid restrictive weight-loss diets",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Sudden weight gain of several pounds in a few days along with swelling of the face or hands.",
+      "action": "Call your OB-GYN promptly—rapid fluid retention can be a warning sign of preeclampsia.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Ongoing weight loss in the first or second trimester due to severe vomiting.",
+      "action": "Contact your provider to evaluate for hyperemesis gravidarum or nutrition gaps.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Based on my pre-pregnancy BMI, what total weight gain range and weekly pace are right for me?",
+    "If my weight gain is faster or slower than expected, what simple meal or activity adjustments do you suggest?",
+    "Can I be referred to a prenatal dietitian if I have nausea, food aversions, or gestational diabetes?",
+    "How much sudden swelling or weight jump should prompt a call between visits?"
+  ]
+}

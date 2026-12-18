@@ -1,0 +1,119 @@
+{
+  "evidence_pack_id": "ep-s1-age-35-and-older-pregnancy-planning",
+  "stage": "stage-1",
+  "slug": "age-35-and-older-pregnancy-planning",
+  "title": "Planning Pregnancy at Age 35 and Older: Fertility and Screening",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Having a Baby After Age 35: How Aging Affects Fertility and Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/having-a-baby-after-age-35-how-aging-affects-fertility-and-pregnancy",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Evaluating Infertility",
+      "url": "https://www.acog.org/womens-health/faqs/evaluating-infertility",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Preconception Care",
+      "url": "https://medlineplus.gov/preconceptioncare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Most pregnancies at age 35 and older are healthy",
+      "statement": "While fertility gradually declines with age—especially after age 35—and certain risks increase, the vast majority of people aged 35 and older who conceive go on to have healthy pregnancies and healthy babies.",
+      "key_numbers_or_timeframes": "Most pregnancies at age 35+ are healthy",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "6-month rule for fertility evaluation at age 35+",
+      "statement": "ACOG recommends seeing an OB-GYN or fertility specialist if you have not conceived after 6 months of regular unprotected sex at age 35 to 39, and right away (without waiting) at age 40 or older.",
+      "key_numbers_or_timeframes": "Evaluate after 6 months at age 35–39; immediately at age 40+",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Higher chance of chromosomal conditions and genetic options",
+      "statement": "As egg age increases, the chance of chromosomal conditions such as Down syndrome (trisomy 21) and early miscarriage increases. All pregnant patients—especially those 35+—are offered prenatal genetic screening (like NIPT) and diagnostic testing (CVS or amniocentesis).",
+      "key_numbers_or_timeframes": "Prenatal genetic screening and diagnostic options offered to all",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Increased screening for gestational diabetes and preeclampsia",
+      "statement": "Pregnancy at age 35+ carries a somewhat higher risk of gestational diabetes, high blood pressure, preeclampsia, and cesarean delivery. Your OB-GYN may discuss low-dose aspirin (81 mg) if you have additional preeclampsia risk factors.",
+      "key_numbers_or_timeframes": "Higher screening attention for GDM, blood pressure, and preeclampsia",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Preconception health checkup maximizes your odds",
+      "statement": "Checking blood pressure, blood sugar, thyroid, vaccines, and taking 400 mcg of folic acid before trying gives you the strongest foundation regardless of age.",
+      "key_numbers_or_timeframes": "Baseline labs, vaccines, and folic acid before conceiving",
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Age 35 to 39 with 6 months of trying without pregnancy, or age 40+ just starting to try.",
+      "action": "Book a preconception or fertility evaluation promptly rather than waiting a full year.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Irregular periods, hot flashes, or prior chemotherapy/ovarian surgery.",
+      "action": "Ask your OB-GYN about early ovarian reserve evaluation.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Should we do baseline fertility labs or a semen analysis now rather than waiting 6 months?",
+    "What extra monitoring—such as earlier glucose testing, extra ultrasounds, or low-dose aspirin—might apply to me at my age?",
+    "Which genetic carrier screening tests should we do before pregnancy versus fetal testing during pregnancy?",
+    "How does my overall health (blood pressure, A1C, BMI) affect my individual pregnancy risk?"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s4-croup-bronchiolitis-and-barking-cough",
+  "stage": "stage-4",
+  "slug": "croup-bronchiolitis-and-barking-cough",
+  "title": "Croup, Bronchiolitis, and Stridor: Home Care vs. Emergency Signs",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Croup Treatment",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Croup-Treatment.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Croup",
+      "url": "https://medlineplus.gov/croup.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "RSV in Infants and Young Children",
+      "url": "https://www.cdc.gov/rsv/infants-young-children/index.html",
+      "published_or_updated": "2024-08-30",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Recognizing croup's classic seal-like barking cough",
+      "statement": "Croup is a viral swelling of the upper airway (voice box and windpipe) most common in ages 6 months to 3 years. It causes a distinctive harsh, 'seal-like' barking cough and hoarse voice that often worsens at night.",
+      "key_numbers_or_timeframes": "Barking 'seal' cough + hoarseness, often worse at night (ages 6m–3y)",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "What stridor is—and why stridor at rest needs urgent care",
+      "statement": "Stridor is a high-pitched squeaking sound heard when breathing IN. Mild stridor only when crying can often be calmed at home, whereas stridor while resting calmly means the airway is significantly narrowed and needs prompt medical care (often a single dose of oral steroid dexamethasone).",
+      "key_numbers_or_timeframes": "Stridor at rest needs urgent medical evaluation and often oral steroids",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Gentle home care for mild croup",
+      "statement": "Keep your child calm (crying worsens airway swelling), offer cool fluids, and try 10 to 15 minutes of steamy bathroom air OR cool night air (stepping outside bundled up) to help relax the airway.",
+      "key_numbers_or_timeframes": "Stay calm + steamy bathroom or cool night air for mild croup",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Bronchiolitis (often RSV) affects the lower airways",
+      "statement": "Unlike croup (upper airway barking cough), bronchiolitis—most often caused by RSV—inflames the tiny lower airways, causing wheezing, fast breathing, congestion, and rib retractions in infants.",
+      "key_numbers_or_timeframes": "Bronchiolitis (RSV) = lower airway wheezing, fast breathing, nasal congestion",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Avoid OTC cough and cold medicines under age 4",
+      "statement": "Never give over-the-counter cough or cold syrups to babies or toddlers—they do not cure croup or bronchiolitis and can cause dangerous side effects.",
+      "key_numbers_or_timeframes": "Never give OTC cough/cold medicines to babies or toddlers",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Stridor (high-pitched squeaking inhale) while resting calmly, skin pulling in at the ribs/neck (retractions), struggling to breathe, drooling/unable to swallow, or bluish/pale lips.",
+      "action": "Call 911 or go to the nearest emergency room immediately.",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Croup barking cough does not ease after 15 minutes of cool air/steam or returns worse.",
+      "action": "Contact your pediatrician or pediatric urgent care right away.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does my child need a single dose of oral steroid (dexamethasone) to calm croup airway swelling?",
+    "How can I tell mild croup at home apart from stridor at rest that requires the ER?",
+    "For bronchiolitis/RSV congestion, how often should I use saline drops and gentle nasal suction before feeds?",
+    "What exact breathing rate or rib-pulling signs mean we should go straight to the ER?"
+  ]
+}

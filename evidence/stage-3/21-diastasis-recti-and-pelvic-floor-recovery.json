@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s3-diastasis-recti-and-pelvic-floor-recovery",
+  "stage": "stage-3",
+  "slug": "diastasis-recti-and-pelvic-floor-recovery",
+  "title": "Pelvic Floor Recovery, Urinary Leakage, and Diastasis Recti After Birth",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Pelvic Floor Disorders",
+      "url": "https://medlineplus.gov/pelvicfloordisorders.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Recovering from Birth",
+      "url": "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Committee Opinion No. 736: Optimizing Postpartum Care",
+      "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care",
+      "published_or_updated": "2018-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Urinary leakage is common—but NOT something you have to live with",
+      "statement": "Leaking urine when laughing, coughing, sneezing, or running (stress urinary incontinence) and pelvic heaviness are common after pregnancy and birth, but they are treatable medical conditions—not a permanent normal.",
+      "key_numbers_or_timeframes": "Common after birth, but highly treatable—never ignore persistent leakage",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "What Diastasis Recti (abdominal separation) is",
+      "statement": "Diastasis recti is a normal stretching and thinning of the connective tissue down the midline of the belly during pregnancy. For many parents, the gap narrows naturally over the first 8 to 12 weeks postpartum, while deeper separation benefits from targeted gentle core rehab.",
+      "key_numbers_or_timeframes": "Normal pregnancy stretching; often improves over first 8–12 weeks",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Pelvic floor physical therapy is the gold standard",
+      "statement": "A specialized pelvic floor physical therapist can assess both weak and overly tight pelvic floor muscles, teach proper breathing and core engagement, and dramatically improve leaking, pain with sex, or prolapse symptoms.",
+      "key_numbers_or_timeframes": "Pelvic floor PT treats leakage, prolapse heaviness, and core weakness",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Start gentle pelvic floor exercises (Kegels) once comfortable",
+      "statement": "Gentle pelvic floor contractions (squeezing and fully relaxing) and diaphragmatic breathing can usually begin once initial soreness subsides—avoid heavy crunches or sit-ups if you see belly doming/coning.",
+      "key_numbers_or_timeframes": "Avoid belly doming during exercises; focus on gentle breath + pelvic floor",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Protect your pelvic floor from chronic straining",
+      "statement": "Avoid constipation/straining, exhale as you lift your baby or car seat, and gradually rebuild impact workouts rather than jumping straight into running before 12 weeks.",
+      "key_numbers_or_timeframes": "Exhale on exertion; avoid straining; rebuild impact gradually",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Feeling or seeing a bulge at the vaginal opening, inability to empty your bladder, or accidental leakage of stool or gas.",
+      "action": "Tell your OB-GYN right away for a pelvic exam and specialist referral.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Pain during sex that persists after stitches have healed.",
+      "action": "Ask your OB-GYN about vaginal dryness (common while breastfeeding) and pelvic floor physical therapy.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can you check me for diastasis recti and pelvic floor strength at my postpartum visit?",
+    "Can you write a referral to a pelvic floor physical therapist covered by my health insurance?",
+    "If I am breastfeeding and have pain with sex, could low estrogen vaginal dryness be contributing?",
+    "What signs mean my core and pelvic floor are ready for running or heavy strength training?"
+  ]
+}

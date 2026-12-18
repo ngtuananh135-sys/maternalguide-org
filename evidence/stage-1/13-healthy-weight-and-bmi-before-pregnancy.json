@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s1-healthy-weight-and-bmi-before-pregnancy",
+  "stage": "stage-1",
+  "slug": "healthy-weight-and-bmi-before-pregnancy",
+  "title": "Weight, Nutrition, and Physical Activity Before Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Obesity and Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/obesity-and-pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Preconception Health",
+      "url": "https://www.womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+      "published_or_updated": "2024-03-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Preconception Care",
+      "url": "https://medlineplus.gov/preconceptioncare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why pre-pregnancy weight and metabolic health matter",
+      "statement": "Entering pregnancy at a healthy weight—neither underweight nor with severe obesity—lowers the risk of gestational diabetes, preeclampsia, cesarean delivery, and preterm birth.",
+      "key_numbers_or_timeframes": "Healthy pre-pregnancy weight lowers GDM, preeclampsia, and preterm risk",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Modest weight changes before conception can help",
+      "statement": "If you have obesity, even a modest weight loss of 5% to 7% before trying to conceive can improve ovulation, fertility, and metabolic health during pregnancy.",
+      "key_numbers_or_timeframes": "5% to 7% weight reduction before conception can improve outcomes",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Risks of being underweight before pregnancy",
+      "statement": "Having a low pre-pregnancy BMI or restrictive eating can disrupt ovulation and raise the risk of preterm birth and having a baby with low birth weight.",
+      "key_numbers_or_timeframes": "Underweight BMI raises preterm and low birth weight risks",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Avoid crash diets and review weight-loss medications",
+      "statement": "Focus on steady, balanced nutrition and regular moderate physical activity (aiming for 150 minutes per week) rather than extreme dieting. Stop prescription weight-loss drugs (including GLP-1 medications) on your doctor's timeline before trying to conceive.",
+      "key_numbers_or_timeframes": "150 min/week activity; stop weight-loss drugs before conceiving per provider",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Bariatric surgery waiting period",
+      "statement": "If you have had weight-loss (bariatric) surgery, ACOG generally advises waiting 12 to 24 months after surgery before conceiving so your weight stabilizes and nutrient deficiencies can be corrected.",
+      "key_numbers_or_timeframes": "Wait 12 to 24 months after bariatric surgery before pregnancy",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "You are currently using a prescription weight-loss medication (such as a GLP-1 agonist) and want to conceive soon.",
+      "action": "Talk to your prescriber about the exact washout period before stopping birth control.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "You have a history of bariatric surgery or an eating disorder and miss periods or feel faint.",
+      "action": "Ask your provider for micronutrient labs (iron, B12, folate, vitamin D) before conceiving.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "What realistic nutrition and exercise goals would give me the healthiest start before pregnancy?",
+    "If I am taking a weight-loss medication, how many months before trying to conceive should I stop it?",
+    "Should we check baseline blood sugar (A1C), blood pressure, or vitamin levels before I stop contraception?",
+    "Can you refer me to a registered dietitian who specializes in preconception and pregnancy nutrition?"
+  ]
+}

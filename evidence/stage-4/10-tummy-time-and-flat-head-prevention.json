@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s4-tummy-time-and-flat-head-prevention",
+  "stage": "stage-4",
+  "slug": "tummy-time-and-flat-head-prevention",
+  "title": "Tummy Time Guide and Preventing Flat Head Syndrome (Plagiocephaly)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Back to Sleep, Tummy to Play",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Back-to-Sleep-Tummy-to-Play.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Newborn Care",
+      "url": "https://www.nichd.nih.gov/health/topics/newborn",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Back to sleep, tummy to play—starting from day one",
+      "statement": "While babies must always sleep on their backs, supervised awake tummy time can start as soon as you bring your newborn home from the hospital—beginning with 2 to 3 short sessions of 3 to 5 minutes a day.",
+      "key_numbers_or_timeframes": "Start day 1 home: 2–3 short awake sessions of 3–5 minutes/day",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Build up to 15–30+ minutes daily by 2 to 3 months",
+      "statement": "Gradually increase total daily tummy time as your baby gets stronger, aiming for 15 to 30 minutes (or more) spread throughout the day by 2 to 3 months to build neck, shoulder, and core muscles needed for rolling and crawling.",
+      "key_numbers_or_timeframes": "Build up to 15–30+ minutes total per day by 2–3 months",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Preventing positional flat spots (plagiocephaly)",
+      "statement": "Supervised tummy time, holding baby upright, limiting awake time in car seats/swings/bouncers, and alternating which end of the crib your baby's head faces help prevent flat spots on the back of the skull.",
+      "key_numbers_or_timeframes": "Limit awake 'container' time; alternate crib head direction",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Easy ways to help fussy babies enjoy tummy time",
+      "statement": "Chest-to-chest tummy time on a parent's chest counts! Getting down face-to-face, using a rolled small towel under the chest, or placing an unbreakable mirror nearby helps babies tolerate tummy time longer.",
+      "key_numbers_or_timeframes": "Chest-to-chest counts; face-to-face play helps",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Watch for neck tightness (torticollis)",
+      "statement": "If your baby consistently prefers turning their head to only one side, mention it at your well-child visit—early gentle stretching or pediatric physical therapy fixes torticollis quickly.",
+      "key_numbers_or_timeframes": "Report one-sided head preference early for simple stretching/PT",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby always turns head to only one side, cannot lift head briefly during tummy time by 3 to 4 months, or develops an asymmetric/flattening head shape.",
+      "action": "Ask your pediatrician at your next checkup—early physical therapy works best before 6 months.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Baby falls asleep during tummy time on a play mat.",
+      "action": "Always gently roll and move a sleeping baby onto their back on a firm, flat crib or bassinet surface.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does my baby's head shape and neck range of motion look symmetric today?",
+    "How many total minutes of tummy time per day should we aim for at my baby's current age?",
+    "Could my baby benefit from simple neck stretches or pediatric physical therapy?",
+    "When is a cranial remolding helmet ever needed versus simple repositioning?"
+  ]
+}

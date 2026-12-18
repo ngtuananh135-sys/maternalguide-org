@@ -1,3 +1,6 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
 export const SITE = {
   name: 'MaternalGuide.org',
   url: 'https://maternalguide.org',
@@ -101,13 +104,46 @@ export function stageById(id: string) {
 }
 
 export function guideImage(stage: string, slug: string): { src: string; alt: string } {
-  if (slug.includes('vaccine')) {
+  const guidesDir = path.join(process.cwd(), 'public', 'images', 'guides');
+  for (const ext of ['webp', 'png', 'jpg']) {
+    if (fs.existsSync(path.join(guidesDir, `${slug}.${ext}`))) {
+      return {
+        src: `/images/guides/${slug}.${ext}`,
+        alt: `Editorial health illustration for ${slug.replace(/-/g, ' ')}`,
+      };
+    }
+  }
+  if (slug.includes('vaccine') || slug.includes('rsv') || slug.includes('flu')) {
     return { src: '/images/topic-vaccines.jpg', alt: 'Friendly pediatrician with baby and parent' };
   }
-  if (slug.includes('nutrition') || slug.includes('solids') || slug.includes('feeding')) {
+  if (slug.includes('insurance') || slug.includes('leave') || slug.includes('medicaid') || slug.includes('disability') || slug.includes('workplace') || slug.includes('paperwork') || slug.includes('pump-act') || slug.includes('aca') || slug.includes('financial')) {
+    return { src: '/images/topic-insurance-leave.jpg', alt: 'Expectant couple planning US maternity insurance, leave, and newborn benefits' };
+  }
+  if (slug.includes('mental') || slug.includes('anxiety') || slug.includes('partner') || slug.includes('miscarriage') || slug.includes('pregnancy-loss')) {
+    return { src: '/images/topic-mental-health.jpg', alt: 'Supportive partner offering tea to a resting mother in calm natural light' };
+  }
+  if (slug.includes('labor') || slug.includes('delivery') || slug.includes('vbac') || slug.includes('breech') || slug.includes('c-section') || slug.includes('perineal') || slug.includes('lochia') || slug.includes('hemorrhage') || slug.includes('recovery') || slug.includes('pelvic')) {
+    return { src: '/images/topic-labor-birth.jpg', alt: 'Sunlit hospital birthing suite with hospital bag and newborn bassinet' };
+  }
+  if (slug.includes('preeclampsia') || slug.includes('diabetes') || slug.includes('glucose') || slug.includes('blood-clots') || slug.includes('anemia') || slug.includes('cholestasis') || slug.includes('thyroid') || slug.includes('chronic') || slug.includes('autoimmune') || slug.includes('seizure') || slug.includes('warning-signs') || slug.includes('red-flags')) {
+    return { src: '/images/topic-blood-pressure-medical.jpg', alt: 'Home blood pressure monitor and health notebook on a sunlit bedside table' };
+  }
+  if (slug.includes('car-seat') || slug.includes('water-safety') || slug.includes('sunscreen') || slug.includes('travel') || slug.includes('hazards')) {
+    return { src: '/images/topic-car-seat-safety.jpg', alt: 'Parent safely buckling a toddler into a rear-facing car safety seat' };
+  }
+  if (slug.includes('illness') || slug.includes('fever') || slug.includes('croup') || slug.includes('ear-infection') || slug.includes('stomach-flu') || slug.includes('hand-foot') || slug.includes('febrile') || slug.includes('allergy') || slug.includes('allergies') || slug.includes('constipation') || slug.includes('diaper-rash') || slug.includes('teething') || slug.includes('colic') || slug.includes('daycare')) {
+    return { src: '/images/topic-pediatric-illness.jpg', alt: 'Parent comforting a cozy toddler on a sofa with thermometer and water' };
+  }
+  if (slug.includes('milestone') || slug.includes('autism') || slug.includes('potty') || slug.includes('tantrum') || slug.includes('vision') || slug.includes('screen-time') || slug.includes('dental')) {
+    return { src: '/images/topic-toddler-milestones.jpg', alt: 'Toddler stacking wooden blocks and reading a picture book with a parent' };
+  }
+  if (slug.includes('checkup') || slug.includes('obgyn') || slug.includes('ultrasound') || slug.includes('genetic') || slug.includes('carrier') || slug.includes('fertility') || slug.includes('ovulation') || slug.includes('pcos') || slug.includes('endometriosis') || slug.includes('fibroids') || slug.includes('ivf') || slug.includes('mfm') || slug.includes('age-35') || slug.includes('sti') || slug.includes('rh-factor') || slug.includes('placenta') || slug.includes('preterm') || slug.includes('multiple') || slug.includes('screening') || slug.includes('well-child')) {
+    return { src: '/images/topic-clinic-checkup.jpg', alt: 'OB-GYN doctor speaking warmly with a patient in a bright US clinic room' };
+  }
+  if (slug.includes('nutrition') || slug.includes('solids') || slug.includes('feeding') || slug.includes('milk') || slug.includes('food') || slug.includes('fish') || slug.includes('formula') || slug.includes('choking') || slug.includes('picky') || slug.includes('vitamin') || slug.includes('folic') || slug.includes('weight') || slug.includes('alcohol') || slug.includes('medication')) {
     return { src: '/images/topic-nutrition.jpg', alt: 'Wholesome fresh foods for maternal and infant nutrition' };
   }
-  if (slug.includes('safe-sleep')) {
+  if (slug.includes('sleep') || slug.includes('tummy') || slug.includes('jaundice') || slug.includes('cord')) {
     return { src: '/images/topic-sleep-care.jpg', alt: 'Newborn baby sleeping safely on their back in a bare crib' };
   }
   const s = stageById(stage);

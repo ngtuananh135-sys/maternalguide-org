@@ -1,0 +1,112 @@
+{
+  "evidence_pack_id": "ep-s2-blood-clots-dvt-and-pe-in-pregnancy-and-postpartum",
+  "stage": "stage-2",
+  "slug": "blood-clots-dvt-and-pe-in-pregnancy-and-postpartum",
+  "title": "Blood Clots (DVT & PE) in Pregnancy and the First 12 Weeks Postpartum",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Blood Clots and Pregnancy",
+      "url": "https://www.cdc.gov/blood-clots/risk-factors/pregnancy.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Blood Clots",
+      "url": "https://medlineplus.gov/bloodclots.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Pregnancy Complications",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/pregnancy-complications",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why blood clot risk is 5x higher in pregnancy and postpartum",
+      "statement": "During pregnancy, blood naturally clots more easily to reduce bleeding at delivery, and the growing uterus slows blood flow from the legs. Pregnant people are about 5 times more likely to develop a dangerous blood clot (deep vein thrombosis or pulmonary embolism), with the highest risk in the first 6 to 12 weeks after birth.",
+      "key_numbers_or_timeframes": "5x higher clot risk; highest window is first 6–12 weeks postpartum",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Warning signs of Deep Vein Thrombosis (DVT) in a leg",
+      "statement": "DVT usually affects ONE leg (more often the left leg) and causes swelling, pain or tenderness (often in the calf or thigh), warmth, or red/discolored skin—unlike normal mild bilateral pregnancy ankle swelling.",
+      "key_numbers_or_timeframes": "DVT: swelling, pain, warmth, or redness in ONE leg",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Warning signs of Pulmonary Embolism (PE) in the lungs",
+      "statement": "If a clot travels to the lungs (pulmonary embolism), it is a life-threatening emergency causing sudden shortness of breath, sharp chest pain (worse with deep breaths), rapid heartbeat, coughing up blood, or fainting.",
+      "key_numbers_or_timeframes": "PE: sudden shortness of breath, chest pain, fast pulse, fainting",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Key risk factors to tell your OB-GYN",
+      "statement": "Higher-risk factors include a personal or family history of blood clots, inherited clotting disorders (thrombophilia), C-section delivery, obesity, prolonged bed rest or long travel (4+ hours), smoking, and age 35+.",
+      "key_numbers_or_timeframes": "Prior clot, clotting disorder, C-section, immobility, and age 35+ raise risk",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Prevention and safe treatment",
+      "statement": "Staying active, walking soon after a C-section, wearing compression boots in the hospital, and taking pregnancy-safe blood thinners (like low-molecular-weight heparin) when prescribed effectively prevent and treat clots.",
+      "key_numbers_or_timeframes": "Early walking, compression, and heparin blood thinners when prescribed",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Sudden shortness of breath, sharp chest pain, racing heart, dizziness, or coughing up blood during pregnancy or within 12 weeks after birth.",
+      "action": "Call 911 or go to the nearest emergency room immediately and tell them you are pregnant or recently gave birth.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "New swelling, aching, warmth, or redness in ONE calf or thigh.",
+      "action": "Seek urgent same-day medical evaluation (ultrasound) right away.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Based on my personal or family history, do I have elevated blood clot risk that requires preventive blood thinners?",
+    "If I have a C-section, will I receive compression boots or short-term blood thinners in the hospital?",
+    "How can I tell normal bilateral pregnancy ankle swelling apart from a one-sided DVT?",
+    "How long after delivery does my elevated blood clot risk remain?"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "evidence_pack_id": "ep-s3-mastitis-engorgement-and-clogged-ducts",
+  "stage": "stage-3",
+  "slug": "mastitis-engorgement-and-clogged-ducts",
+  "title": "Breast Engorgement, Clogged Ducts, and Mastitis: Care and Red Flags",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Common Breastfeeding Challenges",
+      "url": "https://www.womenshealth.gov/breastfeeding/breastfeeding-challenges",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Mastitis",
+      "url": "https://medlineplus.gov/ency/article/001490.htm",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Breastfeeding",
+      "url": "https://www.cdc.gov/breastfeeding/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Normal engorgement vs. mastitis",
+      "statement": "Breast engorgement (full, firm, warm breasts) is common on days 3 to 5 when mature milk comes in and usually eases with frequent feeding. Mastitis is painful inflammation—and sometimes bacterial infection—of breast tissue, typically affecting ONE breast.",
+      "key_numbers_or_timeframes": "Engorgement = both breasts (days 3–5); Mastitis = usually one breast with wedge-shaped redness/pain",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Recognizing mastitis symptoms",
+      "statement": "Mastitis often feels like sudden flu-like body aches, chills, and fever (100.4°F / 38°C or higher) alongside a hot, tender, swollen, wedge-shaped red area on one breast.",
+      "key_numbers_or_timeframes": "Flu-like fever/chills + hot, painful, red wedge on one breast",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Keep feeding gently—do NOT stop breastfeeding",
+      "statement": "Do NOT stop breastfeeding or abruptly stop pumping on the affected breast; milk is safe for your baby even during mastitis and while taking prescribed antibiotics. Feed on demand without aggressive over-pumping or hard deep massage, which can worsen tissue swelling.",
+      "key_numbers_or_timeframes": "Safe to keep feeding; avoid harsh deep massage or over-pumping",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Cold compresses and anti-inflammatory relief",
+      "statement": "Applying cool compresses/ice packs between feeds and taking provider-approved anti-inflammatory pain medicine (such as ibuprofen) helps calm duct inflammation and swelling.",
+      "key_numbers_or_timeframes": "Cool compresses and provider-approved anti-inflammatories calm swelling",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "When antibiotics are needed",
+      "statement": "If fever or severe redness does not start improving within 24 hours—or if symptoms are severe from the start—contact your OB-GYN promptly for breastfeeding-safe antibiotics to prevent a breast abscess.",
+      "key_numbers_or_timeframes": "Call provider if fever/pain worsens or lasts >24 hours",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "High fever (100.4°F+), shaking chills, rapid worsening redness, red streaks, or feeling very faint/sick.",
+      "action": "Contact your OB-GYN or urgent care right away for evaluation and antibiotics.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "A hard, tender lump that stays painful or fluid-filled after finishing antibiotics.",
+      "action": "Have your provider check for a breast abscess.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Should I start antibiotics right away or try 12 to 24 hours of ice, rest, and ibuprofen first?",
+    "Are the antibiotics prescribed compatible with breastfeeding my newborn?",
+    "Can I see an International Board Certified Lactation Consultant (IBCLC) to check my baby's latch and prevent repeat mastitis?",
+    "What warning signs mean I need an urgent in-person breast exam?"
+  ]
+}

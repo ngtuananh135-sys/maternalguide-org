@@ -1,0 +1,122 @@
+{
+  "evidence_pack_id": "ep-s1-ovulation-tracking-and-fertile-window",
+  "stage": "stage-1",
+  "slug": "ovulation-tracking-and-fertile-window",
+  "title": "Ovulation Tracking, Cervical Mucus, and Your Fertile Window",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Evaluating Infertility",
+      "url": "https://www.acog.org/womens-health/faqs/evaluating-infertility",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Infertility",
+      "url": "https://www.womenshealth.gov/a-z-topics/infertility",
+      "published_or_updated": "2024-02-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Infertility and Fertility",
+      "url": "https://www.nichd.nih.gov/health/topics/infertility",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "When the fertile window occurs",
+      "statement": "An egg survives about 12 to 24 hours after ovulation, while sperm can live in the reproductive tract for up to 5 days. Your fertile window spans the roughly 5 days leading up to ovulation plus the day of ovulation itself.",
+      "key_numbers_or_timeframes": "Egg lives 12–24 hours; sperm up to 5 days; ~6-day fertile window",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Timing intercourse to maximize conception",
+      "statement": "Having unprotected sex every 1 to 2 days during your fertile window maximizes the chance of conceiving each cycle without needing exact-hour timing.",
+      "key_numbers_or_timeframes": "Every 1 to 2 days during the fertile window",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Ovulation predictor kits (LH urine strips)",
+      "statement": "Over-the-counter ovulation predictor kits detect a surge in luteinizing hormone (LH) in urine, which typically happens 24 to 36 hours before an egg is released.",
+      "key_numbers_or_timeframes": "LH surge occurs about 24–36 hours before ovulation",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Cervical mucus and basal body temperature (BBT)",
+      "statement": "Clear, stretchy, egg-white-like cervical mucus signals peak fertility before ovulation, whereas a slight rise in waking basal body temperature (BBT) confirms ovulation only after it has already happened.",
+      "key_numbers_or_timeframes": "Stretchy clear mucus predicts ovulation; BBT rise confirms after",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Limits of calendar apps for irregular cycles",
+      "statement": "Cycle tracking apps estimate ovulation using average cycle lengths, which can be inaccurate if your cycles vary from month to month or if you have PCOS.",
+      "key_numbers_or_timeframes": "Calendar estimates are unreliable with irregular cycles",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Cycles are consistently shorter than 21 days, longer than 35 days, or absent.",
+      "action": "Contact an OB-GYN early—irregular cycles often mean you are not ovulating predictably.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "No pregnancy after 12 months of trying (under age 35) or 6 months (age 35 or older).",
+      "action": "Schedule a fertility evaluation for both partners.",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Given my cycle length, what is the simplest way for me to estimate my fertile window without excess stress?",
+    "My ovulation test strips never turn clearly positive or stay positive for days—could I have PCOS or an ovulation issue?",
+    "Are any lubricants we use harmful to sperm, and which sperm-friendly options do you recommend?",
+    "When should we move from home tracking to a blood progesterone test or ultrasound check?"
+  ]
+}

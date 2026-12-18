@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s4-ear-infections-in-babies-and-toddlers",
+  "stage": "stage-4",
+  "slug": "ear-infections-in-babies-and-toddlers",
+  "title": "Ear Infections (Otitis Media) in Babies and Toddlers",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Ear Infection",
+      "url": "https://www.cdc.gov/ear-infection/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Ear Infections",
+      "url": "https://medlineplus.gov/earinfections.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Fever and Your Baby / When to Call the Pediatrician",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why babies and toddlers get ear infections so often",
+      "statement": "Young children have shorter, more horizontal ear tubes (Eustachian tubes) that easily trap fluid behind the eardrum during a cold—making middle ear infections (acute otitis media) one of the most common pediatric visits under age 3.",
+      "key_numbers_or_timeframes": "Common after colds due to short infant Eustachian tubes",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Signs of an ear infection in babies who cannot talk",
+      "statement": "Watch for tugging or rubbing the ear (though teething or tiredness can also cause ear tugging), sudden crying when lying flat, fever, trouble sleeping, decreased appetite, or fluid/pus draining from the ear canal.",
+      "key_numbers_or_timeframes": "Fever, crying when lying flat, trouble sleeping, or fluid draining from ear",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Antibiotics vs. watchful waiting (CDC & AAP)",
+      "statement": "Most babies under 6 months—and children with severe pain, high fever (102.2°F+), or infections in both ears—receive antibiotics right away. For older toddlers with mild one-sided symptoms, pediatricians sometimes recommend 48–72 hours of watchful waiting with pain relief, because many mild ear infections clear on their own.",
+      "key_numbers_or_timeframes": "Antibiotics for <6m or severe cases; 48–72h watchful waiting option for mild cases in older toddlers",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Safe pain relief makes the biggest difference in the first 24 hours",
+      "statement": "Even with antibiotics, pain relief is key for the first 24 to 48 hours: use weight-based acetaminophen (or ibuprofen if 6 months or older) as directed by your pediatrician.",
+      "key_numbers_or_timeframes": "Weight-based acetaminophen (or ibuprofen if 6m+) relieves ear pain",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Prevention: vaccines, smoke-free air, and no bedtime bottles",
+      "statement": "Keeping up with routine pneumococcal (PCV) and flu vaccines, avoiding secondhand tobacco smoke, breastfeeding, and never propping a bottle while lying flat reduce ear infection risk.",
+      "key_numbers_or_timeframes": "PCV/flu vaccines, smoke-free home, and upright bottle feeding reduce risk",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Swelling, redness, or tenderness behind the ear, stiff neck, high fever (>104°F), extreme drowsiness, or baby under 3 months with fever 100.4°F+.",
+      "action": "Seek immediate emergency medical care.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Blood or pus draining from the ear canal, or ear pain not improving after 48 hours of antibiotics.",
+      "action": "Contact your pediatrician promptly for a re-check.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does my child need antibiotics right now, or are they a good candidate for 48 to 72 hours of watchful waiting?",
+    "What is my child's exact weight-based dose of acetaminophen or ibuprofen for ear pain?",
+    "Do we need a follow-up ear check after finishing antibiotics to make sure fluid cleared?",
+    "If my toddler gets repeated ear infections, when would you consider an ENT referral for ear tubes?"
+  ]
+}

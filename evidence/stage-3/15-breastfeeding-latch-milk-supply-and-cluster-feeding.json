@@ -1,0 +1,112 @@
+{
+  "evidence_pack_id": "ep-s3-breastfeeding-latch-milk-supply-and-cluster-feeding",
+  "stage": "stage-3",
+  "slug": "breastfeeding-latch-milk-supply-and-cluster-feeding",
+  "title": "Newborn Latch, Milk Supply Signs, and Cluster Feeding Basics",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Breastfeeding",
+      "url": "https://www.womenshealth.gov/breastfeeding",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Breastfeeding",
+      "url": "https://www.cdc.gov/breastfeeding/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Common Breastfeeding Challenges",
+      "url": "https://www.womenshealth.gov/breastfeeding/breastfeeding-challenges",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "How often newborns eat in the first weeks",
+      "statement": "Newborns have tiny stomachs and typically nurse 8 to 12 times in 24 hours (every 1.5 to 3 hours). Frequent nursing in the first days signals your body to bring in full mature milk by days 3 to 5.",
+      "key_numbers_or_timeframes": "8 to 12 feeds per 24 hours; mature milk usually arrives days 3–5",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Cluster feeding is normal—not automatically low supply",
+      "statement": "Many newborns 'cluster feed' (wanting to nurse very frequently for several hours in a row, often in the evening) during growth spurts to boost your milk supply.",
+      "key_numbers_or_timeframes": "Cluster feeding is normal newborn behavior during growth spurts",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Reliable signs your baby is getting enough milk",
+      "statement": "Instead of guessing by how soft your breasts feel, track wet diapers (working up to 6+ wet diapers per day by day 5–6), yellow seedy stools by day 4–5, audible swallowing, and steady weight gain at pediatric checkups.",
+      "key_numbers_or_timeframes": "By day 5–6: 6+ wet diapers/day, yellow stools, steady weight gain",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "A deep latch prevents cracked, painful nipples",
+      "statement": "Mild initial tenderness can happen in week 1, but pinching, bleeding, or flattened/creased nipples after feeding signal a shallow latch. Aim baby's nose to your nipple and wait for a wide open mouth before bringing baby onto the breast.",
+      "key_numbers_or_timeframes": "Deep wide latch prevents ongoing nipple pain and injury",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Early lactation help solves most issues fast",
+      "statement": "Getting help in week 1 from an IBCLC (lactation consultant)—which ACA health plans must cover—can fix latch pain, tongue-tie concerns, or supply worries before they escalate.",
+      "key_numbers_or_timeframes": "Seek IBCLC support early; covered under ACA breastfeeding benefits",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Fewer than 6 wet diapers per day after day 5, dark/orange crystal-like urine, extreme sleepiness, or baby not regaining birth weight by 2 weeks.",
+      "action": "Contact your baby's pediatrician right away to check hydration and feeding.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Cracked, bleeding nipples or severe pain throughout every feed.",
+      "action": "Schedule a prompt visit with a lactation consultant (IBCLC) or provider.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "How many wet and dirty diapers should my baby have each day during the first week?",
+    "Can we do a weighted feed or check my baby's latch with a lactation consultant?",
+    "Is my baby's weight gain back on track toward birth weight by 10 to 14 days?",
+    "If we need temporary supplementation, how can we protect my milk supply while keeping baby fed?"
+  ]
+}

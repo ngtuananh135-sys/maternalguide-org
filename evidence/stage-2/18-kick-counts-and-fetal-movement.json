@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s2-kick-counts-and-fetal-movement",
+  "stage": "stage-2",
+  "slug": "kick-counts-and-fetal-movement",
+  "title": "Tracking Fetal Movement (Kick Counts) in the Third Trimester",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Fetal Health and Development",
+      "url": "https://medlineplus.gov/fetalhealthanddevelopment.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Stages of Pregnancy",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Pregnancy",
+      "url": "https://www.nichd.nih.gov/health/topics/pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Bleeding During Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/bleeding-during-pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "When you typically start feeling movement",
+      "statement": "Most pregnant people feel their baby's first flutters ('quickening') between 16 and 22 weeks—sometimes earlier in a second pregnancy or slightly later if the placenta is on the front wall (anterior placenta).",
+      "key_numbers_or_timeframes": "First movements typically felt around 16 to 22 weeks",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Why tracking movement matters after 28 weeks",
+      "statement": "Starting around 28 weeks (third trimester), babies develop more predictable active and sleep cycles. Getting to know your baby's normal daily pattern of kicks, rolls, and jabs is one of the best ways to notice a change early.",
+      "key_numbers_or_timeframes": "Start tracking daily patterns around 28 weeks",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "How to do a kick count",
+      "statement": "Pick a time when your baby is usually active (often after a meal or in the evening), sit or lie on your side, and time how long it takes to feel 10 distinct movements (kicks, swishes, rolls, or jabs). Most healthy babies reach 10 movements well within 2 hours (often in 15–30 minutes).",
+      "key_numbers_or_timeframes": "Goal: 10 distinct movements within 2 hours",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Babies do NOT 'run out of room' and stop moving",
+      "statement": "While movements may feel more like strong rolls or pushes than sharp kicks near 40 weeks, a healthy baby should NOT move noticeably less at the end of pregnancy. Any sudden drop in your baby's normal movement pattern should be checked right away.",
+      "key_numbers_or_timeframes": "Healthy babies keep moving up to delivery; decreased movement is never normal",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Do not rely on home Doppler devices instead of calling",
+      "statement": "Never use an over-the-counter home fetal Doppler to reassure yourself if movements drop—hearing a heartbeat does not replace a medical nonstress test (NST) or ultrasound check.",
+      "key_numbers_or_timeframes": "Do not use home Dopplers to delay calling your OB-GYN",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Fewer than 10 movements in 2 hours, or a sudden noticeable decrease or stop in your baby's usual daily movement pattern.",
+      "action": "Call your OB-GYN or go to labor and delivery right away for a quick monitoring check—do not wait until the next morning.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Decreased fetal movement paired with vaginal bleeding or abdominal pain.",
+      "action": "Go to labor and delivery or call 911 immediately.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "At what exact week do you want me to start daily kick counts, and what method do you prefer?",
+    "If I have an anterior placenta, how might that affect how I feel movements?",
+    "If I notice decreased movement after office hours, should I call the on-call line or go straight to labor and delivery?",
+    "What tests (like a nonstress test or biophysical profile) are done if I come in for reduced movement?"
+  ]
+}

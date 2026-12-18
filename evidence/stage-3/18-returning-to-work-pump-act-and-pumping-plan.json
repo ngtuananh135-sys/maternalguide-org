@@ -1,0 +1,106 @@
+{
+  "evidence_pack_id": "ep-s3-returning-to-work-pump-act-and-pumping-plan",
+  "stage": "stage-3",
+  "slug": "returning-to-work-pump-act-and-pumping-plan",
+  "title": "Returning to Work While Breastfeeding: Federal PUMP Act & Plan",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "U.S. Department of Labor (DOL)",
+      "title": "FLSA Protections to Pump at Work (PUMP Act)",
+      "url": "https://www.dol.gov/agencies/whd/pump-at-work",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Breastfeeding and Going Back to Work",
+      "url": "https://www.womenshealth.gov/breastfeeding/breastfeeding-home-work-and-public/breastfeeding-and-going-back-work",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Proper Storage and Preparation of Breast Milk",
+      "url": "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Federal PUMP Act guarantees break time and private space",
+      "statement": "Under the federal PUMP for Nursing Mothers Act (enforced by the US Department of Labor), most covered employees have the legal right to reasonable break time and a private space—OTHER than a bathroom—that is shielded from view and free from intrusion to express breast milk for up to 1 year after a child's birth.",
+      "key_numbers_or_timeframes": "Reasonable break time + private non-bathroom space for 1 year after birth",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Pay rules during pumping breaks",
+      "statement": "Employers are not required to pay for extra pumping break time unless you use existing paid breaks or are not completely relieved from work duties during the break (for example, answering emails or taking calls while pumping must be paid).",
+      "key_numbers_or_timeframes": "Must be paid if using normal paid breaks or working while pumping",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Building a small freezer stash—you do not need a giant stockpile",
+      "statement": "You only need enough stored milk for your first day or two back at work (often 10–15 ounces), because what you pump at work today becomes tomorrow's bottles.",
+      "key_numbers_or_timeframes": "Only need 1–2 days of milk stored before day 1 back at work",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Sample workday pumping schedule",
+      "statement": "To protect milk supply, aim to pump roughly every 3 hours during the workday (matching when your baby takes bottles) and use paced bottle feeding with a slow-flow nipple so baby stays comfortable switching between breast and bottle.",
+      "key_numbers_or_timeframes": "Pump roughly every 3 hours at work; use paced bottle feeding",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Safe office storage and commute transport",
+      "statement": "Pumped milk can be stored in an office fridge (up to 4 days) or an insulated cooler bag with frozen ice packs for up to 24 hours per CDC rules.",
+      "key_numbers_or_timeframes": "Office fridge (4 days) or insulated cooler with ice packs (up to 24 hours)",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Your employer tells you to pump in a restroom or denies reasonable pumping breaks.",
+      "action": "Review your federal PUMP Act rights with HR in writing; you can file a confidential complaint with the US Department of Labor Wage and Hour Division (1-866-487-9243).",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Sudden drop in milk supply or plugged ducts when transitioning back to work.",
+      "action": "Check your flange fit, add a pumping session, and contact a lactation consultant.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can HR show me the private, non-bathroom pumping room and outlet/refrigerator access before my return date?",
+    "How many ounces per bottle should my caregiver feed my baby while I am away (typically 1 to 1.5 oz per hour)?",
+    "Should I introduce a bottle 3 to 4 weeks before returning to work?",
+    "What state lactation laws give me even stronger rights beyond the federal PUMP Act?"
+  ]
+}

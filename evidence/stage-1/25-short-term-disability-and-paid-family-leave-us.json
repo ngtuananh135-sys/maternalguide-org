@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s1-short-term-disability-and-paid-family-leave-us",
+  "stage": "stage-1",
+  "slug": "short-term-disability-and-paid-family-leave-us",
+  "title": "Short-Term Disability, State Paid Leave, and FMLA Before Conception",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "U.S. Department of Labor (DOL)",
+      "title": "Family and Medical Leave Act (FMLA)",
+      "url": "https://www.dol.gov/agencies/whd/fmla",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "U.S. Department of Labor (DOL)",
+      "title": "FMLA Frequently Asked Questions",
+      "url": "https://www.dol.gov/agencies/whd/fmla/faq",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Health Coverage If You're Pregnant or Plan to Get Pregnant",
+      "url": "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Federal FMLA protects your job, not your paycheck",
+      "statement": "The federal Family and Medical Leave Act (FMLA) provides up to 12 workweeks of unpaid, job-protected leave for birth and bonding if you have worked for a covered employer (50+ employees within 75 miles) for at least 12 months and 1,250 hours.",
+      "key_numbers_or_timeframes": "FMLA = up to 12 weeks unpaid, job-protected leave",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Short-Term Disability (STD) usually must be bought BEFORE pregnancy",
+      "statement": "Short-Term Disability insurance replaces a portion of your paycheck during medical recovery after birth (commonly 6 weeks for vaginal birth, 8 weeks for C-section, after a waiting period). Most private and voluntary employer STD policies exclude pregnancy as a pre-existing condition if you enroll after you are already pregnant.",
+      "key_numbers_or_timeframes": "Enroll in Short-Term Disability BEFORE conceiving to avoid pre-existing exclusions",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "State Paid Family and Medical Leave (PFML) programs",
+      "statement": "More than a dozen US states (such as California, New York, New Jersey, Washington, Massachusetts, Colorado, Oregon, and others) run state-mandated Paid Family and Medical Leave programs funded through payroll deductions, which pay partial wages even if your employer has fewer than 50 employees.",
+      "key_numbers_or_timeframes": "Check whether your state mandates Paid Family & Medical Leave",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "How FMLA, STD, and PTO run together",
+      "statement": "In many US workplaces, unpaid FMLA job protection runs at the same time (concurrently) as Short-Term Disability, state paid leave, or accrued sick/vacation time—not back-to-back. Ask HR in writing how your benefits stack.",
+      "key_numbers_or_timeframes": "FMLA often runs concurrently with STD and PTO",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Paying your health insurance premiums while on leave",
+      "statement": "During FMLA, your employer must keep your health insurance active on the same terms, but if your leave is unpaid you must arrange how to pay your normal employee share of premiums.",
+      "key_numbers_or_timeframes": "Arrange premium payments with HR during unpaid leave",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Waiting until after a positive pregnancy test to sign up for voluntary Short-Term Disability.",
+      "action": "Check your employer's STD pre-existing condition clause before trying to conceive.",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "warning": "Changing employers less than 12 months before your expected due date.",
+      "action": "Confirm in writing whether the new employer offers company parental leave or state PFML, since federal FMLA will not yet apply.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Does our company offer Short-Term Disability, and is there a 9-to-12-month pre-existing condition exclusion for pregnancy?",
+    "Do federal FMLA, Short-Term Disability, state paid family leave, and PTO run concurrently or sequentially?",
+    "How do I pay my employee health insurance premiums if part of my leave is unpaid?",
+    "What notice deadline (typically 30 days for FMLA) do I need to follow when requesting parental leave?"
+  ]
+}

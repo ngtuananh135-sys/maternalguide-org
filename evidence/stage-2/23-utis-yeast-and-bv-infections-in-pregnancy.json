@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s2-utis-yeast-and-bv-infections-in-pregnancy",
+  "stage": "stage-2",
+  "slug": "utis-yeast-and-bv-infections-in-pregnancy",
+  "title": "UTIs, Yeast Infections, and Bacterial Vaginosis During Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Urinary Tract Infections",
+      "url": "https://medlineplus.gov/urinarytractinfections.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Sexually Transmitted Infections (STIs)",
+      "url": "https://www.cdc.gov/sti/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Pregnancy Complications",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/pregnancy-complications",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why UTIs are common—and routinely screened—in pregnancy",
+      "statement": "Hormone shifts and pressure from the growing uterus slow urine flow, making urinary tract infections (UTIs) more common. Providers check a urine culture early in pregnancy because even symptom-free bacteria in the urine (asymptomatic bacteriuria) can travel to the kidneys and trigger preterm labor if untreated.",
+      "key_numbers_or_timeframes": "Routine urine screening in early pregnancy; treat even silent UTIs",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Safe antibiotics treat UTIs quickly",
+      "statement": "Several pregnancy-safe oral antibiotics clear UTIs effectively. Always finish the full prescribed course and ask if you need a follow-up urine check.",
+      "key_numbers_or_timeframes": "Pregnancy-safe antibiotics clear UTIs; finish full course",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Yeast infections in pregnancy: topical creams over oral pills",
+      "statement": "Vaginal yeast infections (thick white discharge, itching, redness) are common in pregnancy. Providers generally recommend over-the-counter topical antifungal creams or suppositories (often a 7-day course) rather than oral fluconazole pills during pregnancy.",
+      "key_numbers_or_timeframes": "Use provider-approved topical antifungals; avoid oral fluconazole unless prescribed",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Bacterial Vaginosis (BV) and preterm risk",
+      "statement": "Bacterial vaginosis (thin grayish discharge with a fishy odor) is a shift in normal vaginal bacteria. Always get checked and treated with pregnancy-safe antibiotics if you have symptoms, as untreated infections are linked to preterm birth.",
+      "key_numbers_or_timeframes": "Get checked for BV; treated with pregnancy-safe antibiotics",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Never self-diagnose without confirming with your OB-GYN",
+      "statement": "Because yeast, BV, UTIs, and STIs can have overlapping symptoms, let your provider confirm the cause with a simple swab or urine test before using over-the-counter products.",
+      "key_numbers_or_timeframes": "Confirm infection type with swab or urine test before treating",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Fever, chills, lower back or side (flank) pain, nausea, or vomiting alongside urinary symptoms.",
+      "action": "Seek urgent medical care right away—these are signs of a kidney infection (pyelonephritis).",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Watery gush or steady trickle of fluid, foul-smelling discharge, or contractions.",
+      "action": "Call your OB-GYN or go to labor and delivery to rule out ruptured membranes or infection.",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Should I come in for a urine culture or vaginal swab before using any over-the-counter cream?",
+    "Which exact antibiotic or 7-day topical antifungal is safest in my current trimester?",
+    "Will I need a repeat urine test after finishing antibiotics to confirm the UTI is fully cleared?",
+    "What daily habits help prevent repeat UTIs during pregnancy?"
+  ]
+}

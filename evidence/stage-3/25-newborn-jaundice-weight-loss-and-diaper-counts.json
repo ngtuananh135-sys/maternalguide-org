@@ -1,0 +1,112 @@
+{
+  "evidence_pack_id": "ep-s3-newborn-jaundice-weight-loss-and-diaper-counts",
+  "stage": "stage-3",
+  "slug": "newborn-jaundice-weight-loss-and-diaper-counts",
+  "title": "Newborn Jaundice, Early Weight Loss, and Diaper Counts (First 2 Weeks)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Jaundice in Newborns",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Jaundice.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Newborn Jaundice",
+      "url": "https://medlineplus.gov/ency/article/001559.htm",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Newborn Screening and Newborn Care",
+      "url": "https://www.nichd.nih.gov/health/topics/newborn",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why newborn jaundice is so common",
+      "statement": "Jaundice (yellowing of the skin and whites of the eyes) occurs in about 60% of full-term newborns as their immature liver clears excess bilirubin, usually peaking between days 3 and 5—right after going home from the hospital.",
+      "key_numbers_or_timeframes": "Common (~60% of term babies); usually peaks days 3 to 5",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Every US newborn is checked before discharge and at 3–5 days",
+      "statement": "Hospitals check bilirubin levels before discharge, and your pediatrician re-checks jaundice and weight at the critical 3-to-5-day newborn visit. Frequent feeding (8–12 times/day) helps flush bilirubin out through stools.",
+      "key_numbers_or_timeframes": "Frequent feeding flushes bilirubin; re-check at day 3–5 pediatric visit",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Phototherapy safely treats elevated bilirubin",
+      "statement": "When bilirubin rises above safe age-based thresholds, simple blue-light phototherapy breaks it down safely so it cannot build up and harm the brain (kernicterus).",
+      "key_numbers_or_timeframes": "Blue-light phototherapy safely prevents rare severe complications",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Normal newborn weight loss vs. regaining birth weight",
+      "statement": "It is normal for newborns to lose up to 7% to 10% of their birth weight in the first few days, then begin gaining steadily and regain their birth weight by 10 to 14 days of age.",
+      "key_numbers_or_timeframes": "Normal loss up to 7–10%; back to birth weight by 10–14 days",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Tracking daily wet and dirty diapers",
+      "statement": "As a quick rule in week 1: roughly 1 wet diaper on day 1, 2 on day 2, 3 on day 3, 4 on day 4, and 6+ heavy wet diapers per day by day 5–6, with stools changing from black sticky meconium to yellow by day 4–5.",
+      "key_numbers_or_timeframes": "By day 5–6: 6+ wet diapers/day and yellow stools",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Yellowing spreading down to the belly, arms, or legs; baby is very hard to wake to feed; high-pitched crying; arching backward; or fewer than 6 wet diapers/day after day 5.",
+      "action": "Call your pediatrician immediately or go to emergency care—high bilirubin needs urgent testing.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Jaundice appearing within the first 24 hours of life or lasting longer than 2 weeks.",
+      "action": "Contact your pediatrician promptly for blood testing.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "What was my baby's hospital bilirubin level, and do we need a repeat blood or skin check at our 3-to-5-day visit?",
+    "What percentage of birth weight has my baby lost, and when should we do a weight recheck?",
+    "How often should I wake my sleepy newborn to feed until they regain their birth weight?",
+    "What specific signs of worsening jaundice mean I should call after hours?"
+  ]
+}

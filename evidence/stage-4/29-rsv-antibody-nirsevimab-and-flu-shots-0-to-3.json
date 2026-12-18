@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s4-rsv-antibody-nirsevimab-and-flu-shots-0-to-3",
+  "stage": "stage-4",
+  "slug": "rsv-antibody-nirsevimab-and-flu-shots-0-to-3",
+  "title": "Infant RSV Immunization (Nirsevimab) and First Flu Shots (Ages 0–3)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Immunizations to Protect Infants (RSV)",
+      "url": "https://www.cdc.gov/rsv/vaccines/protect-infants.html",
+      "published_or_updated": "2024-08-30",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Flu & Young Children",
+      "url": "https://www.cdc.gov/flu/highrisk/children.html",
+      "published_or_updated": "2024-08-30",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Child and Adolescent Immunization Schedule by Age",
+      "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-age.html",
+      "published_or_updated": "2024-11-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Infant RSV immunization (nirsevimab) protects newborns during RSV season",
+      "statement": "Nirsevimab is a single monoclonal antibody shot (not a traditional vaccine) that gives immediate protection against severe RSV hospitalization for babies younger than 8 months entering or born during their first RSV season (typically October–March in most of the US).",
+      "key_numbers_or_timeframes": "1 dose of nirsevimab for infants <8 months entering/born in RSV season (Oct–Mar)",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Usually choose EITHER maternal RSV vaccine OR infant nirsevimab",
+      "statement": "Most babies do NOT need both: if the birthing parent received the maternal RSV vaccine (Abrysvo) at least 14 days before birth during weeks 32–36, the baby is usually already protected and does not need nirsevimab (except in rare high-risk cases).",
+      "key_numbers_or_timeframes": "Either maternal RSV vaccine (32–36w) OR infant nirsevimab—usually not both",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Second RSV season dose for high-risk toddlers (8–19 months)",
+      "statement": "Certain higher-risk toddlers aged 8 through 19 months (such as those with chronic lung disease of prematurity, severe immunocompromise, or severe cystic fibrosis) are recommended to receive a nirsevimab dose entering their second RSV season.",
+      "key_numbers_or_timeframes": "2nd-season dose for select high-risk toddlers 8–19 months",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "First-time flu shots require 2 doses (4 weeks apart)",
+      "statement": "Children 6 months and older need a seasonal flu shot every fall. Babies and toddlers aged 6 months through 8 years getting their flu shot for the very first time (or who have had fewer than 2 lifetime doses) need TWO doses spaced at least 4 weeks apart for full protection.",
+      "key_numbers_or_timeframes": "Flu shots start at 6m; first season requires 2 doses spaced >=4 weeks apart",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Babies under 6 months are too young for flu shots—cocoon them",
+      "statement": "Because infants under 6 months cannot receive flu vaccine directly, parents and caregivers getting their own flu shots (plus maternal flu shot in pregnancy) is the best protection.",
+      "key_numbers_or_timeframes": "Under 6m: protect via maternal flu shot + caregiver flu shots",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby develops fast breathing, flaring nostrils, ribs pulling in (retractions), wheezing, or bluish lips during RSV/flu season.",
+      "action": "Call 911 or go to the nearest emergency room right away.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Child under age 2 develops sudden high fever and flu symptoms.",
+      "action": "Call your pediatrician promptly—children under 2 are at higher risk for flu complications and may benefit from early antiviral treatment.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Based on my baby's birth month and whether I received the maternal RSV vaccine, should my baby get nirsevimab?",
+    "When will your office have this season's pediatric flu shots and nirsevimab in stock?",
+    "Does my child need 1 or 2 flu shot doses this season (4 weeks apart)?",
+    "Can nirsevimab and routine well-child vaccines be given safely at the same visit?"
+  ]
+}

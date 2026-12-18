@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s1-stopping-birth-control-to-conceive",
+  "stage": "stage-1",
+  "slug": "stopping-birth-control-to-conceive",
+  "title": "Stopping Birth Control to Conceive: Pill, IUD, Implant, and Shot",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Birth Control Methods",
+      "url": "https://www.womenshealth.gov/a-z-topics/birth-control-methods",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "U.S. Medical Eligibility Criteria for Contraceptive Use",
+      "url": "https://www.cdc.gov/contraception/hcp/usmec/index.html",
+      "published_or_updated": "2024-08-08",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Birth Control",
+      "url": "https://medlineplus.gov/birthcontrol.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Quick return to fertility for most methods",
+      "statement": "For most reversible birth control methods—including combined pills, progestin-only pills, the patch, the vaginal ring, IUDs (hormonal or copper), and the arm implant—ovulation and fertility usually return quickly, often within weeks after stopping or removal.",
+      "key_numbers_or_timeframes": "Fertility returns within days to weeks for pills, IUDs, and implants",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Longer delay after the birth control shot (DMPA)",
+      "statement": "Unlike pills or IUDs, the injectable progestin shot (depot medroxyprogesterone acetate, DMPA) can delay the return of regular ovulation and fertility for several months—often 6 to 10 months or up to a year—after your last injection.",
+      "key_numbers_or_timeframes": "6 to 10+ months delay possible after the birth control shot",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Start folic acid before stopping contraception",
+      "statement": "Begin taking a daily prenatal vitamin or supplement with 400 mcg of folic acid at least 1 month before stopping birth control, because neural tube development happens in the earliest weeks of pregnancy.",
+      "key_numbers_or_timeframes": "Start 400 mcg folic acid at least 1 month before stopping",
+      "source_ids": [
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Professional removal for IUDs and implants",
+      "statement": "IUDs and contraceptive arm implants should be removed by a licensed healthcare provider in a quick office visit; never attempt self-removal.",
+      "key_numbers_or_timeframes": "Office visit required for IUD or implant removal",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Temporary irregular cycles after hormonal methods",
+      "statement": "It is normal for menstrual cycles to take 1 to 3 months to settle into a predictable pattern after stopping hormonal birth control, though pregnancy is possible even before your first natural period returns.",
+      "key_numbers_or_timeframes": "1 to 3 months to regulate; pregnancy possible before first period",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "No menstrual period returns within 3 months of stopping pills, patch, ring, or removing an IUD (and pregnancy tests are negative).",
+      "action": "Schedule a checkup with your OB-GYN to check for underlying ovulation conditions.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "warning": "Severe pelvic pain, heavy bleeding, or missing IUD strings when planning removal.",
+      "action": "Contact your OB-GYN promptly for an exam or ultrasound.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "How far in advance should I stop my specific birth control method—especially if I use the shot?",
+    "Can I combine my IUD or implant removal visit with a preconception health checkup?",
+    "Should I wait for one natural period before trying to conceive, or is it safe to try right away?",
+    "Which vaccines or prescription medication reviews should we finish before I stop contraception?"
+  ]
+}

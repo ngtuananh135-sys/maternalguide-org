@@ -1,0 +1,123 @@
+{
+  "evidence_pack_id": "ep-s1-thyroid-health-before-pregnancy",
+  "stage": "stage-1",
+  "slug": "thyroid-health-before-pregnancy",
+  "title": "Thyroid Health (Hypothyroidism & Hyperthyroidism) Before Conception",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Thyroid Disease",
+      "url": "https://www.womenshealth.gov/a-z-topics/thyroid-disease",
+      "published_or_updated": "2024-02-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Thyroid Diseases",
+      "url": "https://medlineplus.gov/thyroiddiseases.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Health Problems in Pregnancy",
+      "url": "https://medlineplus.gov/healthproblemsinpregnancy.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why thyroid hormones are vital in early pregnancy",
+      "statement": "Thyroid hormones regulate metabolism and are essential for a baby's early brain and nervous system development, especially during the first trimester when the fetus relies entirely on the mother's thyroid hormone.",
+      "key_numbers_or_timeframes": "Critical for fetal brain development in the first trimester",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Risks of untreated hypothyroidism or hyperthyroidism",
+      "statement": "Uncontrolled underactive thyroid (hypothyroidism) or overactive thyroid (hyperthyroidism) can make it harder to conceive and increases the risk of miscarriage, preeclampsia, preterm birth, and low birth weight.",
+      "key_numbers_or_timeframes": "Untreated thyroid disease raises miscarriage, preterm, and preeclampsia risk",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Check TSH before stopping birth control",
+      "statement": "If you have a known thyroid condition, symptoms of thyroid disease, or a strong family history, ask your provider for a simple blood test (TSH) before trying to conceive so your dose is dialed in beforehand.",
+      "key_numbers_or_timeframes": "Verify target TSH before stopping contraception",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Levothyroxine is safe—and doses often rise in pregnancy",
+      "statement": "Levothyroxine (for hypothyroidism) is safe and essential during pregnancy, and most people need a higher dose as soon as they get a positive pregnancy test. Some hyperthyroidism drugs (like methimazole vs. PTU) require switching before or in the first trimester.",
+      "key_numbers_or_timeframes": "Levothyroxine is safe; call provider immediately upon positive test for dose check",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Iodine in prenatal vitamins",
+      "statement": "Choose a prenatal vitamin that includes iodine (typically 150 mcg) unless your doctor advises otherwise, because iodine helps the thyroid make enough hormone for both you and your baby.",
+      "key_numbers_or_timeframes": "Ensure adequate iodine intake unless restricted by your doctor",
+      "source_ids": [
+        "S3",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "You have hypothyroidism or hyperthyroidism and just got a positive pregnancy test.",
+      "action": "Call your OB-GYN or endocrinologist right away—do not wait for an 8-week visit, as thyroid medication doses often need immediate adjustment.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Racing heart, unexplained weight loss, severe fatigue, or neck swelling (goiter) while trying to conceive.",
+      "action": "Ask for a thyroid blood panel before trying to conceive.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Should I have my TSH checked before we start trying, and what target range do you want for preconception?",
+    "If I take thyroid medicine, how soon after a positive pregnancy test should I get repeat bloodwork?",
+    "If I have hyperthyroidism, is my current medication safe in the first trimester or should it be switched first?",
+    "Should I take a prenatal vitamin with iodine, and how far apart from iron or calcium should I take levothyroxine?"
+  ]
+}

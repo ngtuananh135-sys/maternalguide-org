@@ -1,0 +1,110 @@
+{
+  "evidence_pack_id": "ep-s3-recovery-after-miscarriage-or-pregnancy-loss",
+  "stage": "stage-3",
+  "slug": "recovery-after-miscarriage-or-pregnancy-loss",
+  "title": "Physical and Emotional Recovery After Miscarriage or Pregnancy Loss",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Early Pregnancy Loss",
+      "url": "https://www.acog.org/womens-health/faqs/early-pregnancy-loss",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Miscarriage",
+      "url": "https://medlineplus.gov/miscarriage.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Postpartum Depression",
+      "url": "https://www.womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What normal physical recovery looks like",
+      "statement": "After an early pregnancy loss (whether managed naturally, with medication, or by procedure), expect light-to-moderate vaginal bleeding and period-like cramping that gradually taper over 1 to 2 weeks. Use pads—not tampons—until bleeding stops.",
+      "key_numbers_or_timeframes": "Bleeding and cramping usually taper over 1–2 weeks; use pads only",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "When ovulation and your period return",
+      "statement": "Ovulation can return as soon as 2 weeks after an early miscarriage, and a normal period usually returns within 4 to 6 weeks. Use contraception right away if you are not ready to conceive immediately.",
+      "key_numbers_or_timeframes": "Ovulation possible in 2 weeks; period typically returns in 4–6 weeks",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Avoid inserting anything in the vagina for 1–2 weeks",
+      "statement": "To lower infection risk while the cervix closes, ACOG generally advises avoiding vaginal sex, tampons, and douching for 1 to 2 weeks after a miscarriage (or until bleeding stops).",
+      "key_numbers_or_timeframes": "Avoid vaginal sex and tampons for 1–2 weeks to prevent infection",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Emotional grief is real—and support is available",
+      "statement": "Hormone shifts plus profound grief can trigger sadness, anger, guilt, or anxiety—even after an early loss. Free 24/7 US support is available via 1-833-TLC-MAMA (1-833-852-6262) and 988, alongside grief counselors and pregnancy loss support groups.",
+      "key_numbers_or_timeframes": "Grief is valid; free 24/7 support at 1-833-TLC-MAMA and 988",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "When it is safe to try again",
+      "statement": "After one uncomplicated early pregnancy loss, most people are physically able to try again once bleeding has stopped and they feel emotionally ready (your OB-GYN may suggest waiting for one normal period mainly to make dating easier). After 2 or more losses, ask about a recurrent loss workup.",
+      "key_numbers_or_timeframes": "Most can try again once healed and emotionally ready; ask about workup after 2+ losses",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Soaking through 2 or more maxi pads per hour for 2 consecutive hours, severe worsening belly pain, fever of 100.4°F+, chills, or foul-smelling discharge.",
+      "action": "Go to the emergency room or call your OB-GYN immediately.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Overwhelming grief, inability to function, or thoughts of self-harm.",
+      "action": "Call or text 988 or 1-833-TLC-MAMA (1-833-852-6262) right away.",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Do I need a follow-up blood hCG test or ultrasound to confirm all tissue has passed completely?",
+    "Because of my blood type, did I need a RhoGAM shot?",
+    "When is it physically safe for me to resume sex, exercise, and trying to conceive again?",
+    "Can you recommend a pregnancy-loss counselor or local support group?"
+  ]
+}

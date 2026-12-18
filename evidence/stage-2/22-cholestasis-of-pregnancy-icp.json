@@ -1,0 +1,113 @@
+{
+  "evidence_pack_id": "ep-s2-cholestasis-of-pregnancy-icp",
+  "stage": "stage-2",
+  "slug": "cholestasis-of-pregnancy-icp",
+  "title": "Intrahepatic Cholestasis of Pregnancy (ICP): Severe Itching and Testing",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Cholestasis",
+      "url": "https://medlineplus.gov/ency/article/000215.htm",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Pregnancy Complications",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/pregnancy-complications",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Health Problems in Pregnancy",
+      "url": "https://medlineplus.gov/healthproblemsinpregnancy.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What Intrahepatic Cholestasis of Pregnancy (ICP) is",
+      "statement": "Intrahepatic cholestasis of pregnancy (ICP) is a liver condition that temporarily slows bile flow in late pregnancy (most often in the third trimester), causing bile acids to build up in the bloodstream.",
+      "key_numbers_or_timeframes": "Liver bile-flow condition, usually appearing in the 3rd trimester",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Classic symptom: intense itching without a rash, especially palms and soles",
+      "statement": "The hallmark sign of ICP is intense itching—especially on the palms of the hands and soles of the feet—that often worsens at night and has no primary skin rash.",
+      "key_numbers_or_timeframes": "Severe itching on palms/soles (worse at night) without a rash",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Diagnosis requires simple blood tests",
+      "statement": "If you have unexplained severe itching, your OB-GYN orders blood tests for serum total bile acids and liver function enzymes. Because itching can start before lab values rise, repeat blood tests may be needed if symptoms persist.",
+      "key_numbers_or_timeframes": "Diagnosed via serum bile acid and liver function blood tests",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Why prompt diagnosis protects the baby",
+      "statement": "High bile acid levels increase the risk of preterm birth, meconium-stained fluid, and stillbirth in late pregnancy. Treatment typically includes a prescription medicine (ursodeoxycholic acid) to ease itching and lower bile acids, plus close fetal monitoring and planned early delivery (often at 36 to 39 weeks depending on bile acid levels).",
+      "key_numbers_or_timeframes": "Treated with ursodeoxycholic acid, close monitoring, and planned delivery",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Symptoms resolve after birth, but can recur in future pregnancies",
+      "statement": "ICP itching and liver labs typically return to normal within weeks after delivery, though the condition frequently recurs in future pregnancies.",
+      "key_numbers_or_timeframes": "Resolves after delivery; high chance of recurrence in future pregnancies",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Sudden, intense itching on your palms, soles, or whole body in the second or third trimester—especially at night.",
+      "action": "Call your OB-GYN promptly to request bile acid and liver blood tests; do not dismiss it as normal dry skin.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Yellowing of the skin or eyes (jaundice), dark urine, pale stools, or decreased baby movement.",
+      "action": "Seek urgent medical evaluation right away.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Can you order serum total bile acid and liver enzyme blood tests for my itching?",
+    "If my first test is normal but my itching continues, when should we repeat the blood test?",
+    "If ICP is confirmed, what is my bile acid level and what delivery week do you recommend?",
+    "What follow-up liver tests should I have after delivery to confirm everything returned to normal?"
+  ]
+}

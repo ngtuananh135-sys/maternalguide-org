@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s4-water-safety-and-swim-lessons-toddlers",
+  "stage": "stage-4",
+  "slug": "water-safety-and-swim-lessons-toddlers",
+  "title": "Water Safety, Life Jackets, and AAP Swim Lessons Starting at Age 1",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Swim Lessons: When to Start & What Parents Should Know",
+      "url": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Swim-Lessons.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Drowning Prevention",
+      "url": "https://www.cdc.gov/drowning/prevention/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Child Safety",
+      "url": "https://medlineplus.gov/childsafety.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Drowning is quick, silent, and a leading risk for ages 1–4",
+      "statement": "Drowning is the leading cause of injury death for US children ages 1 to 4, and it happens silently in seconds—not just in pools, but in bathtubs, buckets, ponds, and kiddie pools.",
+      "key_numbers_or_timeframes": "Leading injury risk for ages 1–4; happens silently in seconds",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "AAP swim lesson guidance: start as early as age 1",
+      "statement": "The AAP supports starting water-readiness and swim lessons for many children starting at age 1 (when developmentally ready) to reduce drowning risk—while emphasizing that NO swim lesson makes a toddler 'drown-proof.'",
+      "key_numbers_or_timeframes": "Swim lessons can start around age 1; never replaces supervision",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Layers of protection save lives",
+      "statement": "Never rely on a single safety measure. Combine 4-sided isolation pool fencing (at least 4 feet high with self-closing, self-latching gates), door alarms, constant 'touch supervision' (an adult in the water within arm's reach), and learning CPR.",
+      "key_numbers_or_timeframes": "4-sided fence + self-latching gate + touch supervision + CPR",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Use Coast Guard-approved life jackets—not inflatable arm floaties",
+      "statement": "Inflatable water wings ('floaties') and pool noodles are toys that can slip off or deflate—never rely on them for safety. Use US Coast Guard-approved life jackets around open water, boats, and docks.",
+      "key_numbers_or_timeframes": "Use US Coast Guard-approved life jackets; never rely on floaties",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Designate an undistracted 'Water Watcher'",
+      "statement": "At family gatherings near water, assign one specific adult at a time (in 15-minute shifts) whose ONLY job is watching children in the water with no phone, book, or alcohol.",
+      "key_numbers_or_timeframes": "Assign a phone-free designated Water Watcher in shifts",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A child is found unresponsive in water or has a near-drowning / submersion episode—even if they cough up water and seem fine afterward.",
+      "action": "Call 911 immediately, start CPR if not breathing, and have EVERY submersion evaluated in the ER.",
+      "source_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "Child develops persistent coughing, fast breathing, or extreme sleepiness hours after swallowing/inhaling pool water.",
+      "action": "Go to emergency care right away.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Is my toddler developmentally ready for parent-child water safety or swim lessons?",
+    "Where can we take an infant/child CPR certification course locally?",
+    "What ear-care tips help if my toddler starts weekly swim lessons?",
+    "What home pool or bathtub safety upgrades matter most for our child's age?"
+  ]
+}

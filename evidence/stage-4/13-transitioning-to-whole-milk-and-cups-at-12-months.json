@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s4-transitioning-to-whole-milk-and-cups-at-12-months",
+  "stage": "stage-4",
+  "slug": "transitioning-to-whole-milk-and-cups-at-12-months",
+  "title": "Switching to Whole Milk, Water Rules, and Dropping Bottles at 12 Months",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Cow's Milk and Milk Alternatives",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/cows-milk-and-milk-alternatives.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Feeding & Nutrition: Your One-Year-Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/Feeding-and-Nutrition-Your-One-Year-Old.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Iron for Infants and Toddlers",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "No cow's milk before 12 months; switch to plain whole milk at age 1",
+      "statement": "Never give regular cow's milk before 12 months of age, because it puts infants at risk of intestinal bleeding and kidney strain. At 12 months, transition from formula (or alongside continued breastfeeding) to plain pasteurized whole cow's milk.",
+      "key_numbers_or_timeframes": "No cow's milk <12m; start plain whole milk at 12 months",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Cap milk at 16 to 24 ounces per day (ages 1–2)",
+      "statement": "Drinking too much cow's milk fills up toddlers and blocks iron absorption, causing iron-deficiency anemia. Keep daily whole milk to about 16 ounces (maximum 24 oz) alongside water and solid meals.",
+      "key_numbers_or_timeframes": "Aim for ~16 oz/day (max 24 oz) of milk to prevent iron-deficiency anemia",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Plant-based milk rules: fortified unsweetened soy milk only",
+      "statement": "If your toddler has a dairy allergy or vegan diet, unsweetened fortified soy milk is the only plant milk nutritionally comparable in protein and calories to cow's milk—almond, oat, rice, and coconut milks are too low in protein and fat for toddlers.",
+      "key_numbers_or_timeframes": "Unsweetened fortified soy milk is the only nutritionally comparable plant alternative",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Water and juice rules",
+      "statement": "Start offering small sips of plain water (4–8 oz/day) at 6 months with solids; after 12 months, serve only water and plain milk. Avoid fruit juice under 12 months and limit to at most 4 oz of 100% juice (if any) for ages 1–3.",
+      "key_numbers_or_timeframes": "Plain water & milk only; avoid juice <12m, max 4 oz/day ages 1–3",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Transition off bottles between 12 and 18 months",
+      "statement": "Begin offering open or straw cups around 6 to 9 months and aim to phase out bottles completely between 12 and 18 months to protect baby teeth and healthy speech/jaw development.",
+      "key_numbers_or_timeframes": "Phase out bottles between 12 and 18 months",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Giving raw (unpasteurized) milk or homemade plant milks to a toddler.",
+      "action": "Use only pasteurized milk—raw milk carries serious risks of Listeria, E. coli, and Salmonella.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Toddler drinking 32+ ounces of milk daily and looking pale or tired.",
+      "action": "Tell your pediatrician to check for iron-deficiency anemia.",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Should my 12-month-old drink plain whole cow's milk or fortified soy milk based on their growth and allergies?",
+    "How many ounces of milk and water per day do you recommend for my toddler?",
+    "What is the gentlest way to drop the bedtime bottle without disrupting sleep?",
+    "At age 2, should we switch from whole milk to low-fat (1%) or fat-free milk?"
+  ]
+}

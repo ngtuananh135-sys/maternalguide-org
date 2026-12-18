@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s4-picky-eating-and-toddler-nutrition-1-to-3",
+  "stage": "stage-4",
+  "slug": "picky-eating-and-toddler-nutrition-1-to-3",
+  "title": "Toddler Nutrition (Ages 1–3), Portion Sizes, and Handling Picky Eating",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Feeding & Nutrition: Your One-Year-Old",
+      "url": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/Feeding-and-Nutrition-Your-One-Year-Old.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Cow's Milk and Milk Alternatives",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/cows-milk-and-milk-alternatives.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Positive Parenting Tips: Toddlers (1–2 Years)",
+      "url": "https://www.cdc.gov/child-development/positive-parenting-tips/toddlers-1-2-years.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Appetite naturally slows down after age 1",
+      "statement": "After rapid infant growth, toddlers grow much more slowly between ages 1 and 3—so it is completely normal for a toddler to eat a huge breakfast and barely touch dinner. Judge nutrition over a whole week, not a single meal.",
+      "key_numbers_or_timeframes": "Normal for appetite to fluctuate; judge intake over a week, not one meal",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Division of responsibility reduces mealtime battles",
+      "statement": "Parents decide WHAT foods are served, WHEN meals/snacks happen (3 meals + 2–3 planned snacks), and WHERE; toddlers decide WHETHER and HOW MUCH to eat. Avoid bribing, forcing bites, or becoming a short-order cook.",
+      "key_numbers_or_timeframes": "Parent chooses what/when/where; toddler chooses whether and how much",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Small toddler portion sizes",
+      "statement": "A typical toddler serving is tiny—about 1 tablespoon of each food per year of age (for example, 1–2 tablespoons of vegetables for a 1-to-2-year-old). Large plates can overwhelm picky eaters.",
+      "key_numbers_or_timeframes": "Rough guide: ~1 tablespoon per food per year of age",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Repeated no-pressure exposure builds acceptance",
+      "statement": "It often takes 10 to 15+ calm, no-pressure exposures to a new food before a toddler tastes or accepts it. Pair one 'safe' familiar food with 1–2 family foods on every plate.",
+      "key_numbers_or_timeframes": "10–15+ no-pressure exposures often needed for new foods",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Avoid grazing and excess milk/juice between meals",
+      "statement": "Constant snacking or sipping milk all day ruins mealtime appetite. Stick to scheduled sit-down meals and snacks, with plain water in between.",
+      "key_numbers_or_timeframes": "Structured meals/snacks + water between meals protects appetite",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Toddler drops across percentiles on their growth chart, refuses entire food groups (like all solids or all proteins), or gags/chokes on textures consistently.",
+      "action": "Talk to your pediatrician—feeding therapy or a pediatric dietitian can help early.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Extreme fatigue, paleness, or eating non-food items like dirt or ice.",
+      "action": "Ask your pediatrician to check iron levels.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Is my toddler's growth curve tracking steadily even though their daily appetite varies?",
+    "How much milk and how many snacks per day should we aim for so they come to dinner hungry?",
+    "Does my picky eater need a daily children's multivitamin or vitamin D supplement?",
+    "When is picky eating normal toddler behavior versus a sign to see a pediatric feeding therapist?"
+  ]
+}

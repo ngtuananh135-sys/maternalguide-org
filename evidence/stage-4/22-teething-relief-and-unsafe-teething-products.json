@@ -1,0 +1,106 @@
+{
+  "evidence_pack_id": "ep-s4-teething-relief-and-unsafe-teething-products",
+  "stage": "stage-4",
+  "slug": "teething-relief-and-unsafe-teething-products",
+  "title": "Safe Teething Relief and FDA Warnings on Gels & Amber Necklaces",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "title": "Safely Soothing Teething Pain and Sensory Needs in Babies and Older Children",
+      "url": "https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-and-sensory-needs-babies-and-older-children",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Fever and Your Baby / When to Call the Pediatrician",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "When baby teeth appear and normal teething signs",
+      "statement": "Most babies cut their first bottom front tooth between 6 and 10 months (sometimes as early as 4 months or as late as 12 months). Normal teething causes drooling, chewing on objects, mild gum soreness, and slight fussiness.",
+      "key_numbers_or_timeframes": "First tooth typically at 6–10 months; drooling, chewing, mild fussiness",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Safe, FDA- and AAP-approved teething relief",
+      "statement": "Gently massage your baby's gums with a clean finger, or offer a firm rubber teething ring or clean chilled (NOT rock-solid frozen) damp washcloth to chew on.",
+      "key_numbers_or_timeframes": "Clean finger massage, firm rubber teether, or chilled (not frozen) washcloth",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "FDA Warning: NEVER use benzocaine teething gels or homeopathic belladonna tablets",
+      "statement": "The FDA warns parents NEVER to use over-the-counter benzocaine numbing gels/liquids (such as Orajel or Anbesol) in children under age 2 due to a rare, life-threatening blood oxygen disorder (methemoglobinemia), and warns against homeopathic belladonna teething tablets.",
+      "key_numbers_or_timeframes": "NEVER use benzocaine gels (<2y) or homeopathic belladonna tablets (FDA)",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "FDA Warning: Avoid amber teething necklaces and beaded bracelets",
+      "statement": "The FDA strongly advises against teething jewelry (amber necklaces, silicone/wood beaded necklaces or bracelets) due to serious choking, strangulation, and mouth injury risks.",
+      "key_numbers_or_timeframes": "Avoid amber necklaces and teething jewelry (choking/strangulation risk)",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Teething does NOT cause high fever or diarrhea",
+      "statement": "Teething may cause a very slight temperature bump, but it does NOT cause a true fever of 100.4°F (38°C) or higher, vomiting, diarrhea, or severe rash—always check with your pediatrician for illness.",
+      "key_numbers_or_timeframes": "Teething does NOT cause fever >=100.4°F or diarrhea",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Baby was given a benzocaine teething gel and develops pale/gray/blue lips or nail beds, shortness of breath, rapid heartbeat, or extreme sleepiness.",
+      "action": "Call 911 immediately—these are emergency signs of methemoglobinemia.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Fever of 100.4°F or higher, diarrhea, or ear tugging blamed on teething.",
+      "action": "Call your pediatrician to check for an actual viral or ear infection.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "What safe teething toys or occasional weight-based acetaminophen/ibuprofen doses do you recommend for painful nights?",
+    "When should we start brushing with a rice-grain smear of fluoride toothpaste (as soon as the first tooth appears)?",
+    "Should we book our first pediatric dentist visit by age 1?",
+    "My baby still has no teeth at 12 to 15 months—is that still within normal range?"
+  ]
+}

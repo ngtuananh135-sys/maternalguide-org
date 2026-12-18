@@ -1,0 +1,122 @@
+{
+  "evidence_pack_id": "ep-s1-sti-testing-and-treatment-before-pregnancy",
+  "stage": "stage-1",
+  "slug": "sti-testing-and-treatment-before-pregnancy",
+  "title": "STI Screening and Treatment Before Pregnancy (CDC Guidelines)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Sexually Transmitted Infections (STIs)",
+      "url": "https://www.cdc.gov/sti/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Sexually Transmitted Infections",
+      "url": "https://medlineplus.gov/sexuallytransmittedinfections.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Preconception Health",
+      "url": "https://www.womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+      "published_or_updated": "2024-03-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why STI screening before conception protects fertility and baby",
+      "statement": "Many sexually transmitted infections (STIs)—including chlamydia, gonorrhea, syphilis, HIV, and hepatitis B or C—cause no noticeable symptoms, yet untreated infections can damage fallopian tubes, cause pelvic inflammatory disease (PID), or harm a newborn.",
+      "key_numbers_or_timeframes": "Many STIs have no symptoms; early treatment prevents PID and newborn harm",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Curable bacterial STIs are easy to treat before pregnancy",
+      "statement": "Chlamydia, gonorrhea, and syphilis are cured with antibiotics. Treating them (and treating your partner at the same time) before conception eliminates the risk of passing them during pregnancy or delivery.",
+      "key_numbers_or_timeframes": "Antibiotics cure chlamydia, gonorrhea, and syphilis; treat both partners",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Managing viral infections like HIV, Hepatitis B, and Herpes",
+      "statement": "Viral STIs cannot be cured, but early diagnosis allows effective prenatal management—such as antiretroviral therapy for HIV, hepatitis B vaccine/immune globulin for newborns, and antiviral suppression for genital herpes near delivery.",
+      "key_numbers_or_timeframes": "Viral STIs can be safely managed to protect the baby",
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Syphilis screening is critical in the US",
+      "statement": "Because congenital syphilis cases have risen sharply in the US, the CDC stresses timely blood testing before and during pregnancy so penicillin treatment can prevent stillbirth and serious infant complications.",
+      "key_numbers_or_timeframes": "Timely syphilis blood testing and treatment prevents congenital syphilis",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Both partners should be tested together",
+      "statement": "Testing and treating both partners—and retesting after treatment if advised—prevents reinfection while trying to conceive.",
+      "key_numbers_or_timeframes": "Test and treat both partners to prevent reinfection",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Unusual vaginal discharge, pelvic pain, burning with urination, genital sores, or a partner testing positive for an STI.",
+      "action": "Get tested and treated promptly before trying to conceive.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Known HIV or hepatitis B/C without an active prenatal care plan.",
+      "action": "Meet with your OB-GYN or infectious disease specialist before stopping contraception.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Which STI blood and urine/swab tests should my partner and I complete at our preconception visit?",
+    "If either of us tests positive, how long should we wait after finishing antibiotics before trying to conceive?",
+    "Should I be screened for hepatitis C and HIV as part of routine US preconception labs?",
+    "If I have a history of genital herpes, how will we prevent an outbreak around delivery?"
+  ]
+}

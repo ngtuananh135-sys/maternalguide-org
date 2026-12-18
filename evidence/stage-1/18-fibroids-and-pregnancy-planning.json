@@ -1,0 +1,120 @@
+{
+  "evidence_pack_id": "ep-s1-fibroids-and-pregnancy-planning",
+  "stage": "stage-1",
+  "slug": "fibroids-and-pregnancy-planning",
+  "title": "Uterine Fibroids Before Pregnancy: Risks and Treatment Options",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Uterine Fibroids",
+      "url": "https://www.acog.org/womens-health/faqs/uterine-fibroids",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Uterine Fibroids",
+      "url": "https://www.womenshealth.gov/a-z-topics/uterine-fibroids",
+      "published_or_updated": "2024-02-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Evaluating Infertility",
+      "url": "https://www.acog.org/womens-health/faqs/evaluating-infertility",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Most people with fibroids have healthy pregnancies",
+      "statement": "Uterine fibroids are common, noncancerous muscle growths in or on the uterus. Most small fibroids do not affect fertility or pregnancy, though size and exact location matter.",
+      "key_numbers_or_timeframes": "Noncancerous growths; size and location determine impact",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Location matters: submucosal fibroids affect implantation",
+      "statement": "Fibroids that bulge into the uterine cavity (submucosal fibroids) are the most likely to interfere with embryo implantation or increase miscarriage risk, while fibroids on the outer wall (subserosal) rarely affect fertility.",
+      "key_numbers_or_timeframes": "Submucosal (cavity-distorting) fibroids carry highest fertility impact",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Possible pregnancy complications with larger fibroids",
+      "statement": "Large or multiple fibroids can sometimes cause pelvic pain during pregnancy, breech baby position, preterm labor, or a higher chance of needing a cesarean birth.",
+      "key_numbers_or_timeframes": "Large fibroids can raise risk of pain, breech position, or C-section",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Preconception ultrasound and treatment choices",
+      "statement": "An OB-GYN can map fibroid size and location with pelvic ultrasound or saline sonogram. If treatment is needed before pregnancy, fertility-preserving surgery (myomectomy) is typically preferred over uterine artery embolization (UAE), which is usually not recommended if future pregnancy is planned.",
+      "key_numbers_or_timeframes": "Myomectomy preserves fertility; UAE generally avoided before pregnancy",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Healing time after myomectomy",
+      "statement": "If you undergo a myomectomy that cuts deeply into the uterine muscle, your surgeon may advise waiting 3 to 6 months before conceiving and may recommend a planned C-section for future deliveries.",
+      "key_numbers_or_timeframes": "Wait 3 to 6 months after uterine-wall myomectomy if advised",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Very heavy menstrual bleeding soaking pads every hour, severe anemia/fatigue, or rapidly growing pelvic pressure.",
+      "action": "See your OB-GYN before conceiving to evaluate fibroids and correct iron-deficiency anemia first.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Prior fibroid surgery without knowing whether the uterine cavity was entered.",
+      "action": "Request your operative report for your OB-GYN before delivery planning.",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Where are my fibroids located, and do any of them distort the inside cavity of my uterus?",
+    "Should we leave my fibroids alone and monitor them, or would removing them before pregnancy improve my odds?",
+    "Should I have my iron and hemoglobin checked if fibroids have been causing heavy periods?",
+    "If I have a myomectomy, how long should I wait to conceive and will I need a planned C-section?"
+  ]
+}

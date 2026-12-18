@@ -1,0 +1,108 @@
+{
+  "evidence_pack_id": "ep-s4-colic-reflux-spit-up-and-soothing-crying",
+  "stage": "stage-4",
+  "slug": "colic-reflux-spit-up-and-soothing-crying",
+  "title": "Infant Colic, Spit-Up vs. Reflux, and Safe Soothing (Never Shake)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Colic Relief Tips for Parents",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Colic.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Abusive Head Trauma (Shaken Baby Prevention)",
+      "url": "https://www.cdc.gov/child-abuse-neglect/about/about-abusive-head-trauma.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Fever and Your Baby / When to Call the Pediatrician",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Normal crying peaks around 6–8 weeks",
+      "statement": "All healthy babies cry more between 2 weeks and 3 to 4 months, peaking around 6 to 8 weeks. Colic is intense, unexplained crying—often in late afternoon or evening—for more than 3 hours a day, 3 days a week, in an otherwise healthy, growing baby.",
+      "key_numbers_or_timeframes": "Crying peaks ~6–8 weeks; colic usually resolves by 3–4 months",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Happy spitter vs. true GERD reflux",
+      "statement": "Most newborns spit up frequently because the muscle at the top of the stomach is still maturing. If your baby is gaining weight well and seems comfortable ('happy spitter'), no medicine is needed. True GERD causes poor weight gain, painful arching, or feeding refusal.",
+      "key_numbers_or_timeframes": "Happy spitters do not need medicine; call doctor if poor gain or pain",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Safe soothing steps",
+      "statement": "Check basics (hungry, wet diaper, too hot/cold), try swaddling (stop once baby tries to roll), white noise, gentle rocking, a pacifier, or a walk outside in a stroller.",
+      "key_numbers_or_timeframes": "Swaddle (until rolling), white noise, gentle motion, pacifier",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "NEVER shake a baby—it is always okay to put baby down safely",
+      "statement": "Shaking a baby—even for a few seconds out of frustration—causes permanent brain injury or death (Abusive Head Trauma / Shaken Baby Syndrome). If you feel overwhelmed by crying, place your baby safely on their back in an empty crib, walk to another room for 5–10 minutes to breathe, and call a helper.",
+      "key_numbers_or_timeframes": "Put baby safely in crib and step away if overwhelmed—NEVER shake",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Avoid unproven colic drops or honey",
+      "statement": "Never give honey to a baby under 12 months (botulism risk) and check with your pediatrician before giving herbal gripe waters or gas drops.",
+      "key_numbers_or_timeframes": "No honey under 12 months; verify drops with pediatrician",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Projectile (forceful across-the-room) vomiting, green/yellow bile or blood in spit-up, fever of 100.4°F+ under 3 months, or refusal to eat with fewer wet diapers.",
+      "action": "Contact your pediatrician immediately or go to emergency care.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "You or another caregiver feel close to losing control from nonstop crying.",
+      "action": "Place baby on their back in an empty crib, step away, and call a trusted friend, family member, or helpline right away.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Is my baby's crying pattern and spit-up normal for their age, or should we check for reflux or cow's milk protein allergy?",
+    "My baby is gaining weight well—do they need reflux medicine or just time to outgrow spitting up?",
+    "What safe soothing techniques or probiotic drops (if any) do you recommend for colic?",
+    "Who should we tell about the 'put baby safely in the crib and take a break' rule?"
+  ]
+}

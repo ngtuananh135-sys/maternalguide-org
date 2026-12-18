@@ -1,0 +1,108 @@
+{
+  "evidence_pack_id": "ep-s2-labor-induction-reasons-and-methods",
+  "stage": "stage-2",
+  "slug": "labor-induction-reasons-and-methods",
+  "title": "Labor Induction: Medical Reasons, 39-Week Timing, and Methods",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Labor Induction",
+      "url": "https://www.acog.org/womens-health/faqs/labor-induction",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Stages of Pregnancy",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/stages-pregnancy",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Pregnancy",
+      "url": "https://www.nichd.nih.gov/health/topics/pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What labor induction is",
+      "statement": "Labor induction uses medications or gentle mechanical methods to soften (ripen) the cervix and start uterine contractions before labor begins on its own.",
+      "key_numbers_or_timeframes": "Uses medicine or mechanical tools to start labor",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Common medical reasons for induction",
+      "statement": "Medical reasons include pregnancy going past 41 weeks, high blood pressure or preeclampsia, gestational or pre-existing diabetes, water breaking without contractions, low amniotic fluid, or fetal growth restriction.",
+      "key_numbers_or_timeframes": "Post-term (>41w), preeclampsia, diabetes, ruptured membranes, or growth concerns",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Elective induction at 39 weeks",
+      "statement": "ACOG states that non-medically indicated (elective) induction should never be done before 39 0/7 weeks. Based on clinical trial evidence, elective induction at 39 weeks for healthy first-time mothers may be offered as an option after shared discussion with your OB-GYN.",
+      "key_numbers_or_timeframes": "Never elective before 39 weeks; 39-week elective option discussed with OB-GYN",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "How induction works step by step",
+      "statement": "If the cervix is still firm and closed (low Bishop score), induction usually starts with cervical ripening—using prostaglandins (oral or vaginal) or a small balloon catheter (Foley bulb)—followed by IV oxytocin (Pitocin) and/or breaking the water (amniotomy) to build regular contractions.",
+      "key_numbers_or_timeframes": "Cervical ripening (prostaglandin/balloon) -> IV Pitocin / amniotomy",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Expect patience—induction can take 24 to 48 hours",
+      "statement": "Especially for first-time births starting with a closed cervix, an induction can safely take 1 to 2 days from start to active labor.",
+      "key_numbers_or_timeframes": "Can take 24 to 48 hours, especially for first-time births",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Severe constant belly pain, sudden vaginal bleeding, or feeling lightheaded during an induction.",
+      "action": "Alert your labor nurse or OB-GYN immediately.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "warning": "Water breaks at home before a scheduled induction.",
+      "action": "Call labor and delivery right away instead of waiting for your scheduled appointment.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "What is the specific medical reason—or 39-week option—for recommending an induction in my case?",
+    "What is my current cervical exam (Bishop score), and which ripening method do you plan to start with?",
+    "Can I walk around, eat light snacks, or use wireless monitoring during the early part of my induction?",
+    "How long can an induction safely take before you would recommend a C-section?"
+  ]
+}

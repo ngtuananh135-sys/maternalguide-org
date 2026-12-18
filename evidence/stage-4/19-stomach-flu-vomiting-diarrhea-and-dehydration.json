@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s4-stomach-flu-vomiting-diarrhea-and-dehydration",
+  "stage": "stage-4",
+  "slug": "stomach-flu-vomiting-diarrhea-and-dehydration",
+  "title": "Vomiting, Diarrhea, Oral Rehydration, and Dehydration Signs",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Treating Dehydration with Electrolyte Solution",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Treating-Dehydration-with-Electrolyte-Solution.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Dehydration",
+      "url": "https://medlineplus.gov/dehydration.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Fever and Your Baby / When to Call the Pediatrician",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why babies and toddlers dehydrate faster than adults",
+      "statement": "Viral stomach bugs (gastroenteritis) cause vomiting and watery diarrhea. Because infants and toddlers have small body fluid reserves, preventing dehydration is the top priority.",
+      "key_numbers_or_timeframes": "Preventing dehydration is the #1 priority during vomiting/diarrhea",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Small, frequent sips of Oral Rehydration Solution (ORS)",
+      "statement": "After vomiting, wait 15–20 minutes and offer tiny, frequent sips (1 teaspoon / 5 mL every 5 minutes using an oral syringe or spoon) of pediatric oral rehydration solution (like Pedialyte), breast milk, or formula—large gulps often trigger more vomiting.",
+      "key_numbers_or_timeframes": "Small frequent sips (5 mL every 5 min) of ORS, breast milk, or formula",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Avoid plain water (under 6m), soda, sports drinks, and anti-diarrheal meds",
+      "statement": "Plain water lacks electrolytes (and is unsafe for babies under 6 months); sugary juices and sodas worsen diarrhea. Never give adult anti-diarrheal medicines to children.",
+      "key_numbers_or_timeframes": "Use pediatric ORS—avoid soda, juice, and OTC anti-diarrheal drugs",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Return to a normal diet once vomiting stops",
+      "statement": "Once your child keeps fluids down for several hours, gradually resume normal age-appropriate foods (complex carbs, lean meats, yogurt, fruits, veggies)—a strict banana-rice-applesauce-toast (BRAT) diet is no longer required.",
+      "key_numbers_or_timeframes": "Resume regular nourishing foods once vomiting settles",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Exact signs of mild vs. moderate/severe dehydration",
+      "statement": "Count wet diapers! Warning signs include no wet diaper for 6–8 hours (or 4–6 hours in a young infant), crying with few or no tears, dry sticky mouth, sunken eyes or soft spot, and unusual sleepiness or irritability.",
+      "key_numbers_or_timeframes": "No wet diaper for 6–8 hours, dry mouth, no tears, sunken eyes = dehydration",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "No wet diaper for 6–8+ hours, extreme drowsiness/hard to wake, sunken eyes, rapid breathing, green/yellow bile or blood in vomit, or bloody diarrhea.",
+      "action": "Seek immediate urgent or emergency medical care.",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "warning": "A baby under 3 months has repeated forceful vomiting or fever of 100.4°F+.",
+      "action": "Call your pediatrician or go to the ER right away.",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "How many milliliters of oral rehydration solution per hour should we aim for at my child's weight?",
+    "Should I continue breastfeeding or regular formula alongside electrolyte solution?",
+    "When would you prescribe a single dose of pediatric anti-nausea medicine (ondansetron)?",
+    "How many hours without a wet diaper means we need to go to pediatric urgent care or the ER?"
+  ]
+}

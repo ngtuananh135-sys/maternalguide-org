@@ -1,0 +1,111 @@
+{
+  "evidence_pack_id": "ep-s2-preterm-labor-and-cervical-insufficiency",
+  "stage": "stage-2",
+  "slug": "preterm-labor-and-cervical-insufficiency",
+  "title": "Preterm Labor Signs, Risk Factors, and Prevention Before 37 Weeks",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Preterm Labor and Birth",
+      "url": "https://www.acog.org/womens-health/faqs/preterm-labor-and-birth",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Preterm Birth",
+      "url": "https://www.cdc.gov/maternal-infant-health/preterm-birth/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Preterm Labor and Birth",
+      "url": "https://www.nichd.nih.gov/health/topics/preterm",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Definition of preterm labor and preterm birth",
+      "statement": "Preterm birth is birth before 37 completed weeks of pregnancy, affecting roughly 1 in 10 babies in the US. Preterm labor means regular contractions cause the cervix to open (dilate) or thin (efface) before 37 weeks.",
+      "key_numbers_or_timeframes": "Before 37 weeks; affects roughly 1 in 10 US births",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Key warning signs of preterm labor",
+      "statement": "Warning signs include regular or frequent contractions (tightening in your belly), dull low backache, pelvic pressure (feeling like the baby is pushing down), menstrual-like cramps, or a change in vaginal discharge (watery, mucus, or bloody).",
+      "key_numbers_or_timeframes": "Regular contractions, pelvic pressure, low backache, fluid/bloody discharge before 37w",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Major risk factors",
+      "statement": "Risk factors include a previous preterm birth, carrying twins or multiples, a short cervix or cervical insufficiency, certain infections, smoking, and short spacing between pregnancies.",
+      "key_numbers_or_timeframes": "Prior preterm birth, multiples, and short cervix are top risk factors",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Preventive options for high-risk patients",
+      "statement": "If you have a short cervix or prior preterm birth, your OB-GYN may monitor cervical length by ultrasound and discuss vaginal progesterone or a cervical stitch (cerclage) to help keep the cervix closed.",
+      "key_numbers_or_timeframes": "Cervical length scans, vaginal progesterone, or cerclage when indicated",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Hospital treatments if preterm labor starts early",
+      "statement": "If preterm labor is caught early, hospital care may include antenatal corticosteroids (to mature the baby's lungs), magnesium sulfate (to protect premature babies' brains before 32 weeks), and short-term medicines to slow contractions.",
+      "key_numbers_or_timeframes": "Antenatal steroids for baby's lungs and magnesium sulfate before 32w",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "More than 4 to 6 contractions in an hour, leaking fluid, vaginal bleeding, or strong pelvic pressure before 37 weeks.",
+      "action": "Call your OB-GYN or go to labor and delivery right away—do not wait to see if it stops overnight.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "warning": "History of painless second-trimester pregnancy loss or prior cervical surgery (LEEP/cone biopsy).",
+      "action": "Tell your OB-GYN at your first visit to plan early cervical monitoring.",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Do I have any risk factors for preterm birth that mean we should check my cervical length on ultrasound?",
+    "How can I tell the difference between normal Braxton Hicks tightening and preterm contractions?",
+    "If I think I am having preterm contractions, should I call your office first or go straight to labor and delivery?",
+    "What preventive treatments (like vaginal progesterone or cerclage) apply if I had a prior preterm birth?"
+  ]
+}

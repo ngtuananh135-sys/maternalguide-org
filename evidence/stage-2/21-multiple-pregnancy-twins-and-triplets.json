@@ -1,0 +1,110 @@
+{
+  "evidence_pack_id": "ep-s2-multiple-pregnancy-twins-and-triplets",
+  "stage": "stage-2",
+  "slug": "multiple-pregnancy-twins-and-triplets",
+  "title": "Twin and Multiple Pregnancy: Extra Prenatal Visits and Risks",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Multiple Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/multiple-pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Pregnancy Complications",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/pregnancy-complications",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "NICHD (National Institutes of Health)",
+      "title": "Pregnancy",
+      "url": "https://www.nichd.nih.gov/health/topics/pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why knowing chorionicity (placentas) early is crucial",
+      "statement": "An early first-trimester ultrasound checks whether twins share a placenta (monochorionic) or each have their own placenta (dichorionic). Twins sharing a placenta need closer ultrasound monitoring for conditions like twin-to-twin transfusion syndrome (TTTS).",
+      "key_numbers_or_timeframes": "Early scan checks 1 vs. 2 placentas; shared placenta needs closer scans",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "More frequent prenatal visits and growth ultrasounds",
+      "statement": "Multiple pregnancies require more frequent OB-GYN visits, regular growth ultrasounds (often every 2 to 4 weeks depending on placenta type), and sometimes co-management with an MFM specialist.",
+      "key_numbers_or_timeframes": "Extra visits and serial growth ultrasounds every 2–4 weeks",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Higher risk of preterm birth, preeclampsia, and GDM",
+      "statement": "Carrying twins or triplets raises the risk of preterm birth (over half of twins are born before 37 weeks), gestational diabetes, anemia, and preeclampsia. ACOG/USPSTF recommend discussing daily low-dose aspirin (81 mg) after 12 weeks for multifetal pregnancies to help prevent preeclampsia.",
+      "key_numbers_or_timeframes": "Higher preterm/preeclampsia/GDM risk; discuss 81 mg aspirin after 12w",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Higher nutrition and weight gain targets",
+      "statement": "People carrying twins need extra calories, protein, iron, and folic acid, and higher total weight gain (37–54 lbs for normal starting BMI).",
+      "key_numbers_or_timeframes": "Higher calorie, iron, and weight gain targets (37–54 lb if normal BMI)",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Delivery timing and vaginal vs. C-section options",
+      "statement": "Uncomplicated dichorionic twins are often delivered around 38 weeks, while monochorionic twins are often delivered earlier (around 34 to 37 weeks). Vaginal birth may be an option if the first twin is head-down, though C-sections are more common with multiples.",
+      "key_numbers_or_timeframes": "Delivery often planned at 34–38 weeks depending on placenta type",
+      "source_ids": [
+        "S1"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Regular contractions, pelvic pressure, fluid leaking, or bleeding before 37 weeks.",
+      "action": "Contact your OB-GYN or go to labor and delivery right away.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Severe headache, vision changes, upper right belly pain, or sudden swelling.",
+      "action": "Seek urgent evaluation for preeclampsia.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Do my twins share a placenta or amniotic sac, and how often will we do growth ultrasounds?",
+    "Should I start daily low-dose aspirin (81 mg) after 12 weeks to lower my preeclampsia risk?",
+    "Will I also see a Maternal-Fetal Medicine (MFM) specialist, and what NICU level does my hospital have?",
+    "At what week do you typically plan delivery for my type of twin pregnancy, and is vaginal birth an option if Twin A is head-down?"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "evidence_pack_id": "ep-s3-postpartum-thyroiditis-and-fatigue",
+  "stage": "stage-3",
+  "slug": "postpartum-thyroiditis-and-fatigue",
+  "title": "Postpartum Thyroiditis vs. Normal Newborn Exhaustion",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Thyroid Disease",
+      "url": "https://www.womenshealth.gov/a-z-topics/thyroid-disease",
+      "published_or_updated": "2024-02-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Postpartum Thyroiditis / Thyroiditis",
+      "url": "https://medlineplus.gov/ency/article/000246.htm",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Postpartum Care",
+      "url": "https://medlineplus.gov/postpartumcare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What postpartum thyroiditis is",
+      "statement": "Postpartum thyroiditis is temporary inflammation of the thyroid gland that affects roughly 5% to 10% of women within the first year after giving birth—and is often mistaken for ordinary new-parent exhaustion or postpartum depression.",
+      "key_numbers_or_timeframes": "Affects ~5–10% of women within the first year after birth",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Two classic phases: overactive then underactive",
+      "statement": "It often begins with a brief overactive phase (hyperthyroidism, around 1–4 months postpartum: racing heart, jitteriness, heat intolerance, rapid weight loss) followed by an underactive phase (hypothyroidism, around 4–8 months: deep fatigue, depression, cold intolerance, dry skin, low milk supply).",
+      "key_numbers_or_timeframes": "Hyperthyroid phase ~1–4m -> Hypothyroid phase ~4–8m",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Simple blood test tells it apart from normal fatigue",
+      "statement": "A straightforward blood test (TSH and free T4) can quickly check whether extreme fatigue, anxiety, or mood changes are driven by your thyroid.",
+      "key_numbers_or_timeframes": "Diagnosed via simple TSH and free T4 blood tests",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Most cases recover within 12 to 18 months",
+      "statement": "In most women, thyroid function returns to normal within 12 to 18 months, though about 20% to 30% develop lasting hypothyroidism requiring daily levothyroxine.",
+      "key_numbers_or_timeframes": "Most recover in 12–18 months; ~20–30% need ongoing thyroid replacement",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Higher risk if you have type 1 diabetes or prior thyroid antibodies",
+      "statement": "People with type 1 diabetes, prior thyroid disease, or thyroid peroxidase (TPO) antibodies have a higher chance of postpartum thyroiditis and benefit from proactive postpartum TSH checks.",
+      "key_numbers_or_timeframes": "Higher risk with type 1 diabetes or prior thyroid conditions",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Resting heart rate persistently fast/pounding, chest pain, severe tremors, or extreme shortness of breath.",
+      "action": "Seek prompt medical evaluation.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Crushing exhaustion, brain fog, or depressive mood that does not improve with rest.",
+      "action": "Ask your OB-GYN or primary care doctor for a thyroid blood panel (TSH) alongside a mood screening.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Could my severe fatigue, racing heart, or mood shifts be postpartum thyroiditis—can we check a TSH blood test?",
+    "Since I took thyroid medicine during pregnancy, when should I step back to my pre-pregnancy dose and recheck labs?",
+    "If I have postpartum thyroiditis, will I need medicine or just repeat blood tests every 4 to 8 weeks?",
+    "Can low thyroid levels affect my breast milk supply?"
+  ]
+}

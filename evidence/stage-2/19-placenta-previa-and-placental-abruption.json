@@ -1,0 +1,121 @@
+{
+  "evidence_pack_id": "ep-s2-placenta-previa-and-placental-abruption",
+  "stage": "stage-2",
+  "slug": "placenta-previa-and-placental-abruption",
+  "title": "Placenta Previa, Low-Lying Placenta, and Placental Abruption",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Bleeding During Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/bleeding-during-pregnancy",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Pregnancy Complications",
+      "url": "https://www.womenshealth.gov/pregnancy/youre-pregnant-now-what/pregnancy-complications",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Health Problems in Pregnancy",
+      "url": "https://medlineplus.gov/healthproblemsinpregnancy.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Ultrasound Exams",
+      "url": "https://www.acog.org/womens-health/faqs/ultrasound-exams",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "What placenta previa is",
+      "statement": "Placenta previa occurs when the placenta partially or completely covers the cervix (the opening of the uterus). It is typically spotted on the 18-to-22-week anatomy ultrasound.",
+      "key_numbers_or_timeframes": "Placenta covers cervix; spotted on 18–22 week anatomy scan",
+      "source_ids": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Most early low-lying placentas move up on their own",
+      "statement": "Many placentas that look low-lying at 20 weeks appear to move away from the cervix as the uterus grows, so providers repeat an ultrasound around 32 weeks to check. If placenta previa persists into late pregnancy, a planned C-section is required for safety.",
+      "key_numbers_or_timeframes": "Repeat scan around 32 weeks; persistent previa requires planned C-section",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Pelvic rest precautions for placenta previa",
+      "statement": "If you have placenta previa after 20 weeks, your OB-GYN will typically advise pelvic rest—avoiding vaginal sex, tampons, and strenuous exercise—to reduce the risk of painless bright red bleeding.",
+      "key_numbers_or_timeframes": "Pelvic rest (no vaginal sex or strenuous exercise) if previa persists",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "What placental abruption is",
+      "statement": "Placental abruption is a serious emergency where the placenta separates partly or completely from the uterine wall before birth. It often causes sudden abdominal pain, a hard/tender uterus, back pain, and vaginal bleeding (though bleeding can sometimes stay hidden inside).",
+      "key_numbers_or_timeframes": "Emergency separation of placenta before birth; painful bleeding or hard belly",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Risk factors for abruption",
+      "statement": "Risk factors for placental abruption include high blood pressure or preeclampsia, smoking, abdominal trauma (like a car crash or fall), prior abruption, and cocaine use.",
+      "key_numbers_or_timeframes": "High blood pressure, smoking, and abdominal trauma raise abruption risk",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Bright red vaginal bleeding in the second or third trimester—whether painless (possible previa) or painful (possible abruption).",
+      "action": "Call 911 or go to labor and delivery immediately.",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "warning": "Sudden constant belly or back pain, a rock-hard uterus, frequent contractions, or decreased baby movement after a fall or car accident.",
+      "action": "Go to emergency care / labor and delivery right away.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "On my anatomy ultrasound, how far is my placenta from my cervix, and when will we repeat a scan to see if it moved?",
+    "Do I need pelvic rest or any travel/exercise restrictions right now?",
+    "If my placenta previa does not resolve, at what week would we plan a C-section?",
+    "If I have any bleeding, should I go straight to labor and delivery instead of waiting for a callback?"
+  ]
+}

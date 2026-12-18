@@ -1,0 +1,109 @@
+{
+  "evidence_pack_id": "ep-s4-vision-and-hearing-checks-0-to-3",
+  "stage": "stage-4",
+  "slug": "vision-and-hearing-checks-0-to-3",
+  "title": "Baby Vision Milestones, Amblyopia Checks, and Toddler Hearing Screening",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Well-Child Care: A Check-Up for Success",
+      "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Vision Impairment and Blindness",
+      "url": "https://medlineplus.gov/visionimpairmentandblindness.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Hearing Disorders and Deafness",
+      "url": "https://medlineplus.gov/hearingdisordersanddeafness.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Routine vision screening starts at birth and continues at every well-child visit",
+      "statement": "Pediatricians check eye alignment, red reflex (ruling out cataracts/retinal issues), and visual tracking from newborn visits onward, and often perform automated photo-screening starting around age 1 to 3 to catch lazy eye (amblyopia) early.",
+      "key_numbers_or_timeframes": "Red reflex & alignment from birth; photo-screening often ages 1–3",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Early eye tracking and alignment milestones",
+      "statement": "Newborns focus best 8 to 12 inches away (the distance to a parent's face). Brief occasional eye crossing can be normal in the first 2 to 3 months, but persistent eye turning/crossing after 4 months needs a pediatric eye specialist check.",
+      "key_numbers_or_timeframes": "Focuses 8–12 in at birth; persistent eye crossing after 4m needs evaluation",
+      "source_ids": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Early amblyopia treatment works best in toddlerhood",
+      "statement": "Catching amblyopia ('lazy eye'), severe astigmatism, or strabismus (crossed eyes) before age 3 to 5 allows simple glasses or patching to protect lifelong vision.",
+      "key_numbers_or_timeframes": "Early glasses or patching in toddlerhood protects lifelong vision",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Hearing checks beyond the newborn hospital screen",
+      "statement": "Even if a baby passed their newborn hearing screen, fluid from repeat ear infections or progressive hearing loss can develop later. Pediatricians monitor speech and response to sound at every visit and refer for formal audiology testing whenever there is any speech delay or concern.",
+      "key_numbers_or_timeframes": "Monitor sound response & speech at every visit; audiology test for any speech delay",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Protect little ears from loud noise",
+      "statement": "Keep white-noise sound machines across the room (at least 7 feet away) on a low, gentle volume—never right next to the crib—and use infant ear protection at loud concerts or fireworks.",
+      "key_numbers_or_timeframes": "Place sound machines far from crib on low volume; protect ears at loud events",
+      "source_ids": [
+        "S3"
+      ]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A white or cloudy reflection in a baby's pupil in flash photos, pupils of unequal size, persistent eye crossing after 4 months, or constant eye jiggling (nystagmus).",
+      "action": "Contact your pediatrician promptly for an urgent pediatric ophthalmology referral.",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "warning": "Baby does not startle at loud noises, does not turn toward voices by 6 months, or has delayed babbling/words.",
+      "action": "Request a formal pediatric audiology hearing test right away.",
+      "source_ids": [
+        "S1",
+        "S3"
+      ]
+    }
+  ],
+  "provider_questions": [
+    "Did my child's eye alignment and red reflex look normal today, and when do you do automated vision photo-screening?",
+    "Should we see a pediatric ophthalmologist if one eye occasionally drifts inward or outward?",
+    "Because my toddler had several ear infections, should we check their hearing with an audiologist?",
+    "Is our nursery white-noise machine at a safe volume and distance?"
+  ]
+}

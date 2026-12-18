@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import StageHero from '../../components/StageHero.astro';
-import GuideCard from '../../components/GuideCard.astro';
+import StageGuideLibrary from '../../components/StageGuideLibrary.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
 
@@ -14,8 +14,7 @@ const order = [
   'third-trimester-weeks-28-to-40',
   'pregnancy-red-flags-and-workplace-rights',
 ];
-const guides = (await getCollection('guides', (e) => e.data.stage === 'stage-2'))
-  .sort((a, b) => order.indexOf(a.data.slug) - order.indexOf(b.data.slug));
+const guides = await getCollection('guides', (e) => e.data.stage === 'stage-2');
 
 const title = 'Stage 2: Pregnancy (Trimester & Week-by-Week US Guide)';
 const description = 'Week-by-week and trimester-by-trimester US prenatal care: visit schedules, screenings, anatomy scan, glucose test, Tdap & RSV vaccines, urgent warning signs, and newborn enrollment rules.';
@@ -48,6 +47,5 @@ const jsonLd = [{
     </div>
   </section>
 
-  <h2 class="mt-10 font-serif text-2xl font-bold text-slate-900 dark:text-slate-50">Pregnancy Guides (Trimester &amp; Essentials)</h2>
-  <ul class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{guides.map((g) => <GuideCard entry={g} />)}</ul>
+  <StageGuideLibrary heading="Pregnancy Guides (Trimester & Essentials)" guides={guides} order={order} />
 </BaseLayout>
