@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="0–36 Months: Developmental Roadmap & AAP Screening Checkpoints">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="0–36 Months: Developmental Roadmap &amp; AAP Screening Checkpoints">
 
   <defs>
     <style>
@@ -24,7 +24,7 @@
   <rect class="bg" width="800" height="360" rx="14"/>
   <rect class="hdr" x="0" y="0" width="800" height="64" rx="14"/>
   <rect class="hdr" x="0" y="40" width="800" height="24"/>
-  <text class="hdr-txt" x="28" y="32">0–36 Months: Developmental Roadmap & AAP Screening Checkpoints</text>
+  <text class="hdr-txt" x="28" y="32">0–36 Months: Developmental Roadmap &amp; AAP Screening Checkpoints</text>
   <text class="sub-txt" x="28" y="51">Key CDC milestones and routine formal screenings from birth to age 3</text>
 
   <rect class="card" x="24" y="84" width="178" height="228" rx="10"/>

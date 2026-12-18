@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Safe Drinks & Foods Timeline (Birth to Age 3)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Safe Drinks &amp; Foods Timeline (Birth to Age 3)">
 
   <defs>
     <style>
@@ -24,8 +24,8 @@
   <rect class="bg" width="800" height="360" rx="14"/>
   <rect class="hdr" x="0" y="0" width="800" height="64" rx="14"/>
   <rect class="hdr" x="0" y="40" width="800" height="24"/>
-  <text class="hdr-txt" x="28" y="32">Safe Drinks & Foods Timeline (Birth to Age 3)</text>
-  <text class="sub-txt" x="28" y="51">CDC & AAP rules on breast milk, formula, water, whole milk, honey & added sugar</text>
+  <text class="hdr-txt" x="28" y="32">Safe Drinks &amp; Foods Timeline (Birth to Age 3)</text>
+  <text class="sub-txt" x="28" y="51">CDC &amp; AAP rules on breast milk, formula, water, whole milk, honey &amp; added sugar</text>
 
   <rect class="card" x="24" y="84" width="240" height="236" rx="10"/>
   <rect x="24" y="84" width="240" height="32" rx="10" fill="#0284c7"/>

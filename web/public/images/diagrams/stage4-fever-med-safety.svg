@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Baby & Toddler Fever Medicine Safety Card (0–3 Years)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Baby &amp; Toddler Fever Medicine Safety Card (0–3 Years)">
 
   <defs>
     <style>
@@ -24,8 +24,8 @@
   <rect class="bg" width="800" height="360" rx="14"/>
   <rect class="hdr" x="0" y="0" width="800" height="64" rx="14"/>
   <rect class="hdr" x="0" y="40" width="800" height="24"/>
-  <text class="hdr-txt" x="28" y="32">Baby & Toddler Fever Medicine Safety Card (0–3 Years)</text>
-  <text class="sub-txt" x="28" y="51">AAP & FDA rules for Acetaminophen, Ibuprofen, and OTC Cold Medicines</text>
+  <text class="hdr-txt" x="28" y="32">Baby &amp; Toddler Fever Medicine Safety Card (0–3 Years)</text>
+  <text class="sub-txt" x="28" y="51">AAP &amp; FDA rules for Acetaminophen, Ibuprofen, and OTC Cold Medicines</text>
 
   <rect class="ok" x="24" y="84" width="366" height="150" rx="10"/>
   <text class="ok-t" x="42" y="112">ACETAMINOPHEN (Tylenol)</text>
