@@ -19,3 +19,12 @@ validators/.link-cache.json
 # Social media production kits (local images/videos)
 social-kits/
 
+# Local SEO snapshots and private exports
+tools/seo/seo_history.db
+inbox/gsc/*.[cC][sS][vV]
+
+# YouTube Data API v3 OAuth credentials & upload state
+tools/youtube/client_secret*.json
+tools/youtube/token*.json
+tools/youtube/upload_state.json
+

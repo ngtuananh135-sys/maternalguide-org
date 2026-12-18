@@ -32,6 +32,7 @@ const jsonLd = [
     headline: fm.title,
     description: fm.description,
     inLanguage: 'en-US',
+    dateModified: fm.last_verified,
     lastReviewed: fm.last_verified,
     medicalAudience: { '@type': 'MedicalAudience', audienceType: 'Patient', geographicArea: { '@type': 'Country', name: 'United States' } },
     isAccessibleForFree: true,

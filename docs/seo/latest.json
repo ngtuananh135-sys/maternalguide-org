@@ -1,0 +1,1419 @@
+{
+  "timestamp": "2026-12-18T14:02:03.358918+00:00",
+  "counts": {
+    "html": 171,
+    "guides": 146,
+    "mdx": 146,
+    "gsc_rows": 0
+  },
+  "modules": {
+    "technical": {
+      "errors": [],
+      "warnings": [],
+      "status": "PASS"
+    },
+    "schema": {
+      "errors": [],
+      "warnings": [],
+      "status": "PASS",
+      "blocks": 315
+    },
+    "onpage": {
+      "errors": [],
+      "warnings": [
+        "/404.html description length 50",
+        "/hubs/medication-and-food-safety/ title length 73",
+        "/ title length 17",
+        "/stage-1-before-pregnancy/age-35-and-older-pregnancy-planning/ title length 83",
+        "/stage-1-before-pregnancy/autoimmune-conditions-before-pregnancy/ title length 78",
+        "/stage-1-before-pregnancy/choosing-an-obgyn-or-midwife-us/ title length 81",
+        "/stage-1-before-pregnancy/chronic-conditions-before-pregnancy/ title length 71",
+        "/stage-1-before-pregnancy/dental-and-gum-health-before-pregnancy/ title length 87",
+        "/stage-1-before-pregnancy/endometriosis-and-fertility/ title length 88",
+        "/stage-1-before-pregnancy/fertility-and-when-to-seek-help/ title length 86",
+        "/stage-1-before-pregnancy/fibroids-and-pregnancy-planning/ title length 82",
+        "/stage-1-before-pregnancy/financial-and-leave-planning/ title length 81",
+        "/stage-1-before-pregnancy/folic-acid-and-neural-tube-defects/ title length 86",
+        "/stage-1-before-pregnancy/genetic-carrier-screening/ title length 97",
+        "/stage-1-before-pregnancy/healthy-weight-and-bmi-before-pregnancy/ title length 77",
+        "/stage-1-before-pregnancy/high-risk-pregnancy-mfm-preconception/ title length 91",
+        "/stage-1-before-pregnancy/ivf-iui-and-fertility-treatments-overview/ title length 86",
+        "/stage-1-before-pregnancy/lifestyle-and-workplace-hazards/ title length 86",
+        "/stage-1-before-pregnancy/male-fertility-and-partner-health/ title length 81",
+        "/stage-1-before-pregnancy/medicaid-and-chip-eligibility-before-pregnancy/ title length 98",
+        "/stage-1-before-pregnancy/nutrition-and-medications/ title length 92",
+        "/stage-1-before-pregnancy/ovulation-tracking-and-fertile-window/ title length 79",
+        "/stage-1-before-pregnancy/pcos-and-getting-pregnant/ title length 77",
+        "/stage-1-before-pregnancy/preconception-checkup/ title length 88",
+        "/stage-1-before-pregnancy/seizure-disorders-and-epilepsy-before-pregnancy/ title length 80",
+        "/stage-1-before-pregnancy/short-term-disability-and-paid-family-leave-us/ title length 96",
+        "/stage-1-before-pregnancy/sti-testing-and-treatment-before-pregnancy/ title length 76",
+        "/stage-1-before-pregnancy/stopping-birth-control-to-conceive/ title length 84",
+        "/stage-1-before-pregnancy/thyroid-health-before-pregnancy/ title length 87",
+        "/stage-1-before-pregnancy/travel-zika-and-infections-before-pregnancy/ title length 99",
+        "/stage-1-before-pregnancy/us-maternity-insurance/ title length 91",
+        "/stage-1-before-pregnancy/vaccines-before-pregnancy/ title length 76",
+        "/stage-2-pregnancy/anemia-and-iron-deficiency-in-pregnancy/ title length 89",
+        "/stage-2-pregnancy/blood-clots-dvt-and-pe-in-pregnancy-and-postpartum/ title length 92",
+        "/stage-2-pregnancy/breech-baby-and-ecv-options/ title length 75",
+        "/stage-2-pregnancy/cholestasis-of-pregnancy-icp/ title length 90",
+        "/stage-2-pregnancy/exercise-and-physical-activity-in-pregnancy/ title length 85",
+        "/stage-2-pregnancy/first-trimester-weeks-1-to-13/ title length 92",
+        "/stage-2-pregnancy/food-fish-and-medication-safety/ title length 78",
+        "/stage-2-pregnancy/gestational-diabetes-and-preeclampsia/ title length 86",
+        "/stage-2-pregnancy/heartburn-constipation-and-hemorrhoids-pregnancy/ title length 86",
+        "/stage-2-pregnancy/ title length 74",
+        "/stage-2-pregnancy/ description length 187",
+        "/stage-2-pregnancy/kick-counts-and-fetal-movement/ title length 93",
+        "/stage-2-pregnancy/labor-delivery-and-birth-options/ title length 81",
+        "/stage-2-pregnancy/labor-induction-reasons-and-methods/ title length 81",
+        "/stage-2-pregnancy/morning-sickness-and-hyperemesis-gravidarum/ title length 90",
+        "/stage-2-pregnancy/multiple-pregnancy-twins-and-triplets/ title length 89",
+        "/stage-2-pregnancy/placenta-previa-and-placental-abruption/ title length 85",
+        "/stage-2-pregnancy/pregnancy-loss-and-ectopic-pregnancy/ title length 84",
+        "/stage-2-pregnancy/pregnancy-red-flags-and-workplace-rights/ title length 96",
+        "/stage-2-pregnancy/pregnancy-weight-gain-guidelines/ title length 81",
+        "/stage-2-pregnancy/prenatal-genetic-testing/ title length 84",
+        "/stage-2-pregnancy/prenatal-visit-schedule/ title length 78",
+        "/stage-2-pregnancy/preterm-labor-and-cervical-insufficiency/ title length 98",
+        "/stage-2-pregnancy/rh-factor-and-rhogam-in-pregnancy/ title length 76",
+        "/stage-2-pregnancy/second-trimester-weeks-14-to-27/ title length 99",
+        "/stage-2-pregnancy/sleep-positions-and-insomnia-in-pregnancy/ title length 82",
+        "/stage-2-pregnancy/tdap-flu-rsv-covid-vaccines-in-pregnancy/ title length 83",
+        "/stage-2-pregnancy/third-trimester-weeks-28-to-40/ title length 97",
+        "/stage-2-pregnancy/travel-flying-and-seatbelt-safety-pregnancy/ title length 76",
+        "/stage-2-pregnancy/ultrasounds-in-pregnancy-what-to-expect/ title length 89",
+        "/stage-2-pregnancy/utis-yeast-and-bv-infections-in-pregnancy/ title length 89",
+        "/stage-2-pregnancy/workplace-accommodations-pwfa-and-fmla/ title length 82",
+        "/stage-3-postpartum/alcohol-caffeine-and-diet-while-breastfeeding/ title length 78",
+        "/stage-3-postpartum/breast-pumps-and-lactation-coverage-under-aca/ title length 76",
+        "/stage-3-postpartum/breastfeeding-and-lactation-rights/ title length 94",
+        "/stage-3-postpartum/breastfeeding-latch-milk-supply-and-cluster-feeding/ title length 80",
+        "/stage-3-postpartum/c-section-and-vaginal-recovery/ title length 94",
+        "/stage-3-postpartum/diastasis-recti-and-pelvic-floor-recovery/ title length 91",
+        "/stage-3-postpartum/formula-feeding-and-safe-preparation/ title length 90",
+        "/stage-3-postpartum/gestational-diabetes-postpartum-glucose-test/ title length 89",
+        "/stage-3-postpartum/ description length 171",
+        "/stage-3-postpartum/mastitis-engorgement-and-clogged-ducts/ title length 87",
+        "/stage-3-postpartum/medications-while-breastfeeding/ title length 89",
+        "/stage-3-postpartum/newborn-jaundice-weight-loss-and-diaper-counts/ title length 87",
+        "/stage-3-postpartum/newborn-paperwork-insurance-30-days/ title length 91",
+        "/stage-3-postpartum/newborn-screening-blood-spot-and-hearing-test/ title length 85",
+        "/stage-3-postpartum/partner-support-sleep-shifts-and-visitor-safety/ title length 96",
+        "/stage-3-postpartum/perineal-tears-episiotomy-and-healing/ title length 79",
+        "/stage-3-postpartum/postpartum-anxiety-ocd-and-psychosis/ title length 84",
+        "/stage-3-postpartum/postpartum-checkups-and-recovery/ title length 85",
+        "/stage-3-postpartum/postpartum-contraception-and-spacing/ title length 75",
+        "/stage-3-postpartum/postpartum-exercise-and-returning-to-fitness/ title length 84",
+        "/stage-3-postpartum/postpartum-hair-loss-night-sweats-and-body-changes/ title length 84",
+        "/stage-3-postpartum/postpartum-hemorrhage-and-normal-lochia/ title length 81",
+        "/stage-3-postpartum/postpartum-infections-uterus-uti-wound/ title length 82",
+        "/stage-3-postpartum/postpartum-mental-health/ title length 87",
+        "/stage-3-postpartum/postpartum-preeclampsia-and-blood-pressure/ title length 85",
+        "/stage-3-postpartum/postpartum-thyroiditis-and-fatigue/ title length 72",
+        "/stage-3-postpartum/postpartum-warning-signs/ title length 84",
+        "/stage-3-postpartum/pumping-and-breast-milk-storage-cdc-rules/ title length 91",
+        "/stage-3-postpartum/recovery-after-miscarriage-or-pregnancy-loss/ title length 87",
+        "/stage-3-postpartum/returning-to-work-pump-act-and-pumping-plan/ title length 82",
+        "/stage-3-postpartum/tools/newborn-30-day-checklist/ description length 178",
+        "/stage-4-baby-0-to-3/acetaminophen-and-ibuprofen-dosing-safety-0-to-3/ title length 83",
+        "/stage-4-baby-0-to-3/autism-speech-and-early-intervention/ title length 80",
+        "/stage-4-baby-0-to-3/baby-development-0-to-6-months/ title length 77",
+        "/stage-4-baby-0-to-3/baby-development-6-to-12-months/ title length 84",
+        "/stage-4-baby-0-to-3/baby-growth-charts-who-cdc-and-weight-gain/ title length 77",
+        "/stage-4-baby-0-to-3/baby-sleep-schedules-and-nap-transitions-0-to-3/ title length 81",
+        "/stage-4-baby-0-to-3/babyproofing-room-by-room-and-cpsc-recalls/ title length 84",
+        "/stage-4-baby-0-to-3/bilingual-speech-and-language-development-0-to-3/ title length 83",
+        "/stage-4-baby-0-to-3/car-seat-and-home-safety/ title length 74",
+        "/stage-4-baby-0-to-3/child-vaccine-schedule-0-to-3/ title length 79",
+        "/stage-4-baby-0-to-3/choking-hazards-and-safe-food-prep-0-to-3/ title length 75",
+        "/stage-4-baby-0-to-3/choosing-safe-childcare-and-daycare-licensing-us/ title length 83",
+        "/stage-4-baby-0-to-3/colic-reflux-spit-up-and-soothing-crying/ title length 85",
+        "/stage-4-baby-0-to-3/common-childhood-illnesses-and-er/ title length 78",
+        "/stage-4-baby-0-to-3/constipation-in-babies-and-toddlers/ title length 84",
+        "/stage-4-baby-0-to-3/croup-bronchiolitis-and-barking-cough/ title length 90",
+        "/stage-4-baby-0-to-3/daycare-illnesses-and-health-readiness/ title length 86",
+        "/stage-4-baby-0-to-3/dental-screen-time-and-sleep-transitions/ title length 86",
+        "/stage-4-baby-0-to-3/diaper-rash-cradle-cap-and-baby-eczema/ title length 76",
+        "/stage-4-baby-0-to-3/ear-infections-in-babies-and-toddlers/ title length 91",
+        "/stage-4-baby-0-to-3/febrile-seizures-in-babies-and-toddlers/ title length 92",
+        "/stage-4-baby-0-to-3/feeding-solids-and-allergens/ title length 82",
+        "/stage-4-baby-0-to-3/fever-illness-and-milestones-0-to-3/ title length 83",
+        "/stage-4-baby-0-to-3/food-allergies-and-anaphylaxis-in-babies/ title length 85",
+        "/stage-4-baby-0-to-3/hand-foot-and-mouth-and-roseola-rashes/ title length 84",
+        "/stage-4-baby-0-to-3/head-bumps-falls-and-concussions-0-to-3/ title length 84",
+        "/stage-4-baby-0-to-3/ description length 177",
+        "/stage-4-baby-0-to-3/iron-anemia-and-lead-screening-9-to-24-months/ title length 83",
+        "/stage-4-baby-0-to-3/pacifier-thumb-sucking-and-weaning-safely/ title length 78",
+        "/stage-4-baby-0-to-3/picky-eating-and-toddler-nutrition-1-to-3/ title length 84",
+        "/stage-4-baby-0-to-3/pink-eye-thrush-and-common-skin-infections-0-to-3/ title length 79",
+        "/stage-4-baby-0-to-3/poison-control-button-batteries-and-choking-first-aid/ title length 84",
+        "/stage-4-baby-0-to-3/potty-training-readiness-signs-18-to-36-months/ title length 87",
+        "/stage-4-baby-0-to-3/premature-baby-adjusted-age-and-nicu-follow-up/ title length 82",
+        "/stage-4-baby-0-to-3/reading-play-and-brain-development-0-to-3/ title length 79",
+        "/stage-4-baby-0-to-3/rsv-antibody-nirsevimab-and-flu-shots-0-to-3/ title length 87",
+        "/stage-4-baby-0-to-3/sleep-regressions-night-wakings-and-night-terrors/ title length 80",
+        "/stage-4-baby-0-to-3/stomach-flu-vomiting-diarrhea-and-dehydration/ title length 91",
+        "/stage-4-baby-0-to-3/sugar-honey-juice-and-plant-milks-under-3/ title length 82",
+        "/stage-4-baby-0-to-3/sunscreen-bug-spray-and-heat-safety-babies/ title length 81",
+        "/stage-4-baby-0-to-3/teething-relief-and-unsafe-teething-products/ title length 71",
+        "/stage-4-baby-0-to-3/toddler-development-12-to-24-months/ title length 82",
+        "/stage-4-baby-0-to-3/toddler-development-24-to-36-months/ title length 83",
+        "/stage-4-baby-0-to-3/toddler-tantrums-biting-and-positive-discipline/ title length 87",
+        "/stage-4-baby-0-to-3/tools/babyproofing-checklist/ title length 72",
+        "/stage-4-baby-0-to-3/tools/car-seat-finder/ title length 80",
+        "/stage-4-baby-0-to-3/tools/milestone-tracker/ title length 82",
+        "/stage-4-baby-0-to-3/tools/milestone-tracker/ description length 171",
+        "/stage-4-baby-0-to-3/tools/solids-and-allergen-tracker/ title length 77",
+        "/stage-4-baby-0-to-3/tools/well-child-tracker/ title length 83",
+        "/stage-4-baby-0-to-3/tools/well-child-tracker/ description length 173",
+        "/stage-4-baby-0-to-3/transitioning-to-whole-milk-and-cups-at-12-months/ title length 73",
+        "/stage-4-baby-0-to-3/traveling-with-babies-and-toddlers-flying-and-car-trips/ title length 79",
+        "/stage-4-baby-0-to-3/tummy-time-and-flat-head-prevention/ title length 80",
+        "/stage-4-baby-0-to-3/utis-in-babies-and-toddlers/ title length 79",
+        "/stage-4-baby-0-to-3/vision-and-hearing-checks-0-to-3/ title length 90",
+        "/stage-4-baby-0-to-3/vitamin-d-and-iron-supplements-for-babies/ title length 80",
+        "/stage-4-baby-0-to-3/water-safety-and-swim-lessons-toddlers/ title length 82",
+        "/stage-4-baby-0-to-3/weaning-from-breastfeeding-or-bottles-0-to-2/ title length 83",
+        "/stage-4-baby-0-to-3/well-child-visits-0-to-3/ title length 83",
+        "/stage-4-baby-0-to-3/wheezing-asthma-and-seasonal-allergies-toddlers/ title length 81",
+        "/stage-4-baby-0-to-3/wic-chip-medicaid-and-early-head-start-0-to-3/ title length 85"
+      ],
+      "status": "WARN",
+      "grades": {
+        "content/stage-1/age-35-and-older-pregnancy-planning.mdx": 7.46,
+        "content/stage-1/autoimmune-conditions-before-pregnancy.mdx": 8.8,
+        "content/stage-1/choosing-an-obgyn-or-midwife-us.mdx": 8.41,
+        "content/stage-1/chronic-conditions-before-pregnancy.mdx": 7.37,
+        "content/stage-1/dental-and-gum-health-before-pregnancy.mdx": 7.62,
+        "content/stage-1/endometriosis-and-fertility.mdx": 8.91,
+        "content/stage-1/fertility-and-when-to-seek-help.mdx": 8.1,
+        "content/stage-1/fibroids-and-pregnancy-planning.mdx": 8.01,
+        "content/stage-1/financial-and-leave-planning.mdx": 7.27,
+        "content/stage-1/folic-acid-and-neural-tube-defects.mdx": 7.46,
+        "content/stage-1/genetic-carrier-screening.mdx": 8.92,
+        "content/stage-1/healthy-weight-and-bmi-before-pregnancy.mdx": 9.06,
+        "content/stage-1/high-risk-pregnancy-mfm-preconception.mdx": 7.38,
+        "content/stage-1/ivf-iui-and-fertility-treatments-overview.mdx": 8.79,
+        "content/stage-1/lifestyle-and-workplace-hazards.mdx": 7.46,
+        "content/stage-1/male-fertility-and-partner-health.mdx": 8.93,
+        "content/stage-1/medicaid-and-chip-eligibility-before-pregnancy.mdx": 7.7,
+        "content/stage-1/mental-health-and-antidepressants-before-pregnancy.mdx": 8.0,
+        "content/stage-1/nutrition-and-medications.mdx": 8.21,
+        "content/stage-1/ovulation-tracking-and-fertile-window.mdx": 7.79,
+        "content/stage-1/pcos-and-getting-pregnant.mdx": 7.64,
+        "content/stage-1/preconception-checkup.mdx": 7.75,
+        "content/stage-1/seizure-disorders-and-epilepsy-before-pregnancy.mdx": 9.2,
+        "content/stage-1/short-term-disability-and-paid-family-leave-us.mdx": 7.72,
+        "content/stage-1/sti-testing-and-treatment-before-pregnancy.mdx": 8.67,
+        "content/stage-1/stopping-birth-control-to-conceive.mdx": 7.2,
+        "content/stage-1/thyroid-health-before-pregnancy.mdx": 8.04,
+        "content/stage-1/travel-zika-and-infections-before-pregnancy.mdx": 7.46,
+        "content/stage-1/us-maternity-insurance.mdx": 8.06,
+        "content/stage-1/vaccines-before-pregnancy.mdx": 7.63,
+        "content/stage-2/anemia-and-iron-deficiency-in-pregnancy.mdx": 6.48,
+        "content/stage-2/blood-clots-dvt-and-pe-in-pregnancy-and-postpartum.mdx": 5.95,
+        "content/stage-2/breech-baby-and-ecv-options.mdx": 7.41,
+        "content/stage-2/cholestasis-of-pregnancy-icp.mdx": 6.42,
+        "content/stage-2/exercise-and-physical-activity-in-pregnancy.mdx": 8.11,
+        "content/stage-2/first-trimester-weeks-1-to-13.mdx": 7.01,
+        "content/stage-2/food-fish-and-medication-safety.mdx": 6.81,
+        "content/stage-2/gestational-diabetes-and-preeclampsia.mdx": 7.07,
+        "content/stage-2/heartburn-constipation-and-hemorrhoids-pregnancy.mdx": 6.68,
+        "content/stage-2/kick-counts-and-fetal-movement.mdx": 5.92,
+        "content/stage-2/labor-delivery-and-birth-options.mdx": 7.3,
+        "content/stage-2/labor-induction-reasons-and-methods.mdx": 8.13,
+        "content/stage-2/morning-sickness-and-hyperemesis-gravidarum.mdx": 7.16,
+        "content/stage-2/multiple-pregnancy-twins-and-triplets.mdx": 7.17,
+        "content/stage-2/placenta-previa-and-placental-abruption.mdx": 7.37,
+        "content/stage-2/pregnancy-loss-and-ectopic-pregnancy.mdx": 8.21,
+        "content/stage-2/pregnancy-red-flags-and-workplace-rights.mdx": 6.31,
+        "content/stage-2/pregnancy-weight-gain-guidelines.mdx": 6.98,
+        "content/stage-2/prenatal-genetic-testing.mdx": 8.15,
+        "content/stage-2/prenatal-visit-schedule.mdx": 6.11,
+        "content/stage-2/preterm-labor-and-cervical-insufficiency.mdx": 5.76,
+        "content/stage-2/rh-factor-and-rhogam-in-pregnancy.mdx": 8.31,
+        "content/stage-2/second-trimester-weeks-14-to-27.mdx": 7.0,
+        "content/stage-2/sleep-positions-and-insomnia-in-pregnancy.mdx": 5.14,
+        "content/stage-2/tdap-flu-rsv-covid-vaccines-in-pregnancy.mdx": 7.74,
+        "content/stage-2/third-trimester-weeks-28-to-40.mdx": 7.38,
+        "content/stage-2/travel-flying-and-seatbelt-safety-pregnancy.mdx": 6.04,
+        "content/stage-2/ultrasounds-in-pregnancy-what-to-expect.mdx": 7.58,
+        "content/stage-2/utis-yeast-and-bv-infections-in-pregnancy.mdx": 8.83,
+        "content/stage-2/vbac-and-tolac-after-c-section.mdx": 7.57,
+        "content/stage-2/workplace-accommodations-pwfa-and-fmla.mdx": 8.51,
+        "content/stage-3/alcohol-caffeine-and-diet-while-breastfeeding.mdx": 7.15,
+        "content/stage-3/breast-pumps-and-lactation-coverage-under-aca.mdx": 7.75,
+        "content/stage-3/breastfeeding-and-lactation-rights.mdx": 7.22,
+        "content/stage-3/breastfeeding-latch-milk-supply-and-cluster-feeding.mdx": 5.19,
+        "content/stage-3/c-section-and-vaginal-recovery.mdx": 6.49,
+        "content/stage-3/diastasis-recti-and-pelvic-floor-recovery.mdx": 7.97,
+        "content/stage-3/formula-feeding-and-safe-preparation.mdx": 6.52,
+        "content/stage-3/gestational-diabetes-postpartum-glucose-test.mdx": 8.45,
+        "content/stage-3/mastitis-engorgement-and-clogged-ducts.mdx": 6.63,
+        "content/stage-3/medications-while-breastfeeding.mdx": 8.06,
+        "content/stage-3/newborn-jaundice-weight-loss-and-diaper-counts.mdx": 6.28,
+        "content/stage-3/newborn-paperwork-insurance-30-days.mdx": 7.64,
+        "content/stage-3/newborn-screening-blood-spot-and-hearing-test.mdx": 6.78,
+        "content/stage-3/partner-support-sleep-shifts-and-visitor-safety.mdx": 7.0,
+        "content/stage-3/perineal-tears-episiotomy-and-healing.mdx": 5.78,
+        "content/stage-3/postpartum-anxiety-ocd-and-psychosis.mdx": 8.35,
+        "content/stage-3/postpartum-checkups-and-recovery.mdx": 6.24,
+        "content/stage-3/postpartum-contraception-and-spacing.mdx": 7.41,
+        "content/stage-3/postpartum-exercise-and-returning-to-fitness.mdx": 7.27,
+        "content/stage-3/postpartum-hair-loss-night-sweats-and-body-changes.mdx": 6.72,
+        "content/stage-3/postpartum-hemorrhage-and-normal-lochia.mdx": 6.55,
+        "content/stage-3/postpartum-infections-uterus-uti-wound.mdx": 6.32,
+        "content/stage-3/postpartum-mental-health.mdx": 6.49,
+        "content/stage-3/postpartum-preeclampsia-and-blood-pressure.mdx": 6.8,
+        "content/stage-3/postpartum-thyroiditis-and-fatigue.mdx": 8.12,
+        "content/stage-3/postpartum-warning-signs.mdx": 5.5,
+        "content/stage-3/pumping-and-breast-milk-storage-cdc-rules.mdx": 5.56,
+        "content/stage-3/recovery-after-miscarriage-or-pregnancy-loss.mdx": 6.44,
+        "content/stage-3/returning-to-work-pump-act-and-pumping-plan.mdx": 6.41,
+        "content/stage-3/umbilical-cord-and-newborn-bath-care.mdx": 5.45,
+        "content/stage-4/acetaminophen-and-ibuprofen-dosing-safety-0-to-3.mdx": 9.16,
+        "content/stage-4/autism-speech-and-early-intervention.mdx": 8.48,
+        "content/stage-4/baby-development-0-to-6-months.mdx": 7.18,
+        "content/stage-4/baby-development-6-to-12-months.mdx": 7.68,
+        "content/stage-4/baby-growth-charts-who-cdc-and-weight-gain.mdx": 8.18,
+        "content/stage-4/baby-sleep-schedules-and-nap-transitions-0-to-3.mdx": 8.97,
+        "content/stage-4/babyproofing-room-by-room-and-cpsc-recalls.mdx": 8.54,
+        "content/stage-4/bilingual-speech-and-language-development-0-to-3.mdx": 8.38,
+        "content/stage-4/car-seat-and-home-safety.mdx": 6.38,
+        "content/stage-4/child-vaccine-schedule-0-to-3.mdx": 6.0,
+        "content/stage-4/choking-hazards-and-safe-food-prep-0-to-3.mdx": 5.15,
+        "content/stage-4/choosing-safe-childcare-and-daycare-licensing-us.mdx": 9.91,
+        "content/stage-4/colic-reflux-spit-up-and-soothing-crying.mdx": 6.13,
+        "content/stage-4/common-childhood-illnesses-and-er.mdx": 6.27,
+        "content/stage-4/constipation-in-babies-and-toddlers.mdx": 7.0,
+        "content/stage-4/croup-bronchiolitis-and-barking-cough.mdx": 5.36,
+        "content/stage-4/daycare-illnesses-and-health-readiness.mdx": 7.38,
+        "content/stage-4/dental-screen-time-and-sleep-transitions.mdx": 5.79,
+        "content/stage-4/diaper-rash-cradle-cap-and-baby-eczema.mdx": 7.0,
+        "content/stage-4/ear-infections-in-babies-and-toddlers.mdx": 5.92,
+        "content/stage-4/febrile-seizures-in-babies-and-toddlers.mdx": 5.51,
+        "content/stage-4/feeding-solids-and-allergens.mdx": 5.8,
+        "content/stage-4/fever-illness-and-milestones-0-to-3.mdx": 7.24,
+        "content/stage-4/food-allergies-and-anaphylaxis-in-babies.mdx": 8.39,
+        "content/stage-4/hand-foot-and-mouth-and-roseola-rashes.mdx": 5.97,
+        "content/stage-4/head-bumps-falls-and-concussions-0-to-3.mdx": 8.64,
+        "content/stage-4/iron-anemia-and-lead-screening-9-to-24-months.mdx": 8.05,
+        "content/stage-4/pacifier-thumb-sucking-and-weaning-safely.mdx": 8.64,
+        "content/stage-4/picky-eating-and-toddler-nutrition-1-to-3.mdx": 6.48,
+        "content/stage-4/pink-eye-thrush-and-common-skin-infections-0-to-3.mdx": 9.17,
+        "content/stage-4/poison-control-button-batteries-and-choking-first-aid.mdx": 8.97,
+        "content/stage-4/potty-training-readiness-signs-18-to-36-months.mdx": 6.2,
+        "content/stage-4/premature-baby-adjusted-age-and-nicu-follow-up.mdx": 9.79,
+        "content/stage-4/reading-play-and-brain-development-0-to-3.mdx": 7.92,
+        "content/stage-4/rsv-antibody-nirsevimab-and-flu-shots-0-to-3.mdx": 8.74,
+        "content/stage-4/safe-sleep-and-newborn-care.mdx": 5.0,
+        "content/stage-4/sleep-regressions-night-wakings-and-night-terrors.mdx": 8.41,
+        "content/stage-4/stomach-flu-vomiting-diarrhea-and-dehydration.mdx": 6.48,
+        "content/stage-4/sugar-honey-juice-and-plant-milks-under-3.mdx": 7.71,
+        "content/stage-4/sunscreen-bug-spray-and-heat-safety-babies.mdx": 5.26,
+        "content/stage-4/teething-relief-and-unsafe-teething-products.mdx": 5.48,
+        "content/stage-4/toddler-development-12-to-24-months.mdx": 7.31,
+        "content/stage-4/toddler-development-24-to-36-months.mdx": 8.03,
+        "content/stage-4/toddler-tantrums-biting-and-positive-discipline.mdx": 6.9,
+        "content/stage-4/transitioning-to-whole-milk-and-cups-at-12-months.mdx": 5.65,
+        "content/stage-4/traveling-with-babies-and-toddlers-flying-and-car-trips.mdx": 9.33,
+        "content/stage-4/tummy-time-and-flat-head-prevention.mdx": 5.94,
+        "content/stage-4/utis-in-babies-and-toddlers.mdx": 8.53,
+        "content/stage-4/vision-and-hearing-checks-0-to-3.mdx": 8.36,
+        "content/stage-4/vitamin-d-and-iron-supplements-for-babies.mdx": 6.86,
+        "content/stage-4/water-safety-and-swim-lessons-toddlers.mdx": 6.92,
+        "content/stage-4/weaning-from-breastfeeding-or-bottles-0-to-2.mdx": 8.82,
+        "content/stage-4/well-child-visits-0-to-3.mdx": 6.13,
+        "content/stage-4/wheezing-asthma-and-seasonal-allergies-toddlers.mdx": 9.52,
+        "content/stage-4/wic-chip-medicaid-and-early-head-start-0-to-3.mdx": 9.06
+      }
+    },
+    "links": {
+      "errors": [],
+      "warnings": [
+        "/stage-1-before-pregnancy/age-35-and-older-pregnancy-planning/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/autoimmune-conditions-before-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/choosing-an-obgyn-or-midwife-us/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/chronic-conditions-before-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/dental-and-gum-health-before-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/endometriosis-and-fertility/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/fertility-and-when-to-seek-help/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/fibroids-and-pregnancy-planning/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/financial-and-leave-planning/ under-linked (3 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/folic-acid-and-neural-tube-defects/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/genetic-carrier-screening/ under-linked (3 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/healthy-weight-and-bmi-before-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/high-risk-pregnancy-mfm-preconception/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/ivf-iui-and-fertility-treatments-overview/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/lifestyle-and-workplace-hazards/ under-linked (3 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/male-fertility-and-partner-health/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/medicaid-and-chip-eligibility-before-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/mental-health-and-antidepressants-before-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/nutrition-and-medications/ under-linked (4 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/ovulation-tracking-and-fertile-window/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/pcos-and-getting-pregnant/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/preconception-checkup/ under-linked (4 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/seizure-disorders-and-epilepsy-before-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/short-term-disability-and-paid-family-leave-us/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/sti-testing-and-treatment-before-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/stopping-birth-control-to-conceive/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/thyroid-health-before-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/travel-zika-and-infections-before-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/us-maternity-insurance/ under-linked (3 in, 1 contextual out)",
+        "/stage-1-before-pregnancy/vaccines-before-pregnancy/ under-linked (3 in, 1 contextual out)",
+        "/stage-2-pregnancy/anemia-and-iron-deficiency-in-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/blood-clots-dvt-and-pe-in-pregnancy-and-postpartum/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/breech-baby-and-ecv-options/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/cholestasis-of-pregnancy-icp/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/exercise-and-physical-activity-in-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/first-trimester-weeks-1-to-13/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/food-fish-and-medication-safety/ under-linked (4 in, 1 contextual out)",
+        "/stage-2-pregnancy/gestational-diabetes-and-preeclampsia/ under-linked (3 in, 1 contextual out)",
+        "/stage-2-pregnancy/heartburn-constipation-and-hemorrhoids-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/kick-counts-and-fetal-movement/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/labor-delivery-and-birth-options/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/labor-induction-reasons-and-methods/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/morning-sickness-and-hyperemesis-gravidarum/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/multiple-pregnancy-twins-and-triplets/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/placenta-previa-and-placental-abruption/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/pregnancy-loss-and-ectopic-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/pregnancy-red-flags-and-workplace-rights/ under-linked (4 in, 1 contextual out)",
+        "/stage-2-pregnancy/pregnancy-weight-gain-guidelines/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/prenatal-genetic-testing/ under-linked (3 in, 1 contextual out)",
+        "/stage-2-pregnancy/prenatal-visit-schedule/ under-linked (4 in, 1 contextual out)",
+        "/stage-2-pregnancy/preterm-labor-and-cervical-insufficiency/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/rh-factor-and-rhogam-in-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/second-trimester-weeks-14-to-27/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/sleep-positions-and-insomnia-in-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/tdap-flu-rsv-covid-vaccines-in-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/third-trimester-weeks-28-to-40/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/tools/hospital-bag-and-birth-plan/ orphan",
+        "/stage-2-pregnancy/tools/hospital-bag-and-birth-plan/ click depth unreachable",
+        "/stage-2-pregnancy/travel-flying-and-seatbelt-safety-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/ultrasounds-in-pregnancy-what-to-expect/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/utis-yeast-and-bv-infections-in-pregnancy/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/vbac-and-tolac-after-c-section/ under-linked (2 in, 1 contextual out)",
+        "/stage-2-pregnancy/workplace-accommodations-pwfa-and-fmla/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/alcohol-caffeine-and-diet-while-breastfeeding/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/breast-pumps-and-lactation-coverage-under-aca/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/breastfeeding-and-lactation-rights/ under-linked (3 in, 1 contextual out)",
+        "/stage-3-postpartum/breastfeeding-latch-milk-supply-and-cluster-feeding/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/c-section-and-vaginal-recovery/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/diastasis-recti-and-pelvic-floor-recovery/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/formula-feeding-and-safe-preparation/ under-linked (3 in, 1 contextual out)",
+        "/stage-3-postpartum/gestational-diabetes-postpartum-glucose-test/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/mastitis-engorgement-and-clogged-ducts/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/medications-while-breastfeeding/ under-linked (3 in, 1 contextual out)",
+        "/stage-3-postpartum/newborn-jaundice-weight-loss-and-diaper-counts/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/newborn-paperwork-insurance-30-days/ under-linked (3 in, 1 contextual out)",
+        "/stage-3-postpartum/newborn-screening-blood-spot-and-hearing-test/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/partner-support-sleep-shifts-and-visitor-safety/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/perineal-tears-episiotomy-and-healing/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/postpartum-anxiety-ocd-and-psychosis/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/postpartum-checkups-and-recovery/ under-linked (3 in, 1 contextual out)",
+        "/stage-3-postpartum/postpartum-contraception-and-spacing/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/postpartum-exercise-and-returning-to-fitness/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/postpartum-hair-loss-night-sweats-and-body-changes/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/postpartum-hemorrhage-and-normal-lochia/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/postpartum-infections-uterus-uti-wound/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/postpartum-mental-health/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/postpartum-preeclampsia-and-blood-pressure/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/postpartum-thyroiditis-and-fatigue/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/postpartum-warning-signs/ under-linked (3 in, 1 contextual out)",
+        "/stage-3-postpartum/pumping-and-breast-milk-storage-cdc-rules/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/recovery-after-miscarriage-or-pregnancy-loss/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/returning-to-work-pump-act-and-pumping-plan/ under-linked (2 in, 1 contextual out)",
+        "/stage-3-postpartum/umbilical-cord-and-newborn-bath-care/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/acetaminophen-and-ibuprofen-dosing-safety-0-to-3/ under-linked (3 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/autism-speech-and-early-intervention/ under-linked (4 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/baby-development-0-to-6-months/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/baby-development-6-to-12-months/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/baby-growth-charts-who-cdc-and-weight-gain/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/baby-sleep-schedules-and-nap-transitions-0-to-3/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/babyproofing-room-by-room-and-cpsc-recalls/ under-linked (3 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/bilingual-speech-and-language-development-0-to-3/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/car-seat-and-home-safety/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/child-vaccine-schedule-0-to-3/ under-linked (4 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/choking-hazards-and-safe-food-prep-0-to-3/ under-linked (3 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/choosing-safe-childcare-and-daycare-licensing-us/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/colic-reflux-spit-up-and-soothing-crying/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/common-childhood-illnesses-and-er/ under-linked (3 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/constipation-in-babies-and-toddlers/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/croup-bronchiolitis-and-barking-cough/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/daycare-illnesses-and-health-readiness/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/dental-screen-time-and-sleep-transitions/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/diaper-rash-cradle-cap-and-baby-eczema/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/ear-infections-in-babies-and-toddlers/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/febrile-seizures-in-babies-and-toddlers/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/feeding-solids-and-allergens/ under-linked (5 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/fever-illness-and-milestones-0-to-3/ under-linked (3 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/food-allergies-and-anaphylaxis-in-babies/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/hand-foot-and-mouth-and-roseola-rashes/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/head-bumps-falls-and-concussions-0-to-3/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/iron-anemia-and-lead-screening-9-to-24-months/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/pacifier-thumb-sucking-and-weaning-safely/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/picky-eating-and-toddler-nutrition-1-to-3/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/pink-eye-thrush-and-common-skin-infections-0-to-3/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/poison-control-button-batteries-and-choking-first-aid/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/potty-training-readiness-signs-18-to-36-months/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/premature-baby-adjusted-age-and-nicu-follow-up/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/reading-play-and-brain-development-0-to-3/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/rsv-antibody-nirsevimab-and-flu-shots-0-to-3/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/safe-sleep-and-newborn-care/ under-linked (3 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/sleep-regressions-night-wakings-and-night-terrors/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/stomach-flu-vomiting-diarrhea-and-dehydration/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/sugar-honey-juice-and-plant-milks-under-3/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/sunscreen-bug-spray-and-heat-safety-babies/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/teething-relief-and-unsafe-teething-products/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/toddler-development-12-to-24-months/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/toddler-development-24-to-36-months/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/toddler-tantrums-biting-and-positive-discipline/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/transitioning-to-whole-milk-and-cups-at-12-months/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/traveling-with-babies-and-toddlers-flying-and-car-trips/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/tummy-time-and-flat-head-prevention/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/utis-in-babies-and-toddlers/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/vision-and-hearing-checks-0-to-3/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/vitamin-d-and-iron-supplements-for-babies/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/water-safety-and-swim-lessons-toddlers/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/weaning-from-breastfeeding-or-bottles-0-to-2/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/well-child-visits-0-to-3/ under-linked (4 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/wheezing-asthma-and-seasonal-allergies-toddlers/ under-linked (2 in, 1 contextual out)",
+        "/stage-4-baby-0-to-3/wic-chip-medicaid-and-early-head-start-0-to-3/ under-linked (2 in, 1 contextual out)"
+      ],
+      "status": "WARN",
+      "pages": {
+        "/about/": {
+          "incoming": 169,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/hubs/": {
+          "incoming": 169,
+          "depth": 1,
+          "contextual_outgoing": 3
+        },
+        "/hubs/insurance-and-benefits/": {
+          "incoming": 1,
+          "depth": 2,
+          "contextual_outgoing": 7
+        },
+        "/hubs/medication-and-food-safety/": {
+          "incoming": 1,
+          "depth": 2,
+          "contextual_outgoing": 8
+        },
+        "/hubs/vaccines-and-screenings/": {
+          "incoming": 1,
+          "depth": 2,
+          "contextual_outgoing": 11
+        },
+        "/search/": {
+          "incoming": 169,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/sources/": {
+          "incoming": 169,
+          "depth": 1,
+          "contextual_outgoing": 146
+        },
+        "/stage-1-before-pregnancy/age-35-and-older-pregnancy-planning/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/autoimmune-conditions-before-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/choosing-an-obgyn-or-midwife-us/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/chronic-conditions-before-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/dental-and-gum-health-before-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/endometriosis-and-fertility/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/fertility-and-when-to-seek-help/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/fibroids-and-pregnancy-planning/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/financial-and-leave-planning/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/folic-acid-and-neural-tube-defects/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/genetic-carrier-screening/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/healthy-weight-and-bmi-before-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/high-risk-pregnancy-mfm-preconception/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/": {
+          "incoming": 169,
+          "depth": 1,
+          "contextual_outgoing": 32
+        },
+        "/stage-1-before-pregnancy/ivf-iui-and-fertility-treatments-overview/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/lifestyle-and-workplace-hazards/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/male-fertility-and-partner-health/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/medicaid-and-chip-eligibility-before-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/mental-health-and-antidepressants-before-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/nutrition-and-medications/": {
+          "incoming": 4,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/ovulation-tracking-and-fertile-window/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/pcos-and-getting-pregnant/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/preconception-checkup/": {
+          "incoming": 4,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/seizure-disorders-and-epilepsy-before-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/short-term-disability-and-paid-family-leave-us/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/sti-testing-and-treatment-before-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/stopping-birth-control-to-conceive/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/thyroid-health-before-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/tools/insurance-readiness/": {
+          "incoming": 4,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/tools/preconception-checklist/": {
+          "incoming": 3,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/travel-zika-and-infections-before-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/us-maternity-insurance/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-1-before-pregnancy/vaccines-before-pregnancy/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/anemia-and-iron-deficiency-in-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/blood-clots-dvt-and-pe-in-pregnancy-and-postpartum/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/breech-baby-and-ecv-options/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/cholestasis-of-pregnancy-icp/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/exercise-and-physical-activity-in-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/first-trimester-weeks-1-to-13/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/food-fish-and-medication-safety/": {
+          "incoming": 4,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/gestational-diabetes-and-preeclampsia/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/heartburn-constipation-and-hemorrhoids-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/": {
+          "incoming": 169,
+          "depth": 1,
+          "contextual_outgoing": 32
+        },
+        "/stage-2-pregnancy/kick-counts-and-fetal-movement/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/labor-delivery-and-birth-options/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/labor-induction-reasons-and-methods/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/morning-sickness-and-hyperemesis-gravidarum/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/multiple-pregnancy-twins-and-triplets/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/placenta-previa-and-placental-abruption/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/pregnancy-loss-and-ectopic-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/pregnancy-red-flags-and-workplace-rights/": {
+          "incoming": 4,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/pregnancy-weight-gain-guidelines/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/prenatal-genetic-testing/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/prenatal-visit-schedule/": {
+          "incoming": 4,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/preterm-labor-and-cervical-insufficiency/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/rh-factor-and-rhogam-in-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/second-trimester-weeks-14-to-27/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/sleep-positions-and-insomnia-in-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/tdap-flu-rsv-covid-vaccines-in-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/third-trimester-weeks-28-to-40/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/tools/fish-and-food-safety/": {
+          "incoming": 1,
+          "depth": 3,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/tools/hospital-bag-and-birth-plan/": {
+          "incoming": 0,
+          "depth": null,
+          "contextual_outgoing": 0
+        },
+        "/stage-2-pregnancy/tools/prenatal-timeline/": {
+          "incoming": 3,
+          "depth": 1,
+          "contextual_outgoing": 0
+        },
+        "/stage-2-pregnancy/travel-flying-and-seatbelt-safety-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/ultrasounds-in-pregnancy-what-to-expect/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/utis-yeast-and-bv-infections-in-pregnancy/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/vbac-and-tolac-after-c-section/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-2-pregnancy/workplace-accommodations-pwfa-and-fmla/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/alcohol-caffeine-and-diet-while-breastfeeding/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/breast-pumps-and-lactation-coverage-under-aca/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/breastfeeding-and-lactation-rights/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/breastfeeding-latch-milk-supply-and-cluster-feeding/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/c-section-and-vaginal-recovery/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/diastasis-recti-and-pelvic-floor-recovery/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/formula-feeding-and-safe-preparation/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/gestational-diabetes-postpartum-glucose-test/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/": {
+          "incoming": 169,
+          "depth": 1,
+          "contextual_outgoing": 30
+        },
+        "/stage-3-postpartum/mastitis-engorgement-and-clogged-ducts/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/medications-while-breastfeeding/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/newborn-jaundice-weight-loss-and-diaper-counts/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/newborn-paperwork-insurance-30-days/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/newborn-screening-blood-spot-and-hearing-test/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/partner-support-sleep-shifts-and-visitor-safety/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/perineal-tears-episiotomy-and-healing/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/postpartum-anxiety-ocd-and-psychosis/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/postpartum-checkups-and-recovery/": {
+          "incoming": 3,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/postpartum-contraception-and-spacing/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/postpartum-exercise-and-returning-to-fitness/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/postpartum-hair-loss-night-sweats-and-body-changes/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/postpartum-hemorrhage-and-normal-lochia/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/postpartum-infections-uterus-uti-wound/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/postpartum-mental-health/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/postpartum-preeclampsia-and-blood-pressure/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/postpartum-thyroiditis-and-fatigue/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/postpartum-warning-signs/": {
+          "incoming": 3,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/pumping-and-breast-milk-storage-cdc-rules/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/recovery-after-miscarriage-or-pregnancy-loss/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/returning-to-work-pump-act-and-pumping-plan/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-3-postpartum/tools/newborn-30-day-checklist/": {
+          "incoming": 1,
+          "depth": 3,
+          "contextual_outgoing": 0
+        },
+        "/stage-3-postpartum/umbilical-cord-and-newborn-bath-care/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/acetaminophen-and-ibuprofen-dosing-safety-0-to-3/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/autism-speech-and-early-intervention/": {
+          "incoming": 4,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/baby-development-0-to-6-months/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/baby-development-6-to-12-months/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/baby-growth-charts-who-cdc-and-weight-gain/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/baby-sleep-schedules-and-nap-transitions-0-to-3/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/babyproofing-room-by-room-and-cpsc-recalls/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/bilingual-speech-and-language-development-0-to-3/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/car-seat-and-home-safety/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/child-vaccine-schedule-0-to-3/": {
+          "incoming": 4,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/choking-hazards-and-safe-food-prep-0-to-3/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/choosing-safe-childcare-and-daycare-licensing-us/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/colic-reflux-spit-up-and-soothing-crying/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/common-childhood-illnesses-and-er/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/constipation-in-babies-and-toddlers/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/croup-bronchiolitis-and-barking-cough/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/daycare-illnesses-and-health-readiness/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/dental-screen-time-and-sleep-transitions/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/diaper-rash-cradle-cap-and-baby-eczema/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/ear-infections-in-babies-and-toddlers/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/febrile-seizures-in-babies-and-toddlers/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/feeding-solids-and-allergens/": {
+          "incoming": 5,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/fever-illness-and-milestones-0-to-3/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/food-allergies-and-anaphylaxis-in-babies/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/hand-foot-and-mouth-and-roseola-rashes/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/head-bumps-falls-and-concussions-0-to-3/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/": {
+          "incoming": 169,
+          "depth": 1,
+          "contextual_outgoing": 61
+        },
+        "/stage-4-baby-0-to-3/iron-anemia-and-lead-screening-9-to-24-months/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/pacifier-thumb-sucking-and-weaning-safely/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/picky-eating-and-toddler-nutrition-1-to-3/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/pink-eye-thrush-and-common-skin-infections-0-to-3/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/poison-control-button-batteries-and-choking-first-aid/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/potty-training-readiness-signs-18-to-36-months/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/premature-baby-adjusted-age-and-nicu-follow-up/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/reading-play-and-brain-development-0-to-3/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/rsv-antibody-nirsevimab-and-flu-shots-0-to-3/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/safe-sleep-and-newborn-care/": {
+          "incoming": 3,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/sleep-regressions-night-wakings-and-night-terrors/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/stomach-flu-vomiting-diarrhea-and-dehydration/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/sugar-honey-juice-and-plant-milks-under-3/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/sunscreen-bug-spray-and-heat-safety-babies/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/teething-relief-and-unsafe-teething-products/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/toddler-development-12-to-24-months/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/toddler-development-24-to-36-months/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/toddler-tantrums-biting-and-positive-discipline/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/tools/babyproofing-checklist/": {
+          "incoming": 4,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/tools/car-seat-finder/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 0
+        },
+        "/stage-4-baby-0-to-3/tools/fever-and-symptom-helper/": {
+          "incoming": 5,
+          "depth": 2,
+          "contextual_outgoing": 2
+        },
+        "/stage-4-baby-0-to-3/tools/milestone-tracker/": {
+          "incoming": 7,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/tools/solids-and-allergen-tracker/": {
+          "incoming": 3,
+          "depth": 2,
+          "contextual_outgoing": 2
+        },
+        "/stage-4-baby-0-to-3/tools/well-child-tracker/": {
+          "incoming": 6,
+          "depth": 1,
+          "contextual_outgoing": 0
+        },
+        "/stage-4-baby-0-to-3/transitioning-to-whole-milk-and-cups-at-12-months/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/traveling-with-babies-and-toddlers-flying-and-car-trips/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/tummy-time-and-flat-head-prevention/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/utis-in-babies-and-toddlers/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/vision-and-hearing-checks-0-to-3/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/vitamin-d-and-iron-supplements-for-babies/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/water-safety-and-swim-lessons-toddlers/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/weaning-from-breastfeeding-or-bottles-0-to-2/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/well-child-visits-0-to-3/": {
+          "incoming": 4,
+          "depth": 1,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/wheezing-asthma-and-seasonal-allergies-toddlers/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        },
+        "/stage-4-baby-0-to-3/wic-chip-medicaid-and-early-head-start-0-to-3/": {
+          "incoming": 2,
+          "depth": 2,
+          "contextual_outgoing": 1
+        }
+      },
+      "opportunities": [
+        {
+          "source": "/stage-1-before-pregnancy/short-term-disability-and-paid-family-leave-us/",
+          "target": "/stage-2-pregnancy/tools/hospital-bag-and-birth-plan/"
+        },
+        {
+          "source": "/stage-3-postpartum/newborn-paperwork-insurance-30-days/",
+          "target": "/stage-3-postpartum/tools/newborn-30-day-checklist/"
+        },
+        {
+          "source": "/stage-2-pregnancy/food-fish-and-medication-safety/",
+          "target": "/stage-2-pregnancy/tools/fish-and-food-safety/"
+        },
+        {
+          "source": "/stage-4-baby-0-to-3/car-seat-and-home-safety/",
+          "target": "/stage-4-baby-0-to-3/tools/car-seat-finder/"
+        },
+        {
+          "source": "/stage-3-postpartum/postpartum-checkups-and-recovery/",
+          "target": "/stage-2-pregnancy/blood-clots-dvt-and-pe-in-pregnancy-and-postpartum/"
+        },
+        {
+          "source": "/stage-4-baby-0-to-3/baby-sleep-schedules-and-nap-transitions-0-to-3/",
+          "target": "/stage-4-baby-0-to-3/dental-screen-time-and-sleep-transitions/"
+        },
+        {
+          "source": "/stage-4-baby-0-to-3/dental-screen-time-and-sleep-transitions/",
+          "target": "/stage-4-baby-0-to-3/baby-sleep-schedules-and-nap-transitions-0-to-3/"
+        },
+        {
+          "source": "/stage-1-before-pregnancy/nutrition-and-medications/",
+          "target": "/stage-1-before-pregnancy/seizure-disorders-and-epilepsy-before-pregnancy/"
+        },
+        {
+          "source": "/stage-4-baby-0-to-3/baby-development-6-to-12-months/",
+          "target": "/stage-4-baby-0-to-3/baby-development-0-to-6-months/"
+        },
+        {
+          "source": "/stage-4-baby-0-to-3/dental-screen-time-and-sleep-transitions/",
+          "target": "/stage-4-baby-0-to-3/vision-and-hearing-checks-0-to-3/"
+        }
+      ]
+    },
+    "cluster": {
+      "errors": [],
+      "warnings": [
+        "stage-1-before-pregnancy no guide-to-tool links",
+        "stage-2-pregnancy no guide-to-tool links",
+        "stage-3-postpartum no guide-to-tool links"
+      ],
+      "status": "WARN",
+      "stages": {
+        "stage-1-before-pregnancy": 30,
+        "stage-2-pregnancy": 31,
+        "stage-3-postpartum": 30,
+        "stage-4-baby-0-to-3": 55
+      },
+      "hubs": {
+        "/hubs/": 0,
+        "/hubs/insurance-and-benefits/": 5,
+        "/hubs/medication-and-food-safety/": 7,
+        "/hubs/vaccines-and-screenings/": 9
+      },
+      "tools": {
+        "/stage-1-before-pregnancy/tools/insurance-readiness/": 0,
+        "/stage-1-before-pregnancy/tools/preconception-checklist/": 0,
+        "/stage-2-pregnancy/tools/fish-and-food-safety/": 0,
+        "/stage-2-pregnancy/tools/hospital-bag-and-birth-plan/": 0,
+        "/stage-2-pregnancy/tools/prenatal-timeline/": 0,
+        "/stage-3-postpartum/tools/newborn-30-day-checklist/": 0,
+        "/stage-4-baby-0-to-3/tools/babyproofing-checklist/": 3,
+        "/stage-4-baby-0-to-3/tools/car-seat-finder/": 1,
+        "/stage-4-baby-0-to-3/tools/fever-and-symptom-helper/": 4,
+        "/stage-4-baby-0-to-3/tools/milestone-tracker/": 6,
+        "/stage-4-baby-0-to-3/tools/solids-and-allergen-tracker/": 2,
+        "/stage-4-baby-0-to-3/tools/well-child-tracker/": 3
+      }
+    },
+    "gsc": {
+      "errors": [],
+      "warnings": [],
+      "status": "SKIPPED",
+      "reason": "No GSC export rows"
+    }
+  },
+  "warnings": 308,
+  "errors": 0
+}
