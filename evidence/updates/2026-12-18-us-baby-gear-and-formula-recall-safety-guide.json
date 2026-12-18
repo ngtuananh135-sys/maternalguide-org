@@ -1,0 +1,71 @@
+{
+  "brief_id": "ub-2026-12-18-us-baby-gear-and-formula-recall-safety-guide",
+  "slug": "us-baby-gear-and-formula-recall-safety-guide",
+  "category": "safety-recall",
+  "title_suggestion": "US Baby Gear and Infant Formula Recalls: Practical Safety Checklist for Parents",
+  "published_date": "2026-12-18",
+  "last_verified": "2026-12-18",
+  "country": "US",
+  "related_stage": "stage-4",
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "title": "FDA Recalls, Market Withdrawals, & Safety Alerts",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "U.S. Consumer Product Safety Commission (CPSC)",
+      "title": "CPSC Recalls & Product Safety Warnings (including Safe Sleep for Babies Act)",
+      "url": "https://www.cpsc.gov/Recalls",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "HealthyChildren.org — Baby Safety, Safe Sleep, and Formula Recall Guidance",
+      "url": "https://www.healthychildren.org",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "statement": "In 2026, the FDA monitored multiple infant formula voluntary recalls and contamination investigations, including recalls involving powdered infant formula batches linked to infant botulism investigations and cereulide toxin detection, and issued industry-wide guidance on raw-material supply chain oversight.",
+      "source_ids": ["S1"]
+    },
+    {
+      "fact_id": "F2",
+      "statement": "Parents checking an infant formula recall should inspect the container's bottom or expiration-date area for the multi-digit alphanumeric lot code (distinct from the standard UPC barcode) and compare it against the exact lot numbers, plant codes, and expiration dates published on FDA.gov.",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "fact_id": "F3",
+      "statement": "If a container matches a recalled infant formula lot, parents should stop using it immediately, follow the manufacturer or retailer instructions for refund or replacement, and contact their pediatrician right away if a baby who consumed the formula shows symptoms such as poor feeding, lethargy, irritability, temperature changes, or unusual diarrhea.",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "fact_id": "F4",
+      "statement": "Under the federal Safe Sleep for Babies Act (effective November 12, 2022, codified by CPSC under 16 CFR Parts 1309 and 1310), inclined infant sleepers with an incline greater than 10 degrees and padded crib bumpers are banned hazardous products in the United States, regardless of manufacture date or secondhand status.",
+      "source_ids": ["S2"]
+    },
+    {
+      "fact_id": "F5",
+      "statement": "In 2026, CPSC continued issuing urgent safety warnings against unauthorized padded crib bumpers and non-compliant baby strollers sold through online marketplaces and third-party overseas sellers that pose suffocation, entrapment, or fall hazards.",
+      "source_ids": ["S2"]
+    },
+    {
+      "fact_id": "F6",
+      "statement": "Both CPSC and the American Academy of Pediatrics remind families that the safest infant sleep space is on the baby's back on a firm, flat surface (crib, bassinet, or play yard) with only a fitted sheet—free of padded bumpers, inclined sleepers, blankets, and pillows.",
+      "source_ids": ["S2", "S3"]
+    }
+  ],
+  "practical_takeaways": [
+    "Bookmark FDA.gov/recalls for infant formula and baby food alerts, and CPSC.gov/Recalls for cribs, strollers, car seat accessories, and toys.",
+    "Before buying baby sleep gear or strollers from online marketplaces or secondhand listings, verify that the item is not a banned inclined sleeper (>10 degrees) or padded crib bumper.",
+    "Register new baby gear with the manufacturer so you receive direct recall notices automatically.",
+    "Never dilute formula or make homemade infant formula when switching brands after a recall; ask your pediatrician for a safe equivalent."
+  ]
+}
