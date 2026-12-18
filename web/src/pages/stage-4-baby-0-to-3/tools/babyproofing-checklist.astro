@@ -23,16 +23,16 @@ const jsonLd = [{
     { name: 'Babyproofing Checklist', href: '/stage-4-baby-0-to-3/tools/babyproofing-checklist/' },
   ]} />
 
-  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+  <section data-pagefind-body data-pagefind-filter="Type:Tool" class="mx-auto mt-4 max-w-3xl">
     <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Stage 4 Interactive Tool · AAP &amp; US Home Safety</p>
     <h1 class="mt-2 font-serif text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
     <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
     <div class="mt-5"><Disclaimer compact /></div>
 
     <div class="no-print mt-6 flex flex-wrap items-end justify-between gap-3 rounded-2xl border border-sand-200 bg-sand-50 p-4 dark:border-slate-700 dark:bg-slate-900">
-      <div>
+      <div class="min-w-0 max-w-full">
         <label for="bp-stage" class="block text-xs font-bold uppercase tracking-wide text-slate-700 dark:text-slate-300">Filter by mobility stage</label>
-        <select id="bp-stage" class="mt-1 rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
+        <select id="bp-stage" class="mt-1 w-full max-w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
           <option value="all">All Stages (0–36 Months)</option>
           <option value="0-5m">Newborn &amp; Rolling (0–5m)</option>
           <option value="6-11m">Crawling &amp; Pulling Up (6–11m)</option>

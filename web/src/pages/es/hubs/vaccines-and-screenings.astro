@@ -1,4 +1,5 @@
 ---
+import { hubs } from '../../../lib/hubs';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
@@ -7,28 +8,18 @@ import Disclaimer from '../../../components/Disclaimer.astro';
 import TranslationNotice from '../../../components/TranslationNotice.astro';
 import { SITE } from '../../../lib/site';
 
-const slugs = [
-  'vaccines-before-pregnancy',
-  'preconception-checkup',
-  'genetic-carrier-screening',
-  'prenatal-visit-schedule',
-  'prenatal-genetic-testing',
-  'gestational-diabetes-and-preeclampsia',
-  'child-vaccine-schedule-0-to-3',
-  'well-child-visits-0-to-3',
-  'autism-speech-and-early-intervention',
-];
+const { slugs } = hubs['vaccines-and-screenings'];
 const all = await getCollection('guidesEs');
 const guides = slugs.flatMap((s) => all.filter((g) => g.data.slug === s));
 
 const tools = [
   {
-    href: '/stage-2-pregnancy/tools/prenatal-timeline/',
+    href: '/es/stage-2-pregnancy/tools/prenatal-timeline/',
     label: 'Etapa 2 · Calculadora interactiva',
     title: 'Fecha probable de parto y calendario de atención prenatal',
   },
   {
-    href: '/stage-4-baby-0-to-3/tools/well-child-tracker/',
+    href: '/es/stage-4-baby-0-to-3/tools/well-child-tracker/',
     label: 'Etapa 4 · Registro interactivo',
     title: 'Registro de consultas de niño sano y vacunas',
   },
@@ -59,9 +50,9 @@ const jsonLd = [{
 
   <section class="mt-8 grid gap-4 sm:grid-cols-2">
     {tools.map((tool) => (
-      <a href={tool.href} hreflang="en" class="rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/50 p-5 hover:bg-brand-50 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900">
-        <p class="text-xs font-bold uppercase text-brand-700 dark:text-brand-300">{tool.label} · <span lang="en">EN</span></p>
-        <p class="mt-1 font-bold text-slate-900 dark:text-slate-50">{tool.title} (en inglés) →</p>
+      <a href={tool.href} class="rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/50 p-5 hover:bg-brand-50 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900">
+        <p class="text-xs font-bold uppercase text-brand-700 dark:text-brand-300">{tool.label}</p>
+        <p class="mt-1 font-bold text-slate-900 dark:text-slate-50">{tool.title} →</p>
       </a>
     ))}
   </section>

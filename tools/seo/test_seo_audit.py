@@ -62,6 +62,35 @@ class AuditTests(unittest.TestCase):
                 self.assertTrue(check(header + f"-{old}\n+{new}\n"))
         self.assertFalse(check(header + "-## Señales de alerta\n+## Cuándo hablar con un médico\n"))
 
+    def test_updates_are_not_guides(self):
+        article = {"@type": "NewsArticle", "headline": "Update", "url": "https://maternalguide.org/updates/test/",
+                   "datePublished": "2026-12-01", "dateModified": "2026-12-02", "citation": ["source"]}
+        graph = {"@context": "https://schema.org", "@graph": [
+            article, {"@type": "BreadcrumbList", "itemListElement": [{"position": 1}]}]}
+
+        def check_news():
+            p = seo.Page("/updates/test/", '<meta property="og:type" content="article"><h1>News</h1>'
+                         f'<script type="application/ld+json">{json.dumps(graph)}</script>')
+            self.assertFalse(p.guide)
+            seo.schema({p.path: p}, self.r)
+            seo.onpage({p.path: p}, self.root, self.r)
+
+        self.write("updates/test.mdx", "---\npublished_date: 2026-12-01\nlast_verified: 2026-12-02\n---\nNews")
+        check_news()
+        self.assertFalse(self.r["errors"])
+        del article["datePublished"]
+        check_news()
+        self.assertIn("datePublished", str(self.r["errors"]))
+
+    def test_depth_does_not_use_the_language_switch(self):
+        pages = {p: seo.Page(p, t) for p, t in {
+            "/": '<a href="/es/">ES</a>', "/es/": '<a href="news/">Noticias</a>',
+            "/es/news/": '<a href="/news/">EN</a>', "/news/": "News"}.items()}
+        seo.links(pages, *seo.graph(pages, set(), self.r), self.r)
+        self.assertEqual(self.r["pages"]["/es/news/"]["depth"], 1)
+        self.assertIsNone(self.r["pages"]["/news/"]["depth"])
+        self.assertEqual(self.r["pages"]["/news/"]["incoming"], 0)
+
     def test_schema(self):
         def run(data):
             p = seo.Page("/guides/test/", f'<script type="application/ld+json">{data}</script>')

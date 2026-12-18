@@ -1,4 +1,5 @@
 ---
+import { hubs } from '../../lib/hubs';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
@@ -6,13 +7,7 @@ import GuideCard from '../../components/GuideCard.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
 
-const slugs = [
-  'us-maternity-insurance',
-  'financial-and-leave-planning',
-  'pregnancy-red-flags-and-workplace-rights',
-  'breastfeeding-and-lactation-rights',
-  'newborn-paperwork-insurance-30-days',
-];
+const { slugs } = hubs['insurance-and-benefits'];
 const all = await getCollection('guides');
 const guides = slugs.map((s) => all.find((g) => g.data.slug === s)).filter(Boolean);
 

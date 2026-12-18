@@ -36,10 +36,10 @@ const jsonLd = [{
 ---
 <BaseLayout title={title} description={description} jsonLd={jsonLd} locale="es">
   <Breadcrumbs items={[{ name: 'Inicio', href: '/es/' }, { name: 'Etapa 4: Bebé y niño pequeño (0–3)', href: '/es/stage-4-baby-0-to-3/' }]} />
-  <StageHero stageId="stage-4" title={title} description={description} locale="es" />
+  <StageHero guideCount={guides.length} stageId="stage-4" title={title} description={description} locale="es" />
   <div class="mt-6 max-w-3xl"><Disclaimer compact locale="es" /></div>
 
-  <ToolDirectory stageId="stage-4" />
+  <ToolDirectory compact stageId="stage-4" />
 
   {guides.length > 0 ? (
     <StageGuideLibrary heading="Guías para bebés y niños pequeños (0–36 meses)" guides={guides} order={order} showAgeFilter={true} locale="es" />

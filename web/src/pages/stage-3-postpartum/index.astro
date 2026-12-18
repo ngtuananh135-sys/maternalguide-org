@@ -29,10 +29,10 @@ const jsonLd = [{
 ---
 <BaseLayout title={title} description={description} jsonLd={jsonLd}>
   <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Stage 3: Postpartum', href: '/stage-3-postpartum/' }]} />
-  <StageHero stageId="stage-3" title={title} description={description} />
+  <StageHero guideCount={guides.length} stageId="stage-3" title={title} description={description} />
   <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
 
-  <ToolDirectory stageId="stage-3" />
+  <ToolDirectory compact stageId="stage-3" />
 
   <StageGuideLibrary heading="Postpartum Guides for Mothers" guides={guides} order={order} />
 </BaseLayout>

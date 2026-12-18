@@ -5,6 +5,7 @@ import { localizedStage } from '../lib/i18n-site';
 
 interface Props {
   stageId: string;
+  guideCount: number;
   title: string;
   description: string;
   locale?: Locale;
@@ -28,6 +29,14 @@ const stage = localizedStage(stageId, locale)!;
       <p class="mt-3 text-base leading-relaxed text-slate-700 sm:text-lg dark:text-stone-300">
         {description}
       </p>
+      <div class="mt-4 flex flex-wrap items-center gap-3">
+        {Astro.props.guideCount > 0 && (
+          <a href="#guide-library" class="btn-primary">
+            {locale === 'es' ? 'Ver guías' : 'Browse guides'} ({Astro.props.guideCount})
+          </a>
+        )}
+        <a href={`#tools-${stageId}`} class="btn-secondary">{locale === 'es' ? 'Herramientas' : 'Tools'}</a>
+      </div>
     </div>
     <div class="relative aspect-[16/10] w-full overflow-hidden bg-sand-100 md:col-span-5 md:aspect-auto md:h-full md:min-h-[240px] dark:bg-stone-800">
       <Photo

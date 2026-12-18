@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { hubs } from '../lib/hubs';
 import { relatedFor } from '../lib/related';
 import { type Locale, localizePath, useTranslations } from '../lib/i18n';
 import { localizedGuideUrl, localizedStage } from '../lib/i18n-site';
@@ -8,6 +9,7 @@ interface Props { stage: string; slug: string; locale: Locale }
 const { stage, slug, locale } = Astro.props;
 const tr = useTranslations(locale);
 const all = locale === 'es' ? await getCollection('guidesEs') : await getCollection('guides');
+const topics = Object.entries(hubs).filter(([, hub]) => hub.slugs.includes(slug));
 const { guides, tools } = relatedFor(stage, slug, all.map((g) => g.data));
 ---
 <section aria-labelledby="related-heading" data-pagefind-ignore class="no-print mt-12">
@@ -25,6 +27,11 @@ const { guides, tools } = relatedFor(stage, slug, all.map((g) => g.data));
       );
     })}
   </ul>
+  {topics.map(([id, topic]) => (
+    <a href={localizePath(`/hubs/${id}/`, locale)} class="mt-3 inline-flex min-h-11 items-center font-semibold text-brand-800 underline underline-offset-4 dark:text-brand-200">
+      {tr('nav.hubs')} · {topic[locale]}
+    </a>
+  ))}
   {tools.length > 0 && (
     <>
       <h3 class="mt-6 font-serif text-lg font-semibold text-stone-900 dark:text-stone-100">{tr('related.tools')}</h3>

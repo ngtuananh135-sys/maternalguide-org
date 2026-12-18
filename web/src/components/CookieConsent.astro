@@ -1,5 +1,9 @@
 ---
 import { ANALYTICS } from '../lib/site';
+import { type Locale, localizePath } from '../lib/i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const es = locale === 'es';
 const gaId = ANALYTICS.gaMeasurementId;
 const googleAdsId = ANALYTICS.googleAdsId;
 ---
@@ -10,18 +14,20 @@ const googleAdsId = ANALYTICS.googleAdsId;
   aria-labelledby="cookie-consent-title"
   aria-describedby="cookie-consent-desc"
   hidden
-  class="fixed inset-x-0 bottom-0 z-50 border-t border-sand-200 bg-white/95 px-4 py-3 shadow-lg sm:p-4 backdrop-blur dark:border-stone-700 dark:bg-stone-900/95"
+  class="fixed inset-x-0 bottom-0 z-50 max-h-[85dvh] overflow-y-auto border-t border-sand-200 bg-white/95 px-4 py-3 shadow-lg sm:p-4 backdrop-blur dark:border-stone-700 dark:bg-stone-900/95"
 >
   <div class="mx-auto flex max-w-6xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
     <div class="max-w-3xl text-sm text-stone-700 dark:text-stone-300">
       <p id="cookie-consent-title" class="font-semibold text-slate-900 dark:text-stone-100">
-        Your privacy &amp; cookie choices
+        {es ? 'Su privacidad y las cookies' : 'Your privacy & cookie choices'}
       </p>
       <p id="cookie-consent-desc" class="mt-1 leading-snug sm:leading-relaxed">
-        MaternalGuide.org is ad-free and never sells your data. We use cookieless Cloudflare Web Analytics for basic
-        traffic counts, and optional Google Analytics cookies to understand which health guides help families most.
-        Interactive checklists stay only on your device. See our{' '}
-        <a href="/privacy/" class="font-medium text-brand-700 underline hover:text-brand-800 dark:text-brand-300">Privacy &amp; Cookie Policy</a>.
+        {es
+          ? 'Cloudflare cuenta visitas sin cookies. Con su permiso, Google Analytics usa cookies para medir el uso del sitio.'
+          : 'Cloudflare counts visits without cookies. With your permission, Google Analytics uses cookies to measure site usage.'}{' '}
+        <a href={localizePath('/privacy/', locale)} class="font-medium text-brand-700 underline hover:text-brand-800 dark:text-brand-300">
+          {es ? 'Política de privacidad' : 'Privacy policy'}
+        </a>
       </p>
     </div>
     <div class="grid shrink-0 grid-cols-2 gap-2 sm:flex sm:items-center">
@@ -30,14 +36,14 @@ const googleAdsId = ANALYTICS.googleAdsId;
         id="cookie-decline-btn"
         class="min-h-11 rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm font-semibold text-stone-800 hover:bg-stone-100 focus:outline-none focus:ring-2 focus:ring-brand-600 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-100 dark:hover:bg-stone-700"
       >
-        Essential only
+        {es ? 'Solo esenciales' : 'Essential only'}
       </button>
       <button
         type="button"
         id="cookie-accept-btn"
         class="min-h-11 rounded-lg bg-brand-700 px-3 py-2 text-sm font-semibold text-white hover:bg-brand-800 focus:outline-none focus:ring-2 focus:ring-brand-600 dark:bg-brand-600 dark:hover:bg-brand-500"
       >
-        Accept analytics
+        {es ? 'Aceptar análisis' : 'Accept analytics'}
       </button>
     </div>
   </div>

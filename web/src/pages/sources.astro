@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import SourceFilter from '../components/SourceFilter.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import allowlist from '../../../data/allowlist.json';
 import { guideUrl } from '../lib/site';
@@ -45,7 +46,8 @@ const description = 'The only official US sources MaternalGuide.org is allowed t
 
   <section aria-labelledby="cited" class="mt-12">
     <h2 id="cited" class="font-serif text-2xl font-semibold text-stone-900 dark:text-stone-50">Sources cited in our guides</h2>
-    <ul class="mt-4 space-y-4">
+    {citedRows.length > 0 && <SourceFilter />}
+    <ul data-source-list class="mt-4 space-y-4">
       {citedRows.map((r) => (
         <li class="rounded-xl border border-sand-200 bg-white p-4 dark:border-stone-700 dark:bg-stone-900">
           <a href={r.url} rel="noopener" class="font-medium text-brand-800 underline dark:text-brand-200">{r.title}</a>

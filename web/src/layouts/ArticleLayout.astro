@@ -23,7 +23,7 @@ const fmt = (iso: string) => formatDateLocale(iso, locale);
 
 const fm = entry.data;
 const stage = localizedStage(fm.stage, locale)!;
-const fallbackImg = guideImage(fm.stage, fm.slug);
+const fallbackImg = guideImage(fm.stage, fm.slug, fm.title);
 const coverImg = fm.cover_image
   ? { src: fm.cover_image, alt: fm.cover_alt ?? fm.title }
   : fallbackImg;
@@ -79,6 +79,7 @@ const jsonLd = [
 <BaseLayout title={fm.title} description={fm.description} jsonLd={jsonLd} ogType="article" image={coverImg} locale={locale} alternates={alternates}>
   <article
     data-pagefind-body
+    data-pagefind-filter={locale === 'es' ? 'Tipo:Guía' : 'Type:Guide'}
     data-mg-guide="true"
     data-mg-stage={fm.stage}
     data-mg-slug={fm.slug}
@@ -87,7 +88,7 @@ const jsonLd = [
   >
     <Breadcrumbs items={crumbs} locale={locale} />
     <header class="mt-4">
-      <p class="text-sm font-semibold uppercase tracking-wide text-brand-700 dark:text-brand-300" data-pagefind-filter="stage">{stage.short}: {stage.name}</p>
+      <p class="text-sm font-semibold uppercase tracking-wide text-brand-700 dark:text-brand-300" data-pagefind-filter={locale === 'es' ? 'Etapa' : 'Stage'}>{stage.short}: {stage.name}</p>
       <h1 class="mt-2 font-serif text-3xl font-bold leading-tight text-stone-900 sm:text-4xl dark:text-stone-50">{fm.title}</h1>
       <p class="mt-3 text-lg leading-relaxed text-stone-700 dark:text-stone-300">{fm.description}</p>
       <p class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-stone-600 dark:text-stone-400">
@@ -101,6 +102,11 @@ const jsonLd = [
           {draftLabel}
         </p>
       )}
+      <nav aria-label={locale === 'es' ? 'En esta guía' : 'In this guide'} data-pagefind-ignore class="no-print mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold">
+        <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-brand-700 dark:text-brand-200" href="#at-a-glance">{tr('article.atAGlance')}</a>
+        <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-red-800 dark:text-red-200" href="#red-flags">{locale === 'es' ? 'Señales de alerta' : 'Warning signs'}</a>
+        <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-brand-700 dark:text-brand-200" href="#official-sources">{tr('nav.sources')}</a>
+      </nav>
       <figure class="mt-6 overflow-hidden rounded-2xl border border-sand-200 bg-sand-100 shadow-xs dark:border-stone-700/80 dark:bg-stone-800">
         <Photo src={coverImg.src} alt={coverImg.alt} sizes="(min-width: 768px) 768px, 100vw" priority class="aspect-[21/9] w-full object-cover" />
       </figure>

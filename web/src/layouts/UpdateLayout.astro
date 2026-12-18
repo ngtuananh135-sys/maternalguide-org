@@ -31,7 +31,7 @@ const CATEGORY_LABELS: Record<string, { label: string; badgeClass: string }> = {
 
 const cat = CATEGORY_LABELS[fm.category] ?? CATEGORY_LABELS.news;
 const relatedStage = fm.related_stage ? stageById(fm.related_stage) : undefined;
-const fallbackImg = guideImage(fm.related_stage ?? 'stage-2', fm.slug);
+const fallbackImg = guideImage(fm.related_stage ?? 'stage-2', fm.slug, fm.title);
 const coverImg = fm.cover_image
   ? { src: fm.cover_image, alt: fm.cover_alt ?? fm.title }
   : fallbackImg;
@@ -81,7 +81,7 @@ const jsonLd = [
 ];
 ---
 <BaseLayout title={fm.title} description={fm.description} jsonLd={jsonLd} ogType="article" image={coverImg}>
-  <article data-pagefind-body class="mx-auto max-w-3xl">
+  <article data-pagefind-body data-pagefind-filter="Type:News" class="mx-auto max-w-3xl">
     <Breadcrumbs items={crumbs} />
     <header class="mt-4">
       <div class="flex flex-wrap items-center gap-2">
@@ -121,7 +121,7 @@ const jsonLd = [
       </p>
       <ol class="mt-4 space-y-2 text-sm">
         {fm.sources.map((s) => (
-          <li id={`source-${s.id}`} class="flex gap-2">
+          <li id={`source-${s.id.toLowerCase()}`} class="flex gap-2">
             <span class="font-mono font-bold text-brand-700 dark:text-brand-300">[{s.id}]</span>
             <div>
               <strong class="text-stone-900 dark:text-stone-100">{s.organization}:</strong>{' '}

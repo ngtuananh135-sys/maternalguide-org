@@ -24,16 +24,16 @@ const jsonLd = [{
     { name: 'Seguridad del bebé en casa', href: '/es/stage-4-baby-0-to-3/tools/babyproofing-checklist/' },
   ]} />
 
-  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+  <section data-pagefind-body data-pagefind-filter="Tipo:Herramienta" class="mx-auto mt-4 max-w-3xl">
     <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Herramienta de la etapa 4 · Seguridad en el hogar en EE. UU. según la AAP</p>
     <h1 class="mt-2 font-serif text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
     <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
     <div class="mt-5"><Disclaimer compact /></div>
 
     <div class="no-print mt-6 flex flex-wrap items-end justify-between gap-3 rounded-2xl border border-sand-200 bg-sand-50 p-4 dark:border-slate-700 dark:bg-slate-900">
-      <div>
+      <div class="min-w-0 max-w-full">
         <label for="bp-stage" class="block text-xs font-bold uppercase tracking-wide text-slate-700 dark:text-slate-300">Filtrar por etapa de movilidad</label>
-        <select id="bp-stage" class="mt-1 rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
+        <select id="bp-stage" class="mt-1 w-full max-w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100">
           <option value="all">Todas las etapas (0–36 meses)</option>
           <option value="0-5m">Recién nacido y primeros giros (0–5 meses)</option>
           <option value="6-11m">Gatea y se pone de pie con apoyo (6–11 meses)</option>
@@ -49,7 +49,7 @@ const jsonLd = [{
     <div id="bp-list" class="mt-6 space-y-2.5"></div>
 
     <div class="mt-6 rounded-2xl border border-brand-200 bg-brand-50/50 p-4 text-sm text-slate-800 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200">
-      <strong>Guarde los números de emergencia:</strong> Centro de Toxicología de EE. UU. <strong>1-800-222-1222</strong> (gratis, las 24 horas, todos los días). <a href="/stage-4-baby-0-to-3/babyproofing-room-by-room-and-cpsc-recalls/" class="font-semibold text-brand-700 underline dark:text-brand-300">Leer la guía completa de seguridad en casa →</a>
+      <strong>Guarde los números de emergencia:</strong> Centro de Toxicología de EE. UU. <strong>1-800-222-1222</strong> (gratis, las 24 horas, todos los días). <a href="/es/stage-4-baby-0-to-3/babyproofing-room-by-room-and-cpsc-recalls/" class="font-semibold text-brand-700 underline dark:text-brand-300">Leer la guía completa de seguridad en casa →</a>
     </div>
   </section>
 

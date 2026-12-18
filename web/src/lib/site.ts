@@ -112,12 +112,12 @@ export function stageById(id: string) {
   return STAGES.find((s) => s.id === id);
 }
 
-export function guideImage(stage: string, slug: string): { src: string; alt: string } {
+export function guideImage(stage: string, slug: string, title?: string): { src: string; alt: string } {
   for (const ext of ['webp', 'png', 'jpg']) {
     if (hasPhoto(`/images/guides/${slug}.${ext}`)) {
       return {
         src: `/images/guides/${slug}.${ext}`,
-        alt: `Editorial health illustration for ${slug.replace(/-/g, ' ')}`,
+        alt: title ?? SITE.name,
       };
     }
   }

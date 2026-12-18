@@ -40,6 +40,26 @@ class BuildChecks(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "es-US"):
                     check_html(self.dist)
 
+    def test_case_sensitive_fragment(self):
+        page = self.dist / "index.html"
+        link = '<a href="?q=1#source-s1">[S1]</a><script type="application/ld+json">{"@type":"WebSite"}</script>'
+        for ids in (["source-S1"], ["source-s1", "source-s1"]):
+            page.write_text(link + "".join(f'<li id="{i}"></li>' for i in ids), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "fragment"):
+                check_html(self.dist)
+        page.write_text(link + '<li id="source-s1"></li>', encoding="utf-8")
+        check_html(self.dist)
+
+    def test_tool_must_be_in_stage_and_directory(self):
+        tool = "/stage-2-pregnancy/tools/test/"
+        for path in ["/tools/", "/stage-2-pregnancy/", tool]:
+            page = self.dist / path.lstrip("/") / "index.html"
+            page.parent.mkdir(parents=True, exist_ok=True)
+            page.write_text('<script type="application/ld+json">{"@type":"WebPage"}</script>'
+                            + f'<a href="{tool}">Menu only</a>', encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "missing tool"):
+            check_html(self.dist)
+
     def test_pagefind(self):
         folder = self.dist / "pagefind"
         for name in ("pagefind.js", "pagefind.en_test.pf_meta", "index/en.pf_index",

@@ -31,10 +31,10 @@ const jsonLd = [{
 ---
 <BaseLayout title={title} description={description} jsonLd={jsonLd} locale="es">
   <Breadcrumbs items={[{ name: 'Inicio', href: '/es/' }, { name: 'Etapa 2: Embarazo', href: '/es/stage-2-pregnancy/' }]} />
-  <StageHero stageId="stage-2" title={title} description={description} locale="es" />
+  <StageHero guideCount={guides.length} stageId="stage-2" title={title} description={description} locale="es" />
   <div class="mt-6 max-w-3xl"><Disclaimer compact locale="es" /></div>
 
-  <ToolDirectory stageId="stage-2" />
+  <ToolDirectory compact stageId="stage-2" />
 
   {guides.length > 0 ? (
     <StageGuideLibrary heading="Guías del embarazo (por trimestre y esenciales)" guides={guides} order={order} locale="es" />

@@ -30,10 +30,10 @@ const jsonLd = [{
 ---
 <BaseLayout title={title} description={description} jsonLd={jsonLd} locale="es">
   <Breadcrumbs items={[{ name: 'Inicio', href: '/es/' }, { name: 'Etapa 3: Posparto', href: '/es/stage-3-postpartum/' }]} />
-  <StageHero stageId="stage-3" title={title} description={description} locale="es" />
+  <StageHero guideCount={guides.length} stageId="stage-3" title={title} description={description} locale="es" />
   <div class="mt-6 max-w-3xl"><Disclaimer compact locale="es" /></div>
 
-  <ToolDirectory stageId="stage-3" />
+  <ToolDirectory compact stageId="stage-3" />
 
   {guides.length > 0 ? (
     <StageGuideLibrary heading="Guías del posparto para mamás" guides={guides} order={order} locale="es" />

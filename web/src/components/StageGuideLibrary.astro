@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { topicBySlug } from '../lib/guide-topics';
 import GuideCard from './GuideCard.astro';
 import { type Locale, localeFromPath, t } from '../lib/i18n';
 
@@ -13,6 +14,8 @@ interface Props {
 
 const { heading, guides, order = [], showAgeFilter = false } = Astro.props;
 const locale: Locale = Astro.props.locale ?? localeFromPath(Astro.url.pathname);
+const topics = [...new Set(guides.map(g => topicBySlug.get(g.data.slug)?.[locale]).filter((name): name is string => !!name))]
+  .sort((a, b) => a.localeCompare(b, locale));
 const rank = new Map(order.map((slug, index) => [slug, index]));
 const sorted = [...guides].sort(({ data: a }, { data: b }) =>
   (rank.get(a.slug) ?? order.length) - (rank.get(b.slug) ?? order.length)
@@ -21,16 +24,18 @@ const sorted = [...guides].sort(({ data: a }, { data: b }) =>
 
 const COPY = {
   en: {
+    topic: 'Topic', all: 'All topics',
     ageGroup: 'Filter by child age',
     filter: 'Filter guides by keyword',
-    placeholder: 'e.g. fever, sleep, solids, milestones, ear infection...',
+    placeholder: 'Search titles and summaries',
     status: '{count} of {total} guides',
     tabs: ['All (0–36m)', 'Newborn (0–3m)', 'Infant (4–12m)', 'Young Toddler (12–24m)', 'Older Toddler (24–36m)'],
   },
   es: {
+    topic: 'Tema', all: 'Todos los temas',
     ageGroup: 'Filtrar por edad del niño',
     filter: 'Filtrar guías por palabra clave',
-    placeholder: 'p. ej., fiebre, sueño, sólidos, hitos, infección de oído...',
+    placeholder: 'Buscar en títulos y resúmenes',
     status: '{count} de {total} guías',
     tabs: ['Todas (0–36 m)', 'Recién nacido (0–3 m)', 'Bebé (4–12 m)', 'Niño pequeño (12–24 m)', 'Niño mayor (24–36 m)'],
   },
@@ -38,7 +43,7 @@ const COPY = {
 
 const AGE_TABS = ['all', '0-3m', '4-12m', '12-24m', '24-36m'].map((id, i) => ({ id, label: COPY.tabs[i] }));
 ---
-<section data-library data-status-template={COPY.status} aria-label={heading} class="mt-10">
+<section id="guide-library" data-library data-status-template={COPY.status} aria-label={heading} class="mt-10">
   <h2 class="font-serif text-2xl font-bold text-stone-900 dark:text-stone-50">{heading}</h2>
   <div data-controls hidden>
     <div class="mt-4 space-y-3 rounded-2xl border border-sand-200 bg-sand-50 p-4 dark:border-stone-700 dark:bg-stone-900">
@@ -66,6 +71,13 @@ const AGE_TABS = ['all', '0-3m', '4-12m', '12-24m', '24-36m'].map((id, i) => ({ 
           {COPY.filter}
           <input type="search" placeholder={COPY.placeholder} class="mt-1 block w-full rounded-lg border border-stone-400 bg-white px-3 py-2 font-normal focus:outline-2 focus:outline-brand-600 dark:bg-stone-800 dark:focus:outline-brand-300" />
         </label>
+        <label class="min-w-0 max-w-full flex-auto text-sm font-semibold text-stone-800 dark:text-stone-100">
+          {COPY.topic}
+          <select class="mt-1 block w-full min-w-0 max-w-full rounded-lg border border-stone-400 bg-white px-3 py-2 font-normal dark:border-stone-600 dark:bg-stone-800">
+            <option value="">{COPY.all}</option>
+            {topics.map(topic => <option value={topic}>{topic}</option>)}
+          </select>
+        </label>
         <button type="button" data-clear class="btn-secondary">{t(locale, 'ui.clear')}</button>
         <p role="status" aria-atomic="true" class="py-2 text-sm font-medium text-stone-700 dark:text-stone-200"></p>
       </div>
@@ -77,9 +89,11 @@ const AGE_TABS = ['all', '0-3m', '4-12m', '12-24m', '24-36m'].map((id, i) => ({ 
 </section>
 
 <script>
+  import { normalizeSearch } from '../lib/search';
   for (const library of document.querySelectorAll('[data-library]')) {
     const controls = library.querySelector<HTMLElement>('[data-controls]')!;
     const input = controls.querySelector('input')!;
+    const topic = controls.querySelector('select')!;
     const status = controls.querySelector('[role="status"]')!;
     const clearBtn = controls.querySelector('[data-clear]')!;
     const ageTabs = Array.from(controls.querySelectorAll<HTMLButtonElement>('[data-age-tab]'));
@@ -89,7 +103,8 @@ const AGE_TABS = ['all', '0-3m', '4-12m', '12-24m', '24-36m'].map((id, i) => ({ 
     const cards = Array.from(library.querySelectorAll('li'), (card) => ({
       card,
       bands: (card.getAttribute('data-age-bands') || '').split(',').filter(Boolean),
-      text: Array.from(card.querySelectorAll('h3, p'), (el) => el.textContent).join(' ').toLowerCase(),
+      group: card.dataset.topic,
+      text: normalizeSearch(Array.from(card.querySelectorAll('h3, p'), (el) => el.textContent).join(' ')),
     }));
 
     function updateTabStyles() {
@@ -103,12 +118,12 @@ const AGE_TABS = ['all', '0-3m', '4-12m', '12-24m', '24-36m'].map((id, i) => ({ 
     }
 
     function filter() {
-      const terms = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      const terms = normalizeSearch(input.value).trim().split(/\s+/).filter(Boolean);
       let count = 0;
-      for (const { card, bands, text } of cards) {
+      for (const { card, bands, text, group } of cards) {
         const matchesBand = activeBand === 'all' || bands.length === 0 || bands.includes(activeBand);
         const matchesText = terms.every((term) => text.includes(term));
-        card.hidden = !(matchesBand && matchesText);
+        card.hidden = !(matchesBand && matchesText && (!topic.value || topic.value === group));
         if (!card.hidden) count++;
       }
       status.textContent = statusTemplate
@@ -125,7 +140,9 @@ const AGE_TABS = ['all', '0-3m', '4-12m', '12-24m', '24-36m'].map((id, i) => ({ 
     }
 
     input.addEventListener('input', filter);
+    topic.addEventListener('change', filter);
     clearBtn.addEventListener('click', () => {
+      topic.value = '';
       input.value = '';
       activeBand = 'all';
       updateTabStyles();

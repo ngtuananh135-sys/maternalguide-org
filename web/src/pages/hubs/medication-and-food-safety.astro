@@ -1,4 +1,5 @@
 ---
+import { hubs } from '../../lib/hubs';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
@@ -6,15 +7,7 @@ import GuideCard from '../../components/GuideCard.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
 
-const slugs = [
-  'nutrition-and-medications',
-  'lifestyle-and-workplace-hazards',
-  'food-fish-and-medication-safety',
-  'medications-while-breastfeeding',
-  'formula-feeding-and-safe-preparation',
-  'feeding-solids-and-allergens',
-  'common-childhood-illnesses-and-er',
-];
+const { slugs } = hubs['medication-and-food-safety'];
 const all = await getCollection('guides');
 const guides = slugs.map((s) => all.find((g) => g.data.slug === s)).filter(Boolean);
 

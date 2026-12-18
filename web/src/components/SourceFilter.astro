@@ -1,0 +1,34 @@
+---
+import { localeFromPath } from '../lib/i18n';
+const es = localeFromPath(Astro.url.pathname) === 'es';
+---
+<div data-source-filter hidden class="mt-4">
+  <label class="block text-sm font-semibold">
+    {es ? 'Filtrar por organización, fuente o guía' : 'Filter by organization, source or guide'}
+    <input type="search" class="mt-2 block w-full max-w-xl rounded-lg border border-stone-400 bg-white px-3 py-2 font-normal dark:bg-stone-800" />
+  </label>
+  <p role="status" class="mt-2 text-sm"></p>
+</div>
+<script>
+  import { normalizeSearch } from '../lib/search';
+  const filter = document.querySelector<HTMLElement>('[data-source-filter]');
+  if (filter) {
+    const input = filter.querySelector('input')!;
+    const status = filter.querySelector('[role=status]')!;
+    const sources = Array.from(document.querySelectorAll<HTMLElement>('[data-source-list] > li'),
+      row => ({ row, text: normalizeSearch(row.textContent ?? '') }));
+    function update() {
+      const terms = normalizeSearch(input.value).trim().split(/\s+/);
+      let count = 0;
+      for (const { row, text } of sources) {
+        row.hidden = !terms.every(term => text.includes(term));
+        if (!row.hidden) count++;
+      }
+      status.textContent = document.documentElement.lang.startsWith('es')
+        ? `${count} de ${sources.length} fuentes` : `${count} of ${sources.length} sources`;
+    }
+    input.addEventListener('input', update);
+    filter.hidden = false;
+    update();
+  }
+</script>

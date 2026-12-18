@@ -1,4 +1,5 @@
 ---
+import { localizedStages } from '../lib/i18n-site';
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 <BaseLayout title="Search" description="Search every MaternalGuide.org guide. Search runs in your browser; nothing you type is sent to a server.">
@@ -6,7 +7,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <p class="mt-2 text-stone-700 dark:text-stone-300">Search runs on your device. Nothing you type is sent anywhere.</p>
   <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
   <div id="search" class="mt-6"></div>
-  <noscript><p class="mt-4">Search needs JavaScript. You can browse <a class="underline" href="/stage-1-before-pregnancy/">all Stage 1 guides</a> instead.</p></noscript>
+  <noscript>
+    <p class="mt-4">With JavaScript off, browse by stage.</p>
+    <ul>{localizedStages('en').map(stage => <li><a class="underline" href={stage.path}>{stage.name}</a></li>)}</ul>
+  </noscript>
   <script is:inline src="/pagefind/pagefind-ui.js"></script>
   <script is:inline>
     window.addEventListener('DOMContentLoaded', function () {

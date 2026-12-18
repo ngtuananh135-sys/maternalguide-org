@@ -23,7 +23,7 @@ const jsonLd = [{
     { name: 'Well-Child Tracker', href: '/stage-4-baby-0-to-3/tools/well-child-tracker/' },
   ]} />
 
-  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+  <section data-pagefind-body data-pagefind-filter="Type:Tool" class="mx-auto mt-4 max-w-3xl">
     <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Stage 4 Interactive Tool · 100% Private (Saved Only in Your Browser)</p>
     <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
     <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
@@ -44,7 +44,7 @@ const jsonLd = [{
 
     <div id="wc-summary" class="mt-6 hidden rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/60 p-4 text-sm text-slate-800 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900 dark:text-slate-200"></div>
 
-    <div id="wc-table-wrap" class="mt-6 hidden overflow-x-auto rounded-md border border-sand-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+    <div id="wc-table-wrap" role="region" tabindex="0" aria-label={title} class="mt-6 hidden overflow-x-auto rounded-md border border-sand-200 bg-white dark:border-slate-800 dark:bg-slate-900">
       <table class="w-full border-collapse text-left text-sm">
         <thead class="border-b border-sand-200 bg-sand-100 text-slate-700 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300">
           <tr>

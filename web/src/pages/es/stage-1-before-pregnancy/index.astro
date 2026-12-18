@@ -24,10 +24,10 @@ const jsonLd = [{
 ---
 <BaseLayout title={title} description={description} jsonLd={jsonLd} locale="es">
   <Breadcrumbs items={[{ name: 'Inicio', href: '/es/' }, { name: title, href: '/es/stage-1-before-pregnancy/' }]} />
-  <StageHero stageId="stage-1" title={title} description={description} locale="es" />
+  <StageHero guideCount={guides.length} stageId="stage-1" title={title} description={description} locale="es" />
   <div class="mt-6 max-w-3xl"><Disclaimer compact locale="es" /></div>
 
-  <ToolDirectory stageId="stage-1" />
+  <ToolDirectory compact stageId="stage-1" />
 
   {guides.length > 0 ? (
     <StageGuideLibrary heading="Guías para antes del embarazo" guides={guides} order={order} locale="es" />

@@ -26,6 +26,9 @@ jobs:
       - name: Run validator tests
         run: python -m unittest discover -s validators
 
+      - name: Test audit checks
+        run: python -m unittest discover -s tools/seo
+
       - name: Validate evidence, citations and content
         run: python validators/validate_site.py
 
@@ -43,5 +46,13 @@ jobs:
         working-directory: web
         run: npm run build
 
-      - name: Verify search index and JSON-LD
+      - name: Verify navigation, search index and JSON-LD
         run: python validators/check_build.py
+
+      - name: Install headless Chromium
+        working-directory: web
+        run: npx playwright install --with-deps --only-shell chromium
+
+      - name: Test navigation, accessibility and tools in English and Spanish
+        working-directory: web
+        run: npm run test:site

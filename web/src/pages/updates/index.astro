@@ -58,7 +58,7 @@ const jsonLd = [
           const fm = entry.data;
           const img = fm.cover_image
             ? { src: fm.cover_image, alt: fm.cover_alt ?? fm.title }
-            : guideImage(fm.related_stage ?? 'stage-2', fm.slug);
+            : guideImage(fm.related_stage ?? 'stage-2', fm.slug, fm.title);
           return (
             <a
               href={`/updates/${fm.slug}/`}

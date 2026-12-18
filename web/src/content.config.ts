@@ -12,6 +12,12 @@ const source = z.object({
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 
+// Same publication states as the Python validation gate. Never emit drafts in production.
+const auditStatus = z.enum(['draft', 'cross_audited', 'verified']).refine(
+  status => !import.meta.env.PROD || status !== 'draft',
+  'Draft content cannot be published',
+);
+
 const guideSchema = z.object({
     title: z.string().min(10).max(90),
     description: z.string().min(50).max(170),
@@ -23,7 +29,7 @@ const guideSchema = z.object({
     last_verified: date,
     review_interval_months: z.union([z.literal(6), z.literal(12)]),
     next_review_due: date,
-    audit_status: z.enum(['draft', 'cross_audited', 'verified']),
+    audit_status: auditStatus,
     cover_image: z.string().regex(/^\/images\/[a-z0-9-]+\.(jpg|jpeg|png|webp)$/).optional(),
     cover_alt: z.string().min(10).max(160).optional(),
     age_bands: z.array(z.enum(['0-3m', '4-12m', '12-24m', '24-36m'])).optional(),
@@ -57,7 +63,7 @@ const updates = defineCollection({
     country: z.literal('US'),
     brief_id: z.string().regex(/^ub-[a-z0-9-]+$/),
     disclaimer_version: z.string(),
-    audit_status: z.enum(['draft', 'cross_audited', 'verified']),
+    audit_status: auditStatus,
     related_stage: z.enum(['stage-1', 'stage-2', 'stage-3', 'stage-4']).optional(),
     cover_image: z.string().regex(/^\/images\/[a-z0-9-]+\.(jpg|jpeg|png|webp)$/).optional(),
     cover_alt: z.string().min(10).max(160).optional(),

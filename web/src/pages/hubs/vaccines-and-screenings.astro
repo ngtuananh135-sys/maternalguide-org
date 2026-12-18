@@ -1,4 +1,5 @@
 ---
+import { hubs } from '../../lib/hubs';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
@@ -6,17 +7,7 @@ import GuideCard from '../../components/GuideCard.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
 
-const slugs = [
-  'vaccines-before-pregnancy',
-  'preconception-checkup',
-  'genetic-carrier-screening',
-  'prenatal-visit-schedule',
-  'prenatal-genetic-testing',
-  'gestational-diabetes-and-preeclampsia',
-  'child-vaccine-schedule-0-to-3',
-  'well-child-visits-0-to-3',
-  'autism-speech-and-early-intervention',
-];
+const { slugs } = hubs['vaccines-and-screenings'];
 const all = await getCollection('guides');
 const guides = slugs.map((s) => all.find((g) => g.data.slug === s)).filter(Boolean);
 

@@ -46,7 +46,8 @@ class Page(HTMLParser):
             self.blocks.append("")
         self.title = self.titles[0].strip() if self.titles else ""
         self.description = self.meta.get("description", "")
-        self.guide = (self.meta.get("og:type") == "article" or
+        self.news = bool(re.fullmatch(r"/(?:es/)?updates/[^/]+/", path))
+        self.guide = not self.news and (self.meta.get("og:type") == "article" or
                       bool(re.match(r"^/(?:es/)?(?:guides?|stage-\d[^/]*)/[^/]+/$", path))
                       or path.startswith(("/guides/", "/es/guides/")))
 
@@ -124,7 +125,7 @@ def technical(pages, files, dist, r):
                 error("Index missing sitemap-0.xml")
             elif root == "urlset":
                 for path, p in pages.items():
-                    if p.guide and SITE + path not in urls:
+                    if (p.guide or p.news) and SITE + path not in urls:
                         warn(f"{path} absent from sitemap")
         except (OSError, ET.ParseError) as exc:
             error(f"{name} {exc}")
@@ -206,6 +207,8 @@ def schema(pages, r):
                         required = []
                         if "MedicalWebPage" in types:
                             required.extend(["name|headline", "url", "dateModified", "citation|about"])
+                        if "NewsArticle" in types:
+                            required.extend(["headline", "url", "datePublished", "dateModified", "citation"])
                         if "BreadcrumbList" in types:
                             required.append("itemListElement")
                         if "FAQPage" in types:
@@ -220,8 +223,9 @@ def schema(pages, r):
                         warn(f"{path} verify physician author against evidence")
             except ValueError as exc:
                 error(f"{path} JSON-LD #{i} {exc}")
-        if p.guide:
-            for key in ["MedicalWebPage", "BreadcrumbList"] + (["FAQPage"] if p.faq else []):
+        if p.guide or p.news:
+            expected = ["NewsArticle" if p.news else "MedicalWebPage", "BreadcrumbList"]
+            for key in expected + (["FAQPage"] if p.faq else []):
                 if key not in found:
                     error(f"{path} missing {key}")
 
@@ -257,6 +261,12 @@ def onpage(pages, content, r):
                 r["grades"][file.as_posix()] = grade
                 if grade is not None and grade > 10:
                     warn(f"{file} readability grade {grade}")
+            if file.relative_to(content).parts[0] == "updates":
+                for field in ("published_date", "last_verified"):
+                    if not isinstance(meta, dict) or not meta.get(field):
+                        raise ValueError(f"missing {field}")
+                    date.fromisoformat(str(meta[field]))
+                continue
             due = date.fromisoformat(str(meta.get("next_review_due") if isinstance(meta, dict) else None))
             days = (due - date.today()).days
             if days <= 30:
@@ -294,9 +304,12 @@ def graph(pages, files, r):
 
 
 def links(pages, edges, context, r):
+    # Language switching must not hide orphans or add a click to every Spanish path.
+    edges = {s: {t for t in targets if pages[s].spanish == pages[t].spanish}
+             for s, targets in edges.items()}
     incoming = Counter(t for s in edges if not s.startswith(("/sitemap", "/404"))
                        for t in edges[s])
-    depth = {"/": 0}
+    depth = {s: 0 for s in ("/", "/es/") if s in pages}
     queue = deque(depth)
     while queue:
         path = queue.popleft()
@@ -308,20 +321,22 @@ def links(pages, edges, context, r):
     r["pages"] = {}
     words = {path: tokens(p) for path, p in pages.items()}
     for path, p in pages.items():
-        if path in ("/", "/404.html"):
+        if path in ("/", "/es/", "/404.html"):
             continue
         r["pages"][path] = dict(incoming=incoming[path], depth=depth.get(path),
-                                contextual_outgoing=len(context[path]))
+                                contextual_outgoing=len(context[path] & edges[path]))
         if not incoming[path]:
             r["warnings"].append(f"{path} orphan")
         if path not in depth or depth[path] > 3:
             r["warnings"].append(f"{path} click depth {depth.get(path, 'unreachable')}")
-        if p.guide and (incoming[path] < 2 or len(context[path]) < 2):
-            r["warnings"].append(f"{path} under-linked ({incoming[path]} in, {len(context[path])} contextual out)")
+        relevant = sum(pages[t].guide or "/tools/" in t or route(t).startswith("/hubs/")
+                       for t in context[path] & edges[path])
+        if p.guide and (incoming[path] < 2 or relevant < 2):
+            r["warnings"].append(f"{path} under-linked ({incoming[path]} in, {relevant} contextual out)")
         if p.guide or "/tools/" in path:
             candidates = [(len(words[s] & words[path]), s) for s in pages
-                          if s != path and path not in edges[s] and s in depth
-                          and (pages[s].guide or s.startswith("/hubs/") or path.startswith(s) and s != "/")]
+                          if pages[s].spanish == p.spanish and s != path and path not in edges[s] and s in depth
+                          and (pages[s].guide or route(s).startswith("/hubs/") or path.startswith(s) and route(s) != "/")]
             if candidates:
                 score, source = max(candidates)
                 if score or incoming[path] < 2:

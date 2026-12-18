@@ -83,7 +83,7 @@ const pledge = [
   '100 % sin anuncios, sin patrocinadores, sin enlaces de afiliados y sin rastreo publicitario.',
 ];
 ---
-<BaseLayout title={SITE.name} description={tagline} jsonLd={jsonLd} locale={locale}>
+<BaseLayout title="Embarazo, posparto y crianza en EE. UU." description={tagline} jsonLd={jsonLd} locale={locale}>
   <!-- Hero -->
   <section class="relative overflow-hidden rounded-3xl border border-sand-200 bg-sand-100 shadow-sm dark:border-stone-700/80 dark:bg-stone-900">
     <div class="relative min-h-[340px] sm:min-h-[400px] lg:min-h-[430px]">
@@ -92,32 +92,32 @@ const pledge = [
         sizes="(min-width: 1152px) 1104px, 100vw"
         priority
         alt="Mamá sosteniendo con ternura a su bebé recién nacido en una habitación cálida y soleada"
-        class="absolute inset-0 h-full w-full object-cover object-[22%_center] sm:object-left"
+        class="h-32 w-full object-cover object-[25%_36%] sm:absolute sm:inset-0 sm:h-full sm:object-left"
       />
       <div
-        class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/30 to-transparent sm:bg-gradient-to-r sm:from-transparent sm:via-white/50 sm:to-white/95 dark:sm:via-[#24201b]/55 dark:sm:to-[#24201b]/95"
+        class="absolute inset-0 hidden sm:block sm:bg-gradient-to-r sm:from-transparent sm:via-white/50 sm:to-white/95 dark:sm:via-[#24201b]/55 dark:sm:to-[#24201b]/95"
         aria-hidden="true"
       ></div>
 
-      <div class="relative z-10 flex min-h-[340px] items-end p-5 sm:min-h-[400px] sm:items-center sm:justify-end sm:p-8 lg:min-h-[430px] lg:p-10">
-        <div class="w-full max-w-xl rounded-2xl border border-white/70 bg-white/92 p-6 shadow-lg backdrop-blur-md sm:p-7 dark:border-stone-700/80 dark:bg-[#24201b]/92">
-          <p class="inline-flex items-center gap-2 rounded-full bg-sage-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-sage-700 dark:bg-sage-100/20 dark:text-sage-500">
+      <div class="relative z-10 flex items-end sm:min-h-[400px] sm:items-center sm:justify-end sm:p-8 lg:min-h-[430px] lg:p-10">
+        <div class="w-full max-w-xl bg-white p-5 sm:rounded-2xl sm:border sm:border-white/70 sm:bg-white/92 sm:shadow-lg sm:backdrop-blur-md sm:p-7 dark:border-stone-700/80 dark:bg-[#24201b]/92">
+          <p class="hidden sm:inline-flex items-center gap-2 rounded-full bg-sage-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-sage-700 dark:bg-sage-100/20 dark:text-sage-500">
             <span class="h-1.5 w-1.5 rounded-full bg-sage-500" aria-hidden="true"></span>
             Sin fines de lucro · Sin anuncios · Fuentes oficiales de los EE. UU.
           </p>
-          <h1 class="mt-3 font-serif text-3xl font-bold leading-tight text-slate-900 sm:text-[2.35rem] dark:text-stone-50">
-            Guías de salud claras y verificadas para el próximo paso de su familia.
+          <h1 class="mt-0 sm:mt-3 font-serif text-[1.65rem] font-bold leading-tight text-slate-900 sm:text-[2.35rem] dark:text-stone-50">
+            Guías de salud para cada etapa de su familia.
           </h1>
           <p class="mt-3 text-[0.98rem] leading-relaxed text-slate-700 dark:text-stone-300">
             {tagline}
           </p>
-          <div class="mt-5 flex flex-wrap items-center gap-3">
+          <div class="mt-5 flex flex-wrap items-center gap-2 sm:gap-3">
             <a href="#ages-stages" class="btn-primary group">
-              Explorar por etapa
+              <span class="sm:hidden">Etapas</span><span class="hidden sm:inline">Explorar por etapa</span>
               <span class="arrow-glide" aria-hidden="true">→</span>
             </a>
-            <a href="/es/hubs/" class="btn-secondary group">
-              Temas por categoría
+            <a href="/es/tools/" class="btn-secondary group">
+              Herramientas
             </a>
           </div>
         </div>

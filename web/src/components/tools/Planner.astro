@@ -11,7 +11,7 @@ const { insurance, groups, count } = tool;
 const related = tools.find(({ slug }) => slug !== tool.slug)!;
 const kind = insurance ? 'worksheet' : 'checklist';
 ---
-<article class="planner" data-planner={tool.slug} data-pagefind-body>
+<article class="planner" data-planner={tool.slug} data-pagefind-body data-pagefind-filter="Type:Tool">
   <div class="plan-intro">
     <div>
       <p class="plan-kicker">MaternalGuide.org <span aria-hidden="true">/</span> Planning tools</p>
@@ -77,7 +77,7 @@ const kind = insurance ? 'worksheet' : 'checklist';
                     <span data-text id={`task-${id}`}>{text}</span>
                   </label>
                   <a class="plan-source" href={source.url} target="_blank" rel="noopener noreferrer"
-                     title={source.title} aria-label={`${source.label} — ${source.title} (opens in a new tab)`}>
+                     title={source.title} aria-label={`${source.label} [${source.id}] — ${source.title} (opens in a new tab)`}>
                     {source.label} [{source.id}]<span aria-hidden="true"> ↗</span>
                   </a>
                 </div>

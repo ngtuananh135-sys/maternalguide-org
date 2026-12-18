@@ -5,7 +5,7 @@
  */
 const CITE = /\[(S\d+)\]/g;
 
-function transform(node) {
+function transform(node, label) {
   if (!node.children) return;
   const out = [];
   for (const child of node.children) {
@@ -19,14 +19,14 @@ function transform(node) {
         out.push({
           type: 'link',
           url: `#source-${id.toLowerCase()}`,
-          data: { hProperties: { className: ['cite'], 'aria-label': `Source ${id.slice(1)}` } },
+          data: { hProperties: { className: ['cite'], 'aria-label': `[${id}] ${label} ${id.slice(1)}` } },
           children: [{ type: 'text', value: `[${id}]` }],
         });
         last = m.index + m[0].length;
       }
       if (last < child.value.length) out.push({ type: 'text', value: child.value.slice(last) });
     } else {
-      if (child.type !== 'link' && child.type !== 'code' && child.type !== 'inlineCode') transform(child);
+      if (child.type !== 'link' && child.type !== 'code' && child.type !== 'inlineCode') transform(child, label);
       out.push(child);
     }
   }
@@ -34,5 +34,8 @@ function transform(node) {
 }
 
 export default function remarkCitations() {
-  return (tree) => transform(tree);
+  return (tree, file) => {
+    const spanish = /[\\/]es[\\/]/.test(file.path ?? '');
+    transform(tree, spanish ? 'Fuente' : 'Source');
+  };
 }
