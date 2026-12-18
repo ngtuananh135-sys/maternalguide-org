@@ -1,0 +1,99 @@
+{
+  "evidence_pack_id": "ep-s2-labor-delivery-and-birth-options",
+  "stage": "stage-2",
+  "slug": "labor-delivery-and-birth-options",
+  "title": "Labor Signs, Group B Strep, Pain Relief, and Vaginal vs. C-Section Birth",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "How to Tell When Labor Begins",
+      "url": "https://www.acog.org/womens-health/faqs/how-to-tell-when-labor-begins",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Cesarean Birth",
+      "url": "https://www.acog.org/womens-health/faqs/cesarean-birth",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Group B Strep Disease",
+      "url": "https://www.cdc.gov/group-b-strep/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Labor and Birth",
+      "url": "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/labor-and-birth",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "True labor vs. false labor (Braxton Hicks) contractions",
+      "statement": "True labor contractions follow a regular pattern, grow stronger, last longer, and get closer together over time, and they do not stop when you walk, rest, or change position. False labor (Braxton Hicks) contractions are usually irregular, do not steadily intensify, and often ease with rest or hydration.",
+      "key_numbers_or_timeframes": "True labor: regular, stronger, closer together, does not stop with rest",
+      "source_ids": ["S1", "S4"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Group B Strep (GBS) screening and IV antibiotics in labor",
+      "statement": "In the US, pregnant people are routinely screened for Group B Strep (GBS) with a vaginal and rectal swab between 36 0/7 and 37 6/7 weeks of pregnancy. If you test positive, receiving IV antibiotics during labor greatly lowers the risk of passing a serious infection to your newborn.",
+      "key_numbers_or_timeframes": "GBS swab at 36 0/7 to 37 6/7 weeks; IV antibiotics during labor if positive",
+      "source_ids": ["S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Pain relief options during labor",
+      "statement": "Pain management options in US hospitals include non-medication techniques (breathing, movement, water immersion, labor support) as well as medical options such as epidural or spinal anesthesia (regional analgesia) and IV pain medicines. Discuss your preferences with your OB-GYN or midwife ahead of time.",
+      "key_numbers_or_timeframes": "Non-drug comfort measures, regional analgesia (epidural/spinal), or IV medications",
+      "source_ids": ["S4"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Medical reasons for a cesarean (C-section) birth",
+      "statement": "A cesarean birth may be planned or unplanned for medical reasons such as labor not progressing, concerns about the baby's heart rate, breech or transverse position, placenta previa, certain infections, or prior uterine surgery. Because a C-section is major abdominal surgery, hospital stays and recovery are usually longer than after an uncomplicated vaginal birth.",
+      "key_numbers_or_timeframes": "Major abdominal surgery; longer hospital stay and recovery than uncomplicated vaginal birth",
+      "source_ids": ["S2"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Calling your provider when water breaks or contractions build",
+      "statement": "Ask your OB-GYN or midwife at your third-trimester visits when to call or head to the hospital—especially if your water breaks (a gush or steady trickle of fluid), contractions become regular and close together, or you live far from your delivery hospital.",
+      "key_numbers_or_timeframes": "Confirm your provider's exact call-in rules during third-trimester visits",
+      "source_ids": ["S1", "S4"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Regular contractions, pelvic pressure, or fluid leaking before 37 weeks of pregnancy (signs of preterm labor).",
+      "action": "Call your OB-GYN or go to labor and delivery right away.",
+      "source_ids": ["S1", "S4"]
+    },
+    {
+      "warning": "Your water breaks—especially if the fluid is green, brown, or foul-smelling—or you have bright red vaginal bleeding or decreased fetal movement.",
+      "action": "Contact your provider or go to labor and delivery immediately.",
+      "source_ids": ["S1", "S4"]
+    }
+  ],
+  "provider_questions": [
+    "At what exact contraction pattern should I call your office or go straight to labor and delivery?",
+    "If my water breaks before contractions start, should I come to the hospital right away—especially if I am GBS positive?",
+    "What pain relief options and labor support tools (such as birthing balls, wireless monitors, or doulas) are available at my delivery hospital?",
+    "Under what circumstances would you recommend a labor induction or a C-section?"
+  ]
+}

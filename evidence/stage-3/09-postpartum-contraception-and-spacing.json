@@ -1,0 +1,91 @@
+{
+  "evidence_pack_id": "ep-s3-postpartum-contraception-and-spacing",
+  "stage": "stage-3",
+  "slug": "postpartum-contraception-and-spacing",
+  "title": "Postpartum Birth Control and Healthy Pregnancy Spacing (ACOG & CDC)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Postpartum Birth Control",
+      "url": "https://www.acog.org/womens-health/faqs/postpartum-birth-control",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "U.S. Medical Eligibility Criteria (US MEC) for Contraceptive Use",
+      "url": "https://www.cdc.gov/contraception/hcp/usmec/index.html",
+      "published_or_updated": "2024-08-08",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Birth Control Methods",
+      "url": "https://www.womenshealth.gov/a-z-topics/birth-control-methods",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "You can get pregnant before your first postpartum period",
+      "statement": "Ovulation can return before your first menstrual period after giving birth—sometimes as early as 3 to 6 weeks postpartum if you are not exclusively breastfeeding. Use contraception as soon as you resume sex if you want to avoid an immediate pregnancy.",
+      "key_numbers_or_timeframes": "Ovulation can occur before your first period (as early as 3 to 6 weeks)",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Recommended spacing between pregnancies",
+      "statement": "ACOG recommends avoiding pregnancy for at least 6 months after giving birth and discussing the benefits of waiting at least 18 months before conceiving again, because very short intervals increase the risk of preterm birth and maternal complications.",
+      "key_numbers_or_timeframes": "Avoid conceiving within 6 months; 18+ months spacing lowers preterm birth risk",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Why estrogen-containing methods are delayed right after birth",
+      "statement": "Under CDC US MEC and ACOG guidance, combined hormonal methods containing estrogen (combined pills, patch, vaginal ring) are not used in the first 21 days after birth because of increased blood clot risk—and are delayed longer (typically at least 30 to 42 days) if you are breastfeeding or have blood clot risk factors, as estrogen may also lower milk supply.",
+      "key_numbers_or_timeframes": "Avoid estrogen methods for at least 21 days postpartum (longer if breastfeeding or clot risk)",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Safe immediate and breastfeeding-friendly options",
+      "statement": "Progestin-only methods (minipill, implant, shot), copper or hormonal IUDs, condoms, and sterilization can generally be started right away or at your early postpartum visit and are compatible with breastfeeding.",
+      "key_numbers_or_timeframes": "IUDs, implant, progestin-only pills, and condoms are compatible with breastfeeding",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Limits of breastfeeding as birth control (LAM)",
+      "statement": "The lactational amenorrhea method (LAM) only prevents pregnancy reliably when all three strict conditions are met: your baby is younger than 6 months, your period has not returned, and you are exclusively breastfeeding day and night with no formula or long gaps.",
+      "key_numbers_or_timeframes": "LAM requires all 3: baby <6 months, no period, exclusive breastfeeding",
+      "source_ids": ["S1", "S3"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Severe leg swelling, calf pain, redness, sudden shortness of breath, or chest pain while using hormonal birth control in the postpartum period.",
+      "action": "Call 911 or go to the emergency room immediately—these are signs of a blood clot (DVT or pulmonary embolism).",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "warning": "Severe lower belly pain, fever, or foul-smelling discharge after an IUD placement.",
+      "action": "Contact your OB-GYN right away to be evaluated.",
+      "source_ids": ["S1"]
+    }
+  ],
+  "provider_questions": [
+    "Which birth control options are safe for me right now given my medical history and whether I am breastfeeding?",
+    "Can an IUD or contraceptive implant be placed at my postpartum visit, and is it covered with $0 copay under my ACA health plan?",
+    "How long do you recommend I wait before trying for another pregnancy—especially if I had a C-section?",
+    "What backup method should we use when I first start my chosen birth control?"
+  ]
+}

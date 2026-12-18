@@ -1,0 +1,91 @@
+{
+  "evidence_pack_id": "ep-s2-prenatal-genetic-testing",
+  "stage": "stage-2",
+  "slug": "prenatal-genetic-testing",
+  "title": "Prenatal Genetic Testing: NIPT, Carrier Screening, CVS, and Amniocentesis",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Prenatal Genetic Screening Tests",
+      "url": "https://www.acog.org/womens-health/faqs/prenatal-genetic-screening-tests",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Prenatal Genetic Diagnostic Tests",
+      "url": "https://www.acog.org/womens-health/faqs/prenatal-genetic-diagnostic-tests",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Prenatal Testing",
+      "url": "https://medlineplus.gov/prenataltesting.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "All prenatal genetic tests are optional and offered regardless of age",
+      "statement": "ACOG recommends that prenatal genetic screening and diagnostic testing options be discussed with and offered to all pregnant patients regardless of maternal age or baseline risk. Choosing whether to test—and which test to take—is a personal decision.",
+      "key_numbers_or_timeframes": "Offered to all pregnant patients regardless of age; 100% optional",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Screening tests estimate risk; diagnostic tests confirm",
+      "statement": "Prenatal screening tests (such as cell-free DNA / NIPT, first-trimester combined screening, and second-trimester quad screening) estimate the chance that a fetus has a chromosomal condition like trisomy 21 (Down syndrome), trisomy 18, or trisomy 13, but they cannot give a definitive 'yes' or 'no' diagnosis.",
+      "key_numbers_or_timeframes": "Screening estimates probability; diagnostic tests confirm",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Cell-free DNA (NIPT) timing and accuracy",
+      "statement": "Cell-free DNA screening (often called NIPT) is a blood test from the pregnant parent that can be done starting at 10 weeks of pregnancy. It is the most sensitive and specific screening option for common trisomies, though a high-risk result should always be followed by diagnostic testing before making permanent decisions.",
+      "key_numbers_or_timeframes": "NIPT starts at 10 weeks of pregnancy; high-risk result needs diagnostic confirmation",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "CVS and amniocentesis diagnostic windows",
+      "statement": "Diagnostic tests examine fetal or placental cells directly to confirm chromosomal or genetic conditions. Chorionic villus sampling (CVS) is typically performed between 10 and 13 weeks of pregnancy, while amniocentesis is typically performed between 15 and 20 weeks (or later if needed).",
+      "key_numbers_or_timeframes": "CVS: 10 to 13 weeks; Amniocentesis: 15 to 20 weeks",
+      "source_ids": ["S2", "S3"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Small procedure risks of CVS and amniocentesis",
+      "statement": "Because CVS and amniocentesis are invasive procedures, they carry a small risk of pregnancy loss (less than 1 in 300 to 1 in 500 when performed by experienced providers, according to ACOG), which is why many families start with noninvasive screening or meet with a genetic counselor first.",
+      "key_numbers_or_timeframes": "Small procedure-related loss risk; genetic counseling helps weigh options",
+      "source_ids": ["S2"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Severe cramping, vaginal bleeding, fluid leaking from the vagina, or fever after a CVS or amniocentesis procedure.",
+      "action": "Contact your OB-GYN or go to emergency care right away.",
+      "source_ids": ["S2"]
+    },
+    {
+      "warning": "Receiving a high-risk or 'no-call' screening result on NIPT or quad screening.",
+      "action": "Request an appointment with your OB-GYN or a certified genetic counselor to review what the result means and discuss confirmatory diagnostic testing.",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "provider_questions": [
+    "Which screening tests fit my current week of pregnancy, and how do they differ from diagnostic tests like CVS or amniocentesis?",
+    "If I choose NIPT (cell-free DNA), is it covered by my health insurance plan and what out-of-pocket cost should I expect?",
+    "If a screening test comes back high-risk or inconclusive, what are the exact next steps and how quickly can I see a genetic counselor?",
+    "Did we already complete carrier screening, or should that be offered alongside fetal screening?"
+  ]
+}

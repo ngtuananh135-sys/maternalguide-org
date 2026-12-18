@@ -1,0 +1,99 @@
+{
+  "evidence_pack_id": "ep-s3-c-section-and-vaginal-recovery",
+  "stage": "stage-3",
+  "slug": "c-section-and-vaginal-recovery",
+  "title": "C-Section vs. Vaginal Birth Recovery: Healing, Incision Care, and Activity",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Recovering from Birth",
+      "url": "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Postpartum Care",
+      "url": "https://medlineplus.gov/postpartumcare.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Cesarean Section",
+      "url": "https://medlineplus.gov/cesareansection.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Cesarean Birth",
+      "url": "https://www.acog.org/womens-health/faqs/cesarean-birth",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Vaginal bleeding (lochia) occurs after both vaginal and C-section births",
+      "statement": "Whether you give birth vaginally or by C-section, expect vaginal bleeding and discharge (lochia) for several weeks as your uterus sheds its lining. Use sanitary pads—not tampons—until your provider clears you to lower infection risk.",
+      "key_numbers_or_timeframes": "Bleeding lasts several weeks; use pads, not tampons",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Perineal care after a vaginal birth",
+      "statement": "After a vaginal birth, soreness around the perineum or stitches is common. Gentle warm water rinses (peri bottle), ice packs during the first 24 hours, sitz baths, stool softeners, and high-fiber foods help ease pain and prevent straining during bowel movements.",
+      "key_numbers_or_timeframes": "Ice packs, warm rinses, sitz baths, and stool softeners support perineal healing",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "C-section incision care and lifting limits",
+      "statement": "A C-section is major abdominal surgery, so healing usually takes longer—often 6 weeks or more for basic recovery. Keep your incision clean and dry as instructed, avoid lifting anything heavier than your baby during early recovery, and support your belly with a pillow when coughing or standing up.",
+      "key_numbers_or_timeframes": "Often 6+ weeks for basic C-section recovery; avoid heavy lifting early on",
+      "source_ids": ["S3", "S4"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Returning to driving, exercise, and sex",
+      "statement": "Ask your OB-GYN before driving (especially after a C-section or while taking prescription narcotic pain medicine), resuming vigorous exercise, or having vaginal sex. Many providers advise waiting 4 to 6 weeks for sex until bleeding stops and tears or incisions have healed.",
+      "key_numbers_or_timeframes": "Wait for provider clearance; often 4 to 6 weeks before sex",
+      "source_ids": ["S1", "S2", "S4"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Pelvic floor symptoms are common but treatable",
+      "statement": "Leaking urine when coughing or sneezing, constipation, and pelvic heaviness are common after birth, but they should not be ignored. Ask your provider about pelvic floor exercises (Kegels) or a referral to pelvic floor physical therapy if symptoms persist.",
+      "key_numbers_or_timeframes": "Ask about pelvic floor physical therapy if leaking or pain persists",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "C-section incision becomes increasingly red, swollen, hot, opens up, or drains pus or foul-smelling fluid.",
+      "action": "Contact your OB-GYN or go to urgent or emergency care right away.",
+      "source_ids": ["S3", "S4"]
+    },
+    {
+      "warning": "Soaking through 1 or more pads in an hour, passing clots larger than an egg, fever of 100.4°F (38°C) or higher, severe belly pain, or pain/swelling/redness in one leg.",
+      "action": "Seek urgent or emergency medical care immediately and tell staff you recently gave birth.",
+      "source_ids": ["S1", "S2", "S4"]
+    }
+  ],
+  "provider_questions": [
+    "How should I clean my C-section incision or perineal stitches at home, and when can I safely take a bath instead of a shower?",
+    "Which pain relievers are safe for me—especially if I am breastfeeding—and how should I taper off prescription pain medicine?",
+    "When is it safe for me to drive, lift an older child, start core or pelvic floor workouts, and resume sex?",
+    "If I still have urinary leakage or pelvic pain at my postpartum visit, can you refer me to a pelvic floor physical therapist?"
+  ]
+}

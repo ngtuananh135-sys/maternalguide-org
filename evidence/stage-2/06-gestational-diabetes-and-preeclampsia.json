@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s2-gestational-diabetes-and-preeclampsia",
+  "stage": "stage-2",
+  "slug": "gestational-diabetes-and-preeclampsia",
+  "title": "Gestational Diabetes and Preeclampsia: US Screening and Prevention",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Gestational Diabetes",
+      "url": "https://www.cdc.gov/diabetes/about/gestational-diabetes.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "U.S. Preventive Services Task Force (USPSTF)",
+      "title": "Gestational Diabetes: Screening",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/gestational-diabetes-screening",
+      "published_or_updated": "2021-08-10",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Gestational Diabetes",
+      "url": "https://www.acog.org/womens-health/faqs/gestational-diabetes",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "U.S. Preventive Services Task Force (USPSTF)",
+      "title": "Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication",
+      "published_or_updated": "2021-09-28",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Preeclampsia and High Blood Pressure During Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure-during-pregnancy",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Routine gestational diabetes screening timing",
+      "statement": "The USPSTF and ACOG recommend routine screening for gestational diabetes in asymptomatic pregnant people at 24 to 28 weeks of gestation. People with higher risk factors may be screened earlier at their first prenatal visit.",
+      "key_numbers_or_timeframes": "24 to 28 weeks of pregnancy (earlier if high risk)",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "How gestational diabetes is managed and postpartum follow-up",
+      "statement": "Most people with gestational diabetes manage blood sugar with balanced meal planning, regular physical activity, and daily blood glucose checks; some also need insulin or other medicine. Because gestational diabetes increases future risk of type 2 diabetes, the CDC and ACOG recommend a follow-up glucose test 4 to 12 weeks after delivery and ongoing screening every 1 to 3 years.",
+      "key_numbers_or_timeframes": "Follow-up glucose test 4 to 12 weeks postpartum, then every 1 to 3 years",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "What preeclampsia is and when it develops",
+      "statement": "Preeclampsia is a serious pregnancy blood pressure disorder that usually develops after 20 weeks of pregnancy (and can also appear after delivery). It involves high blood pressure (140/90 mmHg or higher) along with signs of organ stress such as protein in the urine, severe headache, vision changes, or liver and kidney changes.",
+      "key_numbers_or_timeframes": "After 20 weeks of pregnancy (or postpartum); blood pressure 140/90 mmHg or higher",
+      "source_ids": ["S5"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Low-dose aspirin to prevent preeclampsia in high-risk pregnancies",
+      "statement": "The USPSTF recommends daily low-dose aspirin (81 mg per day) starting after 12 weeks of gestation for pregnant people at high risk for preeclampsia—such as those with a history of preeclampsia, multifetal pregnancy (twins or more), chronic high blood pressure, diabetes, kidney disease, or autoimmune disease—only under provider guidance.",
+      "key_numbers_or_timeframes": "81 mg daily low-dose aspirin starting after 12 weeks for high-risk patients",
+      "source_ids": ["S4", "S5"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Blood pressure checks at every prenatal visit",
+      "statement": "Providers check blood pressure at every prenatal visit to catch gestational hypertension or preeclampsia early, because some people have no noticeable symptoms at first.",
+      "key_numbers_or_timeframes": "Blood pressure checked at every prenatal visit",
+      "source_ids": ["S5"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A severe headache that does not go away, blurred vision or seeing spots, pain in the upper right belly or shoulder, sudden swelling of the face or hands, or shortness of breath.",
+      "action": "Contact your OB-GYN right away or go to emergency care—these are warning signs of severe preeclampsia.",
+      "source_ids": ["S5"]
+    },
+    {
+      "warning": "Home blood pressure reading of 140/90 mmHg or higher (or 160/110 mmHg or higher, which is an emergency).",
+      "action": "Call your OB-GYN immediately for 140/90 or higher; seek emergency care right away for 160/110 or higher.",
+      "source_ids": ["S5"]
+    }
+  ],
+  "provider_questions": [
+    "Do I have risk factors that mean I should be screened for gestational diabetes before 24 weeks?",
+    "Based on my health history, should I take daily low-dose aspirin (81 mg) after 12 weeks to lower my risk of preeclampsia?",
+    "Should I check my blood pressure at home, and what exact numbers mean I should call you or go to labor and delivery?",
+    "If I develop gestational diabetes or preeclampsia, what postpartum follow-up tests will I need after my baby is born?"
+  ]
+}

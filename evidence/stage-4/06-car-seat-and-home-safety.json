@@ -1,0 +1,99 @@
+{
+  "evidence_pack_id": "ep-s4-car-seat-and-home-safety",
+  "stage": "stage-4",
+  "slug": "car-seat-and-home-safety",
+  "title": "Car Seat Safety and Home Childproofing (Ages 0 to 3)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Car Seats: Information for Families",
+      "url": "https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx",
+      "published_or_updated": "2024-08-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Child Passenger Safety",
+      "url": "https://www.cdc.gov/child-passenger-safety/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Drowning Prevention",
+      "url": "https://www.cdc.gov/drowning/prevention/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Child Safety",
+      "url": "https://medlineplus.gov/childsafety.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Keep children rear-facing as long as possible",
+      "statement": "The AAP and CDC recommend keeping all infants and toddlers in a rear-facing car safety seat for as long as possible—until they reach the highest weight or height limit allowed by their car seat manufacturer (often 40 to 50 pounds on convertible seats, well past age 2).",
+      "key_numbers_or_timeframes": "Rear-facing until reaching the seat's maximum height or weight limit",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Forward-facing with a 5-point harness and back-seat rule",
+      "statement": "Once a child outgrows their rear-facing seat limits, transition to a forward-facing car seat with a 5-point harness and top tether until they reach its height or weight limit. All children under age 13 should ride properly buckled in the back seat.",
+      "key_numbers_or_timeframes": "Forward-facing with 5-point harness + top tether; back seat until age 13",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Drowning prevention in bathtubs, pools, and buckets",
+      "statement": "Drowning is a leading cause of death for children ages 1 to 4, and young children can drown silently in just 1 to 2 inches of water. Always provide constant, within-arm's-reach supervision during bath time, empty buckets and kiddie pools immediately, and install 4-sided isolation fencing with self-closing, self-latching gates around home pools.",
+      "key_numbers_or_timeframes": "Constant touch supervision in water; 4-sided pool fencing",
+      "source_ids": ["S3", "S4"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Preventing poisoning, choking, burns, and furniture tip-overs",
+      "statement": "Store all medicines, cleaning pods, button batteries, and magnets locked up and out of reach. Anchor dressers, bookshelves, and TVs to wall studs, use stair gates at the top and bottom of stairs, and set your home water heater to 120°F (49°C) or lower to prevent scald burns.",
+      "key_numbers_or_timeframes": "Water heater at or below 120°F (49°C); lock away medicines/batteries; anchor heavy furniture",
+      "source_ids": ["S4"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Save Poison Control number for emergencies",
+      "statement": "Save the free, confidential US Poison Help line (1-800-222-1222) in your phone for immediate expert advice if a child swallows or touches a potential poison.",
+      "key_numbers_or_timeframes": "US Poison Control: 1-800-222-1222 (24/7)",
+      "source_ids": ["S4"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A child swallows a button battery, high-powered magnet, medicine, or household chemical—or has trouble breathing, collapses, or has a seizure.",
+      "action": "Call 911 immediately if the child is unconscious or struggling to breathe; otherwise call US Poison Control at 1-800-222-1222 right away (button batteries require immediate ER care).",
+      "source_ids": ["S4"]
+    },
+    {
+      "warning": "A child is involved in a moderate or severe car crash while in a car seat.",
+      "action": "Seek medical evaluation as needed and check NHTSA/manufacturer rules before reusing the car seat—most seats must be replaced after moderate or severe crashes.",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "provider_questions": [
+    "Has my child reached the height or weight limit of their current infant car seat, and when should we switch to a rear-facing convertible seat?",
+    "Where can I find a certified Child Passenger Safety Technician (CPST) locally to inspect our car seat installation for free?",
+    "What are the top home safety upgrades we should make now that my baby is rolling, crawling, or walking?",
+    "Does our home or water supply put our child at risk for lead exposure?"
+  ]
+}

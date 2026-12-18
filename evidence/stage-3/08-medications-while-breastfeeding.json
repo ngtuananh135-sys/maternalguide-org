@@ -1,0 +1,91 @@
+{
+  "evidence_pack_id": "ep-s3-medications-while-breastfeeding",
+  "stage": "stage-3",
+  "slug": "medications-while-breastfeeding",
+  "title": "Medications While Breastfeeding: Using NIH LactMed and CDC Guidance",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "National Center for Biotechnology Information (NIH — LactMed)",
+      "title": "Drugs and Lactation Database (LactMed)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK501922/",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Breastfeeding and Special Circumstances: Maternal Exposures",
+      "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/exposures/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Breastfeeding",
+      "url": "https://medlineplus.gov/breastfeeding.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Most medications are compatible with breastfeeding",
+      "statement": "Although almost all medicines pass into breast milk in very small amounts, the CDC and NIH note that the majority of prescription and over-the-counter medicines are compatible with breastfeeding and rarely require stopping nursing.",
+      "key_numbers_or_timeframes": "Most medicines pass in tiny amounts and are compatible with breastfeeding",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "NIH LactMed is the gold-standard free US reference",
+      "statement": "The National Library of Medicine's Drugs and Lactation Database (LactMed) is a free, peer-reviewed US government database that lists drug levels in breast milk, possible effects on nursing infants, effects on milk supply, and suggested safer alternatives.",
+      "key_numbers_or_timeframes": "Free NIH LactMed database for parents and clinicians",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Factors that determine whether a medicine is safe",
+      "statement": "Whether a medicine poses a risk depends on the baby's age (newborns and preterm babies clear drugs more slowly than older infants), the dose and route (topical or inhaled drugs transfer less than oral drugs), and whether the drug affects milk supply (for example, some decongestants like pseudoephedrine can lower milk supply).",
+      "key_numbers_or_timeframes": "Newborns and preterm infants need extra caution; some decongestants can reduce supply",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Avoid unnecessary 'pump and dump' without checking",
+      "statement": "Do not automatically stop breastfeeding or 'pump and dump' without checking with your OB-GYN, pediatrician, or pharmacist using LactMed. Only a small number of drugs—such as certain chemotherapy agents, radioactive isotopes, or specific high-risk medicines—require pausing or avoiding breastfeeding.",
+      "key_numbers_or_timeframes": "Only a small subset of drugs require pausing breastfeeding",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Review herbal supplements and cold medicines carefully",
+      "statement": "Herbal supplements, teas, and multi-symptom OTC cold medicines are not regulated like prescription drugs and may contain ingredients that are unsafe or reduce milk supply. Always check single-ingredient options with your pharmacist or provider.",
+      "key_numbers_or_timeframes": "Prefer single-ingredient medicines; check herbal supplements with a provider",
+      "source_ids": ["S1", "S3"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A breastfed baby becomes unusually sleepy, limp, has trouble waking to feed, develops a rash, or has breathing changes after you start a new medication (especially opioid pain medicines).",
+      "action": "Contact your baby's pediatrician right away or seek emergency care if your baby has trouble breathing or cannot be woken.",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "warning": "You are prescribed a new medicine (such as for postpartum depression, infection, or pain) and are unsure if it is safe to nurse.",
+      "action": "Call your pharmacist, OB-GYN, or pediatrician to verify it in NIH LactMed before stopping either your medicine or breastfeeding.",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "provider_questions": [
+    "Can we check this prescription or over-the-counter medicine in NIH LactMed to confirm it is compatible with breastfeeding my baby's age?",
+    "Is there a breastfeeding-compatible alternative if this drug carries risks or could lower my milk supply?",
+    "Should I take this medicine right after a feeding to minimize the amount in my milk at the next feed?",
+    "What symptoms in my baby should I watch for while taking this medication?"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s4-dental-screen-time-and-sleep-transitions",
+  "stage": "stage-4",
+  "slug": "dental-screen-time-and-sleep-transitions",
+  "title": "Baby Teeth, Screen Time Limits, Lead Checks, and Toddler Sleep (Ages 0–3)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Oral Health Tips for Children",
+      "url": "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-children.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Brushing Up on Oral Health: Never Too Early to Start",
+      "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brushing-Up-on-Oral-Health-Never-Too-Early-to-Start.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Media and Children",
+      "url": "https://www.healthychildren.org/English/family-life/Media/Pages/default.aspx",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Childhood Lead Poisoning Prevention",
+      "url": "https://www.cdc.gov/lead-prevention/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Getting Your Baby to Sleep",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Getting-Your-Baby-to-Sleep.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "First dental visit by age 1 and daily brushing",
+      "statement": "The AAP and CDC recommend scheduling your child's first dental visit by their first birthday (or within 6 months after the first tooth appears). Brush twice a day as soon as the first tooth comes in using a smear (size of a grain of rice) of fluoride toothpaste for children under age 3, and a pea-sized amount starting at age 3.",
+      "key_numbers_or_timeframes": "First dentist visit by age 1; rice-grain smear of fluoride toothpaste under age 3; pea-sized at age 3",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Preventing baby bottle tooth decay",
+      "statement": "Never put a baby or toddler to bed with a bottle of milk, formula, or juice, because sugars pooling around teeth overnight cause rapid decay. Transition from bottles to open or straw cups around 12 months of age.",
+      "key_numbers_or_timeframes": "No bottles in bed; transition to cups around 12 months",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "AAP screen time guidance for ages 0 to 3",
+      "statement": "The AAP recommends avoiding screen media other than live video-chatting for children younger than 18 months. For ages 18 to 24 months, if you introduce media, choose high-quality programming and watch together to help your child understand it. For ages 2 to 5, limit screen use to about 1 hour per day of high-quality content, keeping screens out of bedrooms and off during meals and bedtime.",
+      "key_numbers_or_timeframes": "<18m: avoid except video chat; 18–24m: co-view high-quality only; 2–5y: ~1 hour/day max",
+      "source_ids": ["S3"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Lead screening for toddlers in older US homes",
+      "statement": "No safe blood lead level in children has been identified. Homes built before 1978 may have lead-based paint or dust. Pediatricians assess lead risk at well-child visits and perform blood lead tests (commonly at 12 and 24 months, required for children on Medicaid or living in higher-risk housing).",
+      "key_numbers_or_timeframes": "Homes built before 1978 carry lead paint risk; blood lead tests commonly at 12 and 24 months",
+      "source_ids": ["S4"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Healthy bedtime routines and crib-to-bed transition",
+      "statement": "A predictable, calm bedtime routine (bath, brush teeth, book, bed) helps babies and toddlers sleep better. Keep toddlers safely in a crib as long as possible—typically until they try to climb out or reach the crib's height limit (often around 35 inches)—before moving to a toddler bed in a fully childproofed room.",
+      "key_numbers_or_timeframes": "Consistent bedtime routine; transition out of crib when climbing out or at height limit",
+      "source_ids": ["S5"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "White chalky spots, brown or black spots on baby teeth, swollen gums, or tooth pain.",
+      "action": "Schedule an appointment with a pediatric dentist right away to treat early decay before it spreads.",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "warning": "Your child lives in or spends time in a home built before 1978 with peeling paint or recent renovations and has never had a blood lead check.",
+      "action": "Ask your pediatrician for a simple blood lead test and wet-wipe dust frequently.",
+      "source_ids": ["S4"]
+    }
+  ],
+  "provider_questions": [
+    "Does our local drinking water have fluoride, and should my child receive fluoride varnish at well-child or dental visits?",
+    "Does my child need a blood lead test at their 12-month or 24-month visit based on our home's age or Medicaid coverage?",
+    "How can we gently transition off bedtime bottles or pacifiers to protect our toddler's teeth?",
+    "My toddler is trying to climb out of the crib—what is the safest way to transition to a toddler bed?"
+  ]
+}

@@ -1,0 +1,138 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import { SITE } from '../../../lib/site';
+
+const title = 'US Hospital Bag & Birth Preferences Checklist';
+const description = 'Private, printable US hospital packing checklist and discussion worksheet for labor pain relief, Group B Strep, skin-to-skin, and newborn feeding preferences.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: title,
+  url: `${SITE.url}/stage-2-pregnancy/tools/hospital-bag-and-birth-plan/`,
+  applicationCategory: 'HealthApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+}];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[
+    { name: 'Home', href: '/' },
+    { name: 'Stage 2: Pregnancy', href: '/stage-2-pregnancy/' },
+    { name: 'Hospital Bag & Birth Preferences', href: '/stage-2-pregnancy/tools/hospital-bag-and-birth-plan/' },
+  ]} />
+
+  <section data-pagefind-body class="mx-auto mt-4 max-w-3xl">
+    <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Stage 2 Interactive Tool · Saves Locally on Your Device</p>
+    <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+    <p class="mt-3 text-base text-slate-700 dark:text-slate-300">{description}</p>
+    <div class="mt-5"><Disclaimer compact /></div>
+
+    <div class="no-print mt-6 flex flex-wrap items-center justify-between gap-3 rounded-md border border-sand-200 bg-sand-100 p-4 dark:border-slate-700 dark:bg-slate-900">
+      <p id="hb-progress" class="text-sm font-bold text-slate-800 dark:text-slate-200">0 of 0 items checked</p>
+      <div class="flex flex-wrap gap-2">
+        <button id="hb-reset" type="button" class="rounded-md border border-sand-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-sand-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">Reset</button>
+        <button type="button" onclick="window.print()" class="rounded-md bg-brand-600 px-4 py-1.5 text-xs font-semibold text-white hover:bg-brand-700 dark:text-slate-950">Print / Save PDF</button>
+      </div>
+    </div>
+
+    <div id="hb-sections" class="mt-6 space-y-6"></div>
+
+    <div class="mt-6 rounded-md border border-sand-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+      <label for="hb-notes" class="block text-base font-bold text-slate-900 dark:text-slate-50">Personal Notes &amp; Questions for Labor &amp; Delivery Team</label>
+      <p class="mt-1 text-xs text-slate-600 dark:text-slate-400">Saved privately in your browser. Bring a printed copy to your 36-week OB-GYN visit.</p>
+      <textarea id="hb-notes" rows="4" placeholder="Example: Pain relief preferences, allergies, pediatrician name, support person contact..." class="mt-3 w-full rounded-md border border-sand-200 bg-sand-50 p-3 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100"></textarea>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      const KEY = 'mg_s2_hospital_bag_v1';
+      const sections = [
+        {
+          title: '1. Essential US Paperwork & Medical Info',
+          items: [
+            'Photo ID and health insurance card (front and back)',
+            'Hospital pre-registration confirmation & OB-GYN / pediatrician contact info',
+            'Printed list of current medications, drug allergies, and GBS test status',
+            'Extra-long phone charger (10 ft) and power bank',
+          ],
+        },
+        {
+          title: '2. For the Birthing Parent & Support Person',
+          items: [
+            'Comfortable loose going-home clothes (plan for C-section or vaginal soreness)',
+            'Non-slip socks, slip-on shoes, lip balm, hair ties, and basic toiletries',
+            'Nursing bra or supportive bra and button-front shirt for skin-to-skin',
+            'Refillable water bottle and easy snacks for support person',
+          ],
+        },
+        {
+          title: '3. For Your Newborn',
+          items: [
+            'Rear-facing infant car seat properly installed in the back seat (hospital checks before discharge)',
+            'Going-home outfit (newborn and 0–3 month sizes) + weather-appropriate blanket',
+            'Confirm pediatrician first newborn visit (usually 3–5 days after birth)',
+          ],
+        },
+        {
+          title: '4. Birth Preferences to Discuss With Your OB-GYN / Midwife',
+          items: [
+            'Labor comfort & pain relief preferences (breathing/movement, epidural/spinal, IV options)',
+            'Immediate skin-to-skin contact and delayed cord clamping if baby and parent are stable',
+            'Newborn feeding plan (breastfeeding lactation support, formula, or combo feeding)',
+            'Standard newborn care in US hospitals (Vitamin K shot, erythromycin eye ointment, Hep B birth dose)',
+          ],
+        },
+      ];
+
+      let state = {};
+      try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+      const container = document.getElementById('hb-sections');
+      const progressEl = document.getElementById('hb-progress');
+      const notesEl = document.getElementById('hb-notes');
+      notesEl.value = state.notes || '';
+
+      function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
+      function updateProgress() {
+        const total = sections.reduce((n, s) => n + s.items.length, 0);
+        const done = Object.keys(state).filter((k) => k.startsWith('i_') && state[k]).length;
+        progressEl.textContent = `${done} of ${total} items checked`;
+      }
+
+      container.innerHTML = sections.map((sec, si) => `
+        <div class="rounded-md border border-sand-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="text-lg font-bold text-slate-900 dark:text-slate-50">${sec.title}</h2>
+          <ul class="mt-3 space-y-2.5">
+            ${sec.items.map((text, ii) => {
+              const id = `i_${si}_${ii}`;
+              const checked = state[id] ? 'checked' : '';
+              return `<li class="flex items-start gap-3">
+                <input id="${id}" data-key="${id}" type="checkbox" ${checked} class="mt-1 h-4 w-4 rounded border-slate-400 text-brand-600" />
+                <label for="${id}" class="text-sm text-slate-700 dark:text-slate-300">${text}</label>
+              </li>`;
+            }).join('')}
+          </ul>
+        </div>
+      `).join('');
+
+      container.addEventListener('change', (e) => {
+        const key = e.target && e.target.getAttribute('data-key');
+        if (!key) return;
+        state[key] = e.target.checked;
+        save();
+        updateProgress();
+      });
+      notesEl.addEventListener('input', () => { state.notes = notesEl.value; save(); });
+      document.getElementById('hb-reset').addEventListener('click', () => {
+        state = {};
+        save();
+        container.querySelectorAll('input[type=checkbox]').forEach((cb) => { cb.checked = false; });
+        notesEl.value = '';
+        updateProgress();
+      });
+      updateProgress();
+    })();
+  </script>
+</BaseLayout>

@@ -1,0 +1,99 @@
+{
+  "evidence_pack_id": "ep-s2-pregnancy-loss-and-ectopic-pregnancy",
+  "stage": "stage-2",
+  "slug": "pregnancy-loss-and-ectopic-pregnancy",
+  "title": "Early Pregnancy Loss (Miscarriage) and Ectopic Pregnancy Warning Signs",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Early Pregnancy Loss",
+      "url": "https://www.acog.org/womens-health/faqs/early-pregnancy-loss",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Ectopic Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/ectopic-pregnancy",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Miscarriage",
+      "url": "https://medlineplus.gov/miscarriage.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Ectopic Pregnancy",
+      "url": "https://medlineplus.gov/ectopicpregnancy.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "How common early pregnancy loss is and why it happens",
+      "statement": "Early pregnancy loss (miscarriage) is the loss of a pregnancy before 13 weeks and occurs in about 10% of clinically recognized pregnancies. Most early losses happen because of random chromosomal abnormalities in the embryo—not because of normal daily activities, exercise, sex, or stress.",
+      "key_numbers_or_timeframes": "Before 13 weeks; about 10% of clinically recognized pregnancies",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Common symptoms of miscarriage and why evaluation matters",
+      "statement": "Vaginal bleeding and cramping are the most common signs of early pregnancy loss, though light spotting in early pregnancy can also occur in healthy pregnancies. An OB-GYN uses ultrasound and blood hCG hormone tests to evaluate bleeding and rule out an ectopic pregnancy.",
+      "key_numbers_or_timeframes": "Ultrasound and blood hCG tests confirm diagnosis",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Management options for confirmed early pregnancy loss",
+      "statement": "When early pregnancy loss is confirmed and the patient is medically stable, ACOG outlines three safe management options: expectant management (waiting for tissue to pass naturally), medication management, or a minor surgical procedure (uterine aspiration). Your provider can explain the pros, timelines, and follow-up for each.",
+      "key_numbers_or_timeframes": "Three options: expectant, medication, or minor procedure",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "What an ectopic pregnancy is and why it is a medical emergency",
+      "statement": "An ectopic pregnancy occurs when a fertilized egg implants outside the uterus, most often in a fallopian tube. An ectopic pregnancy cannot develop normally and can cause the tube to rupture, leading to life-threatening internal bleeding if not treated promptly with medication (such as methotrexate) or surgery.",
+      "key_numbers_or_timeframes": "Cannot continue safely; requires urgent medical or surgical treatment",
+      "source_ids": ["S2", "S4"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Emotional recovery and future pregnancy outlook",
+      "statement": "Grief after pregnancy loss is real and valid, and counseling or support groups can help. Most people who experience one early pregnancy loss go on to have a healthy future pregnancy.",
+      "key_numbers_or_timeframes": "Most people have a healthy pregnancy after one early loss",
+      "source_ids": ["S1", "S3"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Sharp or severe one-sided lower belly or pelvic pain, shoulder tip pain, dizziness, lightheadedness, or fainting—with or without vaginal bleeding—during early pregnancy.",
+      "action": "Call 911 or go to the nearest emergency room right away; these are signs of a ruptured ectopic pregnancy.",
+      "source_ids": ["S2", "S4"]
+    },
+    {
+      "warning": "Heavy vaginal bleeding soaking through 2 or more pads per hour for 2 hours in a row, fever, chills, or foul-smelling discharge during or after a pregnancy loss.",
+      "action": "Seek urgent or emergency medical care immediately.",
+      "source_ids": ["S1", "S3"]
+    }
+  ],
+  "provider_questions": [
+    "Could my early bleeding or cramping be evaluated with an ultrasound and blood hCG test to rule out an ectopic pregnancy?",
+    "If a pregnancy loss is confirmed, what are my expectant, medication, and procedure options, and when should I come in for follow-up?",
+    "Do I need a RhoGAM (Rh immune globulin) shot based on my blood type?",
+    "When is it physically safe for me to try to conceive again, and what emotional support resources do you recommend?"
+  ]
+}

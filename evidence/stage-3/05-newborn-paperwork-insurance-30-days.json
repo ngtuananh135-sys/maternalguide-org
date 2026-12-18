@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s3-newborn-paperwork-insurance-30-days",
+  "stage": "stage-3",
+  "slug": "newborn-paperwork-insurance-30-days",
+  "title": "Newborn Health Insurance, 30-Day Enrollment, and US Paperwork Checklist",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Special Enrollment Period (SEP)",
+      "url": "https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Qualifying Life Event Glossary",
+      "url": "https://www.healthcare.gov/glossary/qualifying-life-event/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Medicaid & CHIP Coverage",
+      "url": "https://www.healthcare.gov/medicaid-chip/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Medicaid.gov (CMS)",
+      "title": "Postpartum Care & 12-Month Continuous Postpartum Coverage",
+      "url": "https://www.medicaid.gov/medicaid/quality-of-care/quality-improvement/maternal-infant-health-care-quality/postpartum-care",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "U.S. Department of Labor (DOL)",
+      "title": "Family and Medical Leave Act (FMLA) FAQs",
+      "url": "https://www.dol.gov/agencies/whd/fmla/faq",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Giving birth is a Qualifying Life Event for health coverage",
+      "statement": "Having a baby is a Qualifying Life Event that opens a Special Enrollment Period (SEP), allowing you to add your newborn to an existing health plan or enroll in or change a Marketplace plan outside of annual Open Enrollment.",
+      "key_numbers_or_timeframes": "Birth triggers a Special Enrollment Period (SEP)",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "30-day employer deadline vs. 60-day Marketplace deadline",
+      "statement": "Employer-sponsored health plans typically require you to request newborn enrollment within 30 days of birth, while HealthCare.gov Marketplace plans give you 60 days from the date of birth. Once enrolled on time, newborn coverage is generally retroactive to the date of birth.",
+      "key_numbers_or_timeframes": "30 days for most employer plans; 60 days for ACA Marketplace; retroactive to birth",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Medicaid and CHIP enrollment anytime of year",
+      "statement": "If your household qualifies for Medicaid or the Children's Health Insurance Program (CHIP), you can apply and enroll at any time of year—you do not have to wait for Open Enrollment. Newborns born to mothers covered by Medicaid at delivery are generally eligible for deemed newborn coverage through age 1.",
+      "key_numbers_or_timeframes": "Medicaid/CHIP open year-round; deemed newborn coverage if mother had Medicaid at birth",
+      "source_ids": ["S3"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "12-month postpartum Medicaid coverage option",
+      "statement": "Most US states have adopted the federal option to extend continuous Medicaid and CHIP postpartum coverage from 60 days to a full 12 months after pregnancy ends, helping mothers keep access to physical and mental health care.",
+      "key_numbers_or_timeframes": "Up to 12 months continuous postpartum Medicaid coverage in participating states",
+      "source_ids": ["S4"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Updating employer HR and FMLA leave dates after birth",
+      "statement": "Notify your employer's HR department promptly after delivery to confirm your actual birth date, finalize FMLA leave dates, and submit any required short-term disability or paid family leave documentation.",
+      "key_numbers_or_timeframes": "Notify HR promptly after birth to lock in FMLA and benefits",
+      "source_ids": ["S5"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Missing the 30-day employer enrollment window (or 60-day Marketplace window) because you are waiting for a physical birth certificate or Social Security card.",
+      "action": "Contact HR or HealthCare.gov within the first 2 weeks of birth using your hospital discharge papers—most plans let you enroll the baby first and upload the SSN later.",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "warning": "Assuming your baby is automatically covered permanently under the birthing parent's plan without submitting enrollment paperwork.",
+      "action": "Submit formal newborn enrollment paperwork before day 30 so hospital newborn claims are not denied retroactively.",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "provider_questions": [
+    "Can I add my newborn to my employer health plan using hospital discharge records before the official birth certificate and SSN arrive?",
+    "What is the exact 30-day or 60-day deadline to add my baby, and will coverage be retroactive to the day of birth?",
+    "Does adding my newborn move my plan from an individual deductible to a family deductible and out-of-pocket maximum?",
+    "Does my state provide 12 months of continuous postpartum Medicaid coverage, and do I need to update my household size?"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "evidence_pack_id": "ep-s1-fertility-and-when-to-seek-help",
+  "stage": "stage-1",
+  "slug": "fertility-and-when-to-seek-help",
+  "title": "Fertility Basics and When to Seek an Infertility Evaluation in the US",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Infertility FAQs",
+      "url": "https://www.cdc.gov/reproductive-health/infertility-faq/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Evaluating Infertility",
+      "url": "https://www.acog.org/womens-health/faqs/evaluating-infertility",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Infertility",
+      "url": "https://www.womenshealth.gov/a-z-topics/infertility",
+      "published_or_updated": "2024-02-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Infertility",
+      "url": "https://medlineplus.gov/infertility.html",
+      "published_or_updated": "2024-10-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Standard timeline to seek an infertility evaluation by age",
+      "statement": "Infertility is generally defined as not being able to get pregnant after 1 year (12 months) of regular, unprotected sex for women younger than age 35, or after 6 months for women aged 35 and older.",
+      "key_numbers_or_timeframes": "12 months if under age 35; 6 months if age 35 or older",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Immediate evaluation at age 40 or with known risk factors",
+      "statement": "Women aged 40 or older, or anyone with known fertility risk factors such as irregular or absent periods, endometriosis, pelvic inflammatory disease, prior cancer treatment, or known sperm issues, should talk with an OB-GYN or fertility specialist right away rather than waiting 6 to 12 months.",
+      "key_numbers_or_timeframes": "Immediate evaluation at age 40+ or with known risk factors",
+      "source_ids": ["S2", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Both partners contribute to fertility",
+      "statement": "Infertility can involve female factors, male factors, a combination of both, or unexplained causes. A standard fertility evaluation assesses both partners, including a semen analysis for a male partner.",
+      "key_numbers_or_timeframes": "Both partners evaluated; includes semen analysis",
+      "source_ids": ["S1", "S2", "S4"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Understanding the fertile window and ovulation",
+      "statement": "Pregnancy is most likely when unprotected sex happens in the days leading up to and including ovulation. Having sex every 1 to 2 days during the fertile window helps maximize the chance of conception.",
+      "key_numbers_or_timeframes": "Fertile window: days leading up to and including ovulation",
+      "source_ids": ["S2", "S3"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Common initial fertility tests",
+      "statement": "Initial testing typically starts with a medical history and physical exam, blood tests to check ovulation and hormone levels (such as thyroid or ovarian reserve markers), imaging to check the uterus and fallopian tubes (such as ultrasound or hysterosalpingography), and a semen analysis.",
+      "key_numbers_or_timeframes": "History, hormone labs, pelvic imaging, semen analysis",
+      "source_ids": ["S2", "S4"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "No menstrual periods (amenorrhea), very irregular cycles, or severe pelvic pain during periods or sex.",
+      "action": "Schedule a prompt visit with an OB-GYN without waiting 6 to 12 months to check for ovulation disorders, endometriosis, or structural issues.",
+      "source_ids": ["S2", "S3"]
+    },
+    {
+      "warning": "History of recurrent pregnancy loss (two or more miscarriages) or prior ectopic pregnancy.",
+      "action": "Ask your OB-GYN for an early evaluation before trying again.",
+      "source_ids": ["S2", "S4"]
+    }
+  ],
+  "provider_questions": [
+    "Based on my age and cycle history, should we try on our own for 6 to 12 months or start basic testing now?",
+    "Which blood tests or imaging studies do you recommend first, and should my partner get a semen analysis at the same time?",
+    "Does my health insurance plan cover infertility diagnosis, and when would you refer us to a reproductive endocrinologist?",
+    "Are there any medicines or health conditions we should adjust now to improve our chances of conceiving?"
+  ]
+}

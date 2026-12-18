@@ -1,0 +1,99 @@
+{
+  "evidence_pack_id": "ep-s4-common-childhood-illnesses-and-er",
+  "stage": "stage-4",
+  "slug": "common-childhood-illnesses-and-er",
+  "title": "Common Illnesses (RSV, Fever, Croup), Safe Medicine Dosing, and ER Signs",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "RSV in Infants and Young Children",
+      "url": "https://www.cdc.gov/rsv/infants-young-children/index.html",
+      "published_or_updated": "2024-08-30",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Fever and Your Baby / When to Call the Pediatrician",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Acetaminophen Dosing Tables for Fever and Pain in Children",
+      "url": "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Acetaminophen-for-Fever-and-Pain.aspx",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Ibuprofen Dosing Table for Fever and Pain",
+      "url": "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Ibuprofen-for-Fever-and-Pain.aspx",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "RSV warning signs in infants and young children",
+      "statement": "Respiratory syncytial virus (RSV) often starts like a mild cold (runny nose, cough, decreased appetite) but can lead to bronchiolitis or pneumonia in infants and toddlers. Watch closely for fast breathing, flaring nostrils, ribs pulling in with each breath (retractions), wheezing, or pauses in breathing (apnea) in very young infants.",
+      "key_numbers_or_timeframes": "Watch for fast breathing, retractions, nostril flaring, wheezing, or apnea",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Fever emergency rule under 3 months (12 weeks)",
+      "statement": "In a baby younger than 3 months (12 weeks), a rectal temperature of 100.4°F (38°C) or higher is an urgent medical situation—call your pediatrician or go to the emergency room right away, and do not give fever-reducing medicine before a doctor evaluates your baby.",
+      "key_numbers_or_timeframes": "Under 3 months: 100.4°F (38°C) or higher = immediate medical care",
+      "source_ids": ["S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Weight-based dosing for acetaminophen and ibuprofen",
+      "statement": "Always dose children's fever and pain medicines by your child's current weight—not age—and use only the oral syringe or dosing cup that comes with the medicine (never kitchen spoons). Never give ibuprofen to infants younger than 6 months old, and never give aspirin to children or teens due to the risk of Reye syndrome.",
+      "key_numbers_or_timeframes": "Dose by weight with oral syringe; no ibuprofen under 6 months; no aspirin",
+      "source_ids": ["S3", "S4"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Treat comfort, not just the thermometer number",
+      "statement": "For healthy children over 3 months old, fever itself is a sign the body is fighting infection. Focus on keeping your child comfortable and hydrated—watch how they are breathing, drinking, and acting rather than trying to force the temperature back to normal.",
+      "key_numbers_or_timeframes": "Focus on hydration, breathing, and alertness in children >3 months",
+      "source_ids": ["S2"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Signs of dehydration during viral illnesses",
+      "statement": "During colds, stomach bugs, or fevers, monitor wet diapers and tears. Fewer wet diapers than usual, a dry mouth, crying without tears, sunken eyes, or unusual drowsiness are warning signs of dehydration that need prompt pediatric evaluation.",
+      "key_numbers_or_timeframes": "Watch for fewer wet diapers, dry mouth, no tears, or extreme drowsiness",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Labored or very fast breathing, skin pulling in around the ribs or neck, nostrils flaring, grunting, or bluish/gray lips or tongue.",
+      "action": "Call 911 or go to the nearest emergency room immediately.",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "warning": "Rectal fever of 100.4°F (38°C) or higher in a baby under 3 months; fever above 104°F (40°C) at any age; stiff neck; seizure; non-blanching purple rash; or a child who is very hard to wake.",
+      "action": "Seek immediate emergency medical care.",
+      "source_ids": ["S2"]
+    }
+  ],
+  "provider_questions": [
+    "Based on my child's current weight, what is our exact safe dose in milliliters (mL) for infant/children's acetaminophen—and ibuprofen if over 6 months?",
+    "Does my baby qualify for the seasonal RSV antibody shot (nirsevimab) or maternal RSV protection?",
+    "When should I call your after-hours nurse line versus going straight to pediatric urgent care or the ER?",
+    "What signs of an ear infection or dehydration mean my child should be seen in person?"
+  ]
+}

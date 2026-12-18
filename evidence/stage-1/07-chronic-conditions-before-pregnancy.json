@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s1-chronic-conditions-before-pregnancy",
+  "stage": "stage-1",
+  "slug": "chronic-conditions-before-pregnancy",
+  "title": "Managing Chronic Health Conditions Before Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Good Health Before Pregnancy: Prepregnancy Care",
+      "url": "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "High Blood Pressure During Pregnancy",
+      "url": "https://www.cdc.gov/high-blood-pressure/about/high-blood-pressure-during-pregnancy.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Diabetes and Pregnancy",
+      "url": "https://medlineplus.gov/diabetesandpregnancy.html",
+      "published_or_updated": "2024-08-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Health Problems in Pregnancy",
+      "url": "https://medlineplus.gov/healthproblemsinpregnancy.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "HHS Office on Women's Health (OWH)",
+      "title": "Preconception Health",
+      "url": "https://www.womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+      "published_or_updated": "2024-03-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Why stabilizing chronic conditions before conception matters",
+      "statement": "Getting chronic health conditions—such as diabetes, high blood pressure, thyroid disease, asthma, seizure disorders, or depression—under good control before pregnancy lowers the risk of birth defects, miscarriage, preeclampsia, and preterm birth.",
+      "key_numbers_or_timeframes": "Stabilize conditions before stopping birth control",
+      "source_ids": ["S1", "S4", "S5"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Pre-existing diabetes and blood sugar control",
+      "statement": "If you have type 1 or type 2 diabetes, working with your care team to reach target blood sugar and A1C levels before conception is critical because high blood sugar in the earliest weeks of pregnancy increases the risk of major birth defects and pregnancy loss.",
+      "key_numbers_or_timeframes": "Reach target blood sugar/A1C before conception",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Chronic high blood pressure and medication review",
+      "statement": "High blood pressure before pregnancy increases the risk of preeclampsia and poor fetal growth. Some blood pressure medicines are unsafe during pregnancy, so your provider should review and switch prescriptions to pregnancy-safe options before you conceive.",
+      "key_numbers_or_timeframes": "Switch unsafe blood pressure medicines before pregnancy",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Never stop prescription medications abruptly",
+      "statement": "Do not stop taking prescription medicines for chronic physical or mental health conditions without talking to your healthcare provider first. Uncontrolled illness can carry greater risks to you and a future baby than a carefully chosen pregnancy-compatible medicine.",
+      "key_numbers_or_timeframes": "Review with provider before changing any prescription",
+      "source_ids": ["S1", "S4", "S5"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Coordinating specialist and OB-GYN care",
+      "statement": "Before trying to conceive, schedule a preconception visit with your OB-GYN—and, if needed, a maternal-fetal medicine (MFM) specialist—alongside the doctor who manages your chronic condition so everyone agrees on your care plan.",
+      "key_numbers_or_timeframes": "Joint plan between OB-GYN/MFM and specialist before trying",
+      "source_ids": ["S1", "S5"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "You discover you are pregnant while taking a medication for blood pressure, seizures, acne, or another chronic condition that was not reviewed for pregnancy safety.",
+      "action": "Contact your prescribing doctor and OB-GYN right away to adjust your plan—do not abruptly stop critical medicines on your own.",
+      "source_ids": ["S1", "S2", "S4"]
+    },
+    {
+      "warning": "Very high blood pressure readings (140/90 mmHg or higher) or uncontrolled blood sugars when planning pregnancy.",
+      "action": "Work with your provider to stabilize your numbers before stopping contraception.",
+      "source_ids": ["S2", "S3"]
+    }
+  ],
+  "provider_questions": [
+    "Is my chronic condition well controlled enough right now to start trying to conceive safely?",
+    "Are all of my current prescription medicines safe to continue in pregnancy, or should any be switched first?",
+    "What target lab values (such as A1C, TSH, or blood pressure) should I reach before stopping birth control?",
+    "Should I meet with a maternal-fetal medicine (MFM) specialist for a preconception consultation?"
+  ]
+}

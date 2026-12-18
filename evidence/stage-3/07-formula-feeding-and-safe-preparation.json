@@ -1,0 +1,91 @@
+{
+  "evidence_pack_id": "ep-s3-formula-feeding-and-safe-preparation",
+  "stage": "stage-3",
+  "slug": "formula-feeding-and-safe-preparation",
+  "title": "Infant Formula Feeding and Safe Preparation (CDC & FDA Rules)",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Infant Formula Preparation and Storage",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Preventing Cronobacter Infection",
+      "url": "https://www.cdc.gov/cronobacter/prevention/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "title": "Infant Formula Safety Do's and Don'ts",
+      "url": "https://www.fda.gov/consumers/consumer-updates/infant-formula-safety-dos-and-donts",
+      "published_or_updated": "2024-06-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Use only FDA-regulated commercial infant formula—never homemade",
+      "statement": "All commercial infant formulas sold legally in the US must meet strict FDA nutrition and safety standards. Never make homemade infant formula and never dilute formula with extra water, because both can cause dangerous mineral imbalances and severe harm.",
+      "key_numbers_or_timeframes": "Never make homemade formula; never dilute formula beyond label directions",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Protecting newborns under 2 months from Cronobacter",
+      "statement": "Powdered infant formula is not sterile and can rarely contain Cronobacter bacteria, which can cause severe infection in very young infants. For babies younger than 2 months old, born prematurely, or with weakened immune systems, the CDC recommends using liquid ready-to-feed formula when possible or preparing powdered formula with water heated to at least 158°F (70°C) and then cooling it to body temperature before feeding.",
+      "key_numbers_or_timeframes": "Infants <2 months, preterm, or immunocompromised: ready-to-feed liquid or 158°F (70°C) water",
+      "source_ids": ["S2"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Safe formula storage and discard time limits",
+      "statement": "Use prepared infant formula within 2 hours of mixing (and within 1 hour from when a feeding starts). Discard any leftover formula remaining in the bottle after a feeding. Prepared formula that has not been fed can be stored in the refrigerator for up to 24 hours.",
+      "key_numbers_or_timeframes": "2 hours at room temp; 1 hour once feeding starts; 24 hours max in refrigerator",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Never warm bottles in a microwave",
+      "statement": "Never microwave bottles of infant formula or breast milk, because microwaves heat unevenly and create hot spots that can burn a baby's mouth and throat. Warm bottles safely by placing them in a bowl of warm water or under warm running tap water, and test a drop on your wrist.",
+      "key_numbers_or_timeframes": "Never microwave bottles; test temperature on wrist",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Checking expiration dates and sanitizing feeding items",
+      "statement": "Always check the 'Use By' date on the formula container, wash your hands before mixing, measure water first and then powder exactly as directed on the label, and sanitize bottles and nipples daily for infants under 2 months, premature, or immunocompromised.",
+      "key_numbers_or_timeframes": "Water first then powder; sanitize bottles daily for infants <2 months",
+      "source_ids": ["S1", "S2", "S3"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "A newborn under 2 months develops fever (100.4°F / 38°C or higher), poor feeding, excessive crying, very low energy, or jaundice after drinking powdered formula.",
+      "action": "Seek immediate medical evaluation—these can be early signs of Cronobacter or another serious newborn infection.",
+      "source_ids": ["S2"]
+    },
+    {
+      "warning": "Formula container is dented, bulging, expired, or listed on an FDA recall notice.",
+      "action": "Do not feed the formula to your baby; check FDA recall instructions and ask your pediatrician for a safe alternative.",
+      "source_ids": ["S3"]
+    }
+  ],
+  "provider_questions": [
+    "Does my baby need ready-to-feed liquid formula or boiled-water preparation based on their age and health?",
+    "Is our local tap water safe for mixing infant formula, or should we check fluoride or well-water nitrate levels first?",
+    "How many ounces per day and how many wet diapers should I expect for my baby's current age?",
+    "When should we talk to you before switching to a gentle, lactose-free, or hypoallergenic formula?"
+  ]
+}

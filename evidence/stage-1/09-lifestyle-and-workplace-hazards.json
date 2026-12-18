@@ -1,0 +1,99 @@
+{
+  "evidence_pack_id": "ep-s1-lifestyle-and-workplace-hazards",
+  "stage": "stage-1",
+  "slug": "lifestyle-and-workplace-hazards",
+  "title": "Alcohol, Tobacco, Caffeine, and Workplace Hazards Before Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Alcohol Use During Pregnancy",
+      "url": "https://www.cdc.gov/alcohol-pregnancy/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Smoking, Pregnancy, and Babies",
+      "url": "https://www.cdc.gov/tobacco/campaign/tips/diseases/pregnancy.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American College of Obstetricians and Gynecologists (ACOG)",
+      "title": "Tobacco, Alcohol, Drugs, and Pregnancy",
+      "url": "https://www.acog.org/womens-health/faqs/tobacco-alcohol-drugs-and-pregnancy",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Centers for Disease Control and Prevention (CDC) — NIOSH",
+      "title": "About Reproductive Health and the Workplace",
+      "url": "https://www.cdc.gov/niosh/reproductive-health/about/index.html",
+      "published_or_updated": "2024-04-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "No known safe amount of alcohol when trying to conceive or pregnant",
+      "statement": "There is no known safe amount, safe time, or safe type of alcohol to drink during pregnancy. Because a pregnancy can be 4 to 6 weeks along before you know you are pregnant, the CDC advises stopping alcohol if you are trying to get pregnant or could become pregnant.",
+      "key_numbers_or_timeframes": "Zero safe amount; stop alcohol when trying to conceive",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Quitting smoking and vaping before pregnancy",
+      "statement": "Smoking before and during pregnancy reduces fertility and raises the risk of ectopic pregnancy, preterm birth, low birth weight, and sudden infant death syndrome (SIDS). Quitting cigarettes, e-cigarettes/vapes, and avoiding secondhand smoke before conception protects both parent and baby.",
+      "key_numbers_or_timeframes": "Quit smoking/vaping and avoid secondhand smoke before conception",
+      "source_ids": ["S2", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Avoiding marijuana and recreational substances",
+      "statement": "ACOG advises avoiding marijuana (cannabis) and other non-prescribed substances while trying to conceive and during pregnancy because THC crosses the placenta and may affect fetal growth and brain development.",
+      "key_numbers_or_timeframes": "Avoid cannabis and recreational drugs before and during pregnancy",
+      "source_ids": ["S3"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Workplace chemical, radiation, and physical hazards",
+      "statement": "Certain workplace exposures—including lead, mercury, organic solvents, pesticides, ionizing radiation, chemotherapy drugs, anesthetic gases, and extreme heat or heavy physical strain—can affect fertility in both women and men or harm a developing pregnancy.",
+      "key_numbers_or_timeframes": "Review workplace chemical, radiation, and heat hazards for both partners",
+      "source_ids": ["S4"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Preventing take-home exposures from work",
+      "statement": "NIOSH recommends reviewing Safety Data Sheets (SDS) at work, using proper personal protective equipment (PPE), washing hands, and changing out of work clothes and shoes before coming home so toxic substances like lead dust are not carried into the household.",
+      "key_numbers_or_timeframes": "Check Safety Data Sheets (SDS), use PPE, change work clothes before home",
+      "source_ids": ["S4"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Regular workplace exposure to lead, radiation, pesticides, or hazardous chemicals while trying to conceive.",
+      "action": "Bring your workplace Safety Data Sheets (SDS) to your OB-GYN or occupational health provider before stopping birth control to plan safe precautions or accommodations.",
+      "source_ids": ["S4"]
+    },
+    {
+      "warning": "Difficulty stopping alcohol, tobacco, opioids, or other substances on your own.",
+      "action": "Tell your healthcare provider honestly right away—judgment-free medical support and safe cessation programs are available (including 1-800-QUIT-NOW for tobacco).",
+      "source_ids": ["S1", "S2", "S3"]
+    }
+  ],
+  "provider_questions": [
+    "What support or safe medications can help me quit smoking, vaping, or drinking alcohol before I try to conceive?",
+    "I work around chemicals, radiation, or heavy lifting—can you review my job duties or Safety Data Sheets with me?",
+    "Are there exposures my partner should also avoid at work or home while we are trying to conceive?",
+    "How much caffeine per day should I limit myself to once I start trying to get pregnant?"
+  ]
+}

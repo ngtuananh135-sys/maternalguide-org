@@ -1,0 +1,99 @@
+{
+  "evidence_pack_id": "ep-s4-autism-speech-and-early-intervention",
+  "stage": "stage-4",
+  "slug": "autism-speech-and-early-intervention",
+  "title": "Speech Delays, Autism Screening (18 & 24 Months), and Free US Early Intervention",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "CDC's Developmental Milestones (Learn the Signs. Act Early.)",
+      "url": "https://www.cdc.gov/act-early/milestones/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Screening and Diagnosis of Autism Spectrum Disorder",
+      "url": "https://www.cdc.gov/autism/hcp/diagnosis/screening.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Early Signs of Autism Spectrum Disorders",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/Autism/Pages/Early-Signs-of-Autism-Spectrum-Disorders.aspx",
+      "published_or_updated": "2024-05-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Autism Spectrum Disorder",
+      "url": "https://medlineplus.gov/autismspectrumdisorder.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "Routine developmental and autism screening ages in the US",
+      "statement": "The AAP and CDC recommend standardized general developmental screening for all children at 9, 18, and 30 months, and autism-specific screening (such as M-CHAT) for all children at both 18 months and 24 months during well-child visits.",
+      "key_numbers_or_timeframes": "General screening: 9, 18, 30 months; Autism screening: 18 and 24 months",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Early communication and social signs to notice",
+      "statement": "Early signs that warrant a prompt check include not responding to their name by 9 months, not pointing or waving by 12 months, not pointing to show something interesting by 18 months, avoiding eye contact, limited back-and-forth babbling or words, or losing speech or social skills at any age.",
+      "key_numbers_or_timeframes": "Watch for missed gestures by 12–18 months or loss of any skill at any age",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Free state Early Intervention (Part C) for children under age 3",
+      "statement": "In every US state and territory, parents can contact their state's Early Intervention program (under IDEA Part C) to request a free developmental evaluation for a child younger than age 3—you do not need a doctor's referral or a formal medical diagnosis to request an evaluation or start services.",
+      "key_numbers_or_timeframes": "Free evaluation for ages 0–3 in every US state; no doctor referral or diagnosis required",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Why acting early matters—do not 'wait and see'",
+      "statement": "A child's brain develops most rapidly in the first 3 years of life. Starting speech therapy, occupational therapy, or developmental support early—rather than waiting to see if a child 'catches up'—gives children the best chance to build communication and daily skills.",
+      "key_numbers_or_timeframes": "Act early during ages 0–3 rather than waiting to see",
+      "source_ids": ["S1", "S3", "S4"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Checking hearing alongside speech delays",
+      "statement": "When a baby or toddler has a speech or language delay or does not respond to their name, pediatricians often recommend a formal hearing test (audiology evaluation) alongside speech or developmental screening to rule out hearing loss or fluid behind the eardrum.",
+      "key_numbers_or_timeframes": "Include a hearing check when evaluating speech or response delays",
+      "source_ids": ["S3", "S4"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Loss of previously learned speech, babbling, eye contact, or social skills (regression) at any age.",
+      "action": "Contact your pediatrician right away and self-refer to your state's free Early Intervention program.",
+      "source_ids": ["S1", "S2", "S3"]
+    },
+    {
+      "warning": "Your child is not responding to loud sounds or their name, not using gestures like pointing by 12 to 18 months, or you have a persistent gut feeling something is off.",
+      "action": "Request both a developmental screening from your pediatrician and a free Early Intervention evaluation now—do not wait.",
+      "source_ids": ["S1", "S2"]
+    }
+  ],
+  "provider_questions": [
+    "Can we complete a formal developmental or autism screening questionnaire today based on the milestones I have noticed?",
+    "Should we schedule a formal hearing (audiology) evaluation alongside a speech therapy referral?",
+    "What is the direct phone number or website for our state's free Early Intervention program for children under age 3?",
+    "While we wait for an evaluation, what everyday play and communication strategies can we practice at home?"
+  ]
+}

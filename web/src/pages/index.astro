@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import GuideCard from '../components/GuideCard.astro';
 import ToolLinks from '../components/tools/ToolLinks.astro';
-import { SITE, STAGES } from '../lib/site';
+import { SITE, STAGES, FEATURED_TOPICS } from '../lib/site';
 
 const guides = (await getCollection('guides')).sort((a, b) => a.data.title.localeCompare(b.data.title));
 const jsonLd = [{
@@ -16,55 +16,241 @@ const jsonLd = [{
 }];
 ---
 <BaseLayout title={SITE.name} description={SITE.tagline} jsonLd={jsonLd}>
-  <section class="py-6 sm:py-10">
-    <p class="text-sm font-semibold uppercase tracking-wide text-brand-700 dark:text-brand-300">Non-profit · Ad-free · Official US sources only</p>
-    <h1 class="mt-3 max-w-3xl font-serif text-4xl font-bold leading-tight text-stone-900 sm:text-5xl dark:text-stone-50">
-      Clear, source-checked health guides for your family's next step.
-    </h1>
-    <p class="mt-4 max-w-2xl text-lg leading-relaxed text-slate-700 dark:text-slate-300">{SITE.tagline}</p>
-    <div class="mt-6 flex flex-wrap items-center gap-2 border-t border-sand-200 pt-4 text-xs text-slate-600 dark:border-slate-800 dark:text-slate-400">
-      <span class="font-medium">Verified strictly against:</span>
+  <!-- Hero Banner (Editorial Photography + Translucent Overlay Card) -->
+  <section class="relative overflow-hidden rounded-3xl border border-sand-200 bg-sand-100 shadow-sm dark:border-stone-700/80 dark:bg-stone-900">
+    <div class="relative min-h-[340px] sm:min-h-[400px] lg:min-h-[430px]">
+      <img
+        src="/images/hero-family.jpg"
+        alt="Mother gently holding her newborn baby in a warm sunlit room"
+        class="absolute inset-0 h-full w-full object-cover object-[22%_center] sm:object-left"
+      />
+      <div
+        class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-slate-950/30 to-transparent sm:bg-gradient-to-r sm:from-transparent sm:via-white/50 sm:to-white/95 dark:sm:via-[#24201b]/55 dark:sm:to-[#24201b]/95"
+        aria-hidden="true"
+      ></div>
+
+      <div class="relative z-10 flex min-h-[340px] items-end p-5 sm:min-h-[400px] sm:items-center sm:justify-end sm:p-8 lg:min-h-[430px] lg:p-10">
+        <div class="w-full max-w-xl rounded-2xl border border-white/70 bg-white/92 p-6 shadow-lg backdrop-blur-md sm:p-7 dark:border-stone-700/80 dark:bg-[#24201b]/92">
+          <p class="inline-flex items-center gap-2 rounded-full bg-sage-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-sage-700 dark:bg-sage-100/20 dark:text-sage-500">
+            <span class="h-1.5 w-1.5 rounded-full bg-sage-500" aria-hidden="true"></span>
+            Non-profit · Ad-free · Official US Sources
+          </p>
+          <h1 class="mt-3 font-serif text-3xl font-bold leading-tight text-slate-900 sm:text-[2.35rem] dark:text-stone-50">
+            Clear, source-checked health guides for your family's next step.
+          </h1>
+          <p class="mt-3 text-[0.98rem] leading-relaxed text-slate-700 dark:text-stone-300">
+            {SITE.tagline}
+          </p>
+          <div class="mt-5 flex flex-wrap items-center gap-3">
+            <a href="#ages-stages" class="btn-primary group">
+              Explore by Stage
+              <span class="arrow-glide" aria-hidden="true">→</span>
+            </a>
+            <a href="#planning-tools-section" class="btn-secondary group">
+              Interactive Tools
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Official US Sources Trust Bar -->
+    <div class="flex flex-wrap items-center justify-center gap-2 border-t border-sand-200 bg-white/95 px-5 py-3 text-xs text-slate-600 dark:border-stone-800 dark:bg-stone-900/95 dark:text-stone-400">
+      <span class="font-semibold text-slate-700 dark:text-stone-300">Strictly verified against:</span>
       {['CDC', 'ACOG', 'AAP', 'USPSTF', 'NIH', 'FDA', 'HealthCare.gov'].map((org) => (
-        <span class="rounded border border-sand-200 bg-sand-100 px-2 py-0.5 font-bold text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">{org}</span>
+        <span class="rounded-full border border-sand-200 bg-sand-50 px-2.5 py-0.5 font-bold text-slate-800 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-200">
+          {org}
+        </span>
       ))}
     </div>
   </section>
 
-  <section aria-labelledby="journey" class="mt-4">
-    <h2 id="journey" class="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-50">Choose your stage</h2>
-    <ul class="mt-4 grid gap-4 sm:grid-cols-2">
+  <!-- Visual Ages & Stages Strip (HealthyChildren.org inspired) -->
+  <section id="ages-stages" aria-labelledby="journey" class="mt-12">
+    <div class="flex flex-wrap items-end justify-between gap-2">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300">Ages &amp; Stages</p>
+        <h2 id="journey" class="mt-1 font-serif text-2xl font-bold text-slate-900 sm:text-[1.75rem] dark:text-slate-50">
+          Choose your family's stage
+        </h2>
+      </div>
+      <p class="text-sm text-slate-600 dark:text-slate-400">4 complete stages · 19 verified US guides</p>
+    </div>
+
+    <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
       {STAGES.map((s) => (
-        <li class:list={['relative rounded-md border p-5 transition-colors', s.live ? 'border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/40 hover:bg-brand-50 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900' : 'border-sand-200 bg-white dark:border-slate-800 dark:bg-slate-900/60']}>
-          <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">{s.short}</p>
-          <h3 class="mt-1 text-xl font-bold text-slate-900 dark:text-slate-50">
-            {s.live && s.path ? <a class="after:absolute after:inset-0 hover:text-brand-600 dark:hover:text-brand-300" href={s.path}>{s.name}</a> : s.name}
-          </h3>
-          <p class="mt-2 text-[0.95rem] text-slate-700 dark:text-slate-300">{s.blurb}</p>
-          {s.live
-            ? <p class="mt-3 inline-block rounded bg-brand-100 px-2 py-0.5 text-xs font-bold text-brand-800 dark:bg-brand-900/60 dark:text-brand-200">Live · Phase 1 Deep Dive</p>
-            : <p class="mt-3 text-xs font-semibold text-slate-500 dark:text-slate-400">Coming later</p>}
+        <li class="card-lift group relative flex flex-col overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-xs hover:border-brand-300 dark:border-stone-700/80 dark:bg-stone-900 dark:hover:border-brand-300/60">
+          <div class:list={['h-1.5 w-full', s.accentBar]} aria-hidden="true"></div>
+          <div class="relative aspect-[4/3] w-full overflow-hidden bg-sand-100 dark:bg-stone-800">
+            <img
+              src={s.image}
+              alt={s.imageAlt}
+              loading="eager"
+              decoding="async"
+              class="card-zoom-img h-full w-full object-cover"
+            />
+            <span class="absolute bottom-2.5 left-3 rounded-full bg-white/92 px-2.5 py-0.5 text-[0.72rem] font-bold text-slate-800 shadow-xs backdrop-blur-xs dark:bg-stone-900/90 dark:text-stone-100">
+              {s.ageLabel}
+            </span>
+          </div>
+          <div class="flex flex-1 flex-col p-4">
+            <p class="text-[0.7rem] font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300">{s.short}</p>
+            <h3 class="mt-0.5 font-serif text-xl font-bold text-slate-900 dark:text-slate-50">
+              <a
+                href={s.path}
+                class="after:absolute after:inset-0 group-hover:text-brand-700 dark:group-hover:text-brand-200"
+              >
+                {s.name}
+              </a>
+            </h3>
+            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{s.blurb}</p>
+            <p class="mt-3 inline-flex items-center gap-1 text-xs font-bold text-brand-700 dark:text-brand-300">
+              View stage guides <span class="arrow-glide" aria-hidden="true">→</span>
+            </p>
+          </div>
         </li>
       ))}
     </ul>
   </section>
 
-  <ToolLinks />
+  <!-- Featured Visual Topics ("Also on MaternalGuide.org" — HealthyChildren.org style) -->
+  <section aria-labelledby="featured-topics" class="mt-12">
+    <div class="flex flex-wrap items-end justify-between gap-2 border-t border-sage-200/80 pt-8 dark:border-stone-800">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-sage-600 dark:text-sage-500">Popular Guides</p>
+        <h2 id="featured-topics" class="mt-1 font-serif text-2xl font-bold text-slate-900 sm:text-[1.75rem] dark:text-slate-50">
+          Also on MaternalGuide.org
+        </h2>
+      </div>
+      <a href="/search/" class="btn-soft">
+        Search all topics <span class="arrow-glide" aria-hidden="true">→</span>
+      </a>
+    </div>
 
-  <section aria-labelledby="latest" class="mt-12">
-    <h2 id="latest" class="font-serif text-2xl font-semibold text-stone-900 dark:text-stone-50">All guides</h2>
+    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {FEATURED_TOPICS.map((topic) => (
+        <li>
+          <a
+            href={topic.href}
+            class="card-lift group relative block aspect-[3/2] overflow-hidden rounded-2xl border border-sand-200 bg-slate-900 shadow-xs dark:border-stone-700/80"
+          >
+            <img
+              src={topic.image}
+              alt={topic.imageAlt}
+              loading="lazy"
+              decoding="async"
+              class="card-zoom-img h-full w-full object-cover"
+            />
+            <div
+              class:list={['absolute inset-x-0 bottom-0 bg-gradient-to-t p-4 pt-12 text-white', topic.bandClass]}
+            >
+              <span class="inline-block rounded-full bg-white/20 px-2 py-0.5 text-[0.68rem] font-semibold tracking-wide backdrop-blur-xs">
+                {topic.tag}
+              </span>
+              <h3 class="mt-1.5 font-serif text-base font-bold leading-snug text-white drop-shadow-xs">
+                {topic.title}
+              </h3>
+              <p class="mt-0.5 line-clamp-1 text-xs text-white/90">{topic.subtitle}</p>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- Interactive Planning Tools -->
+  <ToolLinks includeStageTrackers />
+
+  <!-- All Guides with Lightweight Stage Filter Pills -->
+  <section aria-labelledby="latest" class="mt-14">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300">Complete Library</p>
+        <h2 id="latest" class="mt-1 font-serif text-2xl font-bold text-stone-900 sm:text-[1.75rem] dark:text-stone-50">
+          All verified guides
+        </h2>
+      </div>
+
+      <div id="guide-filters" class="flex flex-wrap gap-2" role="group" aria-label="Filter guides by stage">
+        <button type="button" data-filter="all" aria-pressed="true" class="btn-soft border-brand-600! bg-brand-600! text-white! dark:border-brand-300! dark:bg-brand-300! dark:text-slate-950!">
+          All ({guides.length})
+        </button>
+        {STAGES.map((s) => (
+          <button type="button" data-filter={s.id} aria-pressed="false" class="btn-soft">
+            {s.name}
+          </button>
+        ))}
+      </div>
+    </div>
+
     {guides.length === 0
       ? <p class="mt-4 text-stone-700 dark:text-stone-300">Guides are being written and verified. Check back soon.</p>
-      : <ul class="mt-4 grid gap-4 sm:grid-cols-2">{guides.map((g) => <GuideCard entry={g} />)}</ul>}
+      : <ul id="guides-grid" class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{guides.map((g) => <GuideCard entry={g} />)}</ul>}
   </section>
 
-  <section aria-labelledby="pledge" class="mt-12 rounded-2xl border border-sand-200 bg-white p-6 dark:border-stone-700 dark:bg-stone-900">
-    <h2 id="pledge" class="font-serif text-2xl font-semibold text-stone-900 dark:text-stone-50">Our transparency pledge</h2>
-    <ul class="mt-3 list-disc space-y-2 pl-5 text-stone-700 dark:text-stone-300">
-      <li>We have no doctors on staff and never invent reviewers or credentials.</li>
-      <li>Every health fact links to an official US source such as CDC, ACOG, AAP, USPSTF, NIH, FDA or HealthCare.gov.</li>
-      <li>Each guide shows when it was last checked and when it is due for review.</li>
-      <li>No ads, no sponsors, no affiliate links.</li>
-    </ul>
-    <p class="mt-4"><a class="font-semibold text-brand-700 underline dark:text-brand-300" href="/about/">How we write and verify guides →</a></p>
+  <!-- Transparency Pledge -->
+  <section aria-labelledby="pledge" class="mt-14 overflow-hidden rounded-3xl border border-sand-200 bg-white shadow-xs dark:border-stone-700/80 dark:bg-stone-900">
+    <div class="grid gap-6 p-6 sm:p-8 lg:grid-cols-3 lg:items-center">
+      <div class="lg:col-span-2">
+        <p class="text-xs font-bold uppercase tracking-wider text-sage-600 dark:text-sage-500">YMYL Editorial Standard</p>
+        <h2 id="pledge" class="mt-1 font-serif text-2xl font-bold text-stone-900 dark:text-stone-50">
+          Our transparency pledge
+        </h2>
+        <ul class="mt-4 grid gap-2.5 text-[0.95rem] text-stone-700 sm:grid-cols-2 dark:text-stone-300">
+          <li class="flex items-start gap-2">
+            <span class="mt-1 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sage-100 text-xs font-bold text-sage-700 dark:bg-sage-100/20 dark:text-sage-500">✓</span>
+            <span>No doctors on staff — we never invent reviewers or credentials.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="mt-1 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sage-100 text-xs font-bold text-sage-700 dark:bg-sage-100/20 dark:text-sage-500">✓</span>
+            <span>Every health fact links to an official US source (CDC, ACOG, AAP, USPSTF, NIH, FDA).</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="mt-1 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sage-100 text-xs font-bold text-sage-700 dark:bg-sage-100/20 dark:text-sage-500">✓</span>
+            <span>Public verification log with last-checked and next-review dates on every guide.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="mt-1 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sage-100 text-xs font-bold text-sage-700 dark:bg-sage-100/20 dark:text-sage-500">✓</span>
+            <span>100% ad-free, no sponsors, no affiliate links, no tracking.</span>
+          </li>
+        </ul>
+      </div>
+      <div class="flex flex-col items-start gap-3 rounded-2xl bg-sand-50 p-5 lg:items-end lg:text-right dark:bg-stone-800/70">
+        <p class="text-sm font-medium text-stone-700 dark:text-stone-300">
+          Want to see how every claim is checked line-by-line against official US guidelines?
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <a class="btn-primary group" href="/about/">
+            How we verify <span class="arrow-glide" aria-hidden="true">→</span>
+          </a>
+          <a class="btn-secondary" href="/sources/">Sources</a>
+        </div>
+      </div>
+    </div>
   </section>
+
+  <script>
+    const filterContainer = document.getElementById('guide-filters');
+    const grid = document.getElementById('guides-grid');
+    if (filterContainer && grid) {
+      const buttons = Array.from(filterContainer.querySelectorAll<HTMLButtonElement>('button[data-filter]'));
+      const cards = Array.from(grid.querySelectorAll<HTMLLIElement>('li[data-stage]'));
+      const activeClasses = ['border-brand-600!', 'bg-brand-600!', 'text-white!', 'dark:border-brand-300!', 'dark:bg-brand-300!', 'dark:text-slate-950!'];
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.dataset.filter || 'all';
+          buttons.forEach((b) => {
+            const isSelected = b === btn;
+            b.setAttribute('aria-pressed', String(isSelected));
+            activeClasses.forEach((cls) => b.classList.toggle(cls, isSelected));
+          });
+          cards.forEach((card) => {
+            const show = target === 'all' || card.dataset.stage === target;
+            card.style.display = show ? '' : 'none';
+          });
+        });
+      });
+    }
+  </script>
 </BaseLayout>

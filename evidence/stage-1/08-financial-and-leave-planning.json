@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s1-financial-and-leave-planning",
+  "stage": "stage-1",
+  "slug": "financial-and-leave-planning",
+  "title": "US Maternity Financial, HSA/FSA, and Leave Planning Before Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 6,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "HealthCare.gov (CMS)",
+      "title": "Health Coverage If You're Pregnant or Plan to Get Pregnant",
+      "url": "https://www.healthcare.gov/what-if-im-pregnant-or-plan-to-get-pregnant/",
+      "published_or_updated": "2025-11-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "Internal Revenue Service (IRS)",
+      "title": "Publication 969: Health Savings Accounts and Other Tax-Favored Health Plans",
+      "url": "https://www.irs.gov/publications/p969",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Internal Revenue Service (IRS)",
+      "title": "Publication 502: Medical and Dental Expenses",
+      "url": "https://www.irs.gov/publications/p502",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "U.S. Department of Labor (DOL)",
+      "title": "Family and Medical Leave Act (FMLA)",
+      "url": "https://www.dol.gov/agencies/whd/fmla",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "U.S. Department of Labor (DOL)",
+      "title": "FMLA Frequently Asked Questions",
+      "url": "https://www.dol.gov/agencies/whd/fmla/faq",
+      "published_or_updated": "2025-01-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "FMLA eligibility requires 12 months and 1,250 hours",
+      "statement": "Under the federal Family and Medical Leave Act (FMLA), eligible employees of covered employers can take up to 12 workweeks of unpaid, job-protected leave in a 12-month period for the birth and care of a newborn. To qualify, you must have worked for your employer for at least 12 months, worked at least 1,250 hours in the past 12 months, and work at a location where the employer has 50 or more employees within 75 miles.",
+      "key_numbers_or_timeframes": "12 weeks unpaid job-protected leave; 12 months tenure; 1,250 hours; 50+ employees within 75 miles",
+      "source_ids": ["S4", "S5"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Health insurance continues during FMLA leave",
+      "statement": "During FMLA leave, your employer must maintain your group health insurance coverage under the same terms as if you had continued working, though you remain responsible for your normal employee share of premiums.",
+      "key_numbers_or_timeframes": "Group health insurance maintained during FMLA",
+      "source_ids": ["S4", "S5"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "HSA vs. Health FSA for maternity expenses",
+      "statement": "Health Savings Accounts (HSAs)—available if you are enrolled in an HSA-eligible High-Deductible Health Plan (HDHP)—roll over unused funds year to year. Health Flexible Spending Accounts (FSAs) generally have a use-it-or-lose-it rule unless your employer offers a carryover or grace period. Both can pay for qualified medical expenses with tax-advantaged dollars.",
+      "key_numbers_or_timeframes": "HSA rolls over annually; Health FSA usually use-it-or-lose-it with limited carryover/grace period",
+      "source_ids": ["S2"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Qualified pregnancy and childbirth medical expenses",
+      "statement": "Under IRS rules, qualified medical expenses that can be paid with HSA or FSA funds include prenatal care, hospital delivery bills, lactation supplies (such as breast pumps and supplies), and medically necessary maternity services.",
+      "key_numbers_or_timeframes": "Prenatal care, delivery bills, and breast pumps/lactation supplies qualify",
+      "source_ids": ["S3"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Open Enrollment timing and comparing total annual costs",
+      "statement": "Becoming pregnant does not trigger a Marketplace Special Enrollment Period, though giving birth does. Before conceiving, use your employer's or Marketplace's Open Enrollment window to compare total yearly costs—premiums plus deductible and out-of-pocket maximum—especially if a pregnancy will span two calendar plan years.",
+      "key_numbers_or_timeframes": "Pregnancy is not a Marketplace SEP; birth is a qualifying life event; budget for up to 2 plan years if pregnancy crosses January 1",
+      "source_ids": ["S1"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Switching jobs right before or during pregnancy without checking FMLA tenure.",
+      "action": "Verify whether your new employer offers company-paid parental leave or state paid family leave, because federal FMLA requires 12 months with the same employer.",
+      "source_ids": ["S4", "S5"]
+    },
+    {
+      "warning": "Waiting until after a positive pregnancy test to review Open Enrollment or Short-Term Disability rules.",
+      "action": "Review your employer benefits summary and Open Enrollment deadlines before conceiving, since pregnancy itself does not open a Marketplace Special Enrollment Period.",
+      "source_ids": ["S1"]
+    }
+  ],
+  "provider_questions": [
+    "Does my employer offer paid parental leave or short-term disability coverage, and is there a waiting period or pre-existing condition rule before I enroll?",
+    "Will I meet the 12-month and 1,250-hour federal FMLA requirements by my estimated due date, and does my state offer Paid Family Leave?",
+    "If my prenatal care happens in one calendar year and delivery in the next, what is my family out-of-pocket maximum for each year?",
+    "Should I contribute to an HSA or Health FSA during Open Enrollment to cover prenatal visits, hospital bills, and lactation supplies?"
+  ]
+}

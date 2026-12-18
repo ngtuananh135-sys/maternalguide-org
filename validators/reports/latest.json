@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T10:33:53.711544+00:00",
+  "generated_at": "2026-12-18T10:58:56.830957+00:00",
   "scope": "site",
   "status": "PASS",
   "summary": {
-    "files": 40,
-    "evidence_packs": 19,
-    "articles": 19,
-    "unique_urls": 74,
+    "files": 76,
+    "evidence_packs": 37,
+    "articles": 37,
+    "unique_urls": 127,
     "errors": 0,
     "warnings": 0
   },
@@ -46,6 +46,34 @@
       "verified_claims": 5,
       "red_flags": 2
     },
+    "evidence/stage-1/06-fertility-and-when-to-seek-help.json": {
+      "evidence_pack_id": "ep-s1-fertility-and-when-to-seek-help",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/07-chronic-conditions-before-pregnancy.json": {
+      "evidence_pack_id": "ep-s1-chronic-conditions-before-pregnancy",
+      "sources": 5,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/08-financial-and-leave-planning.json": {
+      "evidence_pack_id": "ep-s1-financial-and-leave-planning",
+      "sources": 5,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-1/09-lifestyle-and-workplace-hazards.json": {
+      "evidence_pack_id": "ep-s1-lifestyle-and-workplace-hazards",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
     "evidence/stage-2/01-prenatal-visit-schedule.json": {
       "evidence_pack_id": "ep-s2-prenatal-visit-schedule",
       "sources": 3,
@@ -81,6 +109,41 @@
       "verified_claims": 4,
       "red_flags": 2
     },
+    "evidence/stage-2/06-gestational-diabetes-and-preeclampsia.json": {
+      "evidence_pack_id": "ep-s2-gestational-diabetes-and-preeclampsia",
+      "sources": 5,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/07-food-fish-and-medication-safety.json": {
+      "evidence_pack_id": "ep-s2-food-fish-and-medication-safety",
+      "sources": 5,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/08-prenatal-genetic-testing.json": {
+      "evidence_pack_id": "ep-s2-prenatal-genetic-testing",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/09-labor-delivery-and-birth-options.json": {
+      "evidence_pack_id": "ep-s2-labor-delivery-and-birth-options",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-2/10-pregnancy-loss-and-ectopic-pregnancy.json": {
+      "evidence_pack_id": "ep-s2-pregnancy-loss-and-ectopic-pregnancy",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
     "evidence/stage-3/01-postpartum-checkups-and-recovery.json": {
       "evidence_pack_id": "ep-s3-postpartum-checkups-and-recovery",
       "sources": 3,
@@ -107,6 +170,41 @@
       "sources": 4,
       "next_review_due": "2027-12-18",
       "verified_claims": 4,
+      "red_flags": 2
+    },
+    "evidence/stage-3/05-newborn-paperwork-insurance-30-days.json": {
+      "evidence_pack_id": "ep-s3-newborn-paperwork-insurance-30-days",
+      "sources": 5,
+      "next_review_due": "2027-06-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/06-c-section-and-vaginal-recovery.json": {
+      "evidence_pack_id": "ep-s3-c-section-and-vaginal-recovery",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/07-formula-feeding-and-safe-preparation.json": {
+      "evidence_pack_id": "ep-s3-formula-feeding-and-safe-preparation",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/08-medications-while-breastfeeding.json": {
+      "evidence_pack_id": "ep-s3-medications-while-breastfeeding",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-3/09-postpartum-contraception-and-spacing.json": {
+      "evidence_pack_id": "ep-s3-postpartum-contraception-and-spacing",
+      "sources": 3,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
       "red_flags": 2
     },
     "evidence/stage-4/01-safe-sleep-and-newborn-care.json": {
@@ -144,6 +242,72 @@
       "verified_claims": 5,
       "red_flags": 2
     },
+    "evidence/stage-4/06-car-seat-and-home-safety.json": {
+      "evidence_pack_id": "ep-s4-car-seat-and-home-safety",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/07-common-childhood-illnesses-and-er.json": {
+      "evidence_pack_id": "ep-s4-common-childhood-illnesses-and-er",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/08-autism-speech-and-early-intervention.json": {
+      "evidence_pack_id": "ep-s4-autism-speech-and-early-intervention",
+      "sources": 4,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "evidence/stage-4/09-dental-screen-time-and-sleep-transitions.json": {
+      "evidence_pack_id": "ep-s4-dental-screen-time-and-sleep-transitions",
+      "sources": 5,
+      "next_review_due": "2027-12-18",
+      "verified_claims": 5,
+      "red_flags": 2
+    },
+    "content/stage-1/chronic-conditions-before-pregnancy.mdx": {
+      "flesch_kincaid_grade": 7.37,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-chronic-conditions-before-pregnancy",
+      "sources": 5
+    },
+    "content/stage-1/fertility-and-when-to-seek-help.mdx": {
+      "flesch_kincaid_grade": 8.1,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-fertility-and-when-to-seek-help",
+      "sources": 4
+    },
+    "content/stage-1/financial-and-leave-planning.mdx": {
+      "flesch_kincaid_grade": 7.27,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s1-financial-and-leave-planning",
+      "sources": 5
+    },
     "content/stage-1/genetic-carrier-screening.mdx": {
       "flesch_kincaid_grade": 8.92,
       "citations": [
@@ -154,6 +318,18 @@
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s1-genetic-carrier-screening",
       "sources": 3
+    },
+    "content/stage-1/lifestyle-and-workplace-hazards.mdx": {
+      "flesch_kincaid_grade": 7.46,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s1-lifestyle-and-workplace-hazards",
+      "sources": 4
     },
     "content/stage-1/nutrition-and-medications.mdx": {
       "flesch_kincaid_grade": 8.21,
@@ -229,6 +405,56 @@
       "evidence_pack_id": "ep-s2-first-trimester-weeks-1-to-13",
       "sources": 4
     },
+    "content/stage-2/food-fish-and-medication-safety.mdx": {
+      "flesch_kincaid_grade": 6.81,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-food-fish-and-medication-safety",
+      "sources": 5
+    },
+    "content/stage-2/gestational-diabetes-and-preeclampsia.mdx": {
+      "flesch_kincaid_grade": 7.07,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-gestational-diabetes-and-preeclampsia",
+      "sources": 5
+    },
+    "content/stage-2/labor-delivery-and-birth-options.mdx": {
+      "flesch_kincaid_grade": 7.3,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-labor-delivery-and-birth-options",
+      "sources": 4
+    },
+    "content/stage-2/pregnancy-loss-and-ectopic-pregnancy.mdx": {
+      "flesch_kincaid_grade": 8.21,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-pregnancy-loss-and-ectopic-pregnancy",
+      "sources": 4
+    },
     "content/stage-2/pregnancy-red-flags-and-workplace-rights.mdx": {
       "flesch_kincaid_grade": 6.31,
       "citations": [
@@ -240,6 +466,17 @@
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s2-pregnancy-red-flags-and-workplace-rights",
       "sources": 4
+    },
+    "content/stage-2/prenatal-genetic-testing.mdx": {
+      "flesch_kincaid_grade": 8.15,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s2-prenatal-genetic-testing",
+      "sources": 3
     },
     "content/stage-2/prenatal-visit-schedule.mdx": {
       "flesch_kincaid_grade": 6.11,
@@ -291,6 +528,53 @@
       "evidence_pack_id": "ep-s3-breastfeeding-and-lactation-rights",
       "sources": 4
     },
+    "content/stage-3/c-section-and-vaginal-recovery.mdx": {
+      "flesch_kincaid_grade": 6.49,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-c-section-and-vaginal-recovery",
+      "sources": 4
+    },
+    "content/stage-3/formula-feeding-and-safe-preparation.mdx": {
+      "flesch_kincaid_grade": 6.52,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-formula-feeding-and-safe-preparation",
+      "sources": 3
+    },
+    "content/stage-3/medications-while-breastfeeding.mdx": {
+      "flesch_kincaid_grade": 8.06,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-medications-while-breastfeeding",
+      "sources": 3
+    },
+    "content/stage-3/newborn-paperwork-insurance-30-days.mdx": {
+      "flesch_kincaid_grade": 7.64,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "next_review_due": "2027-06-18",
+      "evidence_pack_id": "ep-s3-newborn-paperwork-insurance-30-days",
+      "sources": 5
+    },
     "content/stage-3/postpartum-checkups-and-recovery.mdx": {
       "flesch_kincaid_grade": 6.24,
       "citations": [
@@ -300,6 +584,17 @@
       ],
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s3-postpartum-checkups-and-recovery",
+      "sources": 3
+    },
+    "content/stage-3/postpartum-contraception-and-spacing.mdx": {
+      "flesch_kincaid_grade": 7.41,
+      "citations": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s3-postpartum-contraception-and-spacing",
       "sources": 3
     },
     "content/stage-3/postpartum-mental-health.mdx": {
@@ -324,6 +619,30 @@
       "evidence_pack_id": "ep-s3-postpartum-warning-signs",
       "sources": 3
     },
+    "content/stage-4/autism-speech-and-early-intervention.mdx": {
+      "flesch_kincaid_grade": 8.48,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-autism-speech-and-early-intervention",
+      "sources": 4
+    },
+    "content/stage-4/car-seat-and-home-safety.mdx": {
+      "flesch_kincaid_grade": 6.38,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-car-seat-and-home-safety",
+      "sources": 4
+    },
     "content/stage-4/child-vaccine-schedule-0-to-3.mdx": {
       "flesch_kincaid_grade": 6.0,
       "citations": [
@@ -334,6 +653,31 @@
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s4-child-vaccine-schedule-0-to-3",
       "sources": 3
+    },
+    "content/stage-4/common-childhood-illnesses-and-er.mdx": {
+      "flesch_kincaid_grade": 6.27,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-common-childhood-illnesses-and-er",
+      "sources": 4
+    },
+    "content/stage-4/dental-screen-time-and-sleep-transitions.mdx": {
+      "flesch_kincaid_grade": 5.79,
+      "citations": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "next_review_due": "2027-12-18",
+      "evidence_pack_id": "ep-s4-dental-screen-time-and-sleep-transitions",
+      "sources": 5
     },
     "content/stage-4/feeding-solids-and-allergens.mdx": {
       "flesch_kincaid_grade": 5.8,
@@ -386,7 +730,15 @@
   "warnings": [],
   "check_links": true,
   "links": {
+    "https://medlineplus.gov/autismspectrumdisorder.html": {
+      "status": 200,
+      "cached": true
+    },
     "https://medlineplus.gov/breastfeeding.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://medlineplus.gov/cesareansection.html": {
       "status": 200,
       "cached": true
     },
@@ -394,11 +746,35 @@
       "status": 200,
       "cached": true
     },
+    "https://medlineplus.gov/childsafety.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://medlineplus.gov/diabetesandpregnancy.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://medlineplus.gov/ectopicpregnancy.html": {
+      "status": 200,
+      "cached": true
+    },
     "https://medlineplus.gov/genetics/understanding/testing/uses/": {
       "status": 200,
       "cached": true
     },
+    "https://medlineplus.gov/healthproblemsinpregnancy.html": {
+      "status": 200,
+      "cached": true
+    },
     "https://medlineplus.gov/infantandnewborncare.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://medlineplus.gov/infertility.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://medlineplus.gov/miscarriage.html": {
       "status": 200,
       "cached": true
     },
@@ -411,6 +787,10 @@
       "cached": true
     },
     "https://medlineplus.gov/preconceptioncare.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://medlineplus.gov/pregnancyandmedicines.html": {
       "status": 200,
       "cached": true
     },
@@ -444,7 +824,7 @@
     },
     "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/optimizing-postpartum-care": {
       "status": 200,
-      "cached": false
+      "cached": true
     },
     "https://www.acog.org/womens-health/faqs/breastfeeding-your-baby": {
       "status": 200,
@@ -454,7 +834,27 @@
       "status": 200,
       "cached": true
     },
+    "https://www.acog.org/womens-health/faqs/cesarean-birth": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/womens-health/faqs/early-pregnancy-loss": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/womens-health/faqs/ectopic-pregnancy": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/womens-health/faqs/evaluating-infertility": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.acog.org/womens-health/faqs/gestational-diabetes": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/womens-health/faqs/good-health-before-pregnancy-prepregnancy-care": {
       "status": 200,
       "cached": true
     },
@@ -466,6 +866,10 @@
       "status": 200,
       "cached": true
     },
+    "https://www.acog.org/womens-health/faqs/postpartum-birth-control": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.acog.org/womens-health/faqs/postpartum-depression": {
       "status": 200,
       "cached": true
@@ -474,7 +878,15 @@
       "status": 200,
       "cached": true
     },
+    "https://www.acog.org/womens-health/faqs/prenatal-genetic-diagnostic-tests": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.acog.org/womens-health/faqs/prenatal-genetic-screening-tests": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.acog.org/womens-health/faqs/tobacco-alcohol-drugs-and-pregnancy": {
       "status": 200,
       "cached": true
     },
@@ -486,11 +898,43 @@
       "status": 200,
       "cached": true
     },
+    "https://www.cdc.gov/alcohol-pregnancy/about/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/autism/hcp/diagnosis/screening.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/exposures/index.html": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.cdc.gov/chickenpox/hcp/clinical-guidance/index.html": {
       "status": 200,
       "cached": true
     },
     "https://www.cdc.gov/chickenpox/hcp/vaccine-considerations/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/child-passenger-safety/about/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/contraception/hcp/usmec/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/cronobacter/prevention/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/diabetes/about/gestational-diabetes.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/drowning/prevention/index.html": {
       "status": 200,
       "cached": true
     },
@@ -506,11 +950,19 @@
       "status": 200,
       "cached": true
     },
+    "https://www.cdc.gov/group-b-strep/about/index.html": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.cdc.gov/hearher/resources/download-share/docs/pdf/Warning-Signs-Poster-LTR-English.pdf": {
       "status": 200,
       "cached": true
     },
     "https://www.cdc.gov/hepatitis-b/hcp/vaccine-administration/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/high-blood-pressure/about/high-blood-pressure-during-pregnancy.html": {
       "status": 200,
       "cached": true
     },
@@ -522,11 +974,31 @@
       "status": 200,
       "cached": true
     },
+    "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/lead-prevention/about/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/listeria/prevention/index.html": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.cdc.gov/medicine-and-pregnancy/about/index.html": {
       "status": 200,
       "cached": true
     },
     "https://www.cdc.gov/mmwr/volumes/73/wr/mm7348a3.htm": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/niosh/reproductive-health/about/index.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-children.html": {
       "status": 200,
       "cached": true
     },
@@ -542,7 +1014,15 @@
       "status": 200,
       "cached": true
     },
+    "https://www.cdc.gov/reproductive-health/infertility-faq/index.html": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/pregnant-people.html": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/rsv/infants-young-children/index.html": {
       "status": 200,
       "cached": true
     },
@@ -555,6 +1035,10 @@
       "cached": true
     },
     "https://www.cdc.gov/std/treatment-guidelines/pregnant.htm": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.cdc.gov/tobacco/campaign/tips/diseases/pregnancy.html": {
       "status": 200,
       "cached": true
     },
@@ -586,7 +1070,27 @@
       "status": 200,
       "cached": true
     },
+    "https://www.dol.gov/agencies/whd/fmla": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.dol.gov/agencies/whd/fmla/faq": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.fda.gov/consumers/consumer-updates/infant-formula-safety-dos-and-donts": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.fda.gov/food/consumers/advice-about-eating-fish": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.fda.gov/food/consumers/questions-answers-fdaepa-advice-about-eating-fish-those-who-might-become-or-are-pregnant-or": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.fda.gov/food/people-risk-foodborne-illness/food-safety-pregnant-women-and-their-unborn-babies": {
       "status": 200,
       "cached": true
     },
@@ -606,6 +1110,10 @@
       "status": 200,
       "cached": true
     },
+    "https://www.healthcare.gov/glossary/qualifying-life-event/": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.healthcare.gov/glossary/summary-of-benefits-and-coverage/": {
       "status": 200,
       "cached": true
@@ -622,7 +1130,15 @@
       "status": 200,
       "cached": true
     },
+    "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Getting-Your-Baby-to-Sleep.aspx": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthychildren.org/English/family-life/Media/Pages/default.aspx": {
       "status": 200,
       "cached": true
     },
@@ -630,7 +1146,23 @@
       "status": 200,
       "cached": true
     },
+    "https://www.healthychildren.org/English/health-issues/conditions/Autism/Pages/Early-Signs-of-Autism-Spectrum-Disorders.aspx": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brushing-Up-on-Oral-Health-Never-Too-Early-to-Start.aspx": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Acetaminophen-for-Fever-and-Pain.aspx": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Ibuprofen-for-Fever-and-Pain.aspx": {
       "status": 200,
       "cached": true
     },
@@ -662,6 +1194,22 @@
       "status": 200,
       "cached": true
     },
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/gestational-diabetes-screening": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/low-dose-aspirin-use-for-the-prevention-of-morbidity-and-mortality-from-preeclampsia-preventive-medication": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.womenshealth.gov/a-z-topics/birth-control-methods": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.womenshealth.gov/a-z-topics/infertility": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.womenshealth.gov/breastfeeding": {
       "status": 200,
       "cached": true
@@ -670,7 +1218,15 @@
       "status": 200,
       "cached": true
     },
+    "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/labor-and-birth": {
+      "status": 200,
+      "cached": true
+    },
     "https://www.womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth": {
+      "status": 200,
+      "cached": true
+    },
+    "https://www.womenshealth.gov/pregnancy/you-get-pregnant/preconception-health": {
       "status": 200,
       "cached": true
     },

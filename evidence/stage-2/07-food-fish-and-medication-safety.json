@@ -1,0 +1,107 @@
+{
+  "evidence_pack_id": "ep-s2-food-fish-and-medication-safety",
+  "stage": "stage-2",
+  "slug": "food-fish-and-medication-safety",
+  "title": "Food, Fish, Listeria, and Medication Safety During Pregnancy",
+  "country": "US",
+  "created_by": "Antigravity (Gemini)",
+  "last_verified": "2026-12-18",
+  "review_interval_months": 12,
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "title": "Advice About Eating Fish",
+      "url": "https://www.fda.gov/food/consumers/advice-about-eating-fish",
+      "published_or_updated": "2024-03-05",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S2",
+      "organization": "U.S. Food and Drug Administration (FDA)",
+      "title": "Food Safety for Pregnant Women and Their Unborn Babies",
+      "url": "https://www.fda.gov/food/people-risk-foodborne-illness/food-safety-pregnant-women-and-their-unborn-babies",
+      "published_or_updated": "2024-03-05",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S3",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Preventing Listeria Infection",
+      "url": "https://www.cdc.gov/listeria/prevention/index.html",
+      "published_or_updated": "2024-08-01",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "About Medicine and Pregnancy",
+      "url": "https://www.cdc.gov/medicine-and-pregnancy/about/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Pregnancy and Medicines",
+      "url": "https://medlineplus.gov/pregnancyandmedicines.html",
+      "published_or_updated": "2024-09-01",
+      "accessed_date": "2026-12-18"
+    }
+  ],
+  "verified_claims": [
+    {
+      "claim_id": "C1",
+      "topic": "FDA/EPA weekly fish recommendations during pregnancy",
+      "statement": "The FDA and EPA advise pregnant people to eat 2 to 3 servings (8 to 12 ounces total) per week of lower-mercury 'Best Choices' fish—such as salmon, sardines, trout, cod, tilapia, shrimp, and canned light tuna—to support fetal brain development.",
+      "key_numbers_or_timeframes": "2 to 3 servings (8 to 12 ounces) per week of Best Choices low-mercury fish",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C2",
+      "topic": "Seven high-mercury fish to avoid completely",
+      "statement": "Pregnant people should avoid 7 high-mercury fish: king mackerel, marlin, orange roughy, shark, swordfish, tilefish from the Gulf of Mexico, and bigeye tuna.",
+      "key_numbers_or_timeframes": "Avoid 7 high-mercury fish species completely",
+      "source_ids": ["S1"]
+    },
+    {
+      "claim_id": "C3",
+      "topic": "Preventing Listeria infection during pregnancy",
+      "statement": "Pregnant people are about 10 times more likely than other people to get a Listeria infection, which can cause miscarriage, stillbirth, or severe newborn illness. Avoid unpasteurized milk and soft cheeses (unless clearly labeled pasteurized), raw sprouts, refrigerated smoked seafood, and cold deli meats or hot dogs unless heated until steaming hot (165°F).",
+      "key_numbers_or_timeframes": "Heat deli meats and hot dogs to steaming hot (165°F); avoid unpasteurized dairy",
+      "source_ids": ["S2", "S3"]
+    },
+    {
+      "claim_id": "C4",
+      "topic": "Cooking meat, poultry, seafood, and eggs safely",
+      "statement": "Avoid raw or undercooked meat, poultry, eggs, and raw fish or shellfish (such as raw sushi and raw oysters). Use a food thermometer to cook foods to safe internal temperatures and wash produce thoroughly.",
+      "key_numbers_or_timeframes": "Avoid raw seafood, raw eggs, and undercooked meats",
+      "source_ids": ["S2"]
+    },
+    {
+      "claim_id": "C5",
+      "topic": "Checking prescriptions, OTC medicines, and supplements",
+      "statement": "Always check with your OB-GYN or pharmacist before starting or stopping any prescription medicine, over-the-counter (OTC) drug, or herbal supplement during pregnancy. Some OTC pain relievers, decongestants, and herbal products are unsafe in specific trimesters, while stopping needed prescriptions suddenly can also be harmful.",
+      "key_numbers_or_timeframes": "Review every prescription, OTC drug, and herbal supplement with your provider",
+      "source_ids": ["S4", "S5"]
+    }
+  ],
+  "red_flags": [
+    {
+      "warning": "Fever, flu-like muscle aches, headache, stiff neck, or digestive symptoms after eating a potentially contaminated or recalled food.",
+      "action": "Contact your OB-GYN right away to ask about testing or treatment for Listeria or other foodborne infections.",
+      "source_ids": ["S2", "S3"]
+    },
+    {
+      "warning": "Realizing you took an unreviewed prescription or over-the-counter medicine while pregnant.",
+      "action": "Call your OB-GYN or pharmacist promptly to review the dose and timing—do not abruptly stop vital prescription drugs without guidance.",
+      "source_ids": ["S4", "S5"]
+    }
+  ],
+  "provider_questions": [
+    "Which over-the-counter medicines do you recommend if I get a headache, cold, allergies, heartburn, or constipation?",
+    "Are my current prescriptions and prenatal vitamins safe for every trimester, or do any need to be adjusted later in pregnancy?",
+    "How can I get enough omega-3s if I do not eat 2 to 3 servings of low-mercury fish each week?",
+    "What symptoms of food poisoning mean I should call your office right away?"
+  ]
+}

@@ -1,0 +1,55 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { SITE } from '../../lib/site';
+
+const slugs = [
+  'nutrition-and-medications',
+  'lifestyle-and-workplace-hazards',
+  'food-fish-and-medication-safety',
+  'medications-while-breastfeeding',
+  'formula-feeding-and-safe-preparation',
+  'feeding-solids-and-allergens',
+  'common-childhood-illnesses-and-er',
+];
+const all = await getCollection('guides');
+const guides = slugs.map((s) => all.find((g) => g.data.slug === s)).filter(Boolean);
+
+const title = 'Medication & Food Safety Hub (Preconception to Age 3)';
+const description = 'Official FDA, CDC, AAP, and NIH LactMed guidance on medicines, fish & mercury, Listeria, formula preparation, allergens, and pediatric fever dosing.';
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE.url}/` },
+    { '@type': 'ListItem', position: 2, name: 'Topic Hubs', item: `${SITE.url}/hubs/` },
+    { '@type': 'ListItem', position: 3, name: title, item: `${SITE.url}/hubs/medication-and-food-safety/` },
+  ],
+}];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[
+    { name: 'Home', href: '/' },
+    { name: 'Topic Hubs', href: '/hubs/' },
+    { name: 'Medication & Food Safety', href: '/hubs/medication-and-food-safety/' },
+  ]} />
+  <p class="mt-4 text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Cross-Stage Hub · FDA · CDC · NIH LactMed · AAP</p>
+  <h1 class="mt-1 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+  <p class="mt-3 max-w-3xl text-lg text-slate-700 dark:text-slate-300">{description}</p>
+  <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
+
+  <section class="mt-8">
+    <a href="/stage-2-pregnancy/tools/fish-and-food-safety/" class="block rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/50 p-5 hover:bg-brand-50 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900">
+      <p class="text-xs font-bold uppercase text-brand-700 dark:text-brand-300">Stage 2 Interactive Lookup</p>
+      <p class="mt-1 font-bold text-slate-900 dark:text-slate-50">FDA Fish Mercury &amp; Pregnancy Food Safety Quick Lookup →</p>
+    </a>
+  </section>
+
+  <h2 class="mt-10 text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-50">Guides in This Hub ({guides.length})</h2>
+  <ul class="mt-4 grid gap-4 sm:grid-cols-2">
+    {guides.map((g) => g && <GuideCard entry={g} />)}
+  </ul>
+</BaseLayout>

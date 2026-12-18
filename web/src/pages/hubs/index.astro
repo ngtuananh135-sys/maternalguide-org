@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { SITE } from '../../lib/site';
+
+const title = 'Cross-Stage US Topic Hubs';
+const description = 'Follow essential US maternity topics—insurance & leave, medication & food safety, and vaccines & screenings—from preconception through age 3.';
+
+const hubs = [
+  {
+    href: '/hubs/insurance-and-benefits/',
+    eyebrow: 'US Law, Insurance & Benefits Hub',
+    title: 'US Maternity Insurance, Leave & 30-Day Newborn Benefits',
+    blurb: 'ACA essential health benefits, Open Enrollment, HSA/FSA, FMLA 12-month rules, workplace lactation (PUMP Act), 30-day newborn enrollment, and 12-month postpartum Medicaid.',
+    cta: 'Explore Insurance & Benefits Hub →',
+  },
+  {
+    href: '/hubs/medication-and-food-safety/',
+    eyebrow: 'FDA, CDC & NIH LactMed Hub',
+    title: 'Medication & Food Safety: Preconception to Age 3',
+    blurb: 'Preconception medication review, FDA low-mercury fish & Listeria rules, NIH LactMed while breastfeeding, safe infant formula prep, starting solids, and pediatric fever dosing.',
+    cta: 'Explore Medication & Food Safety Hub →',
+  },
+  {
+    href: '/hubs/vaccines-and-screenings/',
+    eyebrow: 'CDC, ACOG, AAP & USPSTF Hub',
+    title: 'Vaccines & Clinical Screenings Across All 4 Stages',
+    blurb: 'Live vaccine 1-month wait before pregnancy, genetic carrier screening, NIPT, GDM & preeclampsia screening, Tdap & RSV in pregnancy, and childhood vaccines & autism screening (0–3y).',
+    cta: 'Explore Vaccines & Screenings Hub →',
+  },
+];
+
+const jsonLd = [{
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE.url}/` },
+    { '@type': 'ListItem', position: 2, name: title, item: `${SITE.url}/hubs/` },
+  ],
+}];
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Topic Hubs', href: '/hubs/' }]} />
+  <h1 class="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
+  <p class="mt-3 max-w-3xl text-lg text-slate-700 dark:text-slate-300">{description}</p>
+  <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
+
+  <ul class="mt-8 grid gap-5">
+    {hubs.map((h) => (
+      <li class="relative rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/40 p-6 transition-colors hover:bg-brand-50 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900">
+        <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">{h.eyebrow}</p>
+        <h2 class="mt-1 text-2xl font-bold text-slate-900 dark:text-slate-50">
+          <a href={h.href} class="after:absolute after:inset-0 hover:text-brand-600 dark:hover:text-brand-300">{h.title}</a>
+        </h2>
+        <p class="mt-2 text-[0.95rem] text-slate-700 dark:text-slate-300">{h.blurb}</p>
+        <p class="mt-3 text-sm font-semibold text-brand-700 dark:text-brand-300">{h.cta}</p>
+      </li>
+    ))}
+  </ul>
+</BaseLayout>

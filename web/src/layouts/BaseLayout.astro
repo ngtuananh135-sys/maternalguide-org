@@ -29,8 +29,14 @@ const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
     <meta property="og:description" content={description} />
     <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonical} />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#fcfaf5" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#24201b" media="(prefers-color-scheme: dark)" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <script is:inline>
       (function () {
         try {
@@ -42,9 +48,9 @@ const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
     </script>
     {jsonLd.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)} />)}
   </head>
-  <body class="min-h-screen bg-white font-sans text-slate-900 dark:bg-[#24201b] dark:text-[#ece2d2]">
+  <body class="min-h-screen bg-sand-50 font-sans text-slate-900 dark:bg-[#24201b] dark:text-[#ece2d2]">
     <Header />
-    <main id="main" class="mx-auto max-w-5xl px-4 pt-8">
+    <main id="main" class="mx-auto max-w-6xl px-4 pt-6 sm:px-6 sm:pt-8">
       <slot />
     </main>
     <Footer />

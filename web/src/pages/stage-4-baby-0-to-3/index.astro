@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import StageHero from '../../components/StageHero.astro';
 import GuideCard from '../../components/GuideCard.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { SITE } from '../../lib/site';
@@ -29,22 +30,24 @@ const jsonLd = [{
 ---
 <BaseLayout title={title} description={description} jsonLd={jsonLd}>
   <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Stage 4: Baby & Toddler (0–3)', href: '/stage-4-baby-0-to-3/' }]} />
-  <h1 class="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-slate-50">{title}</h1>
-  <p class="mt-3 max-w-3xl text-lg text-slate-700 dark:text-slate-300">{description}</p>
+  <StageHero stageId="stage-4" title={title} description={description} />
   <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
 
-  <section aria-labelledby="stage4-tool" class="mt-8 rounded-md border border-brand-200 border-l-4 border-l-brand-600 bg-brand-50/50 p-5 dark:border-slate-700 dark:border-l-brand-300 dark:bg-slate-900">
+  <section aria-labelledby="stage4-tool" class="card-lift mt-8 rounded-2xl border border-brand-200 border-l-4 border-l-coral-500 bg-white p-6 shadow-xs dark:border-slate-700 dark:border-l-amber-400 dark:bg-slate-900">
     <p class="text-xs font-bold uppercase tracking-wide text-brand-700 dark:text-brand-300">Interactive Tool · Runs Privately on Your Device</p>
-    <h2 id="stage4-tool" class="mt-1 text-xl font-bold text-slate-900 dark:text-slate-50">
-      <a href="/stage-4-baby-0-to-3/tools/well-child-tracker/" class="hover:text-brand-600 dark:hover:text-brand-300">
-        US Well-Child Visit &amp; Vaccine Schedule Tracker (Birth to Age 3) →
-      </a>
+    <h2 id="stage4-tool" class="mt-1 font-serif text-xl font-bold text-slate-900 dark:text-slate-50">
+      US Well-Child Visit &amp; Vaccine Schedule Tracker (Birth to Age 3)
     </h2>
-    <p class="mt-1.5 text-sm text-slate-700 dark:text-slate-300">
+    <p class="mt-2 max-w-3xl text-sm leading-relaxed text-slate-700 dark:text-slate-300">
       Enter your baby's birth date to generate personalized US calendar dates for all 12 AAP well-child visits, CDC routine immunizations, and developmental/autism screening milestones with 1-click Print / Save PDF.
     </p>
+    <div class="mt-4">
+      <a href="/stage-4-baby-0-to-3/tools/well-child-tracker/" class="btn-primary group">
+        Open Well-Child Tracker <span class="arrow-glide" aria-hidden="true">→</span>
+      </a>
+    </div>
   </section>
 
-  <h2 class="mt-10 text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-50">Infant &amp; Toddler Guides (0–36 Months)</h2>
-  <ul class="mt-4 grid gap-4 sm:grid-cols-2">{guides.map((g) => <GuideCard entry={g} />)}</ul>
+  <h2 class="mt-10 font-serif text-2xl font-bold text-slate-900 dark:text-slate-50">Infant &amp; Toddler Guides (0–36 Months)</h2>
+  <ul class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{guides.map((g) => <GuideCard entry={g} />)}</ul>
 </BaseLayout>
