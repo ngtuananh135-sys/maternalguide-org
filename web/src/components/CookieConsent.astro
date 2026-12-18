@@ -1,0 +1,159 @@
+---
+import { ANALYTICS } from '../lib/site';
+const gaId = ANALYTICS.gaMeasurementId;
+---
+<div
+  id="cookie-consent-banner"
+  role="dialog"
+  aria-modal="false"
+  aria-labelledby="cookie-consent-title"
+  aria-describedby="cookie-consent-desc"
+  hidden
+  class="fixed inset-x-0 bottom-0 z-50 border-t border-sand-200 bg-white/95 p-4 shadow-lg backdrop-blur dark:border-stone-700 dark:bg-stone-900/95"
+>
+  <div class="mx-auto flex max-w-6xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+    <div class="max-w-3xl text-sm text-stone-700 dark:text-stone-300">
+      <p id="cookie-consent-title" class="font-semibold text-slate-900 dark:text-stone-100">
+        Your privacy &amp; cookie choices
+      </p>
+      <p id="cookie-consent-desc" class="mt-1 leading-relaxed">
+        MaternalGuide.org is ad-free and never sells your data. We use cookieless Cloudflare Web Analytics for basic
+        traffic counts, and optional Google Analytics cookies to understand which health guides help families most.
+        Interactive checklists stay only on your device. See our
+        <a href="/privacy/" class="font-medium text-brand-700 underline hover:text-brand-800 dark:text-brand-300">Privacy &amp; Cookie Policy</a>.
+      </p>
+    </div>
+    <div class="flex shrink-0 flex-wrap items-center gap-2">
+      <button
+        type="button"
+        id="cookie-decline-btn"
+        class="rounded-lg border border-stone-300 bg-white px-4 py-2 text-sm font-semibold text-stone-800 hover:bg-stone-100 focus:outline-none focus:ring-2 focus:ring-brand-600 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-100 dark:hover:bg-stone-700"
+      >
+        Essential only
+      </button>
+      <button
+        type="button"
+        id="cookie-accept-btn"
+        class="rounded-lg bg-brand-700 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-800 focus:outline-none focus:ring-2 focus:ring-brand-600 dark:bg-brand-600 dark:hover:bg-brand-500"
+      >
+        Accept analytics
+      </button>
+    </div>
+  </div>
+</div>
+
+<script is:inline define:vars={{ gaId }}>
+  (function () {
+    var STORAGE_KEY = 'mg_cookie_consent_v1';
+    var banner = document.getElementById('cookie-consent-banner');
+    var acceptBtn = document.getElementById('cookie-accept-btn');
+    var declineBtn = document.getElementById('cookie-decline-btn');
+
+    function getStoredConsent() {
+      try {
+        return localStorage.getItem(STORAGE_KEY);
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function setStoredConsent(value) {
+      try {
+        localStorage.setItem(STORAGE_KEY, value);
+      } catch (e) {}
+    }
+
+    function loadGA() {
+      if (!gaId || window.__mgGaLoaded) return;
+      window.__mgGaLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+      window.gtag('consent', 'update', {
+        analytics_storage: 'granted',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+      });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gaId);
+      document.head.appendChild(s);
+      window.gtag('js', new Date());
+      window.gtag('config', gaId, {
+        anonymize_ip: true,
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false,
+      });
+    }
+
+    function clearGaCookies() {
+      try {
+        var cookies = document.cookie.split(';');
+        var host = location.hostname;
+        var rootDomain = host.split('.').slice(-2).join('.');
+        for (var i = 0; i < cookies.length; i++) {
+          var name = cookies[i].split('=')[0].trim();
+          if (name === '_ga' || name.indexOf('_ga_') === 0 || name === '_gid' || name === '_gat') {
+            document.cookie = name + '=; Max-Age=0; path=/;';
+            document.cookie = name + '=; Max-Age=0; path=/; domain=.' + host + ';';
+            document.cookie = name + '=; Max-Age=0; path=/; domain=.' + rootDomain + ';';
+          }
+        }
+      } catch (e) {}
+    }
+
+    function applyChoice(choice) {
+      setStoredConsent(choice);
+      if (banner) banner.hidden = true;
+      if (choice === 'accepted') {
+        loadGA();
+      } else {
+        if (typeof window.gtag === 'function') {
+          window.gtag('consent', 'update', {
+            analytics_storage: 'denied',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+          });
+        }
+        clearGaCookies();
+      }
+      window.dispatchEvent(new CustomEvent('mg:consent-changed', { detail: { consent: choice } }));
+    }
+
+    window.mgOpenCookiePreferences = function () {
+      if (banner) {
+        banner.hidden = false;
+        if (acceptBtn) acceptBtn.focus();
+      }
+    };
+
+    window.mgGetCookieConsent = getStoredConsent;
+
+    var current = getStoredConsent();
+    if (current === 'accepted') {
+      loadGA();
+    } else if (!current && banner) {
+      banner.hidden = false;
+    }
+
+    if (acceptBtn) {
+      acceptBtn.addEventListener('click', function () {
+        applyChoice('accepted');
+      });
+    }
+    if (declineBtn) {
+      declineBtn.addEventListener('click', function () {
+        applyChoice('declined');
+      });
+    }
+
+    document.addEventListener('click', function (ev) {
+      var target = ev.target;
+      if (target && target.closest && target.closest('[data-open-cookie-prefs]')) {
+        ev.preventDefault();
+        window.mgOpenCookiePreferences();
+      }
+    });
+  })();
+</script>

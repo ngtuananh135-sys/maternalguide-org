@@ -7,6 +7,13 @@ export const SITE = {
   tagline: 'Independent, non-profit, source-verified guides for US families — from planning a pregnancy to age 3.',
 };
 
+export const ANALYTICS = {
+  /** GA4 Measurement ID for MaternalGuide.org (overridable via PUBLIC_GA_MEASUREMENT_ID). */
+  gaMeasurementId: (import.meta.env.PUBLIC_GA_MEASUREMENT_ID ?? 'G-81PEN3RMYV').trim(),
+  /** Optional Cloudflare Web Analytics token (left empty when Cloudflare Pages auto-inject is enabled). */
+  cfBeaconToken: (import.meta.env.PUBLIC_CF_BEACON_TOKEN ?? '').trim(),
+};
+
 export const DISCLAIMER_VERSION = '1.0';
 
 export const STAGES = [

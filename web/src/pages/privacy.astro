@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Disclaimer from '../components/Disclaimer.astro';
+
+const title = 'Privacy & Cookie Policy';
+const description =
+  'How MaternalGuide.org handles privacy, cookieless Cloudflare Web Analytics, optional Google Analytics cookies, and local-only interactive checklists.';
+---
+<BaseLayout title={title} description={description}>
+  <div class="prose prose-stone max-w-3xl prose-headings:font-serif dark:prose-invert">
+    <h1>{title}</h1>
+    <p class="lead">{description}</p>
+
+    <h2>Our Privacy Commitments</h2>
+    <ul>
+      <li><strong>No ads, no data brokers, no selling data.</strong> MaternalGuide.org is a non-profit educational reference.</li>
+      <li><strong>No accounts or personal health forms sent to our servers.</strong> We do not ask for your name, email, medical records, or due date on any server.</li>
+      <li><strong>Interactive tools stay on your device.</strong> Checklists, due-date calculators, milestone trackers, and theme settings are saved only in your browser's <code>localStorage</code> and never uploaded to us.</li>
+    </ul>
+
+    <h2>Analytics We Use</h2>
+    <h3>1. Cloudflare Web Analytics (Essential, Cookieless)</h3>
+    <p>
+      We use Cloudflare Web Analytics to count aggregate page views, page load performance, and referring domains. It
+      does <strong>not</strong> use cookies, <code>localStorage</code>, or cross-site tracking, and does not collect
+      personal identifiers.
+    </p>
+
+    <h3>2. Google Analytics 4 (Optional, Consent-Based)</h3>
+    <p>
+      Only if you click <strong>Accept analytics</strong> on our cookie banner, we load Google Analytics 4 (GA4) to
+      measure which health guides and interactive tools are most useful, and which outreach channels (such as YouTube
+      or Pinterest) bring families to our resources.
+    </p>
+    <ul>
+      <li>Google Signals, ad storage, ad user data, and ad personalization are permanently set to <strong>denied</strong>.</li>
+      <li>If you choose <strong>Essential only</strong>, Google Analytics is not loaded and any existing GA cookies are cleared.</li>
+    </ul>
+
+    <h2>Manage Your Cookie Preferences</h2>
+    <p>
+      Current analytics cookie setting: <strong id="privacy-consent-status">Checking…</strong>
+    </p>
+    <p class="not-prose mt-4 flex flex-wrap gap-3">
+      <button
+        type="button"
+        data-open-cookie-prefs
+        class="rounded-lg bg-brand-700 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-800 dark:bg-brand-600 dark:hover:bg-brand-500"
+      >
+        Change Cookie Preferences
+      </button>
+    </p>
+  </div>
+  <div class="mt-8 max-w-3xl"><Disclaimer /></div>
+</BaseLayout>
+
+<script is:inline>
+  (function () {
+    var statusEl = document.getElementById('privacy-consent-status');
+    function renderStatus() {
+      if (!statusEl) return;
+      var val = typeof window.mgGetCookieConsent === 'function' ? window.mgGetCookieConsent() : null;
+      if (val === 'accepted') {
+        statusEl.textContent = 'Accepted (Google Analytics enabled)';
+      } else if (val === 'declined') {
+        statusEl.textContent = 'Essential only (Google Analytics disabled)';
+      } else {
+        statusEl.textContent = 'Not set yet (Google Analytics disabled until you accept)';
+      }
+    }
+    renderStatus();
+    window.addEventListener('mg:consent-changed', renderStatus);
+  })();
+</script>

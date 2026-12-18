@@ -10,9 +10,19 @@ import Disclaimer from './Disclaimer.astro';
         official US sources and carries a public verification log.
       </p>
       <nav aria-label="Footer">
-        <ul class="flex gap-4">
+        <ul class="flex flex-wrap gap-4">
           <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href="/about/">About &amp; Methodology</a></li>
           <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href="/sources/">Official Sources</a></li>
+          <li><a class="underline hover:text-brand-700 dark:hover:text-brand-200" href="/privacy/">Privacy &amp; Cookies</a></li>
+          <li>
+            <button
+              type="button"
+              data-open-cookie-prefs
+              class="cursor-pointer underline hover:text-brand-700 dark:hover:text-brand-200"
+            >
+              Cookie Preferences
+            </button>
+          </li>
         </ul>
       </nav>
     </div>
