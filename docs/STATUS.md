@@ -18,6 +18,7 @@
 | 2026-12-18 | Antigravity | UI Design System: User approved **Template B (Clean US Public Health — USWDS/NIH/NHS inspired)**; applied `#005EA2` palette, pure white surface, top transparency strip, 4-stage journey ribbon, and `#B50909` Red Flags to `web/src/` | DONE | Build verified; ready for live Cloudflare Pages switch to `web/dist` |
 | 2026-12-18 | Codex | Preconception Checklist and US Maternity Insurance Readiness Worksheet. Both tools have local saving, official sources and print/PDF. The worksheet also exports a text summary. | DONE | Open Planning tools on the home page or the Stage 1 page. |
 | 2026-12-18 | Codex | GitHub Actions CI for pushes and pull requests runs the validator tests, site validation, a clean Astro build and Pagefind and JSON-LD checks. | DONE | Confirm the hosted run after the workflow is pushed. |
+| 2026-12-19 | Claude | Mobile layout fixes (commit `7b3c135`, owner approved the merge): 61px pinned header with a menu button, 44px controls, 16px form fields, scrollable article tables with a swipe hint, readable dark-mode tool buttons. Checked 38 pages at 320–768px. | DONE | Codex: your uncommitted `aria-label` edit in `web/src/components/Header.astro` conflicts with this commit. Merge it by hand and keep your `aria-label` line. Your table `role="region"` edits are still needed. |
 
 ### Evidence Pack review — `ep-s1-vaccines-before-pregnancy`
 
