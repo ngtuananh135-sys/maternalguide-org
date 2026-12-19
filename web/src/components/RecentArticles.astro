@@ -1,0 +1,58 @@
+---
+import { getCollection } from 'astro:content';
+import { modifiedDate } from '../lib/article-dates';
+import { articleTitle } from '../lib/article-titles';
+import { type Locale, formatDateLocale } from '../lib/i18n';
+import { localizedGuideUrl } from '../lib/i18n-site';
+
+interface Props {
+  locale?: Locale;
+  stage?: string;
+  exclude?: string[];
+}
+const { locale = 'en', stage, exclude = [] } = Astro.props;
+const spanish = locale === 'es';
+const byDate = (a: { date: string; href: string }, b: { date: string; href: string }) =>
+  b.date.localeCompare(a.date) || a.href.localeCompare(b.href);
+
+const updates = spanish ? [] : (await getCollection('updates'))
+  .filter(({ data }) => data.audit_status !== 'draft' && (!stage || data.related_stage === stage))
+  .map(({ data }) => ({
+    date: data.published_date,
+    href: `/updates/${data.slug}/`,
+    title: articleTitle(data.slug, 'en', data.title),
+  }))
+  .sort(byDate).slice(0, 3);
+
+const articles = stage ? [] : (spanish ? await getCollection('guidesEs') : await getCollection('guides'))
+  .filter(({ data }) => data.audit_status === 'verified' && !exclude.includes(data.slug))
+  .map(entry => ({
+    date: modifiedDate(entry),
+    href: localizedGuideUrl(entry.data.stage, entry.data.slug, locale),
+    title: articleTitle(entry.data.slug, locale, entry.data.title),
+  }))
+  .sort(byDate).slice(0, updates.length ? 3 : 4);
+
+const sections = [
+  { id: 'recent-guides', title: spanish ? 'Guías actualizadas' : 'Recently updated guides', links: articles },
+  { id: 'recent-updates', title: 'Family news & safety alerts', links: updates },
+].filter(section => section.links.length);
+---
+{sections.length > 0 && (
+  <div data-recent-articles class:list={['mt-12 grid gap-6', sections.length > 1 && 'md:grid-cols-2']}>
+    {sections.map(section => (
+      <section aria-labelledby={section.id} class="rounded-2xl border border-sand-200 bg-white p-5 sm:p-6 dark:border-stone-700 dark:bg-stone-900">
+        <h2 id={section.id} class="font-serif text-xl font-bold text-stone-900 sm:text-2xl dark:text-stone-50">{section.title}</h2>
+        <ul class:list={['mt-2 grid gap-x-8', sections.length === 1 && 'sm:grid-cols-2']}>
+          {section.links.map(link => (
+            <li class="mt-3 border-t border-sand-200 pt-3 dark:border-stone-700">
+              <time class="block text-sm text-stone-600 dark:text-stone-400" datetime={link.date}>{formatDateLocale(link.date, locale)}</time>
+              <a class="mt-1 inline-block font-semibold leading-snug text-brand-800 underline decoration-1 underline-offset-4 hover:text-brand-700 dark:text-brand-200" href={link.href}>{link.title}</a>
+            </li>
+          ))}
+        </ul>
+        {section.id === 'recent-updates' && <a class="btn-soft mt-5" href="/updates/">All updates <span aria-hidden="true">→</span></a>}
+      </section>
+    ))}
+  </div>
+)}

@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from check_build import check_html, check_pagefind
+from check_build import check_html, check_pagefind, check_article_sitemap
 
 
 class BuildChecks(unittest.TestCase):
@@ -13,6 +13,23 @@ class BuildChecks(unittest.TestCase):
         temporary = TemporaryDirectory()
         self.addCleanup(temporary.cleanup)
         self.dist = Path(temporary.name)
+
+    def test_sitemap_article_date(self):
+        url = "https://maternalguide.org/es/stage-1-before-pregnancy/checkup/"
+        articles = {url: "2022-06-08"}
+        file = self.dist / "sitemap-0.xml"
+
+        def write(dates):
+            entries = "".join(f"<url><loc>{url}</loc><lastmod>{d}</lastmod></url>" for d in dates)
+            file.write_text(f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{entries}</urlset>',
+                            encoding="utf-8")
+
+        write(["2022-06-08T00:00:00.000Z"])
+        check_article_sitemap(self.dist, articles)
+        for dates in ([], [""], ["2022-06-07"], ["2022-06-08"] * 2, ["invalid"]):
+            with self.subTest(dates=dates), self.assertRaises(ValueError):
+                write(dates)
+                check_article_sitemap(self.dist, articles)
 
     def test_json_ld(self):
         page = self.dist / "index.html"

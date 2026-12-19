@@ -1,4 +1,5 @@
 ---
+import RecentArticles from '../../components/RecentArticles.astro';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
@@ -39,6 +40,8 @@ const jsonLd = [{
   <div class="mt-6 max-w-3xl"><Disclaimer compact /></div>
 
   <ToolDirectory compact stageId="stage-4" />
+
+  <RecentArticles stage="stage-4" />
 
   <StageGuideLibrary heading="Infant & Toddler Guides (0–36 Months)" guides={guides} order={order} showAgeFilter={true} />
 </BaseLayout>

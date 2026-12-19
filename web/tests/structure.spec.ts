@@ -105,3 +105,28 @@ test('updates link to exact source IDs', async ({ page }) => {
     await checkAccess(page);
   }
 });
+
+test.describe('Static article discovery', () => {
+  test.use({ javaScriptEnabled: false });
+  for (const prefix of ['', '/es']) {
+    test(`recent articles on ${prefix || '/'} are crawlable without JavaScript`, async ({ page }) => {
+      await page.goto(prefix + '/');
+      const recent = page.locator('[data-recent-articles]');
+      const links = recent.locator('li a');
+      const hrefs = await links.evaluateAll(nodes => nodes.map(a => a.getAttribute('href')));
+      expect(hrefs.length).toBeGreaterThan(0);
+      expect(new Set(hrefs).size).toBe(hrefs.length);
+      const guides = hrefs.filter(href => href?.startsWith(prefix + '/stage-'));
+      expect(guides.length).toBeGreaterThan(0);
+      if (prefix) expect(guides.length).toBe(hrefs.length);
+      else expect(hrefs.some(href => href?.startsWith('/updates/'))).toBe(true);
+      for (const section of await recent.locator('section').all()) {
+        const dates = await section.locator('time').evaluateAll(nodes => nodes.map(t => t.getAttribute('datetime')));
+        expect(dates).toEqual([...dates].sort().reverse());
+      }
+      expect(await page.locator('body').evaluate(body => body.scrollWidth)).toBeLessThanOrEqual(375);
+      await page.goto(guides[0]!);
+      await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', 'https://maternalguide.org' + guides[0]);
+    });
+  }
+});
