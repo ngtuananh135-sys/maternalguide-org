@@ -1,6 +1,7 @@
 ---
 import { modifiedDate } from '../lib/article-dates';
 import { articleTitle } from '../lib/article-titles';
+import SafetyLinks from '../components/SafetyLinks.astro';
 import Photo from '../components/Photo.astro';
 import BaseLayout from './BaseLayout.astro';
 import Disclaimer from '../components/Disclaimer.astro';
@@ -137,5 +138,6 @@ const jsonLd = [
         ))}
       </ol>
     </section>
+    <SafetyLinks kind="update" slug={fm.slug} />
   </article>
 </BaseLayout>

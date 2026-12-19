@@ -1,0 +1,48 @@
+---
+import { getCollection } from 'astro:content';
+import { articleTitle } from '../lib/article-titles';
+import { guideUrl } from '../lib/site';
+
+interface Props { kind: 'guide' | 'update'; slug: string }
+const { kind, slug } = Astro.props;
+
+// Keep the links reciprocal. Safety updates are currently published only in English.
+const guidesByUpdate: Record<string, string[]> = {
+  'licb-button-cell-battery-recall-december-2026': [
+    'poison-control-button-batteries-and-choking-first-aid',
+    'babyproofing-room-by-room-and-cpsc-recalls',
+  ],
+  'us-baby-gear-and-formula-recall-safety-guide': [
+    'babyproofing-room-by-room-and-cpsc-recalls',
+    'formula-feeding-and-safe-preparation',
+  ],
+  'flowers-foods-bread-recall-december-2026': [
+    'choking-hazards-and-safe-food-prep-0-to-3',
+  ],
+};
+const targets = kind === 'update' ? guidesByUpdate[slug] ?? [] :
+  Object.keys(guidesByUpdate).filter(key => guidesByUpdate[key].includes(slug));
+const entries = !targets.length ? [] : kind === 'update' ? await getCollection('guides') : await getCollection('updates');
+const links = targets.map(target => {
+  const entry = entries.find(({ data }) => data.slug === target);
+  if (!entry) throw new Error(`Unknown safety link from ${slug} to ${target}`);
+  const { data } = entry;
+  return {
+    href: 'stage' in data ? guideUrl(data.stage, target) : `/updates/${target}/`,
+    title: articleTitle(target, 'en', data.title),
+    draft: data.audit_status === 'draft',
+  };
+}).filter(link => !link.draft);
+---
+{links.length > 0 && (
+  <section aria-labelledby="safety-links-heading" data-pagefind-ignore class="no-print mt-8">
+    <h2 id="safety-links-heading" class="font-serif text-xl font-semibold text-stone-900 dark:text-stone-100">
+      {kind === 'update' ? 'Related safety guides' : 'Related safety updates'}
+    </h2>
+    <ul class="mt-2">
+      {links.map(({ href, title }) => (
+        <li><a class="block py-2 text-brand-800 underline underline-offset-4 dark:text-brand-200" href={href}>{title}</a></li>
+      ))}
+    </ul>
+  </section>
+)}

@@ -1,0 +1,66 @@
+---
+import { getCollection } from 'astro:content';
+import { articleTitle } from '../lib/article-titles';
+import { topicBySlug } from '../lib/guide-topics';
+import type { Locale } from '../lib/i18n';
+import { localizedGuideUrl, localizedStages } from '../lib/i18n-site';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const es = locale === 'es';
+const guides = es ? await getCollection('guidesEs') : await getCollection('guides');
+const stages = localizedStages(locale).map(stage => {
+  const groups = new Map<string, { href: string; title: string }[]>();
+  for (const { data } of guides) {
+    if (data.stage !== stage.id || data.audit_status === 'draft') continue;
+    const topic = topicBySlug.get(data.slug)?.[locale] ?? (es ? 'Más guías' : 'More guides');
+    if (!groups.has(topic)) groups.set(topic, []);
+    groups.get(topic)!.push({
+      href: localizedGuideUrl(stage.id, data.slug, locale),
+      title: articleTitle(data.slug, locale, data.title),
+    });
+  }
+  for (const links of groups.values()) links.sort((a, b) => a.title.localeCompare(b.title, locale));
+  return { stage, topics: [...groups].sort(([a], [b]) => a.localeCompare(b, locale)) };
+});
+const updates = es ? [] : (await getCollection('updates'))
+  .filter(({ data }) => data.audit_status !== 'draft')
+  .sort((a, b) => b.data.published_date.localeCompare(a.data.published_date));
+---
+<section aria-labelledby="browse-heading" data-guide-directory data-pagefind-ignore class="mt-10">
+  <h2 id="browse-heading" class="font-serif text-2xl font-bold text-stone-900 dark:text-stone-50">
+    {es ? 'Explorar por tema' : 'Browse by topic'}
+  </h2>
+  <div class="mt-5 grid items-start gap-5 md:grid-cols-2">
+    {stages.map(({ stage, topics }) => topics.length > 0 && (
+      <section class="rounded-2xl border border-sand-200 bg-white px-5 py-3 dark:border-stone-700 dark:bg-stone-900">
+        <h3 class="flex items-center gap-2 py-2 font-serif text-xl font-bold">
+          <span aria-hidden="true" class:list={['h-5 w-1 rounded-full', stage.accentBar]}></span>
+          <a href={stage.path} class="text-brand-800 hover:underline dark:text-brand-200">{stage.name}</a>
+        </h3>
+        {topics.map(([topic, links]) => (
+          <details class="border-t border-sand-200 dark:border-stone-700">
+            <summary class="cursor-pointer py-3 font-semibold text-stone-800 dark:text-stone-100">
+              {topic} <span class="text-sm font-normal text-stone-600 dark:text-stone-400">({links.length})</span>
+            </summary>
+            <ul class="pb-2 pl-4">
+              {links.map(({ href, title }) => (
+                <li><a class="block py-2 text-brand-800 underline underline-offset-4 dark:text-brand-200" href={href}>{title}</a></li>
+              ))}
+            </ul>
+          </details>
+        ))}
+      </section>
+    ))}
+  </div>
+  {updates.length > 0 && (
+    <section class="mt-6">
+      <h3 class="font-serif text-xl font-bold"><a href="/updates/" class="text-brand-800 hover:underline dark:text-brand-200">News and safety updates</a></h3>
+      <ul class="mt-2">
+        {updates.map(({ data }) => (
+          <li><a class="block py-2 text-brand-800 underline underline-offset-4 dark:text-brand-200" href={`/updates/${data.slug}/`}>{articleTitle(data.slug, 'en', data.title)}</a></li>
+        ))}
+      </ul>
+    </section>
+  )}
+</section>

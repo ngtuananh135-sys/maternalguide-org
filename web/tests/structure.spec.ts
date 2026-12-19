@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
-import { test, expect, type Page } from '@playwright/test';
+import { expect, type Page } from '@playwright/test';
+import { test } from './fixtures';
 
 test.beforeEach(async ({ page, baseURL }) => {
   await page.route('**/*', route => {
@@ -108,7 +109,40 @@ test('updates link to exact source IDs', async ({ page }) => {
 
 test.describe('Static article discovery', () => {
   test.use({ javaScriptEnabled: false });
+
+  test('battery recall and safety guides link to each other in English', async ({ page }) => {
+    const update = '/updates/licb-button-cell-battery-recall-december-2026/';
+    const guide = '/stage-4-baby-0-to-3/poison-control-button-batteries-and-choking-first-aid/';
+    await page.goto(guide);
+    await page.locator(`a[href="${update}"]`).click();
+    await expect(page).toHaveURL(update);
+    await expect(page.locator(`a[href="${guide}"]`)).toBeVisible();
+    await page.goto('/es' + guide);
+    await expect(page.locator(`a[href="${update}"]`)).toHaveCount(0);
+  });
+
+
   for (const prefix of ['', '/es']) {
+    test(`topic directory on ${prefix}/search/ lists every article once`, async ({ page, request }) => {
+      const sitemap = await request.get('/sitemap-0.xml');
+      expect(sitemap.ok()).toBe(true);
+      const articles = [...(await sitemap.text()).matchAll(/<loc>([^<]+)<\/loc>/g)]
+        .map(([, url]) => new URL(url).pathname)
+        .filter(path => /^\/(?:es\/)?(?:stage-[^/]+|updates)\/[a-z0-9-]+\/$/.test(path))
+        .filter(path => path.startsWith('/es/') === !!prefix);
+      expect(articles.length).toBeGreaterThan(0);
+      await page.goto(prefix + '/search/');
+      const directory = page.locator('[data-guide-directory]');
+      const links = directory.locator('li a');
+      const hrefs = await links.evaluateAll(nodes => nodes.map(a => a.getAttribute('href')));
+      expect(hrefs.sort()).toEqual(articles.sort());
+      expect(await links.evaluateAll(nodes => nodes.every(a => !!a.textContent?.trim()))).toBe(true);
+      const group = directory.locator('details').first();
+      await group.locator('summary').click();
+      await expect(group.locator('a').first()).toBeVisible();
+      expect(await page.locator('body').evaluate(body => body.scrollWidth)).toBeLessThanOrEqual(375);
+    });
+
     test(`recent articles on ${prefix || '/'} are crawlable without JavaScript`, async ({ page }) => {
       await page.goto(prefix + '/');
       const recent = page.locator('[data-recent-articles]');

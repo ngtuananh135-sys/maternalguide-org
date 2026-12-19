@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import SafetyLinks from './SafetyLinks.astro';
 import { hubs } from '../lib/hubs';
 import { relatedFor } from '../lib/related';
 import { type Locale, localizePath, useTranslations } from '../lib/i18n';
@@ -45,3 +46,4 @@ const { guides, tools } = relatedFor(stage, slug, all.map((g) => g.data));
     </>
   )}
 </section>
+{locale === 'en' && <SafetyLinks kind="guide" slug={slug} />}
