@@ -15,8 +15,5 @@ export default defineConfig({
     viewport: { width: 375, height: 812 },
     baseURL,
   },
-  webServer: {
-    command: 'node ./node_modules/astro/bin/astro.mjs preview --host 127.0.0.1 --port 4329 --ignore-lock',
-    url: baseURL,
-  },
+  globalSetup: './tests/preview.ts',
 });

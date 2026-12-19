@@ -20,8 +20,10 @@ validators/.link-cache.json
 social-kits/
 
 # Local SEO snapshots and private exports
+/.local/
 tools/seo/seo_history.db
-inbox/gsc/*.[cC][sS][vV]
+/inbox/gsc/*
+!/inbox/gsc/README.md
 
 # YouTube Data API v3 OAuth credentials & upload state
 tools/youtube/client_secret*.json
