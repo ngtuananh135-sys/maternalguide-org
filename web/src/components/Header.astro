@@ -43,13 +43,19 @@ const langLinks: { code: Locale; label: string; href: string }[] = [
   <span class="mx-1.5 text-slate-400">·</span>
   {tr('site.emergency')}: <strong class="font-semibold text-coral-600 dark:text-amber-300">911</strong>
 </div>
-<header data-site-header class="sticky top-0 z-30 border-b border-sand-200 bg-white/95 shadow-[0_1px_10px_-4px_rgba(15,23,42,0.08)] backdrop-blur-md dark:border-slate-800 dark:bg-[#24201b]/95">
+<header data-site-header class="sticky top-0 z-30 border-b border-sand-200 bg-sand-50/90 shadow-[0_1px_12px_-4px_rgba(20,34,36,0.08)] backdrop-blur-md dark:border-slate-800 dark:bg-[#181613]/92">
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:text-slate-900 focus:shadow">{tr('nav.skip')}</a>
 
-  <div class="mx-auto flex max-w-6xl flex-wrap items-center px-4 py-2 sm:px-6 lg:gap-x-6 lg:gap-y-2 lg:py-3">
-    <a href={L('/')} class="group flex min-h-11 items-center gap-2.5 text-lg font-bold tracking-tight text-brand-700 transition-colors hover:text-brand-600 dark:text-brand-300">
-      <span class="hidden h-8 w-8 items-center min-[380px]:inline-flex justify-center rounded-xl bg-brand-600 text-sm font-extrabold text-white shadow-sm transition-transform duration-200 group-hover:scale-105 dark:bg-brand-300 dark:text-slate-950">M</span>
-      <span class="font-serif text-[1.05rem] tracking-tight min-[360px]:text-[1.15rem]">MaternalGuide<span class="font-sans text-sm font-semibold text-sage-600 dark:text-sage-500">.org</span></span>
+  <div class="mx-auto flex max-w-6xl flex-wrap items-center px-4 py-2 sm:px-6 lg:gap-x-5 lg:gap-y-2 lg:py-3">
+    <a href={L('/')} class="group flex min-h-11 items-center gap-2.5 text-lg font-bold tracking-tight text-slate-900 transition-colors hover:text-brand-700 dark:text-stone-50 dark:hover:text-brand-300">
+      <span class="hidden h-9 w-9 items-center min-[380px]:inline-flex justify-center rounded-xl bg-brand-600 text-white shadow-sm transition-transform duration-200 group-hover:scale-105 dark:bg-brand-300 dark:text-slate-950" aria-hidden="true">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21s-7-4.35-7-10.2A4.8 4.8 0 0 1 12 6.8a4.8 4.8 0 0 1 7 4c0 5.85-7 10.2-7 10.2z"/>
+          <path d="M12 9.5v4"/>
+          <path d="M10 11.5h4"/>
+        </svg>
+      </span>
+      <span class="font-serif text-[1.1rem] font-semibold tracking-tight min-[360px]:text-[1.22rem]">MaternalGuide<span class="font-sans text-sm font-semibold text-brand-600 dark:text-brand-300">.org</span></span>
     </a>
 
     <!-- Phones and tablets: language, search and menu in one row -->
@@ -104,6 +110,17 @@ const langLinks: { code: Locale; label: string; href: string }[] = [
     </nav>
 
     <div class="mt-2 flex items-center justify-between gap-2 border-t border-sand-200 pt-3 lg:mt-0 lg:justify-start lg:border-0 lg:pt-0 dark:border-slate-700">
+      <a
+        href={L('/stage-2-pregnancy/pregnancy-red-flags-and-workplace-rights/')}
+        class="no-print hidden items-center gap-1.5 rounded-full border border-red-200 bg-red-50 px-3 py-1.5 text-xs font-bold text-red-700 transition-colors hover:bg-red-100 xl:inline-flex dark:border-red-900/70 dark:bg-red-950/60 dark:text-red-300 dark:hover:bg-red-950"
+      >
+        <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+          <line x1="12" y1="9" x2="12" y2="13"/>
+          <line x1="12" y1="17" x2="12.01" y2="17"/>
+        </svg>
+        <span>{locale === 'es' ? 'Alertas' : 'Red Flags'}</span>
+      </a>
       <a href={L('/search/')} class="btn-soft max-lg:hidden" aria-label={tr('nav.searchLabel')}>
         <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <span>{tr('nav.search')}</span>

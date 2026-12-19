@@ -5,6 +5,7 @@ import ToolDirectory from '../../components/tools/ToolDirectory.astro';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import GuideCard from '../../components/GuideCard.astro';
+import QuickStageTracker from '../../components/QuickStageTracker.astro';
 import TranslationNotice from '../../components/TranslationNotice.astro';
 import { SITE, FEATURED_TOPICS } from '../../lib/site';
 import { t } from '../../lib/i18n';
@@ -23,8 +24,6 @@ const essentials = [
 ];
 const featured = essentials.flatMap((slug) => guidesEs.filter((guide) => guide.data.slug === slug));
 
-// Spanish labels for the featured topic tiles. Each tile opens the Spanish guide
-// when it exists; otherwise it opens the English guide and is marked "EN".
 const TOPIC_ES: Record<string, { title: string; subtitle: string; tag: string; imageAlt: string }> = {
   '/stage-4-baby-0-to-3/child-vaccine-schedule-0-to-3/': {
     title: 'Calendario de vacunas infantiles (0–3)',
@@ -85,92 +84,135 @@ const pledge = [
 ];
 ---
 <BaseLayout title="Embarazo, posparto y crianza en EE. UU." description={tagline} jsonLd={jsonLd} locale={locale}>
-  <!-- Hero -->
-  <section class="relative overflow-hidden rounded-3xl border border-sand-200 bg-sand-100 shadow-sm dark:border-stone-700/80 dark:bg-stone-900">
-    <div class="relative min-h-[340px] sm:min-h-[400px] lg:min-h-[430px]">
-      <Photo
-        src="/images/hero-family.jpg"
-        sizes="(min-width: 1152px) 1104px, 100vw"
-        priority
-        alt="Mamá sosteniendo con ternura a su bebé recién nacido en una habitación cálida y soleada"
-        class="h-32 w-full object-cover object-[25%_36%] sm:absolute sm:inset-0 sm:h-full sm:object-left"
-      />
-      <div
-        class="absolute inset-0 hidden sm:block sm:bg-gradient-to-r sm:from-transparent sm:via-white/50 sm:to-white/95 dark:sm:via-[#24201b]/55 dark:sm:to-[#24201b]/95"
-        aria-hidden="true"
-      ></div>
+  <!-- Split Editorial Hero (ES) -->
+  <section class="pt-2 sm:pt-4">
+    <div class="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
+      <div class="lg:col-span-6">
+        <p class="inline-flex items-center gap-2 rounded-full bg-brand-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-brand-700 dark:bg-brand-900/70 dark:text-brand-200">
+          <span class="h-1.5 w-1.5 rounded-full bg-brand-600 dark:bg-brand-300" aria-hidden="true"></span>
+          Sin fines de lucro · Sin anuncios · Fuentes oficiales de los EE. UU.
+        </p>
+        <h1 class="mt-4 font-serif text-4xl font-semibold leading-[1.12] tracking-tight text-slate-900 sm:text-[2.75rem] dark:text-stone-50">
+          Guías de salud claras y <em class="font-medium italic text-brand-700 dark:text-brand-300">verificadas</em> para el próximo paso de su familia.
+        </h1>
+        <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600 sm:text-[1.05rem] dark:text-stone-300">
+          {tagline}
+        </p>
 
-      <div class="relative z-10 flex items-end sm:min-h-[400px] sm:items-center sm:justify-end sm:p-8 lg:min-h-[430px] lg:p-10">
-        <div class="w-full max-w-xl bg-white p-5 sm:rounded-2xl sm:border sm:border-white/70 sm:bg-white/92 sm:shadow-lg sm:backdrop-blur-md sm:p-7 dark:border-stone-700/80 dark:bg-[#24201b]/92">
-          <p class="hidden sm:inline-flex items-center gap-2 rounded-full bg-sage-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-sage-700 dark:bg-sage-100/20 dark:text-sage-500">
-            <span class="h-1.5 w-1.5 rounded-full bg-sage-500" aria-hidden="true"></span>
-            Sin fines de lucro · Sin anuncios · Fuentes oficiales de los EE. UU.
-          </p>
-          <h1 class="mt-0 sm:mt-3 font-serif text-[1.65rem] font-bold leading-tight text-slate-900 sm:text-[2.35rem] dark:text-stone-50">
-            Guías de salud para cada etapa de su familia.
-          </h1>
-          <p class="mt-3 text-[0.98rem] leading-relaxed text-slate-700 dark:text-stone-300">
-            {tagline}
-          </p>
-          <div class="mt-5 flex flex-wrap items-center gap-2 sm:gap-3">
-            <a href="#ages-stages" class="btn-primary group">
-              <span class="sm:hidden">Etapas</span><span class="hidden sm:inline">Explorar por etapa</span>
-              <span class="arrow-glide" aria-hidden="true">→</span>
-            </a>
-            <a href="/es/tools/" class="btn-secondary group">
-              Herramientas
-            </a>
+        <form
+          action="/es/search/"
+          method="get"
+          role="search"
+          class="mt-6 flex max-w-xl items-center rounded-2xl border border-sand-200 bg-white p-1.5 pl-4 shadow-md transition-all focus-within:border-brand-600 focus-within:ring-4 focus-within:ring-brand-600/15 dark:border-stone-700 dark:bg-stone-900 dark:focus-within:border-brand-300"
+        >
+          <svg class="h-5 w-5 shrink-0 text-slate-400 dark:text-stone-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <label for="hero-search-input-es" class="sr-only">Buscar guías de salud</label>
+          <input
+            id="hero-search-input-es"
+            name="q"
+            type="search"
+            placeholder="Buscar síntomas, vacunas, sueño seguro, controles..."
+            class="min-w-0 flex-1 bg-transparent px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none sm:text-[0.95rem] dark:text-stone-100 dark:placeholder:text-stone-400"
+          />
+          <button type="submit" class="btn-primary shrink-0 px-5 py-2.5 text-sm">
+            Buscar
+          </button>
+        </form>
+
+        <div class="mt-3.5 flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-stone-400">
+          <span class="font-semibold">Populares:</span>
+          <a href="/es/stage-2-pregnancy/prenatal-visit-schedule/" class="rounded-full bg-sand-100 px-3 py-1 font-medium text-slate-700 transition-colors hover:bg-brand-50 hover:text-brand-700 dark:bg-stone-800 dark:text-stone-300 dark:hover:text-brand-300">Consultas prenatales</a>
+          <a href="/es/stage-4-baby-0-to-3/child-vaccine-schedule-0-to-3/" class="rounded-full bg-sand-100 px-3 py-1 font-medium text-slate-700 transition-colors hover:bg-brand-50 hover:text-brand-700 dark:bg-stone-800 dark:text-stone-300 dark:hover:text-brand-300">Vacunas (0–3)</a>
+          <a href="/es/stage-4-baby-0-to-3/safe-sleep-and-newborn-care/" class="rounded-full bg-sand-100 px-3 py-1 font-medium text-slate-700 transition-colors hover:bg-brand-50 hover:text-brand-700 dark:bg-stone-800 dark:text-stone-300 dark:hover:text-brand-300">Sueño seguro</a>
+          <a href="/es/tools/" class="rounded-full bg-sand-100 px-3 py-1 font-medium text-slate-700 transition-colors hover:bg-brand-50 hover:text-brand-700 dark:bg-stone-800 dark:text-stone-300 dark:hover:text-brand-300">Herramientas</a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="relative overflow-hidden rounded-3xl border border-sand-200 bg-sand-100 shadow-lg dark:border-stone-700/80 dark:bg-stone-900">
+          <div class="aspect-[4/3] w-full">
+            <Photo
+              src="/images/hero-family.jpg"
+              sizes="(min-width: 1024px) 560px, 100vw"
+              priority
+              alt="Mamá sosteniendo con ternura a su bebé recién nacido en una habitación cálida y soleada"
+              class="h-full w-full object-cover object-[26%_center]"
+            />
+          </div>
+          <div class="absolute bottom-4 left-4 right-4 max-w-xs rounded-2xl border border-white/70 bg-white/92 p-3.5 shadow-md backdrop-blur-md dark:border-stone-700/80 dark:bg-[#181613]/92">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sage-50 text-sage-600 dark:bg-sage-100/20 dark:text-sage-500" aria-hidden="true">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </span>
+              <div>
+                <p class="text-sm font-bold leading-tight text-slate-900 dark:text-stone-50">{guidesEs.length} Guías verificadas en español</p>
+                <p class="mt-0.5 text-xs text-slate-600 dark:text-stone-400">Registro público · 100 % sin anuncios</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </div>
 
-    <div class="flex flex-wrap items-center justify-center gap-2 border-t border-sand-200 bg-white/95 px-5 py-3 text-xs text-slate-600 dark:border-stone-800 dark:bg-stone-900/95 dark:text-stone-400">
-      <span class="font-semibold text-slate-700 dark:text-stone-300">Verificado estrictamente con:</span>
-      {['CDC', 'ACOG', 'AAP', 'USPSTF', 'NIH', 'FDA', 'HealthCare.gov'].map((org) => (
-        <span class="rounded-full border border-sand-200 bg-sand-50 px-2.5 py-0.5 font-bold text-slate-800 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-200">
-          {org}
-        </span>
-      ))}
+    <div class="mt-7 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-sand-200 bg-white px-5 py-3.5 text-xs text-slate-600 shadow-xs dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400">
+      <span class="inline-flex items-center gap-2 font-semibold text-slate-700 dark:text-stone-300">
+        <svg class="h-4 w-4 text-brand-600 dark:text-brand-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>
+        </svg>
+        Verificado estrictamente con agencias oficiales de los EE. UU.:
+      </span>
+      <div class="flex flex-wrap gap-1.5">
+        {['CDC', 'ACOG', 'AAP', 'USPSTF', 'NIH', 'FDA', 'HealthCare.gov'].map((org) => (
+          <span class="rounded-full border border-sand-200 bg-sand-50 px-2.5 py-0.5 font-bold text-slate-800 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-200">
+            {org}
+          </span>
+        ))}
+      </div>
     </div>
   </section>
 
   <!-- Etapas -->
-  <section id="ages-stages" aria-labelledby="journey" class="mt-12">
-    <div class="flex flex-wrap items-end justify-between gap-2">
+  <section id="ages-stages" aria-labelledby="journey" class="mt-14">
+    <div class="flex flex-wrap items-end justify-between gap-3">
       <div>
         <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300">Edades y etapas</p>
-        <h2 id="journey" class="mt-1 font-serif text-2xl font-bold text-slate-900 sm:text-[1.75rem] dark:text-slate-50">
+        <h2 id="journey" class="mt-1 font-serif text-2xl font-semibold text-slate-900 sm:text-[1.95rem] dark:text-slate-50">
           Elija la etapa de su familia
         </h2>
       </div>
       <p class="text-sm text-slate-600 dark:text-slate-400">4 etapas · {guidesEs.length} {guidesEs.length === 1 ? 'guía verificada' : 'guías verificadas'} en español</p>
     </div>
 
-    <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
       {stages.map((s) => {
         const count = guidesEs.filter((guide) => guide.data.stage === s.id).length;
         return (
-          <li class="card-lift group relative flex flex-col overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-xs hover:border-brand-300 dark:border-stone-700/80 dark:bg-stone-900 dark:hover:border-brand-300/60">
-            <div class:list={['h-1.5 w-full', s.accentBar]} aria-hidden="true"></div>
-            <div class="relative aspect-[4/3] w-full overflow-hidden bg-sand-100 dark:bg-stone-800">
+          <li class="card-lift group relative flex flex-col overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-xs hover:border-brand-600/50 dark:border-stone-700/80 dark:bg-stone-900 dark:hover:border-brand-300/60">
+            <div class="relative aspect-[16/11] w-full overflow-hidden bg-sand-100 dark:bg-stone-800">
               <Photo src={s.image} alt={s.imageAlt} sizes="(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw" class="card-zoom-img h-full w-full object-cover" />
-              <span class="absolute bottom-2.5 left-3 rounded-full bg-white/92 px-2.5 py-0.5 text-[0.72rem] font-bold text-slate-800 shadow-xs backdrop-blur-xs dark:bg-stone-900/90 dark:text-stone-100">
+              <span class="absolute left-3 top-3 rounded-full bg-slate-950/75 px-2.5 py-0.5 text-[0.72rem] font-semibold text-white backdrop-blur-xs">
                 {s.ageLabel}
               </span>
             </div>
-            <div class="flex flex-1 flex-col p-4">
-              <p class="text-[0.7rem] font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300">{s.short}</p>
-              <h3 class="mt-0.5 font-serif text-xl font-bold text-slate-900 dark:text-slate-50">
+            <div class="flex flex-1 flex-col p-5">
+              <p class="text-[0.72rem] font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300">{s.short}</p>
+              <h3 class="mt-1 font-serif text-xl font-semibold text-slate-900 dark:text-slate-50">
                 <a href={s.path} class="after:absolute after:inset-0 group-hover:text-brand-700 dark:group-hover:text-brand-200">
                   {s.name}
                 </a>
               </h3>
               <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{s.blurb}</p>
-              <p class="mt-3 inline-flex items-center gap-1 text-xs font-bold text-brand-700 dark:text-brand-300">
-                {count > 0
-                  ? <>{count} {count === 1 ? 'guía verificada' : 'guías verificadas'}</>
-                  : <>Guías en español: próximamente</>}
+              <p class="mt-4 flex items-center justify-between border-t border-sand-200/80 pt-3 text-xs font-bold text-brand-700 dark:border-stone-800 dark:text-brand-300">
+                <span>
+                  {count > 0
+                    ? <>{count} {count === 1 ? 'guía verificada' : 'guías verificadas'}</>
+                    : <>Guías en español: próximamente</>}
+                </span>
                 <span class="arrow-glide" aria-hidden="true">→</span>
               </p>
             </div>
@@ -180,16 +222,20 @@ const pledge = [
     </ul>
   </section>
 
+  <!-- Consulta rápida interactiva -->
+  <QuickStageTracker locale="es" />
+
   <RecentArticles locale={locale} exclude={essentials} />
 
-  <!-- Temas populares -->
+  <!-- Herramientas interactivas -->
   <ToolDirectory showAllLink />
 
-  <section aria-labelledby="featured-topics" class="mt-12">
-    <div class="flex flex-wrap items-end justify-between gap-2 border-t border-sage-200/80 pt-8 dark:border-stone-800">
+  <!-- Temas populares (Bento Grid) -->
+  <section aria-labelledby="featured-topics" class="mt-14">
+    <div class="flex flex-wrap items-end justify-between gap-3">
       <div>
-        <p class="text-xs font-bold uppercase tracking-wider text-sage-600 dark:text-sage-500">Guías populares</p>
-        <h2 id="featured-topics" class="mt-1 font-serif text-2xl font-bold text-slate-900 sm:text-[1.75rem] dark:text-slate-50">
+        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300">Guías populares</p>
+        <h2 id="featured-topics" class="mt-1 font-serif text-2xl font-semibold text-slate-900 sm:text-[1.95rem] dark:text-slate-50">
           También en MaternalGuide.org
         </h2>
       </div>
@@ -198,28 +244,32 @@ const pledge = [
       </a>
     </div>
 
-    <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-      {topics.map((topic) => (
-        <li>
+    <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {topics.map((topic, index) => (
+        <li class:list={[index === 0 ? 'sm:col-span-2 lg:col-span-2' : '']}>
           <a
             href={topic.href}
             hreflang={topic.enOnly ? 'en' : undefined}
-            class="card-lift group relative block aspect-[3/2] overflow-hidden rounded-2xl border border-sand-200 bg-slate-900 shadow-xs dark:border-stone-700/80"
+            class:list={[
+              'card-lift group relative block overflow-hidden rounded-2xl border border-sand-200 bg-slate-900 shadow-xs dark:border-stone-700/80',
+              index === 0 ? 'aspect-[16/9] sm:aspect-[21/10]' : 'aspect-[16/10] sm:aspect-[4/3] lg:h-full',
+            ]}
           >
-            <Photo src={topic.image} alt={topic.imageAlt} sizes="(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw" class="card-zoom-img h-full w-full object-cover" />
+            <Photo src={topic.image} alt={topic.imageAlt} sizes={index === 0 ? '(min-width: 1024px) 720px, 100vw' : '(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw'} class="card-zoom-img h-full w-full object-cover" />
             {topic.enOnly && (
-              <span class="absolute right-3 top-3 rounded-full bg-white/92 px-2 py-0.5 text-[0.65rem] font-bold text-slate-800 shadow-xs dark:bg-stone-900/90 dark:text-stone-100">
+              <span class="absolute right-3 top-3 z-10 rounded-full bg-white/92 px-2 py-0.5 text-[0.65rem] font-bold text-slate-800 shadow-xs dark:bg-stone-900/90 dark:text-stone-100">
                 EN<span class="sr-only"> (en inglés)</span>
               </span>
             )}
-            <div class:list={['absolute inset-x-0 bottom-0 bg-gradient-to-t p-3.5 pt-8 text-white', topic.bandClass]}>
-              <span class="inline-block rounded-full bg-white/20 px-2 py-0.5 text-[0.68rem] font-semibold tracking-wide backdrop-blur-xs">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent" aria-hidden="true"></div>
+            <div class="absolute inset-x-0 bottom-0 p-5 text-white sm:p-6">
+              <span class="inline-block rounded-full bg-white/20 px-2.5 py-0.5 text-[0.7rem] font-semibold tracking-wide backdrop-blur-xs">
                 {topic.tag}
               </span>
-              <h3 class="mt-1.5 font-serif text-base font-bold leading-snug text-white drop-shadow-xs">
+              <h3 class:list={['mt-2 font-serif font-semibold leading-snug text-white drop-shadow-xs', index === 0 ? 'text-2xl sm:text-[1.7rem]' : 'text-lg']}>
                 {topic.title}
               </h3>
-              <p class="mt-0.5 line-clamp-1 text-xs text-white/90">{topic.subtitle}</p>
+              <p class="mt-1 line-clamp-2 text-xs text-white/90 sm:text-sm">{topic.subtitle}</p>
             </div>
           </a>
         </li>
@@ -235,7 +285,7 @@ const pledge = [
   <!-- Guías esenciales -->
   <section aria-labelledby="essentials" class="mt-14">
     <div class="flex flex-wrap items-center justify-between gap-4">
-      <h2 id="essentials" class="font-serif text-2xl font-bold text-stone-900 sm:text-[1.75rem] dark:text-stone-50">
+      <h2 id="essentials" class="font-serif text-2xl font-semibold text-stone-900 sm:text-[1.95rem] dark:text-stone-50">
         Guías esenciales destacadas
       </h2>
       <a href="/es/search/" class="btn-primary group">
@@ -243,7 +293,7 @@ const pledge = [
       </a>
     </div>
     {featured.length > 0 ? (
-      <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {featured.map((guide) => <GuideCard entry={guide} locale={locale} />)}
       </ul>
     ) : (
@@ -252,31 +302,47 @@ const pledge = [
   </section>
 
   <!-- Compromiso de transparencia -->
-  <section aria-labelledby="pledge" class="mt-14 overflow-hidden rounded-3xl border border-sand-200 bg-white shadow-xs dark:border-stone-700/80 dark:bg-stone-900">
-    <div class="grid gap-6 p-6 sm:p-8 lg:grid-cols-3 lg:items-center">
-      <div class="lg:col-span-2">
-        <p class="text-xs font-bold uppercase tracking-wider text-sage-600 dark:text-sage-500">Estándar editorial YMYL</p>
-        <h2 id="pledge" class="mt-1 font-serif text-2xl font-bold text-stone-900 dark:text-stone-50">
+  <section aria-labelledby="pledge" class="mt-14 overflow-hidden rounded-3xl border border-sand-200 bg-white p-6 shadow-xs sm:p-8 lg:p-10 dark:border-stone-700/80 dark:bg-stone-900">
+    <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
+      <div class="lg:col-span-7">
+        <p class="text-xs font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300">Estándar editorial YMYL</p>
+        <h2 id="pledge" class="mt-1.5 font-serif text-2xl font-semibold text-stone-900 sm:text-[1.95rem] dark:text-stone-50">
           Nuestro compromiso de transparencia
         </h2>
-        <ul class="mt-4 grid gap-2.5 text-[0.95rem] text-stone-700 sm:grid-cols-2 dark:text-stone-300">
-          {pledge.map((item) => (
-            <li class="flex items-start gap-2">
-              <span class="mt-1 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-sage-100 text-xs font-bold text-sage-700 dark:bg-sage-100/20 dark:text-sage-500">✓</span>
-              <span>{item}</span>
+        <ul class="mt-5 grid gap-3 text-[0.95rem] text-stone-700 dark:text-stone-300">
+          {pledge.map((line) => (
+            <li class="flex items-start gap-2.5">
+              <span class="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-700 dark:bg-brand-900 dark:text-brand-300" aria-hidden="true">
+                <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              <span>{line}</span>
             </li>
           ))}
         </ul>
-      </div>
-      <div class="flex flex-col items-start gap-3 rounded-2xl bg-sand-50 p-5 lg:items-end lg:text-right dark:bg-stone-800/70">
-        <p class="text-sm font-medium text-stone-700 dark:text-stone-300">
-          ¿Quiere ver cómo verificamos cada dato, línea por línea, con las guías oficiales de los EE. UU.?
-        </p>
-        <div class="flex flex-wrap gap-2">
+        <div class="mt-6 flex flex-wrap gap-3">
           <a class="btn-primary group" href="/es/about/">
             Cómo verificamos <span class="arrow-glide" aria-hidden="true">→</span>
           </a>
-          <a class="btn-secondary" href="/es/sources/">Fuentes</a>
+          <a class="btn-secondary" href="/es/sources/">Fuentes oficiales</a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3.5 lg:col-span-5">
+        <div class="rounded-2xl border border-sand-200 bg-sand-50 p-4 dark:border-stone-700 dark:bg-stone-800/70">
+          <p class="font-serif text-3xl font-bold text-brand-700 dark:text-brand-300">0</p>
+          <p class="mt-1 text-xs font-medium text-slate-600 dark:text-stone-300">Anuncios, patrocinios o afiliados</p>
+        </div>
+        <div class="rounded-2xl border border-sand-200 bg-sand-50 p-4 dark:border-stone-700 dark:bg-stone-800/70">
+          <p class="font-serif text-3xl font-bold text-brand-700 dark:text-brand-300">7</p>
+          <p class="mt-1 text-xs font-medium text-slate-600 dark:text-stone-300">Agencias oficiales de los EE. UU.</p>
+        </div>
+        <div class="rounded-2xl border border-sand-200 bg-sand-50 p-4 dark:border-stone-700 dark:bg-stone-800/70">
+          <p class="font-serif text-3xl font-bold text-brand-700 dark:text-brand-300">{guidesEs.length}</p>
+          <p class="mt-1 text-xs font-medium text-slate-600 dark:text-stone-300">Guías auditadas en español</p>
+        </div>
+        <div class="rounded-2xl border border-sand-200 bg-sand-50 p-4 dark:border-stone-700 dark:bg-stone-800/70">
+          <p class="font-serif text-3xl font-bold text-brand-700 dark:text-brand-300">EN · ES</p>
+          <p class="mt-1 text-xs font-medium text-slate-600 dark:text-stone-300">Acceso bilingüe para familias</p>
         </div>
       </div>
     </div>
