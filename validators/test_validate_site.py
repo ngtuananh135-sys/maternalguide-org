@@ -32,6 +32,20 @@ Ask for help [S2].
 """
 
 
+class ClaimBoundariesTest(unittest.TestCase):
+    def test_internal_abbreviation_does_not_detach_citation(self):
+        body = inspect_body("Hay 2 casos en EE. UU. [S1] Hay riesgo de E. coli. [S2]", 5, spanish=True)
+        self.assertEqual(body.uncited, [])
+        self.assertEqual(body.citations, {"S1": 5, "S2": 5})
+
+    def test_abbreviation_does_not_hide_an_uncited_claim(self):
+        body = inspect_body("Hay 2 casos en EE. UU. Hay riesgo de E. coli. [S1]", 8, spanish=True)
+        self.assertEqual(len(body.uncited), 1)
+        self.assertEqual(body.uncited[0][0], 8)
+        self.assertIn("2 casos", body.uncited[0][1])
+        self.assertEqual(len(inspect_body("Hay riesgo de E. coli.", 2, spanish=True).uncited), 1)
+
+
 class SiteTest(unittest.TestCase):
     def setUp(self):
         temp = TemporaryDirectory()

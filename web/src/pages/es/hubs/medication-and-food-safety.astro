@@ -12,8 +12,8 @@ const { slugs } = hubs['medication-and-food-safety'];
 const all = await getCollection('guidesEs');
 const guides = slugs.flatMap((s) => all.filter((g) => g.data.slug === s));
 
-const title = 'Seguridad de medicamentos y alimentos (de antes del embarazo a los 3 años)';
-const description = 'Guías oficiales de la FDA, los CDC, la AAP y NIH LactMed sobre medicamentos, pescado y mercurio, Listeria, preparación de fórmula, alérgenos y dosis para la fiebre en niños.';
+const title = 'Uso de medicamentos y seguridad alimentaria en familia';
+const description = 'Consulte guías sobre medicamentos, pescado y mercurio, prevención de listeriosis, preparación de fórmula y alérgenos en la alimentación infantil.';
 const jsonLd = [{
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',

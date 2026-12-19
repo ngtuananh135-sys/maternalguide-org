@@ -24,7 +24,9 @@ interface Props {
 const { title, description, jsonLd = [], ogType = 'website' } = Astro.props;
 const locale: Locale = Astro.props.locale ?? localeFromPath(Astro.url.pathname);
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
-const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
+// Keep complete words. The site name also appears separately in og:site_name.
+const branded = title + ' | ' + SITE.name;
+const fullTitle = title !== SITE.name && branded.length <= 65 ? branded : title;
 
 const alternates = Astro.props.alternates ?? coreAlternates(Astro.url.pathname);
 const abs = (p: string) => new URL(p, SITE.url).href;

@@ -1,4 +1,5 @@
 ---
+import { articleTitle } from '../lib/article-titles';
 import Photo from '../components/Photo.astro';
 import BaseLayout from './BaseLayout.astro';
 import Disclaimer from '../components/Disclaimer.astro';
@@ -80,7 +81,7 @@ const jsonLd = [
   },
 ];
 ---
-<BaseLayout title={fm.title} description={fm.description} jsonLd={jsonLd} ogType="article" image={coverImg}>
+<BaseLayout title={articleTitle(fm.slug, 'en', fm.title)} description={fm.description} jsonLd={jsonLd} ogType="article" image={coverImg}>
   <article data-pagefind-body data-pagefind-filter="Type:News" class="mx-auto max-w-3xl">
     <Breadcrumbs items={crumbs} />
     <header class="mt-4">

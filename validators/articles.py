@@ -133,6 +133,11 @@ class ArticleBody:
         if heading or references:
             return
         text = re.sub(r"https?://\S+", "", text)
+        # Keep the end of "EE. UU." as a possible sentence boundary, but
+        # never split a claim from its source at an internal abbreviation.
+        if self.spanish:
+            text = re.sub(r"\bEE\.(?=\s+UU\.)", "EE", text)
+        text = re.sub(r"\bE\.(?=\s+coli\b)", "E", text)
         # Attach citations just after a full stop to the preceding claim.
         text = re.sub(r"([.!?])\s*((?:\[S\d+\]\s*)+)", r" \2\1 ", text)
         for sentence in re.split(r"(?<=[.!?])\s+", text):
