@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Intoxicaciones, pilas de botón y atragantamiento" lang="es">
+
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .hdr { fill: #005ea2; }
+      .hdr-txt { fill: #ffffff; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 18px; }
+      .sub-txt { fill: #dbeafe; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12px; }
+      .h2 { fill: #0f172a; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 14px; }
+      .b { fill: #334155; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 12.5px; }
+      .sm { fill: #475569; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 11.5px; }
+      .pill { font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 11px; fill: #ffffff; }
+      .warn { fill: #fef2f2; stroke: #b50909; stroke-width: 1.5; }
+      .warn-t { fill: #991b1b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .ok { fill: #f0fdf4; stroke: #15803d; stroke-width: 1.5; }
+      .ok-t { fill: #166534; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.5; }
+      .amber-t { fill: #92400e; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-weight: 700; font-size: 13px; }
+      .foot { fill: #64748b; font-family: system-ui, -apple-system, Segoe UI, sans-serif; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="800" height="360" rx="14"/>
+  <rect class="hdr" x="0" y="0" width="800" height="64" rx="14"/>
+  <rect class="hdr" x="0" y="40" width="800" height="24"/>
+  <text class="hdr-txt" x="28" y="32">Intoxicaciones, pilas de botón y atragantamiento</text>
+  <text class="sub-txt" x="28" y="51">Números de emergencia para familias en Estados Unidos</text>
+
+  <rect class="card" x="24" y="84" width="366" height="236" rx="10"/>
+  <rect x="24" y="84" width="366" height="32" rx="10" fill="#b50909"/>
+  <text class="pill" x="40" y="104">INTOXICACIÓN O PILA DE BOTÓN</text>
+  <text class="h2" x="40" y="142">Poison Control  1-800-222-1222</text>
+  <text class="b" x="40" y="164">• Ayuda gratuita y confidencial las 24 horas</text>
+  <text class="b" x="40" y="186">• No provoque el vómito ni use ipecacuana</text>
+  <rect class="warn" x="40" y="204" width="334" height="98" rx="8"/>
+  <text class="warn-t" x="52" y="226">¿SE TRAGÓ UNA PILA DE BOTÓN?</text>
+  <text class="b" x="52" y="248">• Vaya de inmediato a emergencias</text>
+  <text class="b" x="52" y="268">• No espere a que aparezcan síntomas</text>
+  <text class="b" x="52" y="288">• Puede causar quemaduras en solo 2 horas</text>
+
+  <rect class="card" x="410" y="84" width="366" height="236" rx="10"/>
+  <rect x="410" y="84" width="366" height="32" rx="10" fill="#005ea2"/>
+  <text class="pill" x="426" y="104">NO PUEDE TOSER, LLORAR NI RESPIRAR</text>
+  <text class="h2" x="426" y="141">Llame al 911 de inmediato</text>
+  <text class="b" x="426" y="163">Si responde, dé 5 golpes en la espalda.</text>
+  <text class="b" x="426" y="185">Menor de 1 año → 5 compresiones en el pecho.</text>
+  <text class="sm" x="426" y="203">Nunca comprima el abdomen de un bebé.</text>
+  <text class="b" x="426" y="226">Desde 1 año → 5 compresiones abdominales.</text>
+  <text class="sm" x="426" y="250">Repita hasta que se despeje la vía respiratoria</text>
+  <text class="sm" x="426" y="266">o el niño deje de responder.</text>
+  <text class="warn-t" x="426" y="295">Si no responde, inicie RCP y siga al operador.</text>
+  <text class="foot" x="28" y="346">American Academy of Pediatrics (2025) · MedlinePlus (2026) · MaternalGuide.org</text>
+</svg>

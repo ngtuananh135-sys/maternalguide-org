@@ -31,6 +31,14 @@
       "url": "https://medlineplus.gov/childsafety.html",
       "published_or_updated": "2024-09-01",
       "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Non-fatal drowning",
+      "url": "https://medlineplus.gov/ency/article/000046.htm",
+      "published_or_updated": "2025-10-14",
+      "accessed_date": "2026-12-19"
     }
   ],
   "verified_claims": [
@@ -91,7 +99,8 @@
       "action": "Call 911 immediately, start CPR if not breathing, and have EVERY submersion evaluated in the ER.",
       "source_ids": [
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ]
     },
     {

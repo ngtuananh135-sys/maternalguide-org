@@ -39,6 +39,22 @@
       "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
       "published_or_updated": "2025-01-15",
       "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "Allergy Medicine for Children",
+      "url": "https://www.healthychildren.org/english/health-issues/conditions/allergies-asthma/pages/allergy-medicines.aspx",
+      "published_or_updated": "2021-06-02",
+      "accessed_date": "2026-12-19"
+    },
+    {
+      "id": "S6",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Flu and People with Asthma",
+      "url": "https://www.cdc.gov/flu/highrisk/asthma.html",
+      "published_or_updated": "2024-09-05",
+      "accessed_date": "2026-12-19"
     }
   ],
   "verified_claims": [
@@ -90,7 +106,9 @@
       "source_ids": [
         "S1",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ]
     }
   ],

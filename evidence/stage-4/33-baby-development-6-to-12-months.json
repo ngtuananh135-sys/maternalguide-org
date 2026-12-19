@@ -39,6 +39,14 @@
       "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
       "published_or_updated": "2025-01-15",
       "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S5",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Early Intervention",
+      "url": "https://www.cdc.gov/act-early/early-intervention/",
+      "published_or_updated": "2026-12-15",
+      "accessed_date": "2026-12-19"
     }
   ],
   "verified_claims": [
@@ -99,15 +107,17 @@
       "action": "Bring this up at the 9-month well-child visit and ask about Early Intervention evaluation.",
       "source_ids": [
         "S1",
-        "S4"
+        "S4",
+        "S5"
       ]
     },
     {
       "warning": "Baby does not babble, does not use gestures like waving or pointing, or does not bear weight on legs by 12 months.",
-      "action": "Contact your pediatrician promptly; US families can also self-refer to free state Early Intervention (ages 0–3).",
+      "action": "Contact your pediatrician promptly. In the US, families of children under 3 can directly request a state Early Intervention evaluation. Services for eligible children are free or available at reduced cost.",
       "source_ids": [
         "S1",
-        "S4"
+        "S4",
+        "S5"
       ]
     }
   ],

@@ -24,31 +24,31 @@
   <rect class="bg" width="800" height="360" rx="14"/>
   <rect class="hdr" x="0" y="0" width="800" height="64" rx="14"/>
   <rect class="hdr" x="0" y="40" width="800" height="24"/>
-  <text class="hdr-txt" x="28" y="32">Poison Control, Button Batteries &amp; Choking Rescue (0–3 Years)</text>
-  <text class="sub-txt" x="28" y="51">Keep US Poison Control (1-800-222-1222) saved in every caregiver's phone</text>
+  <text class="hdr-txt" x="28" y="32">Poisoning, swallowed batteries and severe choking</text>
+  <text class="sub-txt" x="28" y="51">US emergency numbers for families with babies and toddlers</text>
 
   <rect class="card" x="24" y="84" width="366" height="236" rx="10"/>
   <rect x="24" y="84" width="366" height="32" rx="10" fill="#b50909"/>
-  <text class="pill" x="40" y="104">SWALLOWED POISON OR BUTTON BATTERY</text>
-  <text class="h2" x="40" y="142">Poison Control: 1-800-222-1222</text>
-  <text class="b" x="40" y="164">• Free, confidential, 24/7 across the US</text>
-  <text class="b" x="40" y="186">• NEVER induce vomiting or use ipecac</text>
+  <text class="pill" x="40" y="104">POISONING OR BUTTON BATTERY</text>
+  <text class="h2" x="40" y="142">Poison Control  1-800-222-1222</text>
+  <text class="b" x="40" y="164">• Free and confidential, 24/7</text>
+  <text class="b" x="40" y="186">• Never induce vomiting or use ipecac</text>
   <rect class="warn" x="40" y="204" width="334" height="98" rx="8"/>
-  <text class="warn-t" x="52" y="226">BUTTON BATTERY = IMMEDIATE ER</text>
-  <text class="b" x="52" y="248">• Can burn esophagus in ≤2 hours</text>
-  <text class="b" x="52" y="268">• Do NOT wait for symptoms</text>
-  <text class="b" x="52" y="288">• Age ≥12m only: honey if advised en route</text>
+  <text class="warn-t" x="52" y="226">SWALLOWED A BUTTON BATTERY?</text>
+  <text class="b" x="52" y="248">• Go to the ER immediately</text>
+  <text class="b" x="52" y="268">• Do not wait for symptoms</text>
+  <text class="b" x="52" y="288">• Burns can occur in just 2 hours</text>
 
   <rect class="card" x="410" y="84" width="366" height="236" rx="10"/>
   <rect x="410" y="84" width="366" height="32" rx="10" fill="#005ea2"/>
-  <text class="pill" x="426" y="104">CHOKING RESCUE (CANNOT COUGH / BREATHE)</text>
-  <text class="h2" x="426" y="142">1. Call 911 Immediately</text>
-  <text class="b" x="426" y="172" font-weight="700">Infant UNDER 1 Year:</text>
-  <text class="b" x="426" y="194">• 5 firm back blows (face down on forearm)</text>
-  <text class="b" x="426" y="216">• 5 chest thrusts (2 fingers, center chest)</text>
-  <text class="sm" x="426" y="236" fill="#991b1b">Never give abdominal thrusts under age 1</text>
-  <text class="b" x="426" y="266" font-weight="700">Toddler 1 Year &amp; Older:</text>
-  <text class="b" x="426" y="288">• Abdominal thrusts (Heimlich) + CPR class</text>
-
-  <text class="foot" x="28" y="346">Source: Official US Guidelines (AAP / CDC / FDA / NIH) — MaternalGuide.org</text>
+  <text class="pill" x="426" y="104">CHOKING • CANNOT COUGH, CRY OR BREATHE</text>
+  <text class="h2" x="426" y="141">Call 911 now</text>
+  <text class="b" x="426" y="163">If the child responds, start with 5 back blows.</text>
+  <text class="b" x="426" y="185">Under 1 year → then 5 chest thrusts.</text>
+  <text class="sm" x="426" y="203">Never use abdominal thrusts on an infant.</text>
+  <text class="b" x="426" y="226">Age 1 or older → then 5 abdominal thrusts.</text>
+  <text class="sm" x="426" y="250">Repeat until the airway clears or the child</text>
+  <text class="sm" x="426" y="266">stops responding.</text>
+  <text class="warn-t" x="426" y="295">No response? Start CPR. Follow 911 instructions.</text>
+  <text class="foot" x="28" y="346">American Academy of Pediatrics (2025) · MedlinePlus (2026) · MaternalGuide.org</text>
 </svg>

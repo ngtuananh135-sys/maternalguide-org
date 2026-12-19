@@ -31,6 +31,30 @@
       "url": "https://medlineplus.gov/childsafety.html",
       "published_or_updated": "2024-09-01",
       "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "AHA, AAP Update CPR Guidelines To Help Save Young Lives",
+      "url": "https://www.healthychildren.org/English/news/Pages/AHA-and-AAP-release-update-CPR-guidelines-to-help-save-young-lives.aspx",
+      "published_or_updated": "2025-10-23",
+      "accessed_date": "2026-12-19"
+    },
+    {
+      "id": "S5",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Choking - infant under 1 year",
+      "url": "https://medlineplus.gov/ency/article/000048.htm",
+      "published_or_updated": "2026-02-10",
+      "accessed_date": "2026-12-19"
+    },
+    {
+      "id": "S6",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Choking - adult or child over 1 year",
+      "url": "https://medlineplus.gov/ency/article/000049.htm",
+      "published_or_updated": "2026-02-10",
+      "accessed_date": "2026-12-19"
     }
   ],
   "verified_claims": [
@@ -86,10 +110,13 @@
   "red_flags": [
     {
       "warning": "Child cannot cough, cry, or make sound, clutches throat, or turns bluish/gray while eating or playing.",
-      "action": "Call 911 immediately and perform infant back blows/chest thrusts (under age 1) or child abdominal thrusts (age 1+) right away.",
+      "action": "If coughing strongly or crying loudly, watch closely and encourage coughing without blows or thrusts. For severe obstruction (cannot cough effectively, speak, cry or breathe), call 911 and act immediately. While responsive give 5 back blows, then 5 chest thrusts for infants under 1 year (never abdominal thrusts) or 5 abdominal thrusts for children age 1 or older. Repeat until clear or unresponsive. If unresponsive start CPR and follow the dispatcher.",
       "source_ids": [
         "S1",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ]
     },
     {

@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T15:44:59.463696+00:00",
+  "generated_at": "2026-12-19T00:13:59.283260+00:00",
   "scope": "site",
   "status": "PASS",
   "summary": {
     "files": 446,
     "evidence_packs": 148,
     "articles": 294,
-    "unique_urls": 283,
+    "unique_urls": 291,
     "errors": 0,
-    "warnings": 57
+    "warnings": 0
   },
   "files": {
     "evidence/stage-1/01-vaccines-before-pregnancy.json": {
@@ -727,7 +727,7 @@
     },
     "evidence/stage-4/12-vitamin-d-and-iron-supplements-for-babies.json": {
       "evidence_pack_id": "ep-s4-vitamin-d-and-iron-supplements-for-babies",
-      "sources": 3,
+      "sources": 4,
       "next_review_due": "2027-12-18",
       "verified_claims": 5,
       "red_flags": 2
@@ -741,7 +741,7 @@
     },
     "evidence/stage-4/14-choking-hazards-and-safe-food-prep-0-to-3.json": {
       "evidence_pack_id": "ep-s4-choking-hazards-and-safe-food-prep-0-to-3",
-      "sources": 3,
+      "sources": 6,
       "next_review_due": "2027-12-18",
       "verified_claims": 5,
       "red_flags": 2
@@ -853,7 +853,7 @@
     },
     "evidence/stage-4/30-water-safety-and-swim-lessons-toddlers.json": {
       "evidence_pack_id": "ep-s4-water-safety-and-swim-lessons-toddlers",
-      "sources": 3,
+      "sources": 4,
       "next_review_due": "2027-12-18",
       "verified_claims": 5,
       "red_flags": 2
@@ -874,7 +874,7 @@
     },
     "evidence/stage-4/33-baby-development-6-to-12-months.json": {
       "evidence_pack_id": "ep-s4-baby-development-6-to-12-months",
-      "sources": 4,
+      "sources": 5,
       "next_review_due": "2027-12-18",
       "verified_claims": 5,
       "red_flags": 2
@@ -972,7 +972,7 @@
     },
     "evidence/stage-4/47-poison-control-button-batteries-and-choking-first-aid.json": {
       "evidence_pack_id": "ep-s4-poison-control-button-batteries-and-choking-first-aid",
-      "sources": 5,
+      "sources": 8,
       "next_review_due": "2027-06-18",
       "verified_claims": 5,
       "red_flags": 2
@@ -993,7 +993,7 @@
     },
     "evidence/stage-4/50-wheezing-asthma-and-seasonal-allergies-toddlers.json": {
       "evidence_pack_id": "ep-s4-wheezing-asthma-and-seasonal-allergies-toddlers",
-      "sources": 4,
+      "sources": 6,
       "next_review_due": "2027-12-18",
       "verified_claims": 5,
       "red_flags": 2
@@ -1075,7 +1075,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 14.78,
+      "words_per_sentence": 15.26,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s1-choosing-an-obgyn-or-midwife-us",
       "sources": 4
@@ -1102,7 +1102,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 13.66,
+      "words_per_sentence": 14.57,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s1-dental-and-gum-health-before-pregnancy",
       "sources": 4
@@ -1168,7 +1168,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 14.13,
+      "words_per_sentence": 14.6,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s1-folic-acid-and-neural-tube-defects",
       "sources": 4
@@ -1206,7 +1206,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 13.14,
+      "words_per_sentence": 13.51,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s1-high-risk-pregnancy-mfm-preconception",
       "sources": 4
@@ -1219,7 +1219,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 12.79,
+      "words_per_sentence": 13.5,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s1-ivf-iui-and-fertility-treatments-overview",
       "sources": 4
@@ -1439,7 +1439,7 @@
         "S8",
         "S9"
       ],
-      "words_per_sentence": 15.24,
+      "words_per_sentence": 15.59,
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s1-vaccines-before-pregnancy",
       "sources": 16
@@ -1452,7 +1452,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 11.24,
+      "words_per_sentence": 11.89,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s2-anemia-and-iron-deficiency-in-pregnancy",
       "sources": 4
@@ -1475,7 +1475,7 @@
         "S1",
         "S2"
       ],
-      "words_per_sentence": 16.07,
+      "words_per_sentence": 16.64,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s2-breech-baby-and-ecv-options",
       "sources": 3
@@ -1540,7 +1540,7 @@
         "S4",
         "S5"
       ],
-      "words_per_sentence": 13.11,
+      "words_per_sentence": 13.35,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s2-gestational-diabetes-and-preeclampsia",
       "sources": 5
@@ -1579,7 +1579,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 13.34,
+      "words_per_sentence": 13.98,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s2-labor-delivery-and-birth-options",
       "sources": 4
@@ -1654,7 +1654,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 14.8,
+      "words_per_sentence": 15.48,
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s2-pregnancy-red-flags-and-workplace-rights",
       "sources": 4
@@ -1690,7 +1690,7 @@
         "S2",
         "S3"
       ],
-      "words_per_sentence": 12.55,
+      "words_per_sentence": 12.84,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s2-prenatal-visit-schedule",
       "sources": 3
@@ -1702,7 +1702,7 @@
         "S2",
         "S3"
       ],
-      "words_per_sentence": 13.58,
+      "words_per_sentence": 14.38,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s2-preterm-labor-and-cervical-insufficiency",
       "sources": 3
@@ -1753,7 +1753,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 15.88,
+      "words_per_sentence": 16.36,
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s2-tdap-flu-rsv-covid-vaccines-in-pregnancy",
       "sources": 4
@@ -1768,7 +1768,7 @@
         "S5",
         "S6"
       ],
-      "words_per_sentence": 19.1,
+      "words_per_sentence": 19.73,
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s2-third-trimester-weeks-28-to-40",
       "sources": 6
@@ -1780,7 +1780,7 @@
         "S2",
         "S3"
       ],
-      "words_per_sentence": 13.27,
+      "words_per_sentence": 14.03,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s2-travel-flying-and-seatbelt-safety-pregnancy",
       "sources": 3
@@ -1804,7 +1804,7 @@
         "S2",
         "S3"
       ],
-      "words_per_sentence": 15.9,
+      "words_per_sentence": 16.48,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s2-utis-yeast-and-bv-infections-in-pregnancy",
       "sources": 3
@@ -1827,7 +1827,7 @@
         "S2",
         "S3"
       ],
-      "words_per_sentence": 16.88,
+      "words_per_sentence": 17.41,
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s2-workplace-accommodations-pwfa-and-fmla",
       "sources": 3
@@ -1902,7 +1902,7 @@
         "S2",
         "S3"
       ],
-      "words_per_sentence": 17.28,
+      "words_per_sentence": 18.04,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s3-diastasis-recti-and-pelvic-floor-recovery",
       "sources": 3
@@ -1914,7 +1914,7 @@
         "S2",
         "S3"
       ],
-      "words_per_sentence": 12.12,
+      "words_per_sentence": 12.41,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s3-formula-feeding-and-safe-preparation",
       "sources": 3
@@ -1962,7 +1962,7 @@
         "S2",
         "S3"
       ],
-      "words_per_sentence": 16.85,
+      "words_per_sentence": 17.41,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s3-newborn-jaundice-weight-loss-and-diaper-counts",
       "sources": 3
@@ -2206,7 +2206,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 19.9,
+      "words_per_sentence": 20.62,
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s4-acetaminophen-and-ibuprofen-dosing-safety-0-to-3",
       "sources": 4
@@ -2243,12 +2243,13 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ],
-      "words_per_sentence": 19.25,
+      "words_per_sentence": 19.61,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-baby-development-6-to-12-months",
-      "sources": 4
+      "sources": 5
     },
     "content/es/stage-4/baby-growth-charts-who-cdc-and-weight-gain.mdx": {
       "locale": "es",
@@ -2296,7 +2297,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 17.54,
+      "words_per_sentence": 18.28,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-bilingual-speech-and-language-development-0-to-3",
       "sources": 4
@@ -2331,12 +2332,15 @@
       "citations": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ],
-      "words_per_sentence": 14.06,
+      "words_per_sentence": 13.87,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-choking-hazards-and-safe-food-prep-0-to-3",
-      "sources": 3
+      "sources": 6
     },
     "content/es/stage-4/choosing-safe-childcare-and-daycare-licensing-us.mdx": {
       "locale": "es",
@@ -2516,7 +2520,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 27.42,
+      "words_per_sentence": 23.28,
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s4-head-bumps-falls-and-concussions-0-to-3",
       "sources": 4
@@ -2529,7 +2533,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 22.96,
+      "words_per_sentence": 23.88,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-iron-anemia-and-lead-screening-9-to-24-months",
       "sources": 4
@@ -2578,12 +2582,15 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ],
-      "words_per_sentence": 22.84,
+      "words_per_sentence": 16.27,
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s4-poison-control-button-batteries-and-choking-first-aid",
-      "sources": 5
+      "sources": 8
     },
     "content/es/stage-4/potty-training-readiness-signs-18-to-36-months.mdx": {
       "locale": "es",
@@ -2755,7 +2762,7 @@
         "S2",
         "S3"
       ],
-      "words_per_sentence": 14.03,
+      "words_per_sentence": 15.04,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-transitioning-to-whole-milk-and-cups-at-12-months",
       "sources": 3
@@ -2767,7 +2774,7 @@
         "S2",
         "S3"
       ],
-      "words_per_sentence": 27.12,
+      "words_per_sentence": 22.85,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-traveling-with-babies-and-toddlers-flying-and-car-trips",
       "sources": 3
@@ -2813,24 +2820,26 @@
       "citations": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ],
       "words_per_sentence": 17.36,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-vitamin-d-and-iron-supplements-for-babies",
-      "sources": 3
+      "sources": 4
     },
     "content/es/stage-4/water-safety-and-swim-lessons-toddlers.mdx": {
       "locale": "es",
       "citations": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ],
-      "words_per_sentence": 14.83,
+      "words_per_sentence": 15.34,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-water-safety-and-swim-lessons-toddlers",
-      "sources": 3
+      "sources": 4
     },
     "content/es/stage-4/weaning-from-breastfeeding-or-bottles-0-to-2.mdx": {
       "locale": "es",
@@ -2840,7 +2849,7 @@
         "S3",
         "S4"
       ],
-      "words_per_sentence": 18.13,
+      "words_per_sentence": 18.77,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-weaning-from-breastfeeding-or-bottles-0-to-2",
       "sources": 4
@@ -2863,12 +2872,14 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ],
-      "words_per_sentence": 18.84,
+      "words_per_sentence": 18.09,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-wheezing-asthma-and-seasonal-allergies-toddlers",
-      "sources": 4
+      "sources": 6
     },
     "content/es/stage-4/wic-chip-medicaid-and-early-head-start-0-to-3.mdx": {
       "locale": "es",
@@ -3758,7 +3769,7 @@
         "S2",
         "S3"
       ],
-      "flesch_kincaid_grade": 6.52,
+      "flesch_kincaid_grade": 6.6,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s3-formula-feeding-and-safe-preparation",
       "sources": 3
@@ -4087,12 +4098,13 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5"
       ],
-      "flesch_kincaid_grade": 7.68,
+      "flesch_kincaid_grade": 7.73,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-baby-development-6-to-12-months",
-      "sources": 4
+      "sources": 5
     },
     "content/stage-4/baby-growth-charts-who-cdc-and-weight-gain.mdx": {
       "locale": "en",
@@ -4175,12 +4187,15 @@
       "citations": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4",
+        "S5",
+        "S6"
       ],
-      "flesch_kincaid_grade": 5.15,
+      "flesch_kincaid_grade": 5.17,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-choking-hazards-and-safe-food-prep-0-to-3",
-      "sources": 3
+      "sources": 6
     },
     "content/stage-4/choosing-safe-childcare-and-daycare-licensing-us.mdx": {
       "locale": "en",
@@ -4422,12 +4437,15 @@
         "S2",
         "S3",
         "S4",
-        "S5"
+        "S5",
+        "S6",
+        "S7",
+        "S8"
       ],
-      "flesch_kincaid_grade": 8.97,
+      "flesch_kincaid_grade": 7.08,
       "next_review_due": "2027-06-18",
       "evidence_pack_id": "ep-s4-poison-control-button-batteries-and-choking-first-aid",
-      "sources": 5
+      "sources": 8
     },
     "content/stage-4/potty-training-readiness-signs-18-to-36-months.mdx": {
       "locale": "en",
@@ -4599,7 +4617,7 @@
         "S2",
         "S3"
       ],
-      "flesch_kincaid_grade": 5.65,
+      "flesch_kincaid_grade": 5.97,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-transitioning-to-whole-milk-and-cups-at-12-months",
       "sources": 3
@@ -4657,24 +4675,26 @@
       "citations": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ],
       "flesch_kincaid_grade": 6.86,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-vitamin-d-and-iron-supplements-for-babies",
-      "sources": 3
+      "sources": 4
     },
     "content/stage-4/water-safety-and-swim-lessons-toddlers.mdx": {
       "locale": "en",
       "citations": [
         "S1",
         "S2",
-        "S3"
+        "S3",
+        "S4"
       ],
-      "flesch_kincaid_grade": 6.92,
+      "flesch_kincaid_grade": 6.75,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-water-safety-and-swim-lessons-toddlers",
-      "sources": 3
+      "sources": 4
     },
     "content/stage-4/weaning-from-breastfeeding-or-bottles-0-to-2.mdx": {
       "locale": "en",
@@ -4707,12 +4727,14 @@
         "S1",
         "S2",
         "S3",
-        "S4"
+        "S4",
+        "S5",
+        "S6"
       ],
-      "flesch_kincaid_grade": 9.52,
+      "flesch_kincaid_grade": 9.03,
       "next_review_due": "2027-12-18",
       "evidence_pack_id": "ep-s4-wheezing-asthma-and-seasonal-allergies-toddlers",
-      "sources": 4
+      "sources": 6
     },
     "content/stage-4/wic-chip-medicaid-and-early-head-start-0-to-3.mdx": {
       "locale": "en",
@@ -4749,293 +4771,7 @@
     }
   },
   "errors": [],
-  "warnings": [
-    {
-      "file": "content/es/stage-1/vaccines-before-pregnancy.mdx",
-      "code": "uncited_claim",
-      "message": "Line 193: possible uncited claim: Recibió una dosis contra el VPH estando embarazada."
-    },
-    {
-      "file": "content/es/stage-2/preterm-labor-and-cervical-insufficiency.mdx",
-      "code": "uncited_claim",
-      "message": "Line 36: possible uncited claim: Afecta a cerca de 1 de cada 10 bebés en los EE."
-    },
-    {
-      "file": "content/es/stage-2/preterm-labor-and-cervical-insufficiency.mdx",
-      "code": "uncited_claim",
-      "message": "Line 46: possible uncited claim: Afecta a cerca de 1 de cada 10 bebés en los EE."
-    },
-    {
-      "file": "content/es/stage-2/tdap-flu-rsv-covid-vaccines-in-pregnancy.mdx",
-      "code": "uncited_claim",
-      "message": "Line 56: possible uncited claim: Vacuna materna contra el VRS (Abrysvo) De las 32 semanas y 0 días a las 36 semanas y 6 días, de septiembre a enero en la mayor parte del territorio [...]"
-    },
-    {
-      "file": "content/es/stage-2/tdap-flu-rsv-covid-vaccines-in-pregnancy.mdx",
-      "code": "uncited_claim",
-      "message": "Line 73: possible uncited claim: Vacuna materna contra el VRS (Abrysvo) A usted, de las 32 semanas y 0 días a las 36 semanas y 6 días de embarazo, de septiembre a enero en la mayor parte [...]"
-    },
-    {
-      "file": "content/es/stage-2/third-trimester-weeks-28-to-40.mdx",
-      "code": "uncited_claim",
-      "message": "Line 69: possible uncited claim: VRS (Abrysvo) 1 dosis en las semanas 32 a 36, de septiembre a enero en la mayor parte del territorio continental de los EE."
-    },
-    {
-      "file": "content/es/stage-2/travel-flying-and-seatbelt-safety-pregnancy.mdx",
-      "code": "uncited_claim",
-      "message": "Line 36: possible uncited claim: En un embarazo sin problemas, volar de vez en cuando por lo general es seguro hasta las 36 semanas en vuelos dentro de los EE."
-    },
-    {
-      "file": "content/es/stage-2/travel-flying-and-seatbelt-safety-pregnancy.mdx",
-      "code": "uncited_claim",
-      "message": "Line 46: possible uncited claim: En un embarazo sin complicaciones, viajar en avión de vez en cuando por lo general es seguro hasta las 36 semanas en vuelos dentro de los EE."
-    },
-    {
-      "file": "content/es/stage-2/utis-yeast-and-bv-infections-in-pregnancy.mdx",
-      "code": "uncited_claim",
-      "message": "Line 74: possible uncited claim: Busque atención médica urgente de inmediato."
-    },
-    {
-      "file": "content/es/stage-3/diastasis-recti-and-pelvic-floor-recovery.mdx",
-      "code": "uncited_claim",
-      "message": "Line 67: possible uncited claim: Si lo ve, evite los abdominales y los \"sit-ups\"."
-    },
-    {
-      "file": "content/es/stage-3/formula-feeding-and-safe-preparation.mdx",
-      "code": "uncited_claim",
-      "message": "Line 39: possible uncited claim: Para bebés menores de 2 meses, nacidos antes de tiempo o con defensas débiles, use fórmula líquida lista para tomar cuando pueda."
-    },
-    {
-      "file": "content/es/stage-3/formula-feeding-and-safe-preparation.mdx",
-      "code": "uncited_claim",
-      "message": "Line 110: possible uncited claim: Busque atención médica de inmediato."
-    },
-    {
-      "file": "content/es/stage-3/gestational-diabetes-postpartum-glucose-test.mdx",
-      "code": "uncited_claim",
-      "message": "Line 46: possible uncited claim: Los CDC y ACOG recomiendan una prueba de glucosa de 2 horas entre las 4 y 12 semanas después del parto."
-    },
-    {
-      "file": "content/es/stage-3/newborn-jaundice-weight-loss-and-diaper-counts.mdx",
-      "code": "uncited_claim",
-      "message": "Line 46: possible uncited claim: Alrededor del 60% de los bebés a término la tienen."
-    },
-    {
-      "file": "content/es/stage-4/acetaminophen-and-ibuprofen-dosing-safety-0-to-3.mdx",
-      "code": "uncited_claim",
-      "message": "Line 50: possible uncited claim: Límites de edad: NADA de Motrin (ibuprofeno) antes de los 6 meses; consulte al médico sobre Tylenol (acetaminofén) antes de las 12 semanas: Nada de Motrin [...]"
-    },
-    {
-      "file": "content/es/stage-4/acetaminophen-and-ibuprofen-dosing-safety-0-to-3.mdx",
-      "code": "uncited_claim",
-      "message": "Line 51: possible uncited claim: Revise la concentración y evite dar una dosis doble por error: Revise la concentración en mg/mL."
-    },
-    {
-      "file": "content/es/stage-4/acetaminophen-and-ibuprofen-dosing-safety-0-to-3.mdx",
-      "code": "uncited_claim",
-      "message": "Line 69: possible uncited claim: Límites de edad: NADA de Motrin (ibuprofeno) antes de los 6 meses; consulte al médico sobre Tylenol (acetaminofén) antes de las 12 semanas Nada de Motrin [...]"
-    },
-    {
-      "file": "content/es/stage-4/acetaminophen-and-ibuprofen-dosing-safety-0-to-3.mdx",
-      "code": "uncited_claim",
-      "message": "Line 70: possible uncited claim: Revise la concentración y evite dar una dosis doble por error Revise la concentración en mg/mL."
-    },
-    {
-      "file": "content/es/stage-4/baby-development-0-to-6-months.mdx",
-      "code": "uncited_claim",
-      "message": "Line 74: possible uncited claim: A los 2 meses, la mayoría de los bebés se calman cuando les hablan o los cargan."
-    },
-    {
-      "file": "content/es/stage-4/baby-development-0-to-6-months.mdx",
-      "code": "uncited_claim",
-      "message": "Line 78: possible uncited claim: A los 4 meses, la mayoría de los bebés se ríen bajito cuando usted intenta hacerlos reír."
-    },
-    {
-      "file": "content/es/stage-4/baby-development-0-to-6-months.mdx",
-      "code": "uncited_claim",
-      "message": "Line 82: possible uncited claim: A los 6 meses, la mayoría de los bebés reconocen a las personas conocidas."
-    },
-    {
-      "file": "content/es/stage-4/baby-development-6-to-12-months.mdx",
-      "code": "uncited_claim",
-      "message": "Line 73: possible uncited claim: A los 9 meses, la mayoría de los bebés se sientan sin apoyo y voltean cuando los llaman por su nombre."
-    },
-    {
-      "file": "content/es/stage-4/baby-development-6-to-12-months.mdx",
-      "code": "uncited_claim",
-      "message": "Line 77: possible uncited claim: La AAP recomienda usar una prueba formal y estándar del desarrollo en la consulta de niño sano de los 9 meses."
-    },
-    {
-      "file": "content/es/stage-4/baby-development-6-to-12-months.mdx",
-      "code": "uncited_claim",
-      "message": "Line 81: possible uncited claim: Entre los 8 y 10 meses, los bebés aprenden que las cosas escondidas siguen existiendo."
-    },
-    {
-      "file": "content/es/stage-4/baby-development-6-to-12-months.mdx",
-      "code": "uncited_claim",
-      "message": "Line 85: possible uncited claim: A los 12 meses, la mayoría de los bebés se jalan para pararse y caminan apoyándose en los muebles."
-    },
-    {
-      "file": "content/es/stage-4/baby-development-6-to-12-months.mdx",
-      "code": "uncited_claim",
-      "message": "Line 100: possible uncited claim: El bebé no balbucea, no usa gestos como decir adiós con la mano o señalar, o no apoya el peso en las piernas a los 12 meses: Comuníquese pronto con el [...]"
-    },
-    {
-      "file": "content/es/stage-4/baby-growth-charts-who-cdc-and-weight-gain.mdx",
-      "code": "uncited_claim",
-      "message": "Line 76: possible uncited claim: Los CDC y la AAP recomiendan usar los estándares de crecimiento de la Organización Mundial de la Salud (OMS) para todos los niños de Estados Unidos desde [...]"
-    },
-    {
-      "file": "content/es/stage-4/baby-sleep-schedules-and-nap-transitions-0-to-3.mdx",
-      "code": "uncited_claim",
-      "message": "Line 80: possible uncited claim: Los recién nacidos suelen dormir de 16 a 17 horas en 24 horas, en tramos cortos de 1 a 3 horas."
-    },
-    {
-      "file": "content/es/stage-4/baby-sleep-schedules-and-nap-transitions-0-to-3.mdx",
-      "code": "uncited_claim",
-      "message": "Line 84: possible uncited claim: La mayoría de los bebés toman de 2 a 3 siestas durante el día alrededor de los 6 meses."
-    },
-    {
-      "file": "content/es/stage-4/baby-sleep-schedules-and-nap-transitions-0-to-3.mdx",
-      "code": "uncited_claim",
-      "message": "Line 88: possible uncited claim: Una rutina predecible de 20 a 30 minutos para calmarse ayuda a crear buenos hábitos de sueño."
-    },
-    {
-      "file": "content/es/stage-4/babyproofing-room-by-room-and-cpsc-recalls.mdx",
-      "code": "uncited_claim",
-      "message": "Line 78: possible uncited claim: Instale rejas de seguridad atornilladas a la pared en la parte de arriba de la escalera (nunca rejas de presión arriba)."
-    },
-    {
-      "file": "content/es/stage-4/babyproofing-room-by-room-and-cpsc-recalls.mdx",
-      "code": "uncited_claim",
-      "message": "Line 82: possible uncited claim: Ajuste el calentador de agua de su casa a 120°F (49°C) o menos."
-    },
-    {
-      "file": "content/es/stage-4/bilingual-speech-and-language-development-0-to-3.mdx",
-      "code": "uncited_claim",
-      "message": "Line 87: possible uncited claim: También deben cantar en el idioma que hablan con más fluidez."
-    },
-    {
-      "file": "content/es/stage-4/car-seat-and-home-safety.mdx",
-      "code": "uncited_claim",
-      "message": "Line 52: possible uncited claim: Los niños pequeños pueden ahogarse en silencio en solo 1 a 2 pulgadas de agua."
-    },
-    {
-      "file": "content/es/stage-4/head-bumps-falls-and-concussions-0-to-3.mdx",
-      "code": "readability",
-      "message": "Average sentence exceeds 25 words (27.42)"
-    },
-    {
-      "file": "content/es/stage-4/iron-anemia-and-lead-screening-9-to-24-months.mdx",
-      "code": "uncited_claim",
-      "message": "Line 108: possible uncited claim: Nuestra casa o la guardería se construyó antes de 1978."
-    },
-    {
-      "file": "content/es/stage-4/poison-control-button-batteries-and-choking-first-aid.mdx",
-      "code": "uncited_claim",
-      "message": "Line 55: possible uncited claim: Guarde el número de Poison Control (1-800-222-1222) en el teléfono de cada adulto: Poison Control: 1-800-222-1222 (24/7)."
-    },
-    {
-      "file": "content/es/stage-4/poison-control-button-batteries-and-choking-first-aid.mdx",
-      "code": "uncited_claim",
-      "message": "Line 57: possible uncited claim: La miel es SOLO para niños de 12 meses o más, de camino a la sala de emergencias por una pila de botón: Solo para 12 meses o más: miel de camino a la sala [...]"
-    },
-    {
-      "file": "content/es/stage-4/poison-control-button-batteries-and-choking-first-aid.mdx",
-      "code": "uncited_claim",
-      "message": "Line 58: possible uncited claim: Primeros auxilios por atragantamiento: bebé (menor de 1 año) frente a niño pequeño (1 año o más): Menor de 1 año: 5 golpes en la espalda + 5 compresiones [...]"
-    },
-    {
-      "file": "content/es/stage-4/poison-control-button-batteries-and-choking-first-aid.mdx",
-      "code": "uncited_claim",
-      "message": "Line 74: possible uncited claim: Guarde el número de Poison Control (1-800-222-1222) en el teléfono de cada adulto Poison Control: 1-800-222-1222 (24/7)."
-    },
-    {
-      "file": "content/es/stage-4/poison-control-button-batteries-and-choking-first-aid.mdx",
-      "code": "uncited_claim",
-      "message": "Line 76: possible uncited claim: La miel es SOLO para niños de 12 meses o más, de camino a la sala de emergencias por una pila de botón Solo para 12 meses o más: miel de camino a la sala [...]"
-    },
-    {
-      "file": "content/es/stage-4/poison-control-button-batteries-and-choking-first-aid.mdx",
-      "code": "uncited_claim",
-      "message": "Line 77: possible uncited claim: Primeros auxilios por atragantamiento: bebé (menor de 1 año) frente a niño pequeño (1 año o más) Menor de 1 año: 5 golpes en la espalda + 5 compresiones [...]"
-    },
-    {
-      "file": "content/es/stage-4/premature-baby-adjusted-age-and-nicu-follow-up.mdx",
-      "code": "uncited_claim",
-      "message": "Line 101: possible uncited claim: Su bebé prematuro tiene pausas en la respiración (apnea), color azulado alrededor de los labios, se alimenta mal o tiene fiebre de 100.4°F (38°C) o más: [...]"
-    },
-    {
-      "file": "content/es/stage-4/sugar-honey-juice-and-plant-milks-under-3.mdx",
-      "code": "uncited_claim",
-      "message": "Line 101: possible uncited claim: Un bebé menor de 12 meses comió miel y después tiene estreñimiento, llanto débil, se alimenta mal, párpados caídos o músculos flojos: Busque atención [...]"
-    },
-    {
-      "file": "content/es/stage-4/toddler-tantrums-biting-and-positive-discipline.mdx",
-      "code": "uncited_claim",
-      "message": "Line 66: possible uncited claim: Paso 1: Diga la regla Use una regla corta y firme: \"No se muerde."
-    },
-    {
-      "file": "content/es/stage-4/transitioning-to-whole-milk-and-cups-at-12-months.mdx",
-      "code": "uncited_claim",
-      "message": "Line 74: possible uncited claim: La leche cruda (sin pasteurizar) tiene riesgos graves de Listeria, E."
-    },
-    {
-      "file": "content/es/stage-4/traveling-with-babies-and-toddlers-flying-and-car-trips.mdx",
-      "code": "readability",
-      "message": "Average sentence exceeds 25 words (27.12)"
-    },
-    {
-      "file": "content/es/stage-4/vitamin-d-and-iron-supplements-for-babies.mdx",
-      "code": "uncited_claim",
-      "message": "Line 77: possible uncited claim: Llame de inmediato al Centro de Control de Envenenamientos de Estados Unidos (Poison Control) al 1-800-222-1222 o al 911."
-    },
-    {
-      "file": "content/es/stage-4/water-safety-and-swim-lessons-toddlers.mdx",
-      "code": "uncited_claim",
-      "message": "Line 42: possible uncited claim: Muchos niños pueden empezar clases de natación alrededor de 1 año de edad."
-    },
-    {
-      "file": "content/es/stage-4/water-safety-and-swim-lessons-toddlers.mdx",
-      "code": "uncited_claim",
-      "message": "Line 80: possible uncited claim: Llame de inmediato al 911 y empiece la RCP si no respira."
-    },
-    {
-      "file": "content/es/stage-4/weaning-from-breastfeeding-or-bottles-0-to-2.mdx",
-      "code": "uncited_claim",
-      "message": "Line 49: possible uncited claim: Deje el biberón poco a poco: Quite 1 biberón cada pocos días."
-    },
-    {
-      "file": "content/es/stage-4/weaning-from-breastfeeding-or-bottles-0-to-2.mdx",
-      "code": "uncited_claim",
-      "message": "Line 68: possible uncited claim: Deje el biberón poco a poco Quite 1 biberón cada pocos días."
-    },
-    {
-      "file": "content/es/stage-4/wheezing-asthma-and-seasonal-allergies-toddlers.mdx",
-      "code": "uncited_claim",
-      "message": "Line 51: possible uncited claim: Eliminar el humo y otros desencadenantes protege los pulmones pequeños: Casa y auto 100% libres de humo de tabaco y de vapeo."
-    },
-    {
-      "file": "content/es/stage-4/wheezing-asthma-and-seasonal-allergies-toddlers.mdx",
-      "code": "uncited_claim",
-      "message": "Line 52: possible uncited claim: Nunca dé a niños pequeños medicinas de venta libre para la tos o la alergia sin una dosis pediátrica: Consulte al médico antes de dar cualquier medicina [...]"
-    },
-    {
-      "file": "content/es/stage-4/wheezing-asthma-and-seasonal-allergies-toddlers.mdx",
-      "code": "uncited_claim",
-      "message": "Line 70: possible uncited claim: Eliminar el humo y otros desencadenantes protege los pulmones pequeños Casa y auto 100% libres de humo de tabaco y de vapeo."
-    },
-    {
-      "file": "content/es/stage-4/wheezing-asthma-and-seasonal-allergies-toddlers.mdx",
-      "code": "uncited_claim",
-      "message": "Line 71: possible uncited claim: Nunca dé a niños pequeños medicinas de venta libre para la tos o la alergia sin una dosis pediátrica Consulte al médico antes de dar cualquier medicina [...]"
-    },
-    {
-      "file": "content/es/stage-4/wheezing-asthma-and-seasonal-allergies-toddlers.mdx",
-      "code": "uncited_claim",
-      "message": "Line 101: possible uncited claim: El niño respira rápido, se le hunde la piel entre las costillas o en el cuello (retracciones), abre mucho las fosas nasales, no puede hablar ni llorar [...]"
-    }
-  ],
+  "warnings": [],
   "check_links": false,
   "links": {}
 }

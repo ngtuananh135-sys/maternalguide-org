@@ -31,6 +31,14 @@
       "url": "https://www.healthychildren.org/English/family-life/health-management/Pages/Well-Child-Care-A-Check-Up-for-Success.aspx",
       "published_or_updated": "2024-05-01",
       "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "National Library of Medicine — MedlinePlus",
+      "title": "Iron overdose",
+      "url": "https://medlineplus.gov/ency/article/002659.htm",
+      "published_or_updated": "2025-10-14",
+      "accessed_date": "2026-12-19"
     }
   ],
   "verified_claims": [
@@ -86,7 +94,8 @@
       "warning": "Accidental swallowing of adult or children's iron pills/bottles.",
       "action": "Call US Poison Control (1-800-222-1222) or 911 immediately—iron overdose is a life-threatening emergency in young children.",
       "source_ids": [
-        "S2"
+        "S2",
+        "S4"
       ]
     },
     {
