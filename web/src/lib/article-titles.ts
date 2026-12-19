@@ -96,6 +96,9 @@ const titles: Record<string, Partial<Record<Locale, string>>> = {
   'kick-counts-and-fetal-movement': {
     en: "How to Track Fetal Movement and Count Kicks in Late Pregnancy",
   },
+  'licb-button-cell-battery-recall-december-2026': {
+    en: "LiCB Battery Recall for CR1225 and CR1632 Button and Coin Cells",
+  },
   'lifestyle-and-workplace-hazards': {
     en: "Alcohol, Tobacco, Cannabis and Work Risks Before Pregnancy",
   },
