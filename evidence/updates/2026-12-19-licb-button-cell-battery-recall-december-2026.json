@@ -1,0 +1,73 @@
+{
+  "brief_id": "ub-2026-12-19-licb-button-cell-battery-recall-december-2026",
+  "slug": "licb-button-cell-battery-recall-december-2026",
+  "category": "safety-recall",
+  "title_suggestion": "LiCB Button Cell Battery Recall (Dec 2026): Check Amazon Packs Now",
+  "published_date": "2026-12-19",
+  "last_verified": "2026-12-19",
+  "country": "US",
+  "related_stage": "stage-4",
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "U.S. Consumer Product Safety Commission (CPSC)",
+      "title": "LiCB Expands Recall of Button Cell and Coin Batteries Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+      "url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
+      "accessed_date": "2026-12-19"
+    },
+    {
+      "id": "S2",
+      "organization": "American Academy of Pediatrics — HealthyChildren.org",
+      "title": "What Parents Need to Know about Button Batteries and Lithium Coin Batteries",
+      "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/what-parents-need-to-know-about-button-and-lithium-coin-batteries.aspx",
+      "accessed_date": "2026-12-19"
+    }
+  ],
+  "verified_facts": [
+    {
+      "fact_id": "F1",
+      "statement": "On December 17, 2026, the U.S. Consumer Product Safety Commission (CPSC) announced an expanded recall (Recall No. 27-145) of LiCB-branded lithium button cell and coin batteries covering about 107,701 units in total, including about 94,000 units previously recalled on May 14, 2026.",
+      "source_ids": ["S1"]
+    },
+    {
+      "fact_id": "F2",
+      "statement": "The recall covers silver 3V LiCB lithium CR1225 button cell batteries (sold in a single pack of five batteries) and CR1632 coin batteries (sold as two packs of five batteries each), with the brand name 'LiCB' and either 'CR1225' or 'CR1632' embossed on the battery and printed on the packaging.",
+      "source_ids": ["S1"]
+    },
+    {
+      "fact_id": "F3",
+      "statement": "The recalled LiCB batteries were sold online at Amazon.com from May 2026 through September 2026 for between $4 and $7; no injuries have been reported to date.",
+      "source_ids": ["S1"]
+    },
+    {
+      "fact_id": "F4",
+      "statement": "The lithium button cell and coin batteries are not in child-resistant packaging and do not bear the warning labels required under Reese's Law, posing a risk of serious injuries, internal chemical burns, and death if swallowed by children.",
+      "source_ids": ["S1"]
+    },
+    {
+      "fact_id": "F5",
+      "statement": "Consumers should stop using the recalled batteries immediately, place them in an area that children cannot access, contact LiCB by email at LiCBCoinBatteryrecall@outlook.com for a full refund, and dispose of or recycle the batteries according to local hazardous waste procedures.",
+      "source_ids": ["S1"]
+    },
+    {
+      "fact_id": "F6",
+      "statement": "According to the American Academy of Pediatrics (HealthyChildren.org), if a button cell or lithium coin battery gets stuck in a child's esophagus, it can trigger a chemical reaction that damages or burns through the esophagus within 2 hours, and even 'dead' batteries can still be dangerous.",
+      "source_ids": ["S2"]
+    },
+    {
+      "fact_id": "F7",
+      "statement": "If you suspect a child has swallowed a button battery, take the child to the emergency room immediately or call 911 and tell clinicians it might be a lithium coin battery so an urgent X-ray can locate it; do not induce vomiting and do not delay emergency care.",
+      "source_ids": ["S2"]
+    },
+    {
+      "fact_id": "F8",
+      "statement": "HealthyChildren.org advises that after calling 911 and while waiting for emergency care, parents may give 2 teaspoons (10 mL) of honey about every 10 minutes (up to 6 doses) ONLY if the child is over 12 months of age, can swallow liquids, and has not vomited; never give honey to infants under 12 months, give no other food or drink, and keep the National Battery Ingestion Hotline (800-498-8666) posted at home.",
+      "source_ids": ["S2"]
+    }
+  ],
+  "practical_takeaways": [
+    "Check drawers, cabinets, key fobs, thermometers, scales, and any Amazon.com orders placed between May and September 2026 for silver 3V LiCB CR1225 or CR1632 button/coin batteries.",
+    "Move any recalled or spare button batteries out of sight and reach of infants and toddlers immediately, email LiCBCoinBatteryrecall@outlook.com for a full refund, and dispose of them through local hazardous waste recycling rather than tossing loose batteries in indoor trash.",
+    "If you ever suspect a child swallowed a button battery, call 911 or go to the ER immediately — every minute counts, as esophageal burns can begin within 2 hours."
+  ]
+}
