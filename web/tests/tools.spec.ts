@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page } from '@playwright/test';
 import { test } from './fixtures';
+import { toolBySlug } from '../src/lib/tool-routes';
 
 // Keep the expected URLs explicit so a missing page fails CI.
 const stages = {
@@ -105,6 +106,32 @@ for (const [stage, tools] of Object.entries(stages)) {
         await expect(page.locator('[data-lang-switch] a')).toHaveAttribute('href', other);
         await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://maternalguide.org' + current);
         await expect(page.locator('main h1')).toBeVisible();
+        const reading = page.getByRole('region', {
+          name: language === 'es' ? 'Guías relacionadas' : 'Related guides', exact: true,
+        });
+        await expect(reading).toBeVisible();
+        const links = reading.getByRole('link');
+        const { guideSlugs } = toolBySlug(tool);
+        expect(guideSlugs.length).toBeGreaterThan(0);
+        await expect(links).toHaveCount(guideSlugs.length);
+        for (const [i, slug] of guideSlugs.entries()) {
+          const link = links.nth(i);
+          const href = await link.getAttribute('href');
+          expect(href).toMatch(language === 'es' ? /^\/es\/stage-/ : /^\/stage-/);
+          expect(href?.split('/').at(-2)).toBe(slug);
+          await expect(page.locator(`main a[href="${href}"]`)).toHaveCount(1);
+          const target = await page.request.get(href!, { maxRedirects: 0 });
+          expect(target.status()).toBe(200);
+          const guide = await page.evaluate(({ html, current }) => {
+            const doc = new DOMParser().parseFromString(html, 'text/html');
+            return {
+              lang: doc.documentElement.lang,
+              title: doc.querySelector('h1')?.textContent?.trim(),
+              reciprocal: !!doc.querySelector(`main a[href="${current}"]`),
+            };
+          }, { html: await target.text(), current });
+          expect(guide).toEqual({ lang: language + '-US', title: (await link.innerText()).trim(), reciprocal: true });
+        }
         await checkPage(page);
         await page.locator('#cookie-decline-btn').click();
         await exercise(page, tool, language);

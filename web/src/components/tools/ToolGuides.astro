@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import { type Locale, useTranslations } from '../../lib/i18n';
+import { localizedGuideUrl } from '../../lib/i18n-site';
+import type { ToolRoute } from '../../lib/tool-routes';
+
+interface Props { tool: ToolRoute; locale: Locale }
+const { tool, locale } = Astro.props;
+const tr = useTranslations(locale);
+const guides = locale === 'es' ? await getCollection('guidesEs') : await getCollection('guides');
+const links = tool.guideSlugs.map((slug) => {
+  const guide = guides.find(({ data }) => data.slug === slug && data.audit_status !== 'draft');
+  if (!guide) throw new Error(`Missing published ${locale} guide "${slug}" for ${tool.path}`);
+  return { href: localizedGuideUrl(guide.data.stage, slug, locale), title: guide.data.title };
+});
+---
+<section aria-labelledby="tool-guides-heading" data-pagefind-ignore class="no-print mx-auto mt-8 max-w-3xl">
+  <h2 id="tool-guides-heading" class="font-serif text-xl font-semibold text-stone-900 dark:text-stone-100">{tr('related.guides')}</h2>
+  <ul class="mt-2">
+    {links.map(({ href, title }) => (
+      <li><a class="block py-2 text-brand-800 underline underline-offset-4 dark:text-brand-200" href={href}>{title}</a></li>
+    ))}
+  </ul>
+</section>

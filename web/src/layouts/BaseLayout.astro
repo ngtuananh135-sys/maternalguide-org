@@ -4,6 +4,8 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookieConsent from '../components/CookieConsent.astro';
 import EngagementTracker from '../components/EngagementTracker.astro';
+import ToolGuides from '../components/tools/ToolGuides.astro';
+import { toolRoutes } from '../lib/tool-routes';
 import { getImage } from 'astro:assets';
 import { photo } from '../lib/images';
 import { ANALYTICS, SITE, STAGES } from '../lib/site';
@@ -23,6 +25,7 @@ interface Props {
 }
 const { title, description, jsonLd = [], ogType = 'website' } = Astro.props;
 const locale: Locale = Astro.props.locale ?? localeFromPath(Astro.url.pathname);
+const tool = toolRoutes.find(({ path }) => path === stripLocale(Astro.url.pathname));
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 // Keep complete words. The site name also appears separately in og:site_name.
 const branded = title + ' | ' + SITE.name;
@@ -124,7 +127,7 @@ const alternateHref = alternates?.[otherLocale];
   <body class="min-h-screen bg-sand-50 font-sans text-slate-900 dark:bg-[#181613] dark:text-[#f4efe6]">
     <Header locale={locale} alternateHref={alternateHref} />
     <main id="main" class="mx-auto max-w-6xl px-4 pt-6 sm:px-6 sm:pt-8">
-      <slot />
+      <slot />{tool && <ToolGuides tool={tool} locale={locale} />}
     </main>
     <Footer locale={locale} />
     <CookieConsent locale={locale} />
