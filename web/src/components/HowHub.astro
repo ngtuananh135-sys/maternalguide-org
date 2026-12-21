@@ -74,6 +74,9 @@ const icons = {
     {copy.heading.map(part => <span class="inline-block max-w-full">{part} </span>)}
   </h1>
   <p class="mt-2 text-stone-700 sm:text-lg dark:text-stone-300">{copy.intro}</p>
+  <a class="mt-3 inline-block font-bold text-brand-700 underline dark:text-brand-200" href={localizePath('/hubs/questions/', locale)}>
+    {locale === 'es' ? 'Buscar en todas las preguntas y datos →' : 'Search all care questions and data →'}
+  </a>
 
   <div data-how>
     <form hidden role="search" aria-label={copy.search} class="no-print mt-4">

@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import Disclaimer from './Disclaimer.astro';
+import { localeFromPath, localizePath, useTranslations } from '../lib/i18n';
+import { localizedStages } from '../lib/i18n-site';
+import { SITE } from '../lib/site';
+import '../styles/questions.css';
+
+const locale = localeFromPath(Astro.url.pathname);
+const es = locale === 'es';
+const tr = useTranslations(locale);
+const stages = localizedStages(locale);
+const title = es ? 'Preguntas sobre embarazo y crianza y datos de EE. UU.' : 'Pregnancy and baby care questions and US data';
+const intro = es ? 'Encuentre respuestas sobre fertilidad, embarazo, posparto y los primeros 3 años. Consulte datos de hospitales, clínicas y crecimiento infantil.' : 'Find answers about fertility, pregnancy, postpartum recovery and the first 3 years. Look up hospital, clinic and child growth data.';
+const crumbs = [
+  {name: tr('nav.home'), href: localizePath('/', locale)},
+  {name: tr('nav.hubs'), href: localizePath('/hubs/',locale)},
+  {name: es ? 'Preguntas y datos' : 'Questions & data', href: Astro.url.pathname},
+];
+const jsonLd = [{
+  '@context':'https://schema.org','@type':'BreadcrumbList',
+  itemListElement:crumbs.map(({name,href},i)=>({'@type':'ListItem',position:i+1,name,item:new URL(href,SITE.url).href})),
+}];
+const stageLabels = es ? ['Todas las etapas','Antes del embarazo','Embarazo','Posparto','De 0 a 3 años'] : ['All stages','Before pregnancy','Pregnancy','Postpartum','Ages 0–3'];
+const labels = es ? ['Preguntas de cuidado','Consultar datos'] : ['Care questions','Data lookup'];
+const format = new Intl.NumberFormat(es?'es-US':'en-US');
+---
+<BaseLayout {title} description={intro} {locale} {jsonLd}>
+  <Breadcrumbs items={crumbs} />
+  <div class="ql" id="library" data-locale={locale}>
+    <div class="ql-intro">
+      <p class="ql-overline"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 6C9 4 5 3 2 4v15c3-1 7 0 10 2 3-2 7-3 10-2V4c-3-1-7 0-10 2v15"/></svg>
+        {es ? 'Biblioteca para familias · EE. UU.' : 'Family library · US'}
+      </p>
+      <h1>{es ? 'Preguntas y datos' : 'Questions & data'}</h1>
+      <p>{intro}</p>
+    </div>
+    <noscript>
+      <p>{es ? 'Active JavaScript para buscar. También puede leer las guías de cada etapa.' : 'Enable JavaScript to search, or browse the guides at each stage.'}</p>
+      {stages.map((s,i)=><p><a href={s.path}>{stageLabels[i+1]}</a></p>)}
+    </noscript>
+    <div id="ql-app" hidden data-pagefind-ignore>
+      <section class="ql-panel" aria-label={es ? 'Buscar en la biblioteca' : 'Search the library'}>
+        <div class="ql-tabs" role="group" aria-label={es?'Sección':'Section'}>
+          {labels.map((name,i)=><button type="button" data-mode={i?'lookup':'care'} aria-pressed={i===0}>
+            <span>{name}</span><b>{format.format(i?18679:1321)}</b>
+          </button>)}
+        </div>
+        <div class="ql-body">
+          <div class="ql-stages" role="group" aria-label={es?'Etapa':'Stage'}>
+            {stageLabels.map((s,i)=><button type="button" id={'care-'+i} data-stage={i} aria-pressed={i===0}>{i>0&&<span>{i}</span>}{s}</button>)}
+          </div>
+          <div class="ql-search">
+            <svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <label class="sr-only" for="ql-query">{es?'Buscar por palabra clave':'Search by keyword'}</label>
+            <input type="search" id="ql-query" autocomplete="off" spellcheck="false" maxlength="160" />
+          </div>
+          <div class="ql-examples" id="ql-examples"></div>
+          <div class="ql-filters">
+            <label>{es?'Tema':'Topic'}<select id="ql-topic"></select></label>
+            <label id="ql-location" hidden>{es?'Estado o territorio':'State or territory'}<select id="ql-area"></select></label>
+            <label id="ql-date" hidden>{es?'Año o referencia':'Year or reference'}<select id="ql-period"></select></label>
+            <button type="button" class="ql-link" id="ql-reset">{es?'Quitar filtros':'Clear filters'}</button>
+          </div>
+        </div>
+      </section>
+      <p id="ql-note"></p>
+      <div class="ql-status">
+        <h2 id="ql-count" tabindex="-1" aria-live="polite"></h2>
+        <span id="ql-range"></span>
+      </div>
+      <div id="ql-results"></div>
+      <div class="ql-pages" hidden id="ql-pages">
+        <button type="button" id="ql-back">{es?'← Anterior':'← Previous'}</button>
+        <span id="ql-page"></span>
+        <button type="button" id="ql-next">{es?'Siguiente →':'Next →'}</button>
+      </div>
+    </div>
+    <section class="ql-info">
+      <h2>{es?'Cómo usar la biblioteca':'Using the library'}</h2>
+      <p>{es?'Las preguntas de cuidado incluyen extractos de nuestras guías, resúmenes de MedlinePlus y orientación de los CDC. Cada respuesta enlaza a sus fuentes. Las búsquedas se procesan en su dispositivo.':'Care questions draw on our guides, MedlinePlus health topic summaries and CDC guidance. Each answer links to its sources. Searches run on your device.'}</p>
+      <p>{es?'Los datos corresponden al período indicado y cubren una selección de registros de EE. UU. Una misma pregunta puede tener distintos resultados según el lugar, el año o la medida.':'Data reflect the periods shown and cover a selection of US records. The same question can have different results by location, year or measurement.'}</p>
+      <p><a href={localizePath('/hubs/how/',locale)}>{es?'Ver guías prácticas':'Browse how-to guides'}</a> · <a href={localizePath('/sources/',locale)}>{tr('nav.sources')}</a></p>
+    </section>
+  </div>
+  <Disclaimer compact {locale} />
+</BaseLayout>
+<script>
+  import { startLibrary } from '../lib/questions';
+  startLibrary();
+</script>

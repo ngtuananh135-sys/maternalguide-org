@@ -14,6 +14,7 @@ export const CORE_PATHS: readonly string[] = [
   '/tools/',
   '/hubs/',
   '/hubs/how/',
+  '/hubs/questions/',
   '/hubs/insurance-and-benefits/',
   '/hubs/medication-and-food-safety/',
   '/hubs/vaccines-and-screenings/',
