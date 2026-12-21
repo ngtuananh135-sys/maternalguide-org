@@ -11,10 +11,10 @@
     {
       "id": "S1",
       "organization": "Centers for Disease Control and Prevention (CDC)",
-      "title": "Proper Storage and Preparation of Breast Milk",
+      "title": "Breast Milk Storage and Preparation",
       "url": "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
-      "published_or_updated": "2024-05-15",
-      "accessed_date": "2026-12-18"
+      "published_or_updated": "2026-08-14",
+      "accessed_date": "2026-12-21"
     },
     {
       "id": "S2",
@@ -31,6 +31,22 @@
       "url": "https://www.cdc.gov/breastfeeding/index.html",
       "published_or_updated": "2024-05-15",
       "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Storage and Preparation of Breast Milk (PDF)",
+      "url": "https://www.cdc.gov/breastfeeding/pdf/preparation-of-breast-milk_H.pdf",
+      "published_or_updated": "2024-10",
+      "accessed_date": "2026-12-21"
+    },
+    {
+      "id": "S5",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Almacenamiento y preparación de la leche materna (PDF)",
+      "url": "https://www.cdc.gov/breastfeeding/media/pdfs/preparacion-de-la-leche-materna-508.pdf",
+      "published_or_updated": "2026-03-12",
+      "accessed_date": "2026-12-21"
     }
   ],
   "verified_claims": [
@@ -47,10 +63,13 @@
     {
       "claim_id": "C2",
       "topic": "Rules for thawed and leftover milk",
-      "statement": "Once frozen milk is thawed, use it within 2 hours at room temperature or within 24 hours in the refrigerator—never refreeze thawed breast milk. Once a baby starts drinking from a bottle, discard any leftover milk after 2 hours.",
-      "key_numbers_or_timeframes": "Thawed milk: 24h in fridge (never refreeze); leftover bottle: discard after 2 hours",
+      "statement": "Once frozen milk is thawed, use it within 2 hours at room temperature or within 24 hours in the refrigerator—never refreeze thawed breast milk. If a baby leaves breast milk in a bottle, use it within 2 hours of the end of that feeding. Discard any remainder at that point.",
+      "key_numbers_or_timeframes": "Thawed milk: 24h in fridge (never refreeze); leftover breast milk: 2 hours from the end of the feeding",
+      "notes": "The last row of the storage chart on page 1 of S4 and S5 identifies the end of the feeding as the starting point. S1 confirms disposal after 2 hours. Checked 2026-12-21.",
       "source_ids": [
-        "S1"
+        "S1",
+        "S4",
+        "S5"
       ]
     },
     {
@@ -86,10 +105,12 @@
   ],
   "red_flags": [
     {
-      "warning": "Breast milk smells sour/spoiled, sat out over 4 hours at room temperature, or was left in a bottle more than 2 hours after a feeding started.",
+      "warning": "Breast milk smells sour/spoiled, sat out over 4 hours at room temperature, or remains in the bottle 2 hours after the baby finished feeding.",
       "action": "Discard the milk rather than feeding it to your baby.",
       "source_ids": [
-        "S1"
+        "S1",
+        "S4",
+        "S5"
       ]
     },
     {
