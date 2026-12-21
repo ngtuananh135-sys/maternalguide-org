@@ -65,6 +65,19 @@ export const toolRoutes: readonly ToolRoute[] = [
     es: { title: 'Maleta para el hospital y preferencias para el parto', blurb: 'Prepare su maleta e imprima una lista privada para hablar sobre sus preferencias para el parto.' },
   },
   {
+    path: '/stage-2-pregnancy/tools/prenatal-visit-questions/',
+    guideSlugs: [
+      'blood-clots-dvt-and-pe-in-pregnancy-and-postpartum',
+      'heartburn-constipation-and-hemorrhoids-pregnancy',
+      'multiple-pregnancy-twins-and-triplets',
+      'preterm-labor-and-cervical-insufficiency',
+      'sleep-positions-and-insomnia-in-pregnancy',
+      'utis-yeast-and-bv-infections-in-pregnancy',
+    ],
+    en: { title: 'My Prenatal Visit Questions', blurb: 'Choose up to three questions from our pregnancy guides, put them in order and print a visit sheet in English, Spanish or both.' },
+    es: { title: 'Mis preguntas para la consulta prenatal', blurb: 'Elija hasta tres preguntas de nuestras guías de embarazo, ordénelas e imprima una hoja para su consulta en español, inglés o ambos idiomas.' },
+  },
+  {
     path: '/stage-3-postpartum/tools/newborn-30-day-checklist/',
     guideSlugs: [
       'newborn-paperwork-insurance-30-days',
@@ -73,6 +86,28 @@ export const toolRoutes: readonly ToolRoute[] = [
     ],
     en: { title: 'Newborn 30-Day Insurance & Paperwork Checklist', blurb: 'Calculate health plan deadlines from the birth date and track birth certificate, SSN, FMLA, and WIC tasks.' },
     es: { title: 'Primeros 30 días del recién nacido', blurb: 'Calcule los plazos del seguro según la fecha de nacimiento y lleve un registro del acta de nacimiento, el SSN, la FMLA y el WIC.' },
+  },
+  {
+    path: '/stage-3-postpartum/tools/postpartum-recovery-log/',
+    guideSlugs: [
+      'c-section-and-vaginal-recovery',
+      'perineal-tears-episiotomy-and-healing',
+      'postpartum-hair-loss-night-sweats-and-body-changes',
+      'postpartum-hemorrhage-and-normal-lochia',
+      'postpartum-infections-uterus-uti-wound',
+    ],
+    en: { title: 'Postpartum Recovery Log & Contact Card', blurb: 'Record changes after birth and questions for your care team. Print your recovery log or a separate card with the contacts you choose.' },
+    es: { title: 'Registro de recuperación posparto y tarjeta de contactos', blurb: 'Anote cambios después del parto y preguntas para su equipo de atención. Imprima su registro o una tarjeta aparte con sus contactos.' },
+  },
+  {
+    path: '/stage-3-postpartum/tools/milk-storage-labels/',
+    guideSlugs: [
+      'pumping-and-breast-milk-storage-cdc-rules',
+      'formula-feeding-and-safe-preparation',
+      'returning-to-work-pump-act-and-pumping-plan',
+    ],
+    en: { title: 'Breast Milk & Formula Storage Labels', blurb: 'Make printable labels for bottles of breast milk or formula. Record when you pumped or prepared each bottle, moved it and handed it over.' },
+    es: { title: 'Etiquetas para conservar leche materna y fórmula infantil', blurb: 'Cree etiquetas para cada biberón de leche materna o fórmula. Anote la hora de extracción o preparación, los cambios de lugar y la entrega.' },
   },
   {
     path: '/stage-4-baby-0-to-3/tools/well-child-tracker/',

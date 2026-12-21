@@ -1,0 +1,78 @@
+---
+import { createHash } from 'node:crypto';
+import { getCollection } from 'astro:content';
+import type { Locale } from '../../../lib/i18n';
+
+interface Props { locale: Locale; slugs: readonly string[] }
+const { locale, slugs } = Astro.props;
+const es = locale === 'es';
+const [english, spanish] = await Promise.all([getCollection('guides'), getCollection('guidesEs')]);
+
+// Pin the verified bilingual order. After editorial review, compare each pair
+// before updating its digest. Never silently pair a reordered translation.
+const paired: Record<string, string> = {
+  'blood-clots-dvt-and-pe-in-pregnancy-and-postpartum': '0e6205e5011d2ec104fa124fbc182b9bbfda9fc772597c60490894e3a2334841',
+  'heartburn-constipation-and-hemorrhoids-pregnancy': 'bd3d7dc103352ad485f70023d56eac669f955ba430d0b17bd7e3f66120b30d43',
+  'multiple-pregnancy-twins-and-triplets': '2dbd7cf66bf2fee92a85c7abeb8ecfc3e7d622be2558dc3c255e42cf0ddfd4fa',
+  'preterm-labor-and-cervical-insufficiency': 'e8bf8ce0c44426745b2b06d6b7d54a1103945a9e6af7909b95392e795cf097a5',
+  'sleep-positions-and-insomnia-in-pregnancy': '5a29d7b9281ab00baf4f2fef0fa457406af43fbf032a54c608194af7b8fcc9c9',
+  'utis-yeast-and-bv-infections-in-pregnancy': '4b04a1052b0fadea694cb9e92a964b0bc152cb053ed5f5bd2cf033fff95f8184',
+};
+function read(rows: typeof english | typeof spanish, slug: string) {
+  const guide = rows.find(({ data }) => data.stage === 'stage-2' && data.slug === slug);
+  const blocks = guide?.body?.match(/<ProviderQuestions>[\s\S]*?<\/ProviderQuestions>/g);
+  if (guide?.data.audit_status !== 'verified' || blocks?.length !== 1) {
+    throw new Error('Missing verified questions for ' + slug);
+  }
+  const lines = blocks[0].split(/\r?\n/).slice(1, -1).filter(line => line.trim());
+  const questions = lines.map((line, i) => {
+    if (!line.startsWith((i + 1) + '. ')) throw new Error('Check question numbering in ' + slug);
+    return line.slice(line.indexOf(' ') + 1).trim();
+  });
+  return { title: guide.data.title, questions };
+}
+const topics = slugs.map(slug => {
+  const en = read(english, slug), es = read(spanish, slug);
+  const digest = createHash('sha256').update([...en.questions, ...es.questions].join('\n')).digest('hex');
+  if (!en.questions.length || en.questions.length !== es.questions.length || digest !== paired[slug]) {
+    throw new Error('Review EN/ES question alignment before publishing ' + slug);
+  }
+  return { en, es };
+});
+---
+<div class="pl-grid">
+  <div class="pl-panel no-print" id="visit-topics">
+    <h2>{es ? 'Elija hasta tres preguntas' : 'Choose up to three questions'}</h2>
+    <p>{es ? 'Abra un tema para ver las preguntas de esa guía.' : 'Open a topic to see questions from that guide.'}</p>
+    <button id="visit-jump" type="button">{es ? 'Ver mi hoja' : 'View my sheet'}</button>
+    {topics.map((topic, i) => (
+      <details open={i === 0} data-guide={slugs[i]}>
+        <summary>{topic[locale].title}</summary>
+        {topic[locale].questions.map((q, j) => (
+          <label class="pl-option">
+            <input type="checkbox" autocomplete="off" data-en={topic.en.questions[j]} data-es={topic.es.questions[j]}
+              data-source-en={topic.en.title} data-source-es={topic.es.title} />
+            <span>{q}</span>
+          </label>
+        ))}
+      </details>
+    ))}
+  </div>
+  <div class="pl-panel pl-preview">
+    <h2 class="no-print">{es ? 'Mi hoja para la consulta' : 'My visit sheet'}</h2>
+    <div class="no-print">
+      <label>{es ? 'Idioma de la hoja' : 'Sheet language'}
+        <select id="visit-language" autocomplete="off">
+          <option value="en" selected={!es}>English</option>
+          <option value="es" selected={es}>Español</option>
+          <option value="both">English + Español</option>
+        </select>
+      </label>
+      <p id="visit-count" role="status"></p>
+    </div>
+    <div id="visit-list"></div>
+    <button class="pl-primary no-print" type="button" id="visit-print" disabled>
+      {es ? 'Imprimir hoja o guardar PDF' : 'Print sheet or save PDF'}
+    </button>
+  </div>
+</div>

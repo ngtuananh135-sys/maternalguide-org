@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../Breadcrumbs.astro';
+import Disclaimer from '../../Disclaimer.astro';
+import { LOCALE_TAG, localeFromPath, localizePath, useTranslations } from '../../../lib/i18n';
+import { localizedStages } from '../../../lib/i18n-site';
+import { SITE } from '../../../lib/site';
+import { toolBySlug } from '../../../lib/tool-routes';
+import VisitQuestions from './VisitQuestions.astro';
+import LogEditor from './LogEditor.astro';
+import './planner.css';
+
+const path = Astro.url.pathname;
+const locale = localeFromPath(path);
+const es = locale === 'es';
+const tr = useTranslations(locale);
+const stage = localizedStages(locale).find(s => path.startsWith(s.path))!;
+const slug = path.split('/').at(-2)!;
+const tool = toolBySlug(slug);
+const { title, blurb } = tool[locale];
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication',
+  name: title, description: blurb, inLanguage: LOCALE_TAG[locale],
+  url: new URL(path, SITE.url).href, applicationCategory: 'HealthApplication',
+  operatingSystem: 'Any', isAccessibleForFree: true,
+}];
+---
+<BaseLayout {title} description={blurb} {jsonLd} {locale}>
+  <div class="no-print">
+    <Breadcrumbs items={[
+      { name: tr('nav.home'), href: localizePath('/', locale) },
+      { name: stage.name, href: stage.path }, { name: title, href: path },
+    ]} />
+  </div>
+  <section id="planner" data-pagefind-body data-pagefind-filter="Type:Tool" data-locale={locale}>
+    <div class="no-print">
+      <p class="pl-kicker">{stage.name} · {tr('tools.heading')}</p>
+      <h1>{title}</h1>
+      <p class="pl-intro">{blurb}</p>
+      <Disclaimer compact />
+      {slug === 'postpartum-recovery-log' && (
+        <a id="recovery-help" href={localizePath('/stage-3-postpartum/postpartum-warning-signs/', locale)}>
+          {es ? 'Señales de alerta urgentes después del parto' : 'Urgent postpartum warning signs'} <span aria-hidden="true">→</span>
+        </a>
+      )}
+      <p class="pl-privacy">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 14v4"/>
+        </svg>
+        {es ? 'Solo en esta pestaña. Al salir o recargar se borran sus datos. Imprima o guarde un PDF para conservarlos.' :
+          'Only in this tab. Leaving or reloading clears your entries. Print or save a PDF to keep a copy.'}
+      </p>
+      <noscript>{es ? 'Active JavaScript para usar la herramienta.' : 'Enable JavaScript to use this tool.'}</noscript>
+    </div>
+    <div id="pl-app" hidden data-pagefind-ignore>
+      {slug === 'prenatal-visit-questions'
+        ? <VisitQuestions {locale} slugs={tool.guideSlugs} />
+        : <LogEditor {locale} milk={slug === 'milk-storage-labels'} />}
+      <div class="pl-actions no-print">
+        <button type="button" id="pl-clear">{es ? 'Borrar todo' : 'Clear all'}</button>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+<script>
+  import { initLog } from './log';
+  import { initQuestions } from './questions';
+
+  const es = document.getElementById('planner')!.dataset.locale === 'es';
+  const clear = document.getElementById('visit-topics') ? initQuestions(es) : initLog(es);
+  document.getElementById('pl-clear')!.onclick = () => {
+    if (confirm(es ? '¿Borrar todos los datos de esta hoja?' : 'Clear everything on this sheet?')) clear();
+  };
+  // Discard private entries even if the browser puts this page in its back/forward cache.
+  window.addEventListener('pagehide', clear);
+  document.getElementById('pl-app')!.hidden = false;
+</script>

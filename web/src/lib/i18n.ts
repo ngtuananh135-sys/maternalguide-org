@@ -129,7 +129,7 @@ const en = {
 
   // Tools and related links
   'tools.heading': 'Interactive Tools',
-  'tools.private': 'Private · Saved on your device',
+  'tools.private': 'Private · Your answers stay on your device',
   'tools.open': 'Open tool',
   'tools.all': 'All tools',
   'tools.pageTitle': 'Pregnancy and Baby Tools',
@@ -228,7 +228,7 @@ const es: Record<UIKey, string> = {
 
   // Herramientas y enlaces relacionados
   'tools.heading': 'Herramientas interactivas',
-  'tools.private': 'Privadas · Se guardan en su dispositivo',
+  'tools.private': 'Privadas · Sus respuestas se quedan en su dispositivo',
   'tools.open': 'Abrir herramienta',
   'tools.all': 'Todas las herramientas',
   'tools.pageTitle': 'Herramientas para el embarazo y el bebé',

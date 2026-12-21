@@ -1,0 +1,91 @@
+---
+import type { Locale } from '../../../lib/i18n';
+
+interface Props { locale: Locale; milk: boolean }
+const { locale, milk } = Astro.props;
+const es = locale === 'es';
+const add = milk ? (es ? 'Añadir biberón' : 'Add bottle') : (es ? 'Añadir entrada' : 'Add entry');
+const limit = es ? 'Este registro no calcula la caducidad ni indica si la leche es segura.' :
+  'This log does not calculate expiration dates or determine whether milk is safe.';
+---
+<div class="pl-grid">
+  <div class="pl-panel no-print">
+    <h2 id="entry-title">{milk ? (es ? 'Datos del biberón' : 'Bottle details') : (es ? 'Mi recuperación' : 'My recovery')}</h2>
+    <p>{milk ? limit : (es ? 'Este registro no evalúa sus síntomas.' : 'This log does not assess symptoms.')}</p>
+    <fieldset id="entry-fields" aria-labelledby="entry-title">
+      {milk && (
+        <>
+          <fieldset id="milk-type">
+            <legend>{es ? 'Contenido' : 'Contents'}</legend>
+            <label class="pl-option"><input type="radio" name="milk" value="breast" required autocomplete="off" />
+              <span>{es ? 'Leche materna' : 'Breast milk'}</span>
+            </label>
+            <label class="pl-option"><input type="radio" name="milk" value="formula" required autocomplete="off" />
+              <span>{es ? 'Fórmula infantil' : 'Infant formula'}</span>
+            </label>
+          </fieldset>
+          <label>{es ? 'Identificador del biberón' : 'Bottle label'}
+            <input id="bottle" required maxlength="60" autocomplete="off" spellcheck="false" placeholder={es ? 'Ej. Azul 1' : 'e.g. Blue 1'} />
+          </label>
+        </>
+      )}
+      <label><span id="when-label">{es ? 'Fecha y hora' : 'Date and time'}</span>
+        <input id="entry-time" type="datetime-local" autocomplete="off" required />
+      </label>
+      {milk ? (
+        <>
+          <div id="moves"></div>
+          <button type="button" id="move-add">{es ? '+ Registrar cambio de lugar' : '+ Record storage move'}</button>
+          <label>{es ? 'Entrega (opcional)' : 'Handed over (optional)'}
+            <input id="handoff" type="datetime-local" autocomplete="off" />
+          </label>
+          <label>{es ? 'Quién lo recibe (opcional)' : 'Recipient (optional)'}
+            <input id="recipient" maxlength="80" autocomplete="off" spellcheck="false" />
+          </label>
+        </>
+      ) : (
+        <>
+          <label>{es ? 'Qué noté' : 'What I noticed'}
+            <textarea id="entry-note" autocomplete="off" spellcheck="false" maxlength="800" required rows="4"></textarea>
+          </label>
+          <label>{es ? 'Qué quiero preguntar (opcional)' : 'What I want to ask (optional)'}
+            <textarea id="entry-ask" autocomplete="off" spellcheck="false" maxlength="400" rows="2"></textarea>
+          </label>
+        </>
+      )}
+    </fieldset>
+    <div class="pl-actions">
+      <button type="button" class="pl-primary" id="entry-add">{add}</button>
+      <button type="button" id="entry-reset">{es ? 'Restablecer campos' : 'Reset fields'}</button>
+    </div>
+    <p id="entry-error" role="alert"></p>
+  </div>
+  <div class="pl-panel pl-preview">
+    {!milk && (
+      <div id="contacts">
+        <h2>{es ? 'Tarjeta de contactos' : 'Contact card'}</h2>
+        <div class="no-print">
+          {[es ? 'Mi equipo de atención' : 'Care team', es ? 'Persona de apoyo' : 'Support person'].map((name, i) => (
+            <div class="pl-contact">
+              <label>{name}<input id={'contact-' + i} autocomplete="off" spellcheck="false" maxlength="70" /></label>
+              <label>{es ? 'Teléfono' : 'Phone'}<input type="tel" id={'phone-' + i} autocomplete="off" maxlength="40" /></label>
+            </div>
+          ))}
+          <button type="button" id="print-card">{es ? 'Imprimir solo la tarjeta' : 'Print card only'}</button>
+        </div>
+        <div id="card-copy" class="pl-paper"></div>
+      </div>
+    )}
+    <div id="log-sheet">
+      <h2>{milk ? (es ? 'Lista de entrega' : 'Handoff list') : (es ? 'Registro de recuperación' : 'Recovery log')}</h2>
+      {milk && <p class="pl-paper">{limit}</p>}
+      <p id="entry-count" role="status" class="no-print"></p>
+      <div id="entry-list"></div>
+      <div class="pl-actions no-print">
+        {milk && <button type="button" id="print-labels">{es ? 'Imprimir etiquetas' : 'Print labels'}</button>}
+        <button type="button" id="print-log">{milk ? (es ? 'Imprimir lista' : 'Print list') :
+          (es ? 'Imprimir registro y tarjeta' : 'Print log & card')}</button>
+      </div>
+    </div>
+  </div>
+</div>
