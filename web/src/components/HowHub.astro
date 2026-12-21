@@ -1,0 +1,180 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import Disclaimer from './Disclaimer.astro';
+import { howQuestions, questionTypes } from '../lib/how-guides';
+import { localeFromPath, localizePath, useTranslations } from '../lib/i18n';
+import { localizedGuideUrl, localizedStages } from '../lib/i18n-site';
+import { SITE } from '../lib/site';
+
+const locale = localeFromPath(Astro.url.pathname);
+const tr = useTranslations(locale);
+const stages = localizedStages(locale);
+const copy = {
+  en: {
+    title: 'How-to guides from pregnancy planning to age 3',
+    description: 'Find answers about breast milk storage, fertility, prenatal visits, postpartum recovery and baby care. Browse by stage or question type.',
+    short: 'How guides', heading: ['How long?', 'How often?', 'How much?'],
+    intro: 'Find answers from pregnancy planning to age 3. Each question opens the relevant section of a guide.',
+    storage: 'Breast milk storage', search: 'Search questions', hint: 'Try milk, prenatal visits or tummy time',
+    stage: 'Stage', allStages: 'All stages', type: 'Question type', allTypes: 'All questions',
+    count: '{n} of {total} questions', empty: 'No questions match. Try another word or clear the filters.',
+  },
+  es: {
+    title: 'Guías prácticas desde antes del embarazo hasta los 3 años',
+    description: 'Encuentre respuestas sobre leche materna, fertilidad, consultas prenatales, posparto y cuidado del bebé. Busque por etapa o tipo de pregunta.',
+    short: 'Guías prácticas', heading: ['¿Cuánto tiempo?', '¿Cada cuánto?', '¿Qué cantidad?'],
+    intro: 'Desde antes del embarazo hasta los 3 años. Cada pregunta abre la sección correspondiente de la guía.',
+    storage: 'Conservación de la leche materna', search: 'Buscar preguntas', hint: 'Leche, consultas prenatales o sueño',
+    stage: 'Etapa', allStages: 'Todas las etapas', type: 'Tipo de pregunta', allTypes: 'Todas las preguntas',
+    count: '{n} de {total} preguntas', empty: 'No hay resultados. Pruebe otra palabra o quite los filtros.',
+  },
+}[locale];
+const crumbs = [
+  { name: tr('nav.home'), href: localizePath('/', locale) },
+  { name: tr('nav.hubs'), href: localizePath('/hubs/', locale) },
+  { name: copy.short, href: Astro.url.pathname },
+];
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map(({ name, href }, i) => ({
+    '@type': 'ListItem', position: i + 1, name, item: new URL(href, SITE.url).href,
+  })),
+}];
+
+// Validate deep links against the localized MDX at build time, once per guide.
+const slugs = new Set(howQuestions.map(q => q.slug));
+const entries = await getCollection(locale === 'en' ? 'guides' : 'guidesEs',
+  entry => slugs.has(entry.data.slug) && entry.data.audit_status === 'verified');
+const guides = new Map(await Promise.all(entries.map(async entry => {
+  const { headings } = await render(entry);
+  return [entry.data.slug, { ...entry.data, ids: new Set(headings.map(h => h.slug)) }] as const;
+})));
+const questions = howQuestions.map(q => {
+  const guide = guides.get(q.slug);
+  const [label, section] = q[locale];
+  if (!guide?.ids.has(section)) throw new Error(`Missing verified How target (${locale}): ${q.slug}#${section}`);
+  const href = localizedGuideUrl(guide.stage, q.slug, locale) + '#' + section;
+  return { ...q, label, href, stage: guide.stage, title: guide.title };
+});
+const groups = [
+  { name: copy.storage, items: questions.filter(q => q.featured) },
+  ...stages.map(s => ({ name: s.name, items: questions.filter(q => !q.featured && q.stage === s.id) })),
+];
+const icons = {
+  fridge: 'M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM4 10h16M8 6v1m0 7v3',
+  room: 'M14 13.5a4.5 4.5 0 1 1-5 0V4.5a2.5 2.5 0 0 1 5 0v9ZM11.5 10v7.5M18 5h2m-2 4h1',
+  thawed: 'M12 2C10 6 5 10 5 15a7 7 0 0 0 14 0c0-5-5-9-7-13ZM9 15a3 3 0 0 0 3 3',
+};
+---
+<BaseLayout title={copy.title} description={copy.description} jsonLd={jsonLd} locale={locale}>
+  <Breadcrumbs items={crumbs} />
+  <h1 class="mt-5 flex flex-wrap gap-x-[0.25em] font-serif text-3xl font-semibold tracking-tight text-brand-900 sm:text-5xl dark:text-stone-50">
+    {copy.heading.map(part => <span class="inline-block max-w-full">{part} </span>)}
+  </h1>
+  <p class="mt-2 text-stone-700 sm:text-lg dark:text-stone-300">{copy.intro}</p>
+
+  <div data-how>
+    <form hidden role="search" aria-label={copy.search} class="no-print mt-4">
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr]">
+        <label class="sm:col-span-2 lg:col-span-1">{copy.search}
+          <input type="search" placeholder={copy.hint} autocomplete="off" />
+        </label>
+        <label>{copy.stage}
+          <select data-stage>
+            <option value="">{copy.allStages}</option>
+            {stages.map(s => <option value={s.id}>{s.short} · {s.name}</option>)}
+          </select>
+        </label>
+        <label>{copy.type}
+          <select data-kind>
+            <option value="">{copy.allTypes}</option>
+            {Object.entries(questionTypes).map(([value, name]) => <option value={value}>{name[locale]}</option>)}
+          </select>
+        </label>
+      </div>
+      <div class="flex items-center justify-between gap-3 text-sm">
+        <p role="status" aria-atomic="true" data-count={copy.count} data-empty={copy.empty}></p>
+        <button type="reset" class="min-h-11 min-w-11 cursor-pointer font-semibold text-brand-700 underline underline-offset-4 dark:text-brand-300">{tr('ui.clear')}</button>
+      </div>
+    </form>
+
+    {groups.map(({ name, items }, i) => (
+      <section data-group class:list={[i === 0 ? 'mt-3 rounded-2xl bg-brand-900 p-5 sm:p-6' : 'mt-9']}>
+        <h2 class:list={['font-serif text-2xl font-semibold', i === 0 ? 'text-white' : 'text-stone-900 dark:text-stone-50']}>{name}</h2>
+        <ul class:list={['mt-3 grid', i === 0 ? 'gap-3 lg:grid-cols-3' : 'gap-x-10 md:grid-cols-2']}>
+          {items.map(q => (
+            <li data-stage={q.stage} data-kind={q.kind} data-guide={q.title}>
+              <a href={q.href} class:list={[
+                'flex h-full min-h-12 items-center gap-3 py-3 font-semibold underline-offset-4 transition-colors hover:underline dark:focus-visible:outline-brand-300',
+                q.featured
+                  ? 'rounded-xl border border-white/30 bg-white/10 px-4 text-white hover:bg-white/20 active:bg-white/25 focus-visible:outline-brand-300'
+                  : 'border-t border-stone-300 px-1 text-brand-800 hover:bg-brand-50 active:bg-brand-100 dark:border-stone-700 dark:text-brand-200 dark:hover:bg-stone-800',
+              ]}>
+                {q.featured && (
+                  <svg class="size-7 shrink-0 text-brand-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d={icons[q.featured]} />
+                  </svg>
+                )}
+                <span class="grow">{q.label}</span><span aria-hidden="true">→</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+  <div class="mt-10"><Disclaimer compact locale={locale} /></div>
+</BaseLayout>
+
+<style>
+  @reference '../styles/global.css';
+  label { @apply min-w-0 text-sm font-semibold; }
+  input, select {
+    @apply mt-1 block min-h-12 w-full rounded-lg border border-stone-400 bg-white px-3 py-2 text-base font-normal text-stone-900 dark:bg-stone-900 dark:text-stone-100;
+  }
+  select { @apply cursor-pointer; }
+</style>
+
+<script>
+  for (const root of document.querySelectorAll('[data-how]')) {
+    const form = root.querySelector('form')!;
+    const search = form.querySelector('input')!;
+    const stage = form.querySelector<HTMLSelectElement>('[data-stage]')!;
+    const kind = form.querySelector<HTMLSelectElement>('[data-kind]')!;
+    const status = form.querySelector<HTMLElement>('[role=status]')!;
+    const normalize = (s: string) => s.toLowerCase().normalize('NFD')
+      .replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, ' ').trim()
+      .replace(/\bbreastmilk\b/g, 'breast milk').replace(/\brefrigerator\b/g, 'fridge')
+      .replace(/\bthaw(ed|ing)\b/g, 'thaw').replace(/\bguidelines\b/g, 'rules');
+    const rows = Array.from(root.querySelectorAll('li'), row => ({
+      row, text: normalize(row.textContent + ' ' + row.dataset.guide),
+    }));
+    const groups = root.querySelectorAll<HTMLElement>('[data-group]');
+    function filter() {
+      // Match "can stay", "is good for" and "lasts" to the same storage chart.
+      const query = normalize(search.value);
+      const terms = query.includes('breast milk')
+        ? query.split(' ').filter(word => !/^(can|does|is|stay|lasts?|good|for|at|in|the)$/.test(word))
+        : query.split(' ');
+      let count = 0;
+      for (const { row, text } of rows) {
+        row.hidden = (!!stage.value && stage.value !== row.dataset.stage)
+          || (!!kind.value && kind.value !== row.dataset.kind)
+          || !terms.every(term => text.includes(term));
+        if (!row.hidden) count++;
+      }
+      for (const group of groups) group.hidden = !group.querySelector('li:not([hidden])');
+      status.textContent = count
+        ? status.dataset.count!.replace('{n}', String(count)).replace('{total}', String(rows.length))
+        : status.dataset.empty!;
+    }
+    form.addEventListener('submit', e => e.preventDefault());
+    form.addEventListener('input', filter);
+    form.addEventListener('reset', () => { requestAnimationFrame(filter); search.focus(); });
+    window.addEventListener('pageshow', filter);
+    filter();
+    form.hidden = false;
+  }
+</script>
