@@ -248,10 +248,12 @@ def onpage(pages, content, r):
     if not content.is_dir():
         r["errors"].append(f"Missing content directory {content}")
     for file in sorted(content.rglob("*.mdx")):
+        parts = file.relative_to(content).parts
+        news = parts[:1] == ("updates",) or parts[:2] == ("es", "updates")
         try:
             meta, body, line = split_article(file.read_text(encoding="utf-8-sig"))
             prose = inspect_body(body, line).prose
-            if file.relative_to(content).parts[0] == "es":
+            if parts[0] == "es":
                 average = words_per_sentence(prose)
                 r["words_per_sentence"][file.as_posix()] = average
                 if average is not None and average > 25:
@@ -261,18 +263,21 @@ def onpage(pages, content, r):
                 r["grades"][file.as_posix()] = grade
                 if grade is not None and grade > 10:
                     warn(f"{file} readability grade {grade}")
-            if file.relative_to(content).parts[0] == "updates":
+            if news:
                 for field in ("published_date", "last_verified"):
                     if not isinstance(meta, dict) or not meta.get(field):
                         raise ValueError(f"missing {field}")
                     date.fromisoformat(str(meta[field]))
+                if str(meta["last_verified"]) < str(meta["published_date"]):
+                    raise ValueError("last_verified before published_date")
                 continue
             due = date.fromisoformat(str(meta.get("next_review_due") if isinstance(meta, dict) else None))
             days = (due - date.today()).days
             if days <= 30:
                 warn(f"{file} review {'overdue' if days < 0 else 'due soon'} {due}")
         except (ValueError, yaml.YAMLError) as exc:
-            r["errors"].append(f"{file} check frontmatter / next_review_due ({exc})")
+            fields = "published_date / last_verified" if news else "next_review_due"
+            r["errors"].append(f"{file} check frontmatter / {fields} ({exc})")
 
 
 def tokens(p):
@@ -364,7 +369,7 @@ def cluster(pages, edges, r):
             r["warnings"].append(f"Possible cannibalization {score:.2f} {a} and {b}")
 
 
-def audit(args, selected):
+def audit(args, selected, catalog=None):
     results = {k: dict(errors=[], warnings=[], status="SKIPPED") for k in OWNERS}
     pages, files = {}, set()
     if selected - {"gsc"}:
@@ -377,6 +382,11 @@ def audit(args, selected):
                     pages[path] = Page(path, file.read_text(encoding="utf-8-sig"))
         if "/" not in pages:
             results[next(k for k in OWNERS if k in selected)]["errors"].append("Missing dist/index.html")
+        if catalog is not None:
+            for path, p in pages.items():
+                catalog[SITE + path] = dict(title=p.title, description=p.description,
+                                             links=sorted({SITE + t for h in p.context
+                                                           if (t := local(path, h)) in pages}))
     if "technical" in selected:
         technical(pages, files, args.dist, results["technical"])
     if "schema" in selected:
@@ -400,6 +410,7 @@ def audit(args, selected):
         except (ValueError, OSError, csv.Error) as exc:
             g["errors"].append(str(exc))
     counts = dict(html=len(pages), guides=sum(p.guide for p in pages.values()),
+                  news=sum(p.news for p in pages.values()),
                   mdx=sum(len(results["onpage"].get(k, {})) for k in ("grades", "words_per_sentence")),
                   gsc_rows=results["gsc"].get("rows", 0))
     return dict(timestamp=datetime.now(timezone.utc).isoformat(), counts=counts, modules=results)
@@ -412,11 +423,11 @@ def snapshot(db, report, selected):
         conn.execute("""CREATE TABLE IF NOT EXISTS snapshots
             (timestamp TEXT, counts TEXT, warnings INTEGER, errors INTEGER, gsc_clicks INTEGER)""")
         modules = report["modules"]
-        clicks = modules["gsc"].get("queries_clicks")
-        if clicks is not None:
-            prev = conn.execute("SELECT gsc_clicks FROM snapshots WHERE gsc_clicks IS NOT NULL ORDER BY rowid DESC LIMIT 1").fetchone()
-            if prev and prev[0] > clicks:
-                modules["gsc"]["warnings"].append(f"Exported query clicks fell from {prev[0]} to {clicks}. Verify date ranges.")
+        gsc = modules["gsc"]
+        clicks = (gsc.get("totals") or {}).get("clicks", gsc.get("queries_clicks"))
+        # Rolling snapshots overlap. Compare only the explicit previous period.
+        if gsc.get("previous") and clicks is not None and gsc["previous"]["clicks"] > clicks:
+            gsc["warnings"].append(f"Web clicks fell from {gsc['previous']['clicks']} to {clicks}.")
         for k in selected:
             r = modules[k]
             if "reason" not in r:
@@ -466,6 +477,10 @@ def markdown(report):
         lines.extend([f"## {k.title()}", ""])
         if r.get("reason"):
             lines.append(r["reason"])
+        if r.get("totals"):
+            t = r["totals"]
+            lines.append(f"Web · {r['start']} – {r['end']} · {t['clicks']} clicks · "
+                         f"{t['impressions']} impressions · CTR {t['ctr']:.2%} · position {t['position']:.2f}")
         for item in r.get("opportunities", []):
             lines.append(f"- Consider {item['source']} → {item['target']}")
         for key in ("stages", "hubs", "tools"):
@@ -495,14 +510,17 @@ def main(argv=None):
     parser.add_argument("--content", type=Path, default="content")
     parser.add_argument("--gsc-dir", type=Path, default="inbox/gsc")
     parser.add_argument("--report", default="auto")
-    parser.add_argument("--json", type=Path, default="docs/seo/latest.json")
+    parser.add_argument("--json", type=Path)
     parser.add_argument("--db", type=Path, default="tools/seo/seo_history.db")
     parser.add_argument("--fail-on-error", action="store_true")
     args = parser.parse_args(argv)
     selected = {k.strip() for k in args.modules.split(",")}
     if selected - OWNERS.keys():
         parser.error("Unknown module. Choose from " + ", ".join(OWNERS))
-    target = "docs/seo/SEO-REPORT-YYYY-MM-DD.md" if args.report == "auto" else args.report
+    private = "gsc" in selected and (any(args.gsc_dir.glob("*.json")) or any(args.gsc_dir.glob("*.csv")))
+    folder = ".local/seo" if private else "docs/seo"
+    args.json = args.json or Path(folder) / "latest.json"
+    target = f"{folder}/SEO-REPORT-YYYY-MM-DD.md" if args.report == "auto" else args.report
     output = Path(target.replace("YYYY-MM-DD", date.today().isoformat()))
     try:
         root = Path(__file__).resolve().parents[2]
@@ -520,7 +538,7 @@ def main(argv=None):
         return int(args.fail_on_error and bool(report["errors"]))
     except (OSError, ValueError, sqlite3.Error) as exc:
         print(f"Audit failed: {exc}", file=sys.stderr)
-        return int(args.fail_on_error)
+        return 1
 
 
 if __name__ == "__main__":
