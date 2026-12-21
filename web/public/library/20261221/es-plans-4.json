@@ -1,0 +1,1274 @@
+[
+ {
+  "prefix": "MG4-dc10be",
+  "title": "Rutinas a los 2 meses",
+  "question": "A los 2 meses, ¿cómo podemos incluir {} en la rutina diaria?",
+  "items": [
+   {
+    "code": "01",
+    "label": "la atención sin distracciones",
+    "step": "Deje el teléfono a un lado cuando esté con el bebé para poder responder a sus señales.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "el tiempo boca abajo",
+    "step": "Quédese junto al bebé despierto boca abajo y muéstrele un juguete a la altura de los ojos. Para dormir, acuéstelo siempre boca arriba.",
+    "refs": [
+     "mile2en",
+     "sleep"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "las señales de hambre",
+    "step": "Antes de las tomas, observe si se lleva las manos a la boca o gira la cabeza hacia el pecho o el biberón.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "las señales de saciedad",
+    "step": "Observe si el bebé cierra la boca o aparta la cabeza del pecho o del biberón. Deje de ofrecerle leche si está satisfecho.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "los juegos de escucha",
+    "step": "Agite suavemente un sonajero a un lado del bebé y observe si mira hacia el sonido.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "los momentos de calma",
+    "step": "Cuando el bebé esté inquieto, téngalo en brazos y pruebe cantar en voz baja o mecerlo con suavidad.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "la conversación cotidiana",
+    "step": "Hable con el bebé mientras lo viste o se prepara para darle de comer.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "la imitación de sonidos",
+    "step": "Imite un sonido que haga el bebé, haga una pausa y escuche si responde.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "el juego con un espejo",
+    "step": "Mientras juegan juntos, muestre al bebé su reflejo en un espejo seguro para bebés.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "las imágenes",
+    "step": "Miren juntos imágenes de colores vivos o de caras y comente lo que ven.",
+    "refs": [
+     "mile2en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile2en": [
+    "https://www.cdc.gov/act-early/milestones/2-months.html",
+    "CDC · Rutinas a los 2 meses (en inglés)"
+   ],
+   "sleep": [
+    "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
+    "CDC · Sueño seguro del bebé (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-a6f4e3",
+  "title": "Rutinas a los 4 meses",
+  "question": "A los 4 meses, ¿cómo podemos incluir {} en la rutina diaria?",
+  "items": [
+   {
+    "code": "01",
+    "label": "las canciones",
+    "step": "Cante al bebé para que escuche cómo suenan las palabras.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "la práctica de agarrar objetos",
+    "step": "Ofrézcale un juguete adecuado para su edad y fácil de sostener, como un sonajero ligero.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "las pausas para moverse",
+    "step": "Intercale los ratos en el cochecito o la mecedora con momentos para moverse libremente mientras esté despierto y bajo supervisión.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "el seguimiento visual",
+    "step": "Durante el juego, acueste al bebé despierto boca arriba y mueva lentamente un juguete de color vivo de un lado al otro para que lo siga con la mirada.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "los movimientos suaves",
+    "step": "Hable con el bebé mientras mueve con suavidad sus brazos y piernas hacia arriba y hacia abajo.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "el juego de esconder la cara",
+    "step": "Tápese los ojos con las manos y luego destápeselos con una sonrisa.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "la observación de preferencias",
+    "step": "Observe cómo reacciona el bebé a distintas actividades para saber cuáles disfruta.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "los turnos al balbucear",
+    "step": "Repita un sonido, espere a que el bebé responda y vuelva a tomar su turno.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "los juegos con su nombre",
+    "step": "Diga el nombre del bebé al hacerle una pregunta en tono de juego.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "el juego en el suelo",
+    "step": "Dediquen un rato cada día a explorar juntos sobre un suelo seguro o una manta de juego mientras el bebé esté despierto.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "la lectura tranquila",
+    "step": "Reserve un momento tranquilo para mirar un libro con el bebé.",
+    "refs": [
+     "mile4en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile4en": [
+    "https://www.cdc.gov/act-early/milestones/4-months.html",
+    "CDC · Rutinas a los 4 meses (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-20c825",
+  "title": "Rutinas a los 6 meses",
+  "question": "A los 6 meses, ¿cómo podemos incluir {} en la rutina diaria?",
+  "items": [
+   {
+    "code": "01",
+    "label": "la música",
+    "step": "Ponga música y cante al ritmo de la canción para su bebé.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "las videollamadas familiares",
+    "step": "Limite el uso de pantallas a las videollamadas con seres queridos.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "la atención compartida",
+    "step": "Siga la mirada del bebé, señale el objeto y descríbalo.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "la práctica de girar",
+    "step": "Durante el juego supervisado con el bebé despierto, coloque un juguete apenas fuera de su alcance para animarlo a girar. Acuéstelo siempre boca arriba para dormir.",
+    "refs": [
+     "mile6en",
+     "sleep"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "las pausas en el juego",
+    "step": "Siga jugando si el bebé lo disfruta. Si se inquieta, haga una pausa y consuélelo.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "la planificación de los primeros alimentos",
+    "step": "Consulte con el profesional de salud del bebé sobre cuándo iniciar los sólidos y qué alimentos pueden causar atragantamiento.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "los momentos de consuelo",
+    "step": "Pruebe sostener al bebé en brazos y mecerlo mientras le habla en voz baja.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "la práctica de sentarse con apoyo",
+    "step": "Sostenga bien al bebé sentado y muéstrele un juguete mientras practica el equilibrio.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "los sonidos nuevos",
+    "step": "Pruebe susurrar o dar palmadas suaves y observe si el bebé muestra curiosidad.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "el juego en la manta",
+    "step": "Siéntese cada día en la manta con el bebé despierto para que pueda moverse y explorar.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "los juegos de causa y efecto",
+    "step": "Cuando el bebé deje caer un juguete seguro, devuélvaselo para que pueda repetir el juego.",
+    "refs": [
+     "mile6en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile6en": [
+    "https://www.cdc.gov/act-early/milestones/6-months.html",
+    "CDC · Rutinas a los 6 meses (en inglés)"
+   ],
+   "sleep": [
+    "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
+    "CDC · Sueño seguro del bebé (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-807366",
+  "title": "Rutinas a los 9 meses",
+  "question": "A los 9 meses, ¿cómo podemos incluir {} en la rutina diaria?",
+  "items": [
+   {
+    "code": "01",
+    "label": "el juego con recipientes",
+    "step": "Vacíe un recipiente con bloques grandes seguros para bebés y ayude al bebé a volver a guardarlos.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "los turnos",
+    "step": "Pásense un juguete seguro de uno a otro. Diga a quién le toca en cada turno.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "los cuentos con imágenes",
+    "step": "Miren juntos un libro y comenten las imágenes sin tener que leer cada palabra.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "las peticiones positivas",
+    "step": "Dígale al bebé lo que quiere que haga con una frase sencilla como «Vamos a sentarnos».",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "las despedidas",
+    "step": "Despídase con alegría y brevedad para que el bebé sepa que se va.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "las rutinas predecibles",
+    "step": "Mantenga rutinas conocidas para las comidas y el sueño para que el bebé sepa qué esperar.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "la exploración en compañía",
+    "step": "Quédese cerca mientras el bebé se mueve por una zona segura de la casa.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "los encuentros con gente nueva",
+    "step": "Observe cómo reacciona el bebé ante caras nuevas y siga haciendo lo que le ayuda a sentirse a gusto.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "las palabras descriptivas",
+    "step": "Nombre la forma y el color de algo que el bebé esté mirando.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "la búsqueda de juguetes",
+    "step": "Deje que el bebé vea cómo esconde un juguete al jugar y anímelo a buscarlo.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "la revisión de seguridad en casa",
+    "step": "Antes de jugar, aleje los objetos cortantes y frágiles del alcance del bebé.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "los nombres de las emociones",
+    "step": "Use la voz y la expresión de la cara para describir cómo cree que se siente el bebé.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "la práctica de ponerse de pie",
+    "step": "Quédese cerca y ofrezca un apoyo estable y seguro que el bebé pueda usar para ponerse de pie.",
+    "refs": [
+     "mile9en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile9en": [
+    "https://www.cdc.gov/act-early/milestones/9-months.html",
+    "CDC · Rutinas a los 9 meses (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-0f6053",
+  "title": "Rutinas a los 12 meses",
+  "question": "A los 12 meses, ¿cómo podemos incluir {} en la rutina diaria?",
+  "items": [
+   {
+    "code": "01",
+    "label": "la redirección de la atención",
+    "step": "Si el bebé intenta tocar algo que no debe tocar pero que no es peligroso, desvíe enseguida su atención con un juguete seguro.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "un espacio de juego seguro",
+    "step": "Revise la zona de juego y quite los objetos cortantes o frágiles del alcance del bebé.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "las respuestas cuando el bebé señala",
+    "step": "Cuando el bebé señale algo que quiere, exprese en palabras lo que pide.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "los descubrimientos en familia",
+    "step": "Señale un autobús o un animal durante el paseo para llamar la atención del bebé.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "el contacto con familiares lejanos",
+    "step": "Limite las pantallas a las videollamadas con seres queridos.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "una persona nueva que cuide al bebé",
+    "step": "Dé tiempo al bebé para conocer a la persona y lleve un juguete favorito para ese encuentro.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "la creación de música",
+    "step": "Deje que el bebé pruebe un tambor apropiado para su edad y explore sus sonidos.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "los libros interactivos",
+    "step": "Comente las imágenes mientras el bebé explora un libro con elementos que pueda tocar.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "la destreza manual",
+    "step": "Jueguen con bloques grandes seguros para bebés que pueda agarrar y mover.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "los momentos de calma",
+    "step": "Mantenga un tono de voz tranquilo y ayude al bebé a sentirse seguro cuando se inquiete.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "los juegos de empujar",
+    "step": "Quédese junto al bebé mientras practica con un juguete seguro para empujar.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "los primeros pasos",
+    "step": "Deje que el bebé se sujete de sus manos para practicar los pasos. Evite los andadores para bebés.",
+    "refs": [
+     "mile12en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile12en": [
+    "https://www.cdc.gov/act-early/milestones/1-year.html",
+    "CDC · Rutinas a los 12 meses (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-9a9562",
+  "title": "Rutinas a los 15 meses",
+  "question": "A los 15 meses, ¿cómo podemos incluir {} en la rutina diaria?",
+  "items": [
+   {
+    "code": "01",
+    "label": "la relajación antes de dormir",
+    "step": "Mantenga una rutina tranquila y conocida a la hora de dormir.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "el reconocimiento de objetos",
+    "step": "Muestre a su hijo un sombrero y póngaselo para enseñarle para qué sirve.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "las canciones con gestos",
+    "step": "Cante haciendo gestos con las manos y observe cuáles intenta imitar su hijo.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "las palabras sobre emociones",
+    "step": "Nombre lo que cree que siente su hijo, como frustración o alegría.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "el refuerzo positivo",
+    "step": "Muestre a su hijo la conducta que desea y elogie su esfuerzo.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "las torres de bloques",
+    "step": "Apile bloques grandes y deje que su hijo derribe la torre.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "la práctica con la cuchara",
+    "step": "Deje que su hijo pruebe la cuchara en las comidas, sentado y bajo supervisión.",
+    "refs": [
+     "mile15en",
+     "choke"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "las fotos familiares",
+    "step": "Haga un álbum pequeño y nombre a familiares y mascotas al mirarlo juntos.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "el baile",
+    "step": "Ponga una canción favorita de la familia y baile con su hijo.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "los cuentos nuevos",
+    "step": "Lean primero un libro conocido y después prueben uno nuevo.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "el escondite",
+    "step": "Deje que su hijo vea cómo se esconde detrás de una silla e invítelo a buscarlo.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "el orden de los juguetes",
+    "step": "Inventen una canción corta para cantar mientras le enseña a guardar los juguetes.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "los gestos sencillos",
+    "step": "Muestre cómo señalar o saludar con la mano para que su hijo pruebe comunicarse con gestos.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "las conversaciones imaginarias",
+    "step": "Haga que un peluche «hable» con su hijo y espere su respuesta.",
+    "refs": [
+     "mile15en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile15en": [
+    "https://www.cdc.gov/act-early/milestones/15-months.html",
+    "CDC · Rutinas a los 15 meses (en inglés)"
+   ],
+   "choke": [
+    "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+    "CDC · Prevención del atragantamiento (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-154ef3",
+  "title": "Rutinas a los 18 meses",
+  "question": "A los 18 meses, ¿cómo podemos incluir {} en la rutina diaria?",
+  "items": [
+   {
+    "code": "01",
+    "label": "las preguntas sencillas",
+    "step": "Pida a su hijo que encuentre algo conocido en la habitación.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "la práctica de beber en vaso",
+    "step": "En una comida supervisada, deje que su hijo practique beber de un vaso sin tapa mientras está sentado.",
+    "refs": [
+     "mile18en",
+     "choke"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "las decisiones sencillas",
+    "step": "Ofrezca dos camisetas y deje que su hijo elija cuál ponerse.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "las comidas en familia",
+    "step": "Siéntese a la mesa con su hijo como parte de una rutina regular de comidas.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "la preparación para dejar el pañal",
+    "step": "Antes de enseñarle a usar el baño, pregunte a su profesional de salud o docente por las señales de que está preparado.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "la conversación cara a cara",
+    "step": "Póngase a la altura de los ojos de su hijo cuando pueda y mírelo de frente al hablar.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "los nombres de las partes del cuerpo",
+    "step": "Señale su nariz, diga cómo se llama y ayude a su hijo a encontrar la suya.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "el vocabulario nuevo",
+    "step": "Añada una palabra a lo que diga su hijo. Por ejemplo, si dice «perro», responda «perro grande».",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "los juegos de pelota",
+    "step": "Siéntense juntos y hagan rodar una pelota grande de uno a otro.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "la conversación sobre libros",
+    "step": "Describa con palabras sencillas las imágenes que miren juntos en un libro.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "los juegos en equipo",
+    "step": "Haga burbujas para que su hijo las reviente bajo su supervisión.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "un rincón tranquilo",
+    "step": "Prepare un lugar tranquilo para cuando su hijo esté molesto y permanezca cerca.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "los juguetes de arrastre",
+    "step": "Ofrézcale un juguete adecuado para su edad que pueda arrastrar con seguridad bajo su supervisión.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "el juego de cuidar",
+    "step": "Dé a su hijo un muñeco para que juegue a cuidarlo.",
+    "refs": [
+     "mile18en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile18en": [
+    "https://www.cdc.gov/act-early/milestones/18-months.html",
+    "CDC · Rutinas a los 18 meses (en inglés)"
+   ],
+   "choke": [
+    "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+    "CDC · Prevención del atragantamiento (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-2f1fc7",
+  "title": "Rutinas a los 24 meses",
+  "question": "A los 24 meses, ¿cómo podemos incluir {} en la rutina diaria?",
+  "items": [
+   {
+    "code": "01",
+    "label": "los juegos con pelota",
+    "step": "Ofrézcale una pelota grande y blanda para hacerla rodar, patearla o lanzarla juntos.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "la resolución de problemas",
+    "step": "Prueben un juguete apropiado para su edad para que explore cómo funciona.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "los disfraces",
+    "step": "Deje que su hijo se pruebe un sombrero de adulto mientras juegan.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "la elección de cuánto comer",
+    "step": "Permita que su hijo decida cuánto comer de lo que le ofrece en cada comida.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "las rutinas para dormir",
+    "step": "Mantenga una rutina tranquila a la hora de dormir para que su hijo sepa qué viene después.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "la ayuda en casa",
+    "step": "Invite a su hijo a colaborar con una tarea sencilla y agradézcale la ayuda.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "los juegos con señales al aire libre",
+    "step": "Jueguen al aire libre y esperen la señal de «preparados, listos, ya» para moverse juntos.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "las manualidades",
+    "step": "Siéntense juntos para hacer un dibujo sencillo con crayones seguros para niños.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "los rompecabezas",
+    "step": "Armen un rompecabezas sencillo de figuras y nombren cada pieza.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "la curiosidad",
+    "step": "Exploren juntos un sitio nuevo y dé tiempo a su hijo para mirar a su alrededor con usted.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "los nombres de partes del cuerpo",
+    "step": "Cante una canción sobre el cuerpo y señale cada parte al nombrarla.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "la construcción en equipo",
+    "step": "Túrnense para añadir bloques grandes a una torre y luego derríbenla juntos.",
+    "refs": [
+     "mile24en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile24en": [
+    "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "CDC · Rutinas a los 24 meses (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-17396d",
+  "title": "Rutinas a los 30 meses",
+  "question": "A los 30 meses, ¿cómo podemos incluir {} en la rutina diaria?",
+  "items": [
+   {
+    "code": "01",
+    "label": "las preguntas sobre cuentos",
+    "step": "Haga una pausa durante el cuento y formule una pregunta sencilla sobre lo que ocurre.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "el uso compartido de juguetes",
+    "step": "Muestre a su hijo cómo turnarse con un juguete al jugar con otro niño.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "el dibujo",
+    "step": "Ofrezca crayones y papel para que su hijo haga sus propios trazos.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "el juego con otros niños",
+    "step": "Busque oportunidades para jugar con otros niños en el parque o la biblioteca.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "las comidas en familia",
+    "step": "Coman en familia cuando puedan y ofrezca a su hijo la misma comida en una presentación segura.",
+    "refs": [
+     "mile30en",
+     "choke"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "las palabras descriptivas",
+    "step": "Describa objetos cotidianos con palabras opuestas como grande y pequeño.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "el juego al aire libre",
+    "step": "Vayan juntos al parque y supervise a su hijo en juegos adecuados para su edad.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "la imaginación",
+    "step": "Usen una caja grande y segura de cartón para imaginar que viajan en autobús o tren.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "los nombres de colores",
+    "step": "Señale una imagen de un libro e invite a su hijo a nombrar un color.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "la práctica de patear",
+    "step": "Pateen una pelota con suavidad de uno a otro.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "los juegos de seguir al líder",
+    "step": "Invite a su hijo a seguirlo mientras camina en línea recta y luego gira.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "las visitas a la biblioteca",
+    "step": "Visiten la biblioteca y elijan algo para leer juntos.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "el juego de cocinar",
+    "step": "Ofrezca utensilios de cocina de juguete seguros para que su hijo simule preparar una comida.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "el manejo de libros",
+    "step": "Muestre cómo pasar una página y deje que su hijo lo intente.",
+    "refs": [
+     "mile30en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile30en": [
+    "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "CDC · Rutinas a los 30 meses (en inglés)"
+   ],
+   "choke": [
+    "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+    "CDC · Prevención del atragantamiento (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-0544dd",
+  "title": "Rutinas a los 36 meses",
+  "question": "A los 36 meses, ¿cómo podemos incluir {} en la rutina diaria?",
+  "items": [
+   {
+    "code": "01",
+    "label": "el conteo",
+    "step": "Cuenten juntos cosas conocidas, como los dedos o los escalones.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "las frases más largas",
+    "step": "Use frases más largas al hablar con su hijo para mostrarle cómo se combinan las palabras.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "la ayuda en la cocina",
+    "step": "Asigne a su hijo una tarea sencilla bajo supervisión, como lavar fruta.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "las instrucciones de dos pasos",
+    "step": "Dé dos indicaciones sencillas juntas, como recoger un libro y ponerlo en un estante.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "las rimas",
+    "step": "Enseñe una rima corta y repítanla juntos.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "los materiales para colorear",
+    "step": "Guarde papel, crayones y libros para colorear en una caja y coloreen juntos.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "las amistades",
+    "step": "Fomente el juego con otros niños para que su hijo practique cómo relacionarse con ellos.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "la destreza de los dedos",
+    "step": "Bajo su supervisión, invite a su hijo a apretar y pellizcar plastilina segura para niños.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "la elección de meriendas",
+    "step": "Dé a elegir entre dos meriendas saludables y adecuadas para su edad.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "los opuestos",
+    "step": "Agáchese y luego póngase de pie para mostrar la diferencia entre pequeño y grande.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "los juegos de buscar parejas",
+    "step": "Invite a su hijo a buscar objetos que coincidan en casa o en un libro.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "los paseos al aire libre",
+    "step": "Recorran juntos un parque o un sendero.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "las presentaciones",
+    "step": "Practique con su hijo para que le diga su nombre y edad.",
+    "refs": [
+     "mile36en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile36en": [
+    "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "CDC · Rutinas a los 36 meses (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-f14617",
+  "title": "Comidas más seguras para niños pequeños",
+  "question": "¿Cómo reduzco el riesgo de atragantamiento de mi hijo pequeño al planificar las comidas teniendo en cuenta {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "el asiento",
+    "step": "Siente al niño erguido en una silla alta u otro lugar seguro. No permita que coma mientras camina o gatea.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "los viajes",
+    "step": "Evite alimentar al niño en el auto o el cochecito.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "las comidas con prisas",
+    "step": "Mantenga la calma, quite las distracciones y deje tiempo para comer sin prisas.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "la supervisión",
+    "step": "Observe al niño durante toda la comida y preste atención a lo que se lleva a la boca.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "la textura",
+    "step": "Adapte el tamaño, la forma y la textura a las habilidades del niño. Evite alimentos duros o pegajosos difíciles de masticar y tragar.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "los ingredientes de ensaladas",
+    "step": "Omita los granos enteros de maíz, incluso cocidos, y los tomates cherry sin cortar.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "las frutas y verduras crudas",
+    "step": "Evite los trozos duros de manzana o zanahoria crudas.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "las frutas redondas",
+    "step": "No ofrezca uvas enteras, cerezas enteras ni bolitas de melón.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "las mezclas de frutos secos",
+    "step": "Evite las pasas sin cocinar y los frutos secos o semillas enteros o picados.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "la mantequilla de maní",
+    "step": "No dé mantequilla de maní a cucharadas ni en grumos espesos.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "la carne",
+    "step": "Revise que no haya huesos y evite los trozos duros o grandes de carne.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "el queso",
+    "step": "Evite los trozos grandes de queso, sobre todo de queso en tiras.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "los bocadillos crujientes",
+    "step": "Evite las palomitas de maíz, las papas fritas de bolsa y los pretzels para niños pequeños.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "los dulces de fiesta",
+    "step": "No sirva caramelos duros, gomitas ni malvaviscos al niño pequeño.",
+    "refs": [
+     "choke"
+    ]
+   }
+  ],
+  "sources": {
+   "choke": [
+    "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+    "CDC · Prevención del atragantamiento (en inglés)"
+   ]
+  }
+ }
+]

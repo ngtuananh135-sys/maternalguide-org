@@ -1,0 +1,265 @@
+[
+ {
+  "prefix": "MG1-f0e68a",
+  "title": "Consulta antes del embarazo",
+  "question": "Antes del embarazo, ¿qué debo preguntar sobre {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "los anticonceptivos",
+    "step": "Explique cuándo desea concebir y consulte cómo evitar un embarazo hasta entonces.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "el ácido fólico",
+    "step": "Pregunte a su profesional de salud cuánto ácido fólico necesita a diario.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "la falta de registros de vacunación",
+    "step": "Lleve los registros disponibles y pregunte qué vacunas necesita antes del embarazo.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "la detección del cáncer de cuello uterino",
+    "step": "Averigüe si ya le corresponde una prueba de Papanicolaou.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "la salud sexual",
+    "step": "Pregunte qué pruebas de infecciones de transmisión sexual, incluido el VIH, podrían necesitar usted y su pareja.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "una enfermedad crónica",
+    "step": "Revise qué tan controlada está su enfermedad y cómo podrían afectarse mutuamente la enfermedad y el embarazo.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "los medicamentos actuales",
+    "step": "Anote los medicamentos con o sin receta, las hierbas y los suplementos. Consulte con su profesional de salud antes de iniciar o suspender un medicamento.",
+    "refs": [
+     "before",
+     "infection"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "el cuidado dental",
+    "step": "Pregunte cómo cuidar los dientes y las encías antes de intentar concebir.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "la alimentación",
+    "step": "Describa sus comidas habituales y pregunte qué cambios conviene hacer primero.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "la actividad física",
+    "step": "Pregunte qué tipo de actividad física se adapta a su salud.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "el tabaco",
+    "step": "Propóngase dejar de fumar antes de intentar concebir. Pida ayuda para elegir el apoyo que necesita.",
+    "refs": [
+     "before",
+     "infection"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "el alcohol",
+    "step": "Planee evitar el alcohol y pida ayuda médica si le cuesta dejar de beber.",
+    "refs": [
+     "before",
+     "infection"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "los productos químicos del trabajo",
+    "step": "Indique con qué sustancias trabaja y pregunte cómo evitar el contacto.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "las enfermedades hereditarias",
+    "step": "Lleve los antecedentes de salud de ambas familias y pregunte si sería útil recibir asesoramiento genético.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0f",
+    "label": "un parto prematuro anterior",
+    "step": "Informe a su profesional de salud sobre su parto prematuro anterior y hablen de cómo planificar el próximo embarazo.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "10",
+    "label": "la falta de ayuda en casa",
+    "step": "Explique qué apoyo le falta en casa y hablen de cómo podría afectar su salud.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "11",
+    "label": "el estrés constante",
+    "step": "Describa qué le causa estrés y pregunte cómo reducirlo antes de intentar concebir.",
+    "refs": [
+     "before"
+    ]
+   }
+  ],
+  "sources": {
+   "before": [
+    "https://womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+    "OWH · Salud antes del embarazo (en inglés)"
+   ],
+   "infection": [
+    "https://www.cdc.gov/birth-defects/prevention/index.html",
+    "CDC · Prevención de defectos de nacimiento (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG1-7f3fa4",
+  "title": "Prepararse en pareja",
+  "question": "¿Cómo podemos prepararnos en pareja para el embarazo si debemos tener en cuenta {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "distintos plazos",
+    "step": "Hablen de cuándo le gustaría empezar a cada uno y decidan juntos cuándo intentar concebir.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "las pruebas de infecciones de transmisión sexual",
+    "step": "Consulten sobre las pruebas y el tratamiento de infecciones de transmisión sexual para ambos.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "el humo de segunda mano",
+    "step": "Si su pareja fuma, apóyela para que deje de fumar. Mientras tanto, pídale que no fume cerca de usted.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "el consumo de alcohol en casa",
+    "step": "Preparen juntos opciones sin alcohol. Evite el alcohol si intenta quedar embarazada. Pida ayuda a un profesional de salud si le cuesta dejarlo.",
+    "refs": [
+     "before",
+     "infection"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "las comidas en días ajetreados",
+    "step": "Elijan una comida saludable que puedan preparar juntos en días ajetreados.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "el estrés de ambos",
+    "step": "Cada uno puede identificar una causa de estrés y una manera de aliviarlo en pareja.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "los medicamentos de mi pareja",
+    "step": "Su pareja puede llevar una lista de sus medicamentos a su propio profesional de salud para revisarla antes de hacer cambios.",
+    "refs": [
+     "before",
+     "infection"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "las decisiones sobre pruebas genéticas",
+    "step": "Hablen con un especialista en genética sobre qué información aportaría una prueba antes de decidir si se la hacen.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "los pesticidas en la ropa de trabajo",
+    "step": "La persona expuesta debe quitarse la ropa de trabajo antes de acercarse a quien planea el embarazo, y manipular y lavar esa ropa por separado.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "la arena del gato",
+    "step": "Acuerden que otra persona se encargue de los desechos del gato para que quien planea el embarazo evite el contacto.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "las consultas breves",
+    "step": "Anoten las preguntas de ambos. Pidan otra cita para tratar lo que quede pendiente.",
+    "refs": [
+     "before"
+    ]
+   }
+  ],
+  "sources": {
+   "before": [
+    "https://womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+    "OWH · Salud antes del embarazo (en inglés)"
+   ],
+   "infection": [
+    "https://www.cdc.gov/birth-defects/prevention/index.html",
+    "CDC · Prevención de defectos de nacimiento (en inglés)"
+   ]
+  }
+ }
+]

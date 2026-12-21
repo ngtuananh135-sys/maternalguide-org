@@ -1,0 +1,265 @@
+[
+ {
+  "prefix": "MG1-f0e68a",
+  "title": "Preconception visit",
+  "question": "What should I ask before pregnancy about {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "birth control",
+    "step": "Discuss when you hope to conceive and how to manage contraception until then.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "folic acid",
+    "step": "Ask your clinician how much folic acid you need each day.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "missing vaccine records",
+    "step": "Bring the records you have. Ask which vaccines you need before pregnancy.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "cervical screening",
+    "step": "Find out whether you are due for a Pap test.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "sexual health",
+    "step": "Ask which tests for sexually transmitted infections, including HIV, you and your partner may need.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "a chronic condition",
+    "step": "Review how well your condition is controlled and how your condition and pregnancy could affect each other.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "current medicines",
+    "step": "List prescriptions, nonprescription products, herbs and supplements. Check with your clinician before starting or stopping any medicine.",
+    "refs": [
+     "before",
+     "infection"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "dental care",
+    "step": "Ask how to care for your teeth and gums before you try to conceive.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "nutrition",
+    "step": "Describe your usual meals and ask which food choices to change first.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "getting active",
+    "step": "Ask what type of physical activity would suit your health needs.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "smoking",
+    "step": "Make quitting a goal before trying to conceive. Ask for help choosing support to quit.",
+    "refs": [
+     "before",
+     "infection"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "alcohol",
+    "step": "Plan to avoid alcohol and ask for medical help if stopping is difficult.",
+    "refs": [
+     "before",
+     "infection"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "workplace chemicals",
+    "step": "Identify chemicals you handle at work and ask how to avoid contact.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "inherited conditions",
+    "step": "Bring both families’ health histories. Ask whether genetic counseling could help.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0f",
+    "label": "a previous preterm birth",
+    "step": "Tell your clinician about your previous preterm birth and discuss planning for the next pregnancy.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "10",
+    "label": "limited help at home",
+    "step": "Name the support you lack at home and discuss how this could affect your health.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "11",
+    "label": "ongoing stress",
+    "step": "Describe what triggers stress and ask about ways to reduce it before trying to conceive.",
+    "refs": [
+     "before"
+    ]
+   }
+  ],
+  "sources": {
+   "before": [
+    "https://womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+    "OWH · Preconception health"
+   ],
+   "infection": [
+    "https://www.cdc.gov/birth-defects/prevention/index.html",
+    "CDC · Preventing Birth Defects"
+   ]
+  }
+ },
+ {
+  "prefix": "MG1-7f3fa4",
+  "title": "Preparing together",
+  "question": "How can my partner and I prepare for pregnancy while managing {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "different timelines",
+    "step": "Discuss each person’s preferred timing and decide together when to start trying.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "STI testing",
+    "step": "Ask about testing and treatment for sexually transmitted infections for both partners.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "secondhand smoke",
+    "step": "Support a partner who smokes in quitting. In the meantime, ask them not to smoke around you.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "alcohol at home",
+    "step": "Plan alcohol-free options together. Avoid alcohol when trying to become pregnant. Ask a clinician for help if stopping is difficult.",
+    "refs": [
+     "before",
+     "infection"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "busy mealtimes",
+    "step": "Agree on a healthy meal you can prepare together on busy days.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "shared stress",
+    "step": "Each of you can name one source of stress and one way to ease it together.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "my partner’s medicines",
+    "step": "Your partner can take a medication list to their clinician for review before any changes.",
+    "refs": [
+     "before",
+     "infection"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "decisions about genetic testing",
+    "step": "Talk together with a genetics professional about what a test could tell you before deciding whether to have it.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "pesticides on work clothes",
+    "step": "The person exposed should change out of work clothes before coming near the person planning pregnancy, and handle and wash those clothes separately.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "cat litter",
+    "step": "Arrange for someone else to handle cat waste so the person planning to get pregnant can avoid contact.",
+    "refs": [
+     "before"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "short appointments",
+    "step": "Write down both partners’ questions. Arrange a follow-up for issues you cannot cover in one visit.",
+    "refs": [
+     "before"
+    ]
+   }
+  ],
+  "sources": {
+   "before": [
+    "https://womenshealth.gov/pregnancy/you-get-pregnant/preconception-health",
+    "OWH · Preconception health"
+   ],
+   "infection": [
+    "https://www.cdc.gov/birth-defects/prevention/index.html",
+    "CDC · Preventing Birth Defects"
+   ]
+  }
+ }
+]

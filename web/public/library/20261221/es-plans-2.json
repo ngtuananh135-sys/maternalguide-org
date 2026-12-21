@@ -1,0 +1,394 @@
+[
+ {
+  "prefix": "MG2-d4392c",
+  "title": "Alimentación segura en el embarazo",
+  "question": "¿Cómo puedo elegir opciones más seguras durante el embarazo al comprar o preparar {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "pollo",
+    "step": "Use un termómetro de alimentos. Cocine toda carne de ave, incluso la molida, hasta que alcance 165°F en su interior.",
+    "refs": [
+     "food",
+     "cook"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "bistec de res",
+    "step": "En un corte entero de res, compruebe con un termómetro que el interior llegue a 145°F. Deje reposar 3 minutos antes de cortar o comer.",
+    "refs": [
+     "food",
+     "cook"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "carne molida de res",
+    "step": "Compruebe con un termómetro que el interior de la carne molida de res llegue a 160°F.",
+    "refs": [
+     "food",
+     "cook"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "fiambres",
+    "step": "Caliente los fiambres a 165°F o hasta que suelten vapor antes de comerlos.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "paté",
+    "step": "Evite el paté refrigerado. Elija un envase hermético que no requiera refrigeración antes de abrirlo.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "brotes de semillas",
+    "step": "Cocine los brotes hasta que suelten vapor. Evite los crudos o poco cocidos.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "verduras de hoja",
+    "step": "Lave las verduras de hoja frescas bajo agua corriente. Lo más seguro es cocinarlas después de lavarlas.",
+    "refs": [
+     "food",
+     "cook"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "melón cortado",
+    "step": "Elija melón recién cortado. Deséchelo si pasó más de 2 horas sin refrigerar o más de 1 hora a más de 90°F.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "jugo de manzana",
+    "step": "Elija jugo de manzana pasteurizado. Revise la etiqueta antes de comprarlo.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "queso fresco",
+    "step": "Evite el queso fresco, aunque esté hecho con leche pasteurizada. Elija un queso duro hecho con leche pasteurizada, como el cheddar.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "queso cortado en la charcutería",
+    "step": "Caliente el queso cortado en la charcutería a 165°F o hasta que suelte vapor.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "huevos",
+    "step": "Cocine los huevos hasta que tanto la yema como la clara estén firmes.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "los ingredientes para aderezo César",
+    "step": "Si la receta del aderezo lleva huevo crudo, use huevos pasteurizados.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "salmón",
+    "step": "Elija salmón cocido en vez de pescado crudo. Verifique con un termómetro que alcance 145°F en el interior.",
+    "refs": [
+     "food",
+     "cook"
+    ]
+   },
+   {
+    "code": "0f",
+    "label": "camarones",
+    "step": "Cocine los camarones hasta que la carne esté nacarada o blanca y opaca.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "10",
+    "label": "pescado ahumado",
+    "step": "Elija pescado ahumado en un envase hermético que no necesite frío antes de abrirse. Evite el pescado ahumado que se vende refrigerado.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "11",
+    "label": "masa para galletas",
+    "step": "Hornee la masa para galletas según las instrucciones. No la pruebe cruda.",
+    "refs": [
+     "food"
+    ]
+   }
+  ],
+  "sources": {
+   "food": [
+    "https://www.cdc.gov/food-safety/foods/pregnant-women.html",
+    "CDC · Alimentos seguros en el embarazo (en inglés)"
+   ],
+   "cook": [
+    "https://www.cdc.gov/food-safety/prevention/index.html",
+    "CDC · Prevención de intoxicaciones alimentarias (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG2-502396",
+  "title": "Consultas prenatales",
+  "question": "¿Cómo preparo mis consultas prenatales si tengo dudas sobre {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "mi fecha probable de parto",
+    "step": "Pregunte cómo calculó su equipo la fecha probable de parto en la primera consulta.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "el primer examen",
+    "step": "Pregunte qué exámenes físicos se harán y si está previsto un examen pélvico.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "la presión arterial",
+    "step": "Pregunte cómo se compara su presión arterial actual con las mediciones anteriores.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "los latidos del bebé",
+    "step": "Pregunte cuándo y cómo revisarán la frecuencia cardíaca del bebé.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "el control del crecimiento",
+    "step": "Pregunte qué indican las medidas de su abdomen sobre el crecimiento del bebé.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "el grupo sanguíneo",
+    "step": "Pida que le expliquen su grupo sanguíneo, su factor Rh y qué implican para su atención.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "la anemia",
+    "step": "Averigüe cuándo le harán la prueba de anemia y cómo obtener el resultado.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "las pruebas de infecciones",
+    "step": "Pregunte qué pruebas de infecciones, incluida la del VIH, están previstas en su caso.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "la inmunidad",
+    "step": "Averigüe si sus resultados indican protección contra la rubéola y la varicela.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "los antecedentes familiares",
+    "step": "Informe sobre las enfermedades de su familia y pregunte si influyen en las pruebas que le ofrecen.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "un resultado de detección anormal",
+    "step": "Una prueba de detección por sí sola no confirma un diagnóstico. Pregunte si alguna prueba diagnóstica podría aclarar el resultado.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "la diabetes gestacional",
+    "step": "Pregunte por la prueba de detección de diabetes gestacional y cuándo podría necesitarse una prueba de tolerancia a la glucosa.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "la ecografía",
+    "step": "Pregunte qué órganos u otras características del bebé se examinarán en la ecografía.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "las muestras de orina",
+    "step": "Pregunte si buscarán señales de infección urinaria en la muestra y si harán falta más análisis.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0f",
+    "label": "la atención de alto riesgo",
+    "step": "Si su embarazo es de alto riesgo, consulte con qué frecuencia acudir a las citas y si necesita un especialista en medicina maternofetal.",
+    "refs": [
+     "prenatal"
+    ]
+   }
+  ],
+  "sources": {
+   "prenatal": [
+    "https://womenshealth.gov/pregnancy/youre-pregnant-now-what/prenatal-care-and-tests",
+    "OWH · Atención prenatal y pruebas (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG2-f7a186",
+  "title": "Planificación del parto en el hospital",
+  "question": "¿Qué debo averiguar sobre {} al planificar un parto en el hospital?",
+  "items": [
+   {
+    "code": "01",
+    "label": "la elección del hospital",
+    "step": "Confirme que su profesional de atención prenatal pueda atender partos en el hospital que prefiere.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "el personal de relevo",
+    "step": "Pregunte quién atenderá el parto si su profesional habitual no está disponible.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "las llamadas fuera de horario",
+    "step": "Averigüe cómo comunicarse con el equipo cuando el consultorio esté cerrado.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "el apoyo de una doula",
+    "step": "Si desea el apoyo de una doula durante el trabajo de parto, consulte la cobertura con su aseguradora.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "el tiempo de viaje",
+    "step": "Al comparar opciones, revise la distancia entre su casa y el hospital.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "el alivio del dolor",
+    "step": "Pregunte si en el hospital hay un médico que pueda administrar anestesia epidural las 24 horas.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "la privacidad",
+    "step": "Averigüe si hay habitaciones privadas.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "los acompañantes",
+    "step": "Consulte cuántas personas pueden acompañarla en la sala de partos.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "la atención neonatal",
+    "step": "Pregunte si el hospital tiene una unidad de cuidados intensivos neonatales para los bebés que la necesiten.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "el alojamiento conjunto",
+    "step": "Consulte si el bebé puede quedarse en su habitación después del parto.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "la ayuda con la lactancia",
+    "step": "Pregunte qué personal y servicios pueden ayudarla a iniciar la lactancia.",
+    "refs": [
+     "prenatal"
+    ]
+   }
+  ],
+  "sources": {
+   "prenatal": [
+    "https://womenshealth.gov/pregnancy/youre-pregnant-now-what/prenatal-care-and-tests",
+    "OWH · Atención prenatal y pruebas (en inglés)"
+   ]
+  }
+ }
+]

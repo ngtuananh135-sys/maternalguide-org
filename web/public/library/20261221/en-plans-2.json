@@ -1,0 +1,394 @@
+[
+ {
+  "prefix": "MG2-d4392c",
+  "title": "Pregnancy food safety",
+  "question": "How can I make safer choices during pregnancy when buying or preparing {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "chicken",
+    "step": "Use a food thermometer. Cook all poultry, including ground poultry, to 165°F inside.",
+    "refs": [
+     "food",
+     "cook"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "steak",
+    "step": "For a whole cut of beef, check for 145°F inside with a food thermometer and let it rest for 3 minutes before cutting or eating.",
+    "refs": [
+     "food",
+     "cook"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "ground beef",
+    "step": "Check with a food thermometer that ground beef reaches 160°F inside.",
+    "refs": [
+     "food",
+     "cook"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "deli meat",
+    "step": "Heat deli meats to 165°F or until steaming hot before eating.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "pâté",
+    "step": "Skip refrigerated pâté. Choose sealed, shelf-stable pâté that needs no refrigeration before opening.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "sprouts",
+    "step": "Cook sprouts until steaming hot. Skip raw or undercooked sprouts.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "leafy greens",
+    "step": "Wash fresh leafy greens under running water. Cooking after washing is the safest option.",
+    "refs": [
+     "food",
+     "cook"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "cut melon",
+    "step": "Choose freshly cut melon. Discard cut melon left out over 2 hours, or over 1 hour above 90°F.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "apple juice",
+    "step": "Choose pasteurized apple juice. Check the label before buying.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "queso fresco",
+    "step": "Skip queso fresco, even if made with pasteurized milk. Choose a hard cheese made with pasteurized milk, such as cheddar.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "deli-sliced cheese",
+    "step": "Heat cheese sliced at the deli to 165°F or until steaming hot.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "eggs",
+    "step": "Cook eggs until both yolks and whites are firm.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "Caesar dressing ingredients",
+    "step": "Use pasteurized eggs if your dressing recipe calls for uncooked eggs.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "salmon",
+    "step": "Choose cooked salmon over raw fish. Use a food thermometer to check for 145°F inside.",
+    "refs": [
+     "food",
+     "cook"
+    ]
+   },
+   {
+    "code": "0f",
+    "label": "shrimp",
+    "step": "Cook shrimp until the flesh is pearly or white and no longer translucent.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "10",
+    "label": "smoked fish",
+    "step": "Pick sealed smoked fish that is shelf-stable before opening instead of refrigerated smoked fish.",
+    "refs": [
+     "food"
+    ]
+   },
+   {
+    "code": "11",
+    "label": "cookie dough",
+    "step": "Bake cookie dough according to the instructions. Do not taste it raw.",
+    "refs": [
+     "food"
+    ]
+   }
+  ],
+  "sources": {
+   "food": [
+    "https://www.cdc.gov/food-safety/foods/pregnant-women.html",
+    "CDC · Safer Food Choices for Pregnant Women"
+   ],
+   "cook": [
+    "https://www.cdc.gov/food-safety/prevention/index.html",
+    "CDC · Preventing Food Poisoning"
+   ]
+  }
+ },
+ {
+  "prefix": "MG2-502396",
+  "title": "Prenatal appointments",
+  "question": "How can I prepare for prenatal visits with questions about {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "my due date",
+    "step": "Ask how your care team calculated your estimated due date at the first visit.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "the first exam",
+    "step": "Ask which physical exams to expect and whether a pelvic exam is planned.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "blood pressure",
+    "step": "Ask how your current blood pressure compares with your earlier readings.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "the baby’s heartbeat",
+    "step": "Ask when and how the team will check your baby’s heart rate.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "growth checks",
+    "step": "Ask what the measurements of your abdomen tell the team about your baby’s growth.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "blood type",
+    "step": "Ask for your blood type and Rh factor and what the results mean for your care.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "anemia",
+    "step": "Find out when you will be checked for anemia and how to get the result.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "infection tests",
+    "step": "Ask which tests for infections, including HIV, are planned for you.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "immunity",
+    "step": "Check whether your results show protection against rubella and chickenpox.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "family history",
+    "step": "Share health conditions that run in your family and ask if they change which tests you are offered.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "an abnormal screening result",
+    "step": "A screening result alone does not confirm a diagnosis. Ask what diagnostic test, if any, could clarify it.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "gestational diabetes",
+    "step": "Ask about screening for gestational diabetes and when a glucose tolerance test might be needed.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "ultrasound",
+    "step": "Ask which organs or other features of your baby the ultrasound will examine.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "urine samples",
+    "step": "Ask whether the sample will be checked for signs of urinary infection and if further lab work is needed.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0f",
+    "label": "high-risk care",
+    "step": "If your pregnancy is high risk, discuss visit frequency and whether to see a maternal-fetal medicine specialist.",
+    "refs": [
+     "prenatal"
+    ]
+   }
+  ],
+  "sources": {
+   "prenatal": [
+    "https://womenshealth.gov/pregnancy/youre-pregnant-now-what/prenatal-care-and-tests",
+    "OWH · Prenatal care and tests"
+   ]
+  }
+ },
+ {
+  "prefix": "MG2-f7a186",
+  "title": "Planning a hospital birth",
+  "question": "What should I check about {} when planning a hospital birth?",
+  "items": [
+   {
+    "code": "01",
+    "label": "hospital choice",
+    "step": "Confirm that your prenatal clinician can attend births at your preferred hospital.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "backup staff",
+    "step": "Ask who will attend your birth if your usual clinician is unavailable.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "after-hours calls",
+    "step": "Find out how to reach the team when the office is closed.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "doula support",
+    "step": "If you want a doula for labor support, check with your insurer about coverage.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "travel time",
+    "step": "Check the distance from home to the hospital when comparing options.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "pain relief",
+    "step": "Ask if a doctor who can provide an epidural is at the hospital 24 hours a day.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "privacy",
+    "step": "Find out whether private rooms are available.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "companions",
+    "step": "Check how many support people may join you in the delivery room.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "neonatal care",
+    "step": "Ask whether the hospital has a neonatal intensive care unit for babies who need it.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "rooming in",
+    "step": "Check whether your baby can stay in your room after birth.",
+    "refs": [
+     "prenatal"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "breastfeeding support",
+    "step": "Ask what staff and services are available to help you start breastfeeding.",
+    "refs": [
+     "prenatal"
+    ]
+   }
+  ],
+  "sources": {
+   "prenatal": [
+    "https://womenshealth.gov/pregnancy/youre-pregnant-now-what/prenatal-care-and-tests",
+    "OWH · Prenatal care and tests"
+   ]
+  }
+ }
+]

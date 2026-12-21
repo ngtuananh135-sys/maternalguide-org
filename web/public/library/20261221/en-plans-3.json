@@ -1,0 +1,512 @@
+[
+ {
+  "prefix": "MG3-00e13e",
+  "title": "Breast milk and returning to work",
+  "question": "How can I plan for {} when returning to work and breastfeeding a healthy full-term baby?",
+  "items": [
+   {
+    "code": "01",
+    "label": "a changing work schedule",
+    "step": "Discuss a gradual return or split shifts with your supervisor. Revisit arrangements if they do not work.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "workplace support",
+    "step": "Ask whether your workplace has a lactation program and who coordinates it.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "child care near work",
+    "step": "Ask whether you can nurse there on breaks and whether staff can feed your expressed milk.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "practicing at home",
+    "step": "Before returning, practice hand expression or using your pump in a relaxed setting.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "a small milk supply for the caregiver",
+    "step": "Try expressing milk while another person cares for your baby so you have some for a later feeding.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "pumping breaks",
+    "step": "Plan to pump around the times you would normally nurse at home.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "storage containers",
+    "step": "Use breast milk storage bags or clean, food-grade glass or plastic containers with tight lids. Never use disposable bottle liners or bags not intended for breast milk.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "a shared refrigerator",
+    "step": "Label your milk with your name and the date you expressed it before putting it in the staff refrigerator. Never store milk in a refrigerator used for medical specimens.",
+    "refs": [
+     "work",
+     "milk"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "fridge placement",
+    "step": "Store milk farther inside the refrigerator, away from the door, to reduce temperature changes.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "fresh milk for later in the week",
+    "step": "Refrigerate fresh milk for up to 4 days. If you will not use it within 4 days, freeze it right away.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "portion sizes",
+    "step": "Freeze milk in small portions, such as the amount your baby takes at one feeding, to limit waste.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "freezer containers",
+    "step": "Leave about an inch of space at the top so the milk can expand as it freezes.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "the commute with fresh milk",
+    "step": "Use an insulated cooler with frozen ice packs for up to 24 hours. On arrival, use the milk immediately, refrigerate it or freeze it.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "day care labels",
+    "step": "Add your child’s name to the container and confirm the center’s other storage and labeling rules.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0f",
+    "label": "rotating frozen milk",
+    "step": "Thaw the oldest frozen milk first. If you thaw it in the refrigerator, use it within 24 hours of complete thawing. Never refreeze thawed milk.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "10",
+    "label": "serving cold milk",
+    "step": "Tell your caregiver that milk can be served cold. Never microwave it or heat it directly on the stove.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "11",
+    "label": "unfinished bottles",
+    "step": "Use leftover breast milk within 2 hours after the baby finishes feeding, then discard it. If a limit for warmed or thawed milk comes sooner, use the earlier limit.",
+    "refs": [
+     "milkfaq",
+     "milk"
+    ]
+   },
+   {
+    "code": "12",
+    "label": "pickup time",
+    "step": "If it works for both of you, take time to nurse at pickup before heading home.",
+    "refs": [
+     "work"
+    ]
+   }
+  ],
+  "sources": {
+   "work": [
+    "https://womenshealth.gov/breastfeeding/breastfeeding-home-work-and-public/breastfeeding-and-going-back-work",
+    "OWH · Breastfeeding and going back to work"
+   ],
+   "milk": [
+    "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+    "CDC · Breast Milk Storage and Preparation"
+   ],
+   "milkfaq": [
+    "https://www.cdc.gov/breastfeeding/php/guidelines-recommendations/faqs.html",
+    "CDC · Breast Milk Storage Questions and Answers"
+   ]
+  }
+ },
+ {
+  "prefix": "MG3-4ea140",
+  "title": "Recovery after birth",
+  "question": "How can I plan for {} as I recover at home after birth?",
+  "items": [
+   {
+    "code": "01",
+    "label": "visitors",
+    "step": "Limit visits in the first days so you have time to recover and get to know your baby.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "rest",
+    "step": "Try lying down or napping when your baby naps.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "housework",
+    "step": "Let nonessential cleaning wait. Ask another person to take over laundry or cleaning.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "meal preparation",
+    "step": "Ask someone you trust to help with meals while you focus on recovery.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "baby care",
+    "step": "Arrange for someone to help care for the baby so you can take breaks.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "constipation",
+    "step": "For constipation, try drinking plenty of water and eating fresh fruit and vegetables.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "stairs at home",
+    "step": "Follow your clinician’s instructions on how much stair climbing is appropriate during recovery.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "returning to everyday tasks",
+    "step": "Ask your care team when you can resume your usual activities.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "exercise",
+    "step": "Before returning to exercise, discuss an activity plan that fits your recovery with your clinician.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "intimacy",
+    "step": "Ask your clinician about resuming sex after childbirth.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "contraception",
+    "step": "Discuss reliable birth control with your clinician if you want to avoid another pregnancy for now.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "emotional support",
+    "step": "Talk to your care team about sadness or concerns about your mood. You can reach out before your scheduled postpartum visit.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "urgent warning signs",
+    "step": "Review the CDC urgent maternal warning signs. Get medical care immediately for any warning sign during the year after birth.",
+    "refs": [
+     "well"
+    ]
+   }
+  ],
+  "sources": {
+   "recovery": [
+    "https://womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth",
+    "OWH · Recovering from birth"
+   ],
+   "well": [
+    "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+    "CDC · Urgent Maternal Warning Signs and Symptoms"
+   ]
+  }
+ },
+ {
+  "prefix": "MG3-5c546b",
+  "title": "Newborn care at home",
+  "question": "What should everyone caring for our newborn know about {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "nap position",
+    "step": "Always place the baby on their back for every nap and at night.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "the crib mattress",
+    "step": "Use a firm, flat mattress in a safety-approved crib with only a fitted sheet. Avoid inclined surfaces.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "sharing a room",
+    "step": "Keep the baby in a separate crib or bassinet in your room, ideally for at least the first 6 months.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "loose bedding",
+    "step": "Keep blankets, pillows, crib bumpers and soft toys out of the baby’s sleep space.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "overheating",
+    "step": "Keep the baby’s head uncovered during sleep. Sweating or a hot chest can mean the baby is too warm.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "tobacco smoke",
+    "step": "Do not smoke or let others smoke around the baby.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "checkups",
+    "step": "Keep well-baby appointments and discuss recommended vaccinations with your baby’s clinician.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "pacifiers",
+    "step": "Offer a pacifier at naps and bedtime. If you are breastfeeding, you may want to wait until breastfeeding is well established.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "the cost of a crib",
+    "step": "If you cannot afford a safe sleep space, see the CDC page for information on the Cribs for Kids program.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "handling breast milk",
+    "step": "Wash hands well with soap and water before handling breast milk.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "used bottle nipples",
+    "step": "Use new bottle nipples for each child. Inspect them before each use and discard them at the first sign of damage or weakness.",
+    "refs": [
+     "pump"
+    ]
+   }
+  ],
+  "sources": {
+   "sleep": [
+    "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
+    "CDC · Providing Care for Babies to Sleep Safely"
+   ],
+   "milk": [
+    "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+    "CDC · Breast Milk Storage and Preparation"
+   ],
+   "pump": [
+    "https://www.cdc.gov/hygiene/about/about-breast-pump-hygiene.html",
+    "CDC · How to Clean and Sanitize Breast Pumps"
+   ]
+  }
+ },
+ {
+  "prefix": "MG3-0b203c",
+  "title": "Breast pump hygiene at home",
+  "question": "When pumping at home, how should I handle {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "hand hygiene",
+    "step": "Wash your hands well with soap and water before expressing milk.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "moldy tubing",
+    "step": "Inspect the kit before use. Immediately discard and replace any moldy tubing.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "shared pump controls",
+    "step": "For a pump designed for multiple users, clean the dials, switch and work surface with a disinfecting wipe before use.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "short breaks between sessions",
+    "step": "Clean milk-contact parts thoroughly after every use. Refrigeration does not stop germs from growing.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "soap selection",
+    "step": "For hand washing pump parts, use soap intended for washing dishes by hand. Do not use antibacterial soap. Rinse parts thoroughly.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "small valves",
+    "step": "Only if the manufacturer allows it, use a small brush with warm water and dish soap to reach tight spaces.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "pump cleaning wipes",
+    "step": "Even after using wipes made specifically for breast pump parts, wash milk-contact parts with warm water and dish soap before reuse.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "extra protection for young babies",
+    "step": "For babies under 2 months, born prematurely or with weakened immunity, daily sanitizing after cleaning is especially important. Follow the manufacturer’s instructions.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "dishwasher settings",
+    "step": "For dishwasher-safe parts, use hot water with heated drying or a sanitizing cycle. No separate sanitizing step is then needed.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "parts that cannot be sanitized",
+    "step": "Follow the manufacturer’s instructions for sanitizing each part. Thoroughly clean parts that cannot be sanitized and inspect them regularly.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "damaged parts",
+    "step": "Inspect parts for cracks, chips and wear. Replace damaged parts as needed.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "storage after washing",
+    "step": "Let parts, brushes and wash basins air-dry completely, then put them away in a clean, protected place.",
+    "refs": [
+     "pump"
+    ]
+   }
+  ],
+  "sources": {
+   "milk": [
+    "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+    "CDC · Breast Milk Storage and Preparation"
+   ],
+   "pump": [
+    "https://www.cdc.gov/hygiene/about/about-breast-pump-hygiene.html",
+    "CDC · How to Clean and Sanitize Breast Pumps"
+   ]
+  }
+ }
+]

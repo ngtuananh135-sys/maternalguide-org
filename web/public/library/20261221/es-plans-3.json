@@ -1,0 +1,512 @@
+[
+ {
+  "prefix": "MG3-00e13e",
+  "title": "Leche materna y vuelta al trabajo",
+  "question": "Al volver al trabajo y amamantar a un bebé sano nacido a término, ¿cómo me preparo para {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "los cambios de horario laboral",
+    "step": "Hable con su supervisor sobre un regreso gradual o turnos divididos. Revisen el acuerdo si no funciona.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "el apoyo en el trabajo",
+    "step": "Averigüe si hay un programa de lactancia en su trabajo y quién lo coordina.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "el cuidado infantil cerca del trabajo",
+    "step": "Pregunte si puede amamantar allí durante sus descansos y si el personal puede ofrecer al bebé la leche que usted se extraiga.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "la práctica en casa",
+    "step": "Antes de volver, practique la extracción manual o con sacaleches en un ambiente tranquilo.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "una pequeña reserva de leche",
+    "step": "Intente extraerse leche mientras otra persona cuida al bebé para guardar un poco para otra toma.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "las pausas para extraerme leche",
+    "step": "Planee extraerse leche a las horas en que normalmente amamantaría en casa.",
+    "refs": [
+     "work"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "los recipientes para guardar leche",
+    "step": "Use bolsas para leche materna o recipientes limpios de vidrio o plástico de uso alimentario con tapa hermética. Nunca use bolsas desechables para revestir biberones ni bolsas que no sean para leche materna.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "un refrigerador compartido",
+    "step": "Identifique la leche con su nombre y la fecha de extracción antes de guardarla en el refrigerador del personal. Nunca guarde la leche en un refrigerador donde se conserven muestras médicas.",
+    "refs": [
+     "work",
+     "milk"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "la ubicación de la leche en el refrigerador",
+    "step": "Guarde la leche hacia el fondo del refrigerador, lejos de la puerta, para reducir los cambios de temperatura.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "la leche fresca para otro día de la semana",
+    "step": "Refrigere la leche recién extraída hasta 4 días. Si no la usará en 4 días, congélela de inmediato.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "el tamaño de las porciones",
+    "step": "Congele porciones pequeñas, como la cantidad que toma el bebé en una toma, para desperdiciar menos.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "los envases para congelar",
+    "step": "Deje aproximadamente una pulgada libre en la parte superior para que la leche se expanda al congelarse.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "el traslado de la leche recién extraída",
+    "step": "Use una hielera aislada con paquetes de hielo congelados hasta 24 horas. Al llegar, use la leche de inmediato, refrigérela o congélela.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "las etiquetas para la guardería",
+    "step": "Añada el nombre del bebé al envase y confirme las demás normas de etiquetado y conservación de la guardería.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0f",
+    "label": "la rotación de la leche congelada",
+    "step": "Descongele primero la leche congelada más antigua. Si la descongela en el refrigerador, úsela en las 24 horas siguientes a la descongelación completa. Nunca vuelva a congelarla.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "10",
+    "label": "el uso de leche fría",
+    "step": "Explique a quien cuida al bebé que puede ofrecer la leche fría. Nunca la caliente en el microondas ni directamente en la estufa.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "11",
+    "label": "los biberones sin terminar",
+    "step": "Use la leche materna sobrante dentro de las 2 horas siguientes al final de la toma y luego deséchela. Si vence antes el plazo para la leche calentada o descongelada, respete el plazo más corto.",
+    "refs": [
+     "milkfaq",
+     "milk"
+    ]
+   },
+   {
+    "code": "12",
+    "label": "la hora de recoger al bebé",
+    "step": "Si les resulta cómodo a ambos, dedique un momento a amamantar al recoger al bebé antes de ir a casa.",
+    "refs": [
+     "work"
+    ]
+   }
+  ],
+  "sources": {
+   "work": [
+    "https://womenshealth.gov/breastfeeding/breastfeeding-home-work-and-public/breastfeeding-and-going-back-work",
+    "OWH · Lactancia y regreso al trabajo (en inglés)"
+   ],
+   "milk": [
+    "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+    "CDC · Conservación de la leche materna (en inglés)"
+   ],
+   "milkfaq": [
+    "https://www.cdc.gov/breastfeeding/php/guidelines-recommendations/faqs.html",
+    "CDC · Preguntas sobre la leche materna (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG3-4ea140",
+  "title": "Recuperación después del parto",
+  "question": "Durante la recuperación en casa después del parto, ¿cómo puedo organizarme para {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "las visitas",
+    "step": "Limite las visitas los primeros días para tener tiempo de recuperarse y conocer al bebé.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "el descanso",
+    "step": "Intente recostarse o dormir una siesta cuando el bebé duerma.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "las tareas del hogar",
+    "step": "Deje para después la limpieza que pueda esperar. Pida a otra persona que se encargue de lavar la ropa o limpiar.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "la preparación de comidas",
+    "step": "Pida ayuda a alguien de confianza con las comidas mientras se recupera.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "el cuidado del bebé",
+    "step": "Acuerde que alguien le ayude a cuidar al bebé para que pueda hacer pausas.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "el estreñimiento",
+    "step": "Para el estreñimiento, pruebe beber suficiente agua y comer frutas y verduras frescas.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "las escaleras de casa",
+    "step": "Siga las indicaciones de su profesional de salud sobre cuánto puede subir escaleras durante la recuperación.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "la vuelta a las actividades diarias",
+    "step": "Consulte a su equipo de salud cuándo puede retomar sus actividades habituales.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "el ejercicio",
+    "step": "Antes de volver a hacer ejercicio, consulte con su profesional de salud sobre un plan de actividad adaptado a su recuperación.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "la intimidad",
+    "step": "Consulte a su profesional de salud sobre cuándo retomar las relaciones sexuales después del parto.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "la anticoncepción",
+    "step": "Si desea evitar otro embarazo por ahora, consulte con su profesional de salud sobre métodos anticonceptivos confiables.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "el apoyo emocional",
+    "step": "Hable con su equipo de salud si siente tristeza o le preocupa su estado de ánimo. Puede pedir ayuda antes de la cita de posparto.",
+    "refs": [
+     "recovery"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "las señales de alarma urgentes",
+    "step": "Repase las señales de alarma maternas urgentes de los CDC. Busque atención médica inmediata ante cualquiera de estas señales durante el año posterior al parto.",
+    "refs": [
+     "well"
+    ]
+   }
+  ],
+  "sources": {
+   "recovery": [
+    "https://womenshealth.gov/pregnancy/childbirth-and-beyond/recovering-birth",
+    "OWH · Recuperación tras el parto (en inglés)"
+   ],
+   "well": [
+    "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+    "CDC · Señales de alarma maternas (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG3-5c546b",
+  "title": "Cuidados del recién nacido en casa",
+  "question": "¿Qué deben saber quienes cuidan a nuestro recién nacido sobre {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "la posición durante las siestas",
+    "step": "Acueste siempre al bebé boca arriba en cada siesta y por la noche.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "el colchón de la cuna",
+    "step": "Use un colchón firme y plano en una cuna que cumpla las normas de seguridad, solo con una sábana ajustable. Evite las superficies inclinadas.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "el uso compartido de la habitación",
+    "step": "Mantenga al bebé en su propia cuna o moisés en su habitación, idealmente durante al menos los primeros 6 meses.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "la ropa de cama suelta",
+    "step": "Mantenga las mantas, almohadas, protectores acolchados y peluches fuera del espacio donde duerme el bebé.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "el exceso de calor",
+    "step": "Deje la cabeza del bebé descubierta durante el sueño. El sudor o el pecho caliente pueden indicar exceso de calor.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "el humo del tabaco",
+    "step": "No fume ni permita que otras personas fumen cerca del bebé.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "los controles de salud",
+    "step": "Acuda a los controles del bebé y consulte con su profesional de salud sobre las vacunas recomendadas.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "los chupetes",
+    "step": "Ofrezca un chupete en las siestas y al acostar al bebé. Si amamanta, tal vez prefiera esperar hasta que la lactancia esté bien establecida.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "el costo de una cuna",
+    "step": "Si no puede pagar una cuna segura, consulte la información sobre el programa Cribs for Kids en la página de los CDC.",
+    "refs": [
+     "sleep"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "la manipulación de la leche materna",
+    "step": "Lávese bien las manos con agua y jabón antes de manipular la leche materna.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "las tetinas de biberón usadas",
+    "step": "Use tetinas de biberón nuevas para cada bebé. Revíselas antes de cada uso y deséchelas al primer signo de daño o deterioro.",
+    "refs": [
+     "pump"
+    ]
+   }
+  ],
+  "sources": {
+   "sleep": [
+    "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
+    "CDC · Sueño seguro del bebé (en inglés)"
+   ],
+   "milk": [
+    "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+    "CDC · Conservación de la leche materna (en inglés)"
+   ],
+   "pump": [
+    "https://www.cdc.gov/hygiene/about/about-breast-pump-hygiene.html",
+    "CDC · Limpieza del sacaleches (en inglés)"
+   ]
+  }
+ },
+ {
+  "prefix": "MG3-0b203c",
+  "title": "Higiene del sacaleches en casa",
+  "question": "Al extraerme leche en casa, ¿cómo manejo {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "la higiene de las manos",
+    "step": "Lávese bien las manos con agua y jabón antes de extraerse leche.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "los tubos con moho",
+    "step": "Revise el equipo antes de usarlo. Deseche y cambie de inmediato los tubos con moho.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "los controles de un sacaleches compartido",
+    "step": "Si el equipo es para varias usuarias, limpie los controles, el interruptor y la superficie de trabajo con una toallita desinfectante antes de usarlo.",
+    "refs": [
+     "milk"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "las pausas breves entre extracciones",
+    "step": "Lave bien las piezas que tocan la leche después de cada uso. La refrigeración no detiene el crecimiento de los microbios.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "la elección del jabón",
+    "step": "Para lavar las piezas a mano, use jabón para lavar platos a mano. No use jabón antibacteriano. Enjuague bien las piezas.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "las válvulas pequeñas",
+    "step": "Solo si el fabricante lo permite, use un cepillo pequeño con agua tibia y jabón para platos en los rincones difíciles de alcanzar.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "las toallitas para limpiar el sacaleches",
+    "step": "Aunque use toallitas especiales para las piezas del sacaleches, lave las piezas que tocan la leche con agua tibia y jabón para platos antes de volver a usarlas.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "la protección adicional de los bebés pequeños",
+    "step": "Para bebés menores de 2 meses, prematuros o con defensas bajas, es especialmente importante desinfectar a diario después de lavar. Siga las instrucciones del fabricante.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "los ajustes del lavavajillas",
+    "step": "Para piezas aptas para lavavajillas, use agua caliente con secado por calor o un ciclo de desinfección. Así no hace falta desinfectar por separado.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "las piezas que no se pueden desinfectar",
+    "step": "Siga las instrucciones del fabricante sobre cómo desinfectar cada pieza. Lave bien las piezas que no se pueden desinfectar y revíselas con regularidad.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "las piezas dañadas",
+    "step": "Busque grietas, roturas y desgaste. Reemplace las piezas dañadas según sea necesario.",
+    "refs": [
+     "pump"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "el almacenamiento tras el lavado",
+    "step": "Deje secar por completo al aire las piezas, los cepillos y los recipientes de lavado. Luego guárdelos en un lugar limpio y protegido.",
+    "refs": [
+     "pump"
+    ]
+   }
+  ],
+  "sources": {
+   "milk": [
+    "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+    "CDC · Conservación de la leche materna (en inglés)"
+   ],
+   "pump": [
+    "https://www.cdc.gov/hygiene/about/about-breast-pump-hygiene.html",
+    "CDC · Limpieza del sacaleches (en inglés)"
+   ]
+  }
+ }
+]

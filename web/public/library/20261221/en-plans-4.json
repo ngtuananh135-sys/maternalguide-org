@@ -1,0 +1,1274 @@
+[
+ {
+  "prefix": "MG4-dc10be",
+  "title": "Daily routines at 2 months",
+  "question": "How can we include {} in our day at 2 months?",
+  "items": [
+   {
+    "code": "01",
+    "label": "undivided attention",
+    "step": "Put your phone aside when you are with your baby so you can respond to cues.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "tummy time",
+    "step": "Stay beside your awake baby on their tummy and hold a toy at eye level. Always place your baby on their back for sleep.",
+    "refs": [
+     "mile2en",
+     "sleep"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "hunger cues",
+    "step": "Before feeds, look for hands moving to the mouth or the head turning toward the breast or bottle.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "fullness cues",
+    "step": "Notice when your baby closes their mouth or turns away from the breast or bottle. Stop offering milk if they are full.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "listening games",
+    "step": "Gently shake a rattle to one side and see whether your baby looks toward it.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "calming moments",
+    "step": "When your baby is upset, hold them and try singing softly or rocking gently.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "everyday conversation",
+    "step": "Talk to your baby as you dress them or get ready for a feeding.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "sound imitation",
+    "step": "Copy a sound your baby makes, pause and listen for a reply.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "mirror play",
+    "step": "Show your baby their reflection in a baby-safe mirror while you play together.",
+    "refs": [
+     "mile2en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "picture time",
+    "step": "Look together at bright pictures or faces and talk about what you see.",
+    "refs": [
+     "mile2en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile2en": [
+    "https://www.cdc.gov/act-early/milestones/2-months.html",
+    "CDC · Daily routines at 2 months"
+   ],
+   "sleep": [
+    "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
+    "CDC · Providing Care for Babies to Sleep Safely"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-a6f4e3",
+  "title": "Daily routines at 4 months",
+  "question": "How can we include {} in our day at 4 months?",
+  "items": [
+   {
+    "code": "01",
+    "label": "songs",
+    "step": "Sing to your baby to give them a chance to hear the sounds of words.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "grasping practice",
+    "step": "Offer an age-appropriate toy that is easy to hold, such as a light rattle.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "movement breaks",
+    "step": "Break up time in the stroller or swing with opportunities to move freely while awake and supervised.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "following a toy",
+    "step": "During awake play, lay your baby on their back and slowly move a bright toy from side to side for them to watch.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "gentle movement",
+    "step": "Talk to your baby as you gently move their arms and legs up and down.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "peekaboo",
+    "step": "Cover your own eyes with your hands, then uncover them with a smile.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "noticing preferences",
+    "step": "Watch how your baby reacts to different activities to learn which ones they enjoy.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "vocal turn-taking",
+    "step": "Echo a sound, wait for your baby to answer and take another turn.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "name games",
+    "step": "Use your baby’s name when you ask a playful question.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "floor time",
+    "step": "Make time each day to explore together on a safe floor or play mat while your baby is awake.",
+    "refs": [
+     "mile4en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "quiet reading",
+    "step": "Set aside a quiet moment to share a book with your baby.",
+    "refs": [
+     "mile4en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile4en": [
+    "https://www.cdc.gov/act-early/milestones/4-months.html",
+    "CDC · Daily routines at 4 months"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-20c825",
+  "title": "Daily routines at 6 months",
+  "question": "How can we include {} in our day at 6 months?",
+  "items": [
+   {
+    "code": "01",
+    "label": "music",
+    "step": "Play music and sing along for your baby.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "family video calls",
+    "step": "Limit screen use to video chats with loved ones.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "joint attention",
+    "step": "Follow your baby’s gaze, point to the object and describe it.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "rolling practice",
+    "step": "During supervised awake play, put a toy just out of reach to encourage rolling. Always place your baby on their back for sleep.",
+    "refs": [
+     "mile6en",
+     "sleep"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "breaks from play",
+    "step": "Continue a game your baby enjoys. If they get upset, pause and comfort them.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "planning first foods",
+    "step": "Ask your baby’s clinician about readiness for solids and which foods pose a choking risk.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "soothing",
+    "step": "Try holding and rocking your baby while speaking softly.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "supported sitting",
+    "step": "Hold your baby securely in a sitting position and show them a toy as they practice balancing.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "new sounds",
+    "step": "Try whispering or clapping softly and watch for a curious look.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "play mat time",
+    "step": "Get down on the play mat with your awake baby each day so they can move and explore.",
+    "refs": [
+     "mile6en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "cause-and-effect games",
+    "step": "When your baby drops a safe toy, return it so they can try again.",
+    "refs": [
+     "mile6en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile6en": [
+    "https://www.cdc.gov/act-early/milestones/6-months.html",
+    "CDC · Daily routines at 6 months"
+   ],
+   "sleep": [
+    "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
+    "CDC · Providing Care for Babies to Sleep Safely"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-807366",
+  "title": "Daily routines at 9 months",
+  "question": "How can we include {} in our day at 9 months?",
+  "items": [
+   {
+    "code": "01",
+    "label": "container play",
+    "step": "Tip large baby-safe blocks out of a container and put them back together with your baby.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "taking turns",
+    "step": "Pass a safe toy back and forth. Name whose turn it is as you play.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "picture stories",
+    "step": "Look at a book together and talk about the pictures instead of reading every word.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "positive requests",
+    "step": "Tell your baby what to do with a simple phrase like “Time to sit.”",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "goodbyes",
+    "step": "Say goodbye briefly and cheerfully so your baby sees you leave.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "predictable routines",
+    "step": "Keep familiar routines around feeding and sleep so your baby knows what to expect.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "exploring together",
+    "step": "Stay close as your baby moves around a safe space at home.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "meeting new people",
+    "step": "Notice how your baby responds to new faces and keep doing what helps them feel comfortable.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "descriptive words",
+    "step": "Name the shape and color of something your baby is watching.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "finding hidden toys",
+    "step": "Let your baby watch you hide a toy during play and encourage them to look for it.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "a home safety check",
+    "step": "Move sharp and breakable objects out of your baby’s reach before play.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "naming feelings",
+    "step": "Use your voice and expression to put your baby’s possible feelings into words.",
+    "refs": [
+     "mile9en"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "pulling up",
+    "step": "Stay close and offer a stable, safe support the baby can use to pull up.",
+    "refs": [
+     "mile9en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile9en": [
+    "https://www.cdc.gov/act-early/milestones/9-months.html",
+    "CDC · Daily routines at 9 months"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-0f6053",
+  "title": "Daily routines at 12 months",
+  "question": "How can we include {} in our day at 12 months?",
+  "items": [
+   {
+    "code": "01",
+    "label": "redirection",
+    "step": "If your baby is getting into something off-limits but harmless, redirect them promptly with a safe toy.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "a safe play space",
+    "step": "Check the play area for sharp or breakable objects and move them out of reach.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "responding to pointing",
+    "step": "When your baby points to something they want, put the request into words.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "shared discoveries",
+    "step": "Point out a bus or an animal during a walk to draw your baby’s attention to it.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "contact with distant family",
+    "step": "Keep screen use to video calls with loved ones.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "a new caregiver",
+    "step": "Allow time to get acquainted and bring a favorite toy for the introduction.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "making music",
+    "step": "Let your baby try an age-appropriate drum and explore the sounds it makes.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "interactive books",
+    "step": "Talk about pictures as your baby explores a book with features to touch.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "hand skills",
+    "step": "Play with large baby-safe blocks your baby can grasp and move.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "calming down",
+    "step": "Keep your own voice calm and help your baby feel safe when upset.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "pushing games",
+    "step": "Stay beside your baby as they practice pushing a safe push toy.",
+    "refs": [
+     "mile12en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "first steps",
+    "step": "Let your baby hold your hands for walking practice. Avoid baby walkers.",
+    "refs": [
+     "mile12en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile12en": [
+    "https://www.cdc.gov/act-early/milestones/1-year.html",
+    "CDC · Daily routines at 12 months"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-9a9562",
+  "title": "Daily routines at 15 months",
+  "question": "How can we include {} in our day at 15 months?",
+  "items": [
+   {
+    "code": "01",
+    "label": "winding down",
+    "step": "Keep a familiar, calm bedtime routine.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "object recognition",
+    "step": "Show your child a hat and demonstrate what it is for by putting it on.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "action songs",
+    "step": "Sing with hand motions and see which ones your child tries to copy.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "emotion words",
+    "step": "Name what you think your child feels, such as frustration or joy.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "encouragement",
+    "step": "Show your child the behavior you want and praise their effort.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "building towers",
+    "step": "Stack large blocks and give your child a turn knocking down the tower.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "spoon practice",
+    "step": "Give your child chances to try using a spoon while seated and supervised at meals.",
+    "refs": [
+     "mile15en",
+     "choke"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "family photos",
+    "step": "Make a small album and name familiar people and pets as you look through it.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "dancing",
+    "step": "Play a family favorite and dance with your child.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "new stories",
+    "step": "Read a familiar book first, then try a new one.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "hide-and-seek",
+    "step": "Let your child see you hide behind a chair and invite them to find you.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "tidying up",
+    "step": "Make up a short song to sing together as you teach your child to put toys away.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "simple gestures",
+    "step": "Demonstrate how to point or wave so your child can try communicating with gestures.",
+    "refs": [
+     "mile15en"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "pretend conversations",
+    "step": "Make a stuffed animal “talk” to your child and wait for a response.",
+    "refs": [
+     "mile15en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile15en": [
+    "https://www.cdc.gov/act-early/milestones/15-months.html",
+    "CDC · Daily routines at 15 months"
+   ],
+   "choke": [
+    "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+    "CDC · Choking Hazards"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-154ef3",
+  "title": "Daily routines at 18 months",
+  "question": "How can we include {} in our day at 18 months?",
+  "items": [
+   {
+    "code": "01",
+    "label": "simple questions",
+    "step": "Ask your child to find something familiar in the room.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "drinking skills",
+    "step": "At a supervised meal, let your seated child practice drinking from an open cup.",
+    "refs": [
+     "mile18en",
+     "choke"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "small choices",
+    "step": "Offer two shirts and let your child choose which one to wear.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "family meals",
+    "step": "Sit with your child at the table as part of a regular mealtime routine.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "toilet readiness",
+    "step": "Ask your child’s clinician or teacher about signs of readiness before starting toilet training.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "face-to-face talk",
+    "step": "Get down to your child’s eye level when possible and face them as you talk.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "body part names",
+    "step": "Point to your nose and say its name, then help your child find theirs.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "new vocabulary",
+    "step": "Add a word to what your child says. For example, expand “dog” to “big dog.”",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "ball games",
+    "step": "Sit together and roll a large ball back and forth.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "book talk",
+    "step": "Use simple words to describe the pictures you see together in a book.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "cooperative games",
+    "step": "Blow bubbles for your child to pop while you supervise.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "a quiet spot",
+    "step": "Create a calming place for upset moments and stay near your child there.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "pull toys",
+    "step": "Offer an age-appropriate toy your child can safely pull while you watch.",
+    "refs": [
+     "mile18en"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "pretend care",
+    "step": "Give your child a doll to practice pretend caregiving.",
+    "refs": [
+     "mile18en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile18en": [
+    "https://www.cdc.gov/act-early/milestones/18-months.html",
+    "CDC · Daily routines at 18 months"
+   ],
+   "choke": [
+    "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+    "CDC · Choking Hazards"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-2f1fc7",
+  "title": "Daily routines at 24 months",
+  "question": "How can we include {} in our day at 24 months?",
+  "items": [
+   {
+    "code": "01",
+    "label": "ball skills",
+    "step": "Offer a large soft ball to roll, kick or throw together.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "problem-solving",
+    "step": "Try an age-appropriate toy your child can explore to figure out how it works.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "dress-up",
+    "step": "Let your child try on a grown-up’s hat while you play together.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "child-led portions",
+    "step": "Let your child decide how much to eat from what you offer at each meal.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "bedtime routines",
+    "step": "Keep bedtime predictable and quiet so your child knows what comes next.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "helping at home",
+    "step": "Invite your child to help with a simple task and thank them for helping.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "outdoor signals",
+    "step": "Play outside and wait for “ready, set, go” before you start moving together.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "art time",
+    "step": "Sit together for a simple drawing project with child-safe crayons.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "puzzles",
+    "step": "Try a simple shape puzzle together, naming each piece as you go.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "curiosity",
+    "step": "Explore a new place together and give your child time to look around with you.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "body vocabulary",
+    "step": "Sing a song about body parts, pointing to each one as you name it.",
+    "refs": [
+     "mile24en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "building together",
+    "step": "Take turns adding large blocks to a tower, then knock it down together.",
+    "refs": [
+     "mile24en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile24en": [
+    "https://www.cdc.gov/act-early/milestones/2-years.html",
+    "CDC · Daily routines at 24 months"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-17396d",
+  "title": "Daily routines at 30 months",
+  "question": "How can we include {} in our day at 30 months?",
+  "items": [
+   {
+    "code": "01",
+    "label": "story questions",
+    "step": "Pause during a story and ask a simple question about what is happening.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "sharing toys",
+    "step": "Show your child how to take turns with a toy when playing with another child.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "drawing",
+    "step": "Offer crayons and paper for your child to make their own marks.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "playing with peers",
+    "step": "Look for opportunities to play with other children at the park or library.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "eating together",
+    "step": "Share family meals when you can and offer the same meal in a safe form for your child.",
+    "refs": [
+     "mile30en",
+     "choke"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "descriptive language",
+    "step": "Describe everyday objects using contrasts such as big and small.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "outdoor play",
+    "step": "Go to a park together and supervise your child on age-appropriate play equipment.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "imagination",
+    "step": "Use a large, safe cardboard box as a pretend bus or train during play.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "naming colors",
+    "step": "Point to a picture in a book and invite your child to name a color.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "kicking practice",
+    "step": "Kick a ball gently back and forth with your child.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "follow-the-leader games",
+    "step": "Invite your child to follow you as you walk in a straight line and then turn.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "library visits",
+    "step": "Visit the library and choose something to read together.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "pretend cooking",
+    "step": "Offer safe toy kitchen tools so your child can pretend to make a meal.",
+    "refs": [
+     "mile30en"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "book handling",
+    "step": "Show how to turn a page and then let your child try.",
+    "refs": [
+     "mile30en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile30en": [
+    "https://www.cdc.gov/act-early/milestones/30-months.html",
+    "CDC · Daily routines at 30 months"
+   ],
+   "choke": [
+    "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+    "CDC · Choking Hazards"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-0544dd",
+  "title": "Daily routines at 36 months",
+  "question": "How can we include {} in our day at 36 months?",
+  "items": [
+   {
+    "code": "01",
+    "label": "counting",
+    "step": "Count familiar things together, such as fingers or steps.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "longer sentences",
+    "step": "Use longer sentences when talking with your child to model how words fit together.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "helping with meals",
+    "step": "Give your child a simple supervised job such as washing fruit.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "two-step directions",
+    "step": "Give two simple directions together, such as picking up a book and putting it on a shelf.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "rhymes",
+    "step": "Teach a short rhyme and repeat it together.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "a coloring kit",
+    "step": "Keep paper, crayons and coloring books in an activity box and color together.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "friendships",
+    "step": "Encourage play with other children to give your child practice interacting with peers.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "finger skills",
+    "step": "While you supervise, invite your child to squeeze and pinch child-safe modeling dough.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "snack decisions",
+    "step": "Offer a choice between two healthy, age-appropriate snacks.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "opposites",
+    "step": "Crouch and then stand tall to show the difference between small and big.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "matching games",
+    "step": "Invite your child to find matching objects around the house or in a book.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "nature walks",
+    "step": "Explore a park or walking trail together.",
+    "refs": [
+     "mile36en"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "introductions",
+    "step": "Practice having your child say their name and age to you.",
+    "refs": [
+     "mile36en"
+    ]
+   }
+  ],
+  "sources": {
+   "mile36en": [
+    "https://www.cdc.gov/act-early/milestones/3-years.html",
+    "CDC · Daily routines at 36 months"
+   ]
+  }
+ },
+ {
+  "prefix": "MG4-f14617",
+  "title": "Safer toddler meals",
+  "question": "How can I reduce choking risks for my toddler when planning for {}?",
+  "items": [
+   {
+    "code": "01",
+    "label": "seating",
+    "step": "Seat your child upright in a high chair or another safe place. Do not allow eating while walking or crawling.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "02",
+    "label": "travel",
+    "step": "Avoid feeding your child in the car or stroller.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "03",
+    "label": "busy mealtimes",
+    "step": "Keep meals calm, remove distractions and allow time to eat without rushing.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "04",
+    "label": "supervision",
+    "step": "Watch your child throughout the meal and notice what goes into their mouth.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "05",
+    "label": "food texture",
+    "step": "Adapt the size, shape and texture to your child’s skills. Avoid hard or sticky foods that are difficult to chew and swallow.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "06",
+    "label": "salad toppings",
+    "step": "Leave out whole corn kernels, even cooked ones, and uncut cherry tomatoes.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "07",
+    "label": "raw produce",
+    "step": "Avoid hard raw pieces of apple or carrot.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "08",
+    "label": "round fruit",
+    "step": "Do not offer whole grapes, cherries or melon balls.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "09",
+    "label": "trail mix",
+    "step": "Avoid uncooked raisins and whole or chopped nuts or seeds.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "0a",
+    "label": "peanut butter",
+    "step": "Do not give peanut butter by the spoonful or in thick lumps.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "0b",
+    "label": "meat",
+    "step": "Check for bones and avoid tough or large chunks of meat.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "0c",
+    "label": "cheese",
+    "step": "Avoid large chunks of cheese, especially string cheese.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "0d",
+    "label": "crunchy snacks",
+    "step": "Skip popcorn, chips and pretzels for young children.",
+    "refs": [
+     "choke"
+    ]
+   },
+   {
+    "code": "0e",
+    "label": "party treats",
+    "step": "Keep hard candies, gummy candies and marshmallows off your toddler’s plate.",
+    "refs": [
+     "choke"
+    ]
+   }
+  ],
+  "sources": {
+   "choke": [
+    "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+    "CDC · Choking Hazards"
+   ]
+  }
+ }
+]

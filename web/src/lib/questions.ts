@@ -1,7 +1,8 @@
+import { plans, type Plan, type Group } from './care-plans';
 type Mode = 'care' | 'lookup';
 type Row = [string,string,string,number,number,number,number[],string,string,string];
 type Chunk = {rows:Row[];areas:string[];periods:string[];topics:string[];sources:string[]};
-type Item = ReturnType<typeof unpack>;
+type Item = ReturnType<typeof unpack> & {plan?:Plan};
 
 function normal(s:string) {
   return s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')
@@ -38,6 +39,9 @@ export function startLibrary() {
   const next=byId<HTMLButtonElement>('next'),back=byId<HTMLButtonElement>('back');
   const stages=Array.from(root.querySelectorAll<HTMLButtonElement>('button[data-stage]'));
   const tabs=Array.from(root.querySelectorAll<HTMLButtonElement>('button[data-mode]'));
+  const types=Array.from(root.querySelectorAll<HTMLButtonElement>('button[data-type]'));
+  let subset='all';
+  const selected=new Set<string>();
   const fmt=(v:number)=>v.toLocaleString(es?'es-US':'en-US');
   const node=<K extends keyof HTMLElementTagNameMap>(tag:K,txt='',style='')=>{
     const el=document.createElement(tag);
@@ -59,9 +63,37 @@ export function startLibrary() {
   function get(group:Mode,n:number) {
     const key=lang+'-'+group+'-'+n;
     if(!cache.has(key)){
-      const job=fetch('/library/20261221/'+key+'.json',{credentials:'omit'})
-        .then(r=>{if(!r.ok)throw Error('data');return r.json() as Promise<Chunk>})
-        .then(data=>data.rows.map(r=>unpack(data,n,r)))
+      const read=async<T>(name:string)=>{
+        const r=await fetch('/library/20261221/'+name+'.json',{credentials:'omit'});
+        if(!r.ok)throw Error('data');
+        return r.json() as Promise<T>;
+      };
+      const job=Promise.all([read<Chunk>(key), group==='care'?read<Group[]>(lang+'-plans-'+n):[]])
+        .then(([data,groups])=>{
+          const plain:Item[]=data.rows.map(r=>unpack(data,n,r));
+          if(!groups.length)return plain;
+          const bundles=groups.map(g=>{
+            const topic=normal(g.title);
+            return Array.from(plans(g,es),item=>{
+              const headline=normal(item.q);
+              return {...item,a:'',topic:g.title,area:'',period:'2026-12-21',links:[],
+                path:'',kind:'plan',loc:'',stage:n,headline,index:headline+' '+topic+' '+item.id.toLowerCase()};
+            });
+          });
+          // Rotate through topics, varying the starting need instead of showing near-identical neighbors.
+          const out:Item[]=[];
+          for(let i=0;i<Math.max(...bundles.map(b=>b.length));i++){
+            for(const b of bundles)if(i<b.length)out.push(b[(i*(b.length%101===0?1:101))%b.length]);
+          }
+          // Introduce the plan picker without burying short answers in the feed.
+          const feed:Item[]=[];
+          let j=0;
+          for(const [i,x] of plain.entries()){
+            feed.push(x);
+            if(i%2===1 && j<out.length)feed.push(out[j++]);
+          }
+          return feed.concat(out.slice(j));
+        })
         .catch(e=>{cache.delete(key);throw e});
       cache.set(key,job);
     }
@@ -80,9 +112,43 @@ export function startLibrary() {
     field.replaceChildren(new Option(label,''));
     for(const s of values) field.add(new Option(s,s));
   };
+  const accepts=(x:Item)=>subset==='all'||(subset==='plan')===!!x.plan;
+  function builder(){
+    const box=byId('needs');
+    box.replaceChildren();
+    const group=pool.find(x=>x.plan&&x.topic===topic.value)?.plan?.group;
+    byId('builder').hidden=mode!=='care'||(!group&&subset!=='plan');
+    const hint=byId('hint');
+    if(!group){
+      hint.textContent=es?'Elija un tema para combinar cuatro necesidades.':'Choose a topic to build a plan for four needs.';
+      return;
+    }
+    hint.textContent=(es?'Elija cuatro necesidades':'Choose four needs')+' · '+selected.size+' / 4';
+    for(const item of group.items){
+      const btn=node('button',item.label);
+      btn.type='button';
+      btn.disabled=selected.size===4&&!selected.has(item.code);
+      btn.setAttribute('aria-pressed',String(selected.has(item.code)));
+      btn.onclick=()=>{
+        query.value='';
+        if(selected.has(item.code))selected.delete(item.code);else selected.add(item.code);
+        builder();
+        (box.children[group.items.indexOf(item)] as HTMLButtonElement).focus({preventScroll:true});
+        search(selected.size===4?group.prefix+[...selected].sort().join(''):'',false);
+      };
+      box.append(btn);
+    }
+  }
   function filters(slot=0){
+    selected.clear();
+    byId('types').hidden=mode!=='care';
+    types.forEach(b=>{b.disabled=busy;b.setAttribute('aria-pressed',String(b.dataset.type===subset))});
+    const n=pool.reduce((s,x)=>s+Number(!!x.plan),0);
+    byId('singles').textContent=busy?'':fmt(pool.length-n);
+    byId('plans').textContent=busy?'':fmt(n);
     const values=(arr:Item[],key:'topic'|'area'|'period')=>Array.from(new Set(arr.map(v=>v[key]).filter(Boolean))).sort((a,b)=>a.localeCompare(b,lang));
-    if(slot===0)options(topic,values(pool,'topic'),es?'Todos los temas':'All topics');
+    if(slot===0)options(topic,values(pool.filter(accepts),'topic'),es?'Todos los temas':'All topics');
+    builder();
     const tt=pool.filter(x=>!topic.value||topic.value===x.topic);
     if(slot<2)options(area,values(tt,'area'),es?'Todos los lugares':'All locations');
     const pp=tt.filter(x=>!area.value||area.value===x.area);
@@ -90,7 +156,7 @@ export function startLibrary() {
     byId('location').hidden=mode==='care'||area.length<2;
     byId('date').hidden=mode==='care'||period.length<3;
   }
-  function search(reveal=''){
+  function search(reveal='',scroll=true){
     if(busy)return;
     const text=normal(query.value);
     let words=text.split(' ').filter(Boolean);
@@ -98,14 +164,14 @@ export function startLibrary() {
     const key=words.filter(s=>!stop.has(s));
     if(key.length)words=key;
     const score=(x:Item)=>x.headline.includes(text)?0:words.every(w=>x.headline.includes(w))?1:2;
-    matches=pool.filter(x=>(!area.value||area.value===x.area)&&(!period.value||period.value===x.period)
+    matches=pool.filter(x=>accepts(x)&&(!selected.size||x.plan&&[...selected].every(code=>x.plan!.steps.some(s=>s.code===code)))&&(!area.value||area.value===x.area)&&(!period.value||period.value===x.period)
       &&(!topic.value||topic.value===x.topic)&&words.every(w=>x.index.includes(w)));
-    if(text)matches.sort((a,b)=>score(a)-score(b));
+    if(text)matches.sort((a,b)=>score(a)-score(b)||Number(!!a.plan)-Number(!!b.plan));
     const pos=reveal?matches.findIndex(r=>r.id===reveal):-1;
     page=pos<0?0:Math.floor(pos/pageSize);
     opened=pos<0?'':reveal;
     paint();
-    if(opened)results.querySelector('details[open]')?.scrollIntoView({block:'start'});
+    if(opened&&scroll)results.querySelector('details[open]')?.scrollIntoView({block:'start'});
   }
   function card(x:Item){
     const box=node('details');
@@ -113,27 +179,43 @@ export function startLibrary() {
     const summary=node('summary');
     const info=node('span','','ql-tag');
     info.append(node('b',names[x.stage]),node('span',x.topic));
+    if(x.plan)info.append(node('span',es?'Plan combinado':'Combined plan'));
     summary.append(info,node('span',x.q,'ql-title'));
     box.append(summary);
     const body=node('div','','ql-answer');
-    const p=node('p',x.a);
-    p.lang=lang;
-    body.append(p);
-    if(x.path)body.append(link(x.path,es?'Guía completa y señales de alarma →':'Full guide and warning signs →'));
-    if(x.kind==='nlm'){
-      body.append(node('p',es?'Cortesía de MedlinePlus, Biblioteca Nacional de Medicina de EE. UU.':'Courtesy of MedlinePlus from the National Library of Medicine','ql-credit'));
+    if(x.plan){
+      const ol=node('ol','','ql-plan');
+      ol.setAttribute('role','list');
+      for(const step of x.plan.steps){
+        const li=node('li');
+        li.append(node('strong',step.label),node('p',step.step));
+        for(const ref of step.refs){
+          const [url,title]=x.plan.group.sources[ref];
+          li.append(link(url,title+' ↗'));
+        }
+        ol.append(li);
+      }
+      body.append(ol,node('small',es?'Lista parcial para situaciones no urgentes. En una emergencia en EE. UU., llame al 911.':'Focused checklist for non-urgent needs. In a US emergency, call 911.'));
+    }else{
+      const p=node('p',x.a);
+      p.lang=lang;
+      body.append(p);
+      if(x.path)body.append(link(x.path,es?'Guía completa y señales de alarma →':'Full guide and warning signs →'));
+      if(x.kind==='nlm'){
+        body.append(node('p',es?'Cortesía de MedlinePlus, Biblioteca Nacional de Medicina de EE. UU.':'Courtesy of MedlinePlus from the National Library of Medicine','ql-credit'));
+      }
+      const line=node('div','','ql-sources');
+      line.append(node('strong',(es?'Fuentes':'Sources')+' · '+x.period));
+      x.links.forEach((url,i)=>{
+        const u=new URL(url);
+        const site=u.hostname.replace(/^www\./,'');
+        const src=link(url,'['+(i+1)+'] '+site+' ↗');
+        src.title=decodeURI(u.pathname);
+        line.append(src);
+      });
+      body.append(line);
+      if(x.loc)body.append(node('small',x.loc));
     }
-    const line=node('div','','ql-sources');
-    line.append(node('strong',(es?'Fuentes':'Sources')+' · '+x.period));
-    x.links.forEach((url,i)=>{
-      const u=new URL(url);
-      const site=u.hostname.replace(/^www\./,'');
-      const src=link(url,'['+(i+1)+'] '+site+' ↗');
-      src.title=decodeURI(u.pathname);
-      line.append(src);
-    });
-    body.append(line);
-    if(x.loc)body.append(node('small',x.loc));
     const actions=node('div','','ql-actions');
     const other=link((es?'':'/es')+'/hubs/questions/#'+mode+'-'+stage+'-'+x.id,es?'English':'Español');
     other.lang=es?'en':'es';
@@ -178,6 +260,7 @@ export function startLibrary() {
       : (es?[['California','Cesáreas','Peso','2025'],['Óvulos','Embriones','Florida'],['Cesáreas','Texas','2025'],['Lactancia','New York','2024'],['Perímetro','Peso','Vacunas']]:
         [['California','C-section','Weight','2025'],['Egg freezing','Embryos','Florida'],['C-section','Texas','2025'],['Breastfeeding','New York','2024'],['Head circumference','Weight','Vaccination']]);
     const box=byId('examples');
+    box.hidden=subset==='plan';
     box.replaceChildren(document.createTextNode(es?'Pruebe':'Try'));
     for(const t of ideas[stage]){
       const btn=node('button',t);
@@ -218,16 +301,24 @@ export function startLibrary() {
       results.replaceChildren(retry);
     }
   }
-  for(const btn of tabs)btn.onclick=()=>{mode=btn.dataset.mode as Mode;load()};
+  for(const btn of types)btn.onclick=()=>{
+    subset=btn.dataset.type!;
+    query.value='';
+    filters();examples();search();
+  };
+  for(const btn of tabs)btn.onclick=()=>{subset='all';mode=btn.dataset.mode as Mode;load()};
   for(const btn of stages)btn.onclick=()=>{stage=Number(btn.dataset.stage);load()};
-  query.oninput=()=>search();
+  query.oninput=()=>{
+    if(selected.size){selected.clear();builder()}
+    search();
+  };
   query.addEventListener('keydown',event=>{
     if(event.key==='Enter'&&!event.isComposing&&!busy){
       count.focus();
       count.scrollIntoView({block:'start'});
     }
   });
-  topic.onchange=()=>{filters(1);search()};
+  topic.onchange=()=>{if(subset==='plan')query.value='';filters(1);search()};
   area.onchange=()=>{filters(2);search()};
   period.onchange=()=>search();
   byId('reset').onclick=()=>{query.value='';filters();search();query.focus()};
@@ -237,6 +328,7 @@ export function startLibrary() {
   const fromURL=()=>{
     const m=location.hash.match(/^#(care|lookup)-([0-4])(?:-(MG[1-4]-[a-f0-9]{14}))?$/);
     if(location.hash==='#main' && (busy||pool.length))return;
+    subset='all';
     mode=m?.[1]==='lookup'?'lookup':'care';
     stage=Number(m?.[2]||0);
     load(m?.[3]||'');

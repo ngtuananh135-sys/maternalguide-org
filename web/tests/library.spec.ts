@@ -19,7 +19,7 @@ for (const loc of ['en','es']) {
     await page.locator('main a[href$="questions/#care-3"]').click();
     const count=page.locator('#ql-count');
     const verify=async (n:number)=>expect.poll(async()=>Number((await count.innerText()).replace(/\D/g,''))).toEqual(n);
-    await verify(252);
+    await verify(4852);
     const term=page.locator('#ql-query');
     await term.fill(es?'leche materna sobrante':'leftover breast milk');
     const first=page.locator('#ql-results details').first();
@@ -32,8 +32,38 @@ for (const loc of ['en','es']) {
     await first.locator('.ql-actions a').click();
     await expect(page.locator('details[open] .ql-answer')).toContainText(es?'end of the feed':'al final de la toma');
     await page.goto(url);
+    await verify(20000);
+    await page.click('[data-type="single"]');
     await verify(1321);
-    for(const [name,counts] of [['care',[1321,336,277,252,456]],['lookup',[18679,2664,4723,3748,7544]]] as const){
+    await page.click('[data-type="plan"]');
+    await verify(18679);
+    await page.selectOption('#ql-topic',{label:es?'Leche materna y vuelta al trabajo':'Breast milk and returning to work'});
+    await verify(3060);
+    const choices=page.locator('#ql-needs button');
+    for(const i of [16,13,12,5])await choices.nth(i).click();
+    await verify(1);
+    await expect(first.locator('li')).toHaveCount(4);
+    await expect(first.locator('.ql-plan')).toContainText(es?'al final de la toma':'finishes feeding');
+    for(const li of await first.locator('li').all())await expect(li.locator('a').first()).toHaveAttribute('href',/^https:/);
+    await expect(choices.nth(0)).toBeDisabled();
+    const planId=await first.getAttribute('data-key');
+    await choices.nth(16).click();
+    await verify(15);
+    await choices.nth(16).click();
+    await verify(1);
+    await expect(first).toHaveAttribute('data-key',planId!);
+    for(const width of [320,375,768,1280]){
+      await page.setViewportSize({width,height:850});
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+    }
+    const checked=await new AxeBuilder({page}).include('#library').withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
+    expect(checked.violations.map(v=>[v.id,v.nodes[0].target,v.nodes[0].failureSummary])).toEqual([]);
+    await first.locator('.ql-actions a').click();
+    await expect(page.locator('details[open]')).toHaveAttribute('data-key',planId!);
+    await expect(page.locator('details[open] .ql-plan')).toContainText(es?'finishes feeding':'al final de la toma');
+    await page.goto(url);
+    await verify(20000);
+    for(const [name,counts] of [['care',[20000,3046,4352,4852,7750]],['lookup',[18679,2664,4723,3748,7544]]] as const){
       await page.locator('[data-mode="'+name+'"]').click();
       for(const i of [1,2,3,4,0]){
         await page.locator('#library [data-stage="'+i+'"]').click();
@@ -60,7 +90,7 @@ for (const loc of ['en','es']) {
     }
     await first.locator('summary').click();
     await page.goto(url+'#care-3-MG3-601b56f95b8ff6');
-    await verify(252);
+    await verify(4852);
     await expect(page.locator('#ql-results details[open]')).toContainText('38°C');
     expect(errors).toEqual([]);
   });
