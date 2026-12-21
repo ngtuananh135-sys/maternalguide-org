@@ -5,16 +5,16 @@
   "title": "Breast Engorgement, Clogged Ducts, and Mastitis: Care and Red Flags",
   "country": "US",
   "created_by": "Antigravity (Gemini)",
-  "last_verified": "2026-12-18",
+  "last_verified": "2026-12-21",
   "review_interval_months": 12,
   "sources": [
     {
       "id": "S1",
       "organization": "HHS Office on Women's Health (OWH)",
       "title": "Common Breastfeeding Challenges",
-      "url": "https://www.womenshealth.gov/breastfeeding/breastfeeding-challenges",
-      "published_or_updated": "2024-04-01",
-      "accessed_date": "2026-12-18"
+      "url": "https://womenshealth.gov/breastfeeding/breastfeeding-challenges/common-breastfeeding-challenges",
+      "published_or_updated": "2026-12-07",
+      "accessed_date": "2026-12-21"
     },
     {
       "id": "S2",
@@ -31,6 +31,14 @@
       "url": "https://www.cdc.gov/breastfeeding/index.html",
       "published_or_updated": "2024-05-15",
       "accessed_date": "2026-12-18"
+    },
+    {
+      "id": "S4",
+      "organization": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Urgent Maternal Warning Signs and Symptoms",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html",
+      "published_or_updated": "2024-05-15",
+      "accessed_date": "2026-12-21"
     }
   ],
   "verified_claims": [
@@ -78,21 +86,23 @@
     {
       "claim_id": "C5",
       "topic": "When antibiotics are needed",
-      "statement": "If fever or severe redness does not start improving within 24 hours—or if symptoms are severe from the start—contact your OB-GYN promptly for breastfeeding-safe antibiotics to prevent a breast abscess.",
-      "key_numbers_or_timeframes": "Call provider if fever/pain worsens or lasts >24 hours",
+      "statement": "During pregnancy and in the year after delivery, a temperature of 100.4°F (38°C) or higher requires immediate medical care. For suspected mastitis, contact a clinician promptly for assessment and possible antibiotics.",
+      "key_numbers_or_timeframes": "100.4°F (38°C) or higher during pregnancy or in the year after delivery requires immediate care.",
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S4"
       ]
     }
   ],
   "red_flags": [
     {
-      "warning": "High fever (100.4°F+), shaking chills, rapid worsening redness, red streaks, or feeling very faint/sick.",
-      "action": "Contact your OB-GYN or urgent care right away for evaluation and antibiotics.",
+      "warning": "Fever of 100.4°F (38°C) or higher, red streaks on the breast, fainting or sudden severe symptoms.",
+      "action": "Seek medical care immediately for evaluation. Your clinician can decide whether you need antibiotics.",
       "source_ids": [
         "S1",
-        "S2"
+        "S2",
+        "S4"
       ]
     },
     {
@@ -104,7 +114,7 @@
     }
   ],
   "provider_questions": [
-    "Should I start antibiotics right away or try 12 to 24 hours of ice, rest, and ibuprofen first?",
+    "Do I need antibiotics, and what can I do to relieve pain while I recover?",
     "Are the antibiotics prescribed compatible with breastfeeding my newborn?",
     "Can I see an International Board Certified Lactation Consultant (IBCLC) to check my baby's latch and prevent repeat mastitis?",
     "What warning signs mean I need an urgent in-person breast exam?"
