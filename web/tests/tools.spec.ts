@@ -2,21 +2,27 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page } from '@playwright/test';
 import { test } from './fixtures';
 import { toolBySlug } from '../src/lib/tool-routes';
+import { exerciseDiary } from './diaries';
 import { exercisePlanner } from './planners';
 
 // Keep the expected URLs explicit so a missing page fails CI.
 const stages = {
   'stage-1-before-pregnancy': ['preconception-checklist', 'insurance-readiness'],
-  'stage-2-pregnancy': ['prenatal-timeline', 'fish-and-food-safety', 'hospital-bag-and-birth-plan', 'prenatal-visit-questions'],
-  'stage-3-postpartum': ['newborn-30-day-checklist', 'postpartum-recovery-log', 'milk-storage-labels'],
+  'stage-2-pregnancy': ['prenatal-timeline', 'fish-and-food-safety', 'hospital-bag-and-birth-plan', 'prenatal-visit-questions', 'activity-log'],
+  'stage-3-postpartum': ['newborn-30-day-checklist', 'postpartum-recovery-log', 'milk-storage-labels', 'postpartum-follow-up-planner'],
   'stage-4-baby-0-to-3': [
     'well-child-tracker', 'milestone-tracker', 'car-seat-finder',
-    'babyproofing-checklist', 'solids-and-allergen-tracker', 'fever-and-symptom-helper',
+    'babyproofing-checklist', 'solids-and-allergen-tracker', 'fever-and-symptom-helper', 'diaper-skin-diary',
   ],
 };
 
 async function exercise(page: Page, tool: string, language: string) {
   switch (tool) {
+    case 'activity-log':
+    case 'postpartum-follow-up-planner':
+    case 'diaper-skin-diary':
+      await exerciseDiary(page, tool, language, checkPage);
+      break;
     case 'postpartum-recovery-log':
     case 'milk-storage-labels':
     case 'prenatal-visit-questions':

@@ -1,0 +1,133 @@
+---
+import type { Locale } from '../../../lib/i18n';
+
+interface Props { locale: Locale; slug: string; title: string }
+const { locale, slug, title } = Astro.props;
+const es = locale === 'es';
+const activity = slug === 'activity-log';
+const visit = slug === 'postpartum-follow-up-planner';
+const diaper = slug === 'diaper-skin-diary';
+if (!activity && !visit && !diaper) throw new Error('Unknown diary ' + slug);
+const heading = activity ? (es ? 'Mi actividad' : 'My activity')
+  : visit ? (es ? 'Datos de la cita' : 'Appointment details') : (es ? 'Cambio de pañal' : 'Diaper change');
+const summary = activity ? (es ? 'Mi semana' : 'My week')
+  : visit ? (es ? 'Mis citas' : 'My appointments') : (es ? 'Resumen del día' : 'Daily summary');
+const add = activity ? (es ? 'Añadir actividad' : 'Add activity')
+  : visit ? (es ? 'Añadir cita' : 'Add appointment') : (es ? 'Añadir cambio' : 'Add change');
+---
+<div class="pl-grid">
+  <div class="pl-panel no-print">
+    <h2 id="diary-heading">{heading}</h2>
+    {activity && <p>{es ? 'Registre lo que ya hizo. Este diario no indica cuándo volver al ejercicio ni fija metas.' :
+      'Record what you already did. This log does not set targets or tell you when to resume exercise.'}</p>}
+    {visit && <p>{es ? 'Use solo la fecha y la hora que le dio su equipo de atención. La agenda no recomienda fechas ni interpreta resultados.' :
+      'Use the date and time given by your care team. This planner does not recommend dates or interpret results.'}</p>}
+    {diaper && <p>{es ? 'Puede anotar solo la hora, las deposiciones, el estado de la piel o ambos. El diario no evalúa los cambios.' :
+      'Record the time alone or add notes about stools, skin or both. This diary does not assess changes.'}</p>}
+    <fieldset id="diary-fields" aria-labelledby="diary-heading" data-kind={slug}>
+      {activity && (
+        <label>{es ? 'Etapa' : 'Stage'}
+          <select id="activity-stage" required autocomplete="off">
+            <option value="">{es ? 'Elija una etapa' : 'Choose a stage'}</option>
+            <option value="pregnancy">{es ? 'Embarazo' : 'Pregnancy'}</option>
+            <option value="postpartum">{es ? 'Posparto' : 'Postpartum'}</option>
+          </select>
+        </label>
+      )}
+      <label>{visit ? (es ? 'Fecha y hora de la cita' : 'Appointment date and time')
+        : activity ? (es ? 'Fecha de actividad' : 'Activity date') : (es ? 'Fecha y hora del cambio' : 'Change date and time')}
+        <input id="diary-time" type={activity ? 'date' : 'datetime-local'} required autocomplete="off" />
+      </label>
+      {activity && (
+        <>
+          <label>{es ? 'Actividad realizada' : 'Activity'}
+            <input id="activity-name" required maxlength="100" autocomplete="off" spellcheck="false" />
+          </label>
+          <label>{es ? 'Duración en minutos enteros' : 'Duration in whole minutes'}
+            <input id="activity-minutes" type="number" inputmode="numeric" min="1" max="1440" step="1" required autocomplete="off" />
+          </label>
+          <label>{es ? 'Límites que le indicó su equipo (opcional)' : 'Limits discussed with your care team (optional)'}
+            <textarea id="activity-limits" rows="2" maxlength="400" autocomplete="off" spellcheck="false"></textarea>
+          </label>
+        </>
+      )}
+      {visit && (
+        <>
+          <label>{es ? 'Consulta o análisis' : 'Visit or test'}
+            <input id="visit-name" required maxlength="100" autocomplete="off" spellcheck="false" />
+          </label>
+          <label>{es ? 'Persona o centro a cargo (opcional)' : 'Person or clinic in charge (optional)'}
+            <input id="visit-contact" maxlength="120" autocomplete="off" spellcheck="false" />
+          </label>
+          <label>{es ? 'Estado' : 'Status'}
+            <select id="visit-state" autocomplete="off">
+              <option value="pending">{es ? 'Por confirmar' : 'To confirm'}</option>
+              <option value="confirmed">{es ? 'Confirmada' : 'Confirmed'}</option>
+              <option value="done">{es ? 'Completada' : 'Completed'}</option>
+            </select>
+          </label>
+        </>
+      )}
+      {diaper ? (
+        <>
+          <label>{es ? 'Deposiciones (opcional)' : 'Bowel movement (optional)'}
+            <textarea id="diaper-stool" rows="2" maxlength="400" autocomplete="off" spellcheck="false"></textarea>
+          </label>
+          <label>{es ? 'Piel debajo del pañal (opcional)' : 'Skin under the diaper (optional)'}
+            <textarea id="diaper-skin" rows="2" maxlength="400" autocomplete="off" spellcheck="false"></textarea>
+          </label>
+          <label>{es ? 'Cambios que noté (opcional)' : 'Changes I noticed (optional)'}
+            <textarea id="diaper-change" rows="2" maxlength="400" autocomplete="off" spellcheck="false"></textarea>
+          </label>
+        </>
+      ) : (
+        <label>{es ? 'Notas o preguntas (opcional)' : 'Notes or questions (optional)'}
+          <textarea id="diary-notes" rows="3" maxlength="600" autocomplete="off" spellcheck="false"></textarea>
+        </label>
+      )}
+    </fieldset>
+    <p role="alert" id="diary-error"></p>
+    <div class="pl-actions">
+      <button type="button" class="pl-primary" id="diary-add">{add}</button>
+      <button type="button" id="diary-reset">{es ? 'Restablecer' : 'Reset fields'}</button>
+    </div>
+  </div>
+  <div class="pl-panel pl-preview">
+    <h2 class="no-print">{summary}</h2>
+    <h2 class="pl-paper">{title}</h2>
+    {!visit && (
+      <label class="no-print">{activity ? (es ? 'Semana para ver e imprimir' : 'Week to view and print')
+        : (es ? 'Día para ver e imprimir' : 'Day to view and print')}
+        <select id="diary-period" autocomplete="off" disabled></select>
+      </label>
+    )}
+    <p id="diary-period-title" class="pl-paper"></p>
+    <p id="diary-count" role="status"></p>
+    {visit && <p class="pl-source no-print">{es ?
+      'Para una cita confirmada, descargue el archivo .ics y ábralo en su calendario. Solo incluye la fecha, la hora local y el título “Cita”. Los archivos y las citas importadas se conservan al borrar esta página.' :
+      'For a confirmed visit, download the .ics file and open it in your calendar. It includes only the date, local time and the title “Appointment”. Clearing this page does not delete files or imported events.'}</p>}
+    <div id="diary-list"></div>
+    <button type="button" id="diary-print" class="no-print" disabled>
+      {activity ? (es ? 'Imprimir semana' : 'Print week') : visit ? (es ? 'Imprimir lista' : 'Print list') : (es ? 'Imprimir día' : 'Print day')}
+    </button>
+  </div>
+</div>
+<style is:inline>
+  #diary-fields [aria-invalid=true] { border: 2px solid currentColor; }
+  #diary-error, #diary-count { font-weight: 700; }
+  #diary-count { margin-top: .85rem; color: var(--pl-teal); }
+  #diary-list .diary-day {
+    margin-top: .9rem;
+    padding-top: .65rem;
+    border-top: 1px solid var(--pl-line);
+    font-weight: 650;
+    break-after: avoid;
+  }
+  @media screen {
+    #diary-list .pl-item:focus { box-shadow: 0 0 0 2px var(--pl-teal); }
+  }
+  @media print {
+    #diary-list .diary-day { margin: .45rem 0; padding-top: .35rem; }
+    #diary-list .pl-item { margin: .45rem 0; padding: .55rem; }
+  }
+</style>

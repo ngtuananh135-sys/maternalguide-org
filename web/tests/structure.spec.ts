@@ -30,7 +30,7 @@ for (const prefix of ['', '/es']) {
     await page.keyboard.press('Escape');
     await expect(page.locator('#site-menu')).toBeHidden();
     await page.locator('main a[href="' + prefix + '/tools/"]').first().click();
-    await expect(page.locator('main a[href*="/tools/"]')).toHaveCount(15);
+    await expect(page.locator('main a[href*="/tools/"]')).toHaveCount(18);
     await checkAccess(page);
   });
 

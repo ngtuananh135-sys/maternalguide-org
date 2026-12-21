@@ -7,6 +7,7 @@ import { localizedStages } from '../../../lib/i18n-site';
 import { SITE } from '../../../lib/site';
 import { toolBySlug } from '../../../lib/tool-routes';
 import VisitQuestions from './VisitQuestions.astro';
+import Diary from './Diary.astro';
 import LogEditor from './LogEditor.astro';
 import './planner.css';
 
@@ -55,7 +56,9 @@ const jsonLd = [{
     <div id="pl-app" hidden data-pagefind-ignore>
       {slug === 'prenatal-visit-questions'
         ? <VisitQuestions {locale} slugs={tool.guideSlugs} />
-        : <LogEditor {locale} milk={slug === 'milk-storage-labels'} />}
+        : slug === 'milk-storage-labels' || slug === 'postpartum-recovery-log'
+          ? <LogEditor {locale} milk={slug === 'milk-storage-labels'} />
+          : <Diary {locale} {slug} {title} />}
       <div class="pl-actions no-print">
         <button type="button" id="pl-clear">{es ? 'Borrar todo' : 'Clear all'}</button>
       </div>
@@ -63,11 +66,13 @@ const jsonLd = [{
   </section>
 </BaseLayout>
 <script>
+  import { initDiary } from './diary';
   import { initLog } from './log';
   import { initQuestions } from './questions';
 
   const es = document.getElementById('planner')!.dataset.locale === 'es';
-  const clear = document.getElementById('visit-topics') ? initQuestions(es) : initLog(es);
+  const clear = document.getElementById('diary-fields') ? initDiary(es)
+    : document.getElementById('visit-topics') ? initQuestions(es) : initLog(es);
   document.getElementById('pl-clear')!.onclick = () => {
     if (confirm(es ? '¿Borrar todos los datos de esta hoja?' : 'Clear everything on this sheet?')) clear();
   };

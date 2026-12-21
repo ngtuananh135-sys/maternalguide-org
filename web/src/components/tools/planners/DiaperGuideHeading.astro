@@ -1,0 +1,14 @@
+---
+import { localeFromPath, localizePath } from '../../../lib/i18n';
+import { toolBySlug } from '../../../lib/tool-routes';
+
+// Only the diaper section of this multi-topic guide is relevant to the diary.
+const locale = localeFromPath(Astro.url.pathname);
+const endOfDiaperSection = Astro.props.id === (locale === 'es' ? 'costra-láctea' : 'cradle-cap');
+const diary = toolBySlug('diaper-skin-diary');
+---
+{endOfDiaperSection && (
+  <p class="no-print" data-pagefind-ignore>
+    <a id="diaper-diary-link" href={localizePath(diary.path, locale)}>{diary[locale].title}</a>
+  </p>
+)}<h2 {...Astro.props}><slot /></h2>

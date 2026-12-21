@@ -78,6 +78,16 @@ export const toolRoutes: readonly ToolRoute[] = [
     es: { title: 'Mis preguntas para la consulta prenatal', blurb: 'Elija hasta tres preguntas de nuestras guías de embarazo, ordénelas e imprima una hoja para su consulta en español, inglés o ambos idiomas.' },
   },
   {
+    path: '/stage-2-pregnancy/tools/activity-log/',
+    guideSlugs: [
+      'exercise-and-physical-activity-in-pregnancy',
+      'postpartum-exercise-and-returning-to-fitness',
+      'diastasis-recti-and-pelvic-floor-recovery',
+    ],
+    en: { title: 'Pregnancy & Postpartum Activity Log', blurb: 'Keep a weekly record of activity during pregnancy and after birth. Print your minutes, notes and any limits discussed with your care team.' },
+    es: { title: 'Registro de actividad física durante el embarazo y el posparto', blurb: 'Anote su actividad durante el embarazo y después del parto. Imprima un resumen semanal con los minutos, sus notas y los límites que acordó con su equipo.' },
+  },
+  {
     path: '/stage-3-postpartum/tools/newborn-30-day-checklist/',
     guideSlugs: [
       'newborn-paperwork-insurance-30-days',
@@ -108,6 +118,16 @@ export const toolRoutes: readonly ToolRoute[] = [
     ],
     en: { title: 'Breast Milk & Formula Storage Labels', blurb: 'Make printable labels for bottles of breast milk or formula. Record when you pumped or prepared each bottle, moved it and handed it over.' },
     es: { title: 'Etiquetas para conservar leche materna y fórmula infantil', blurb: 'Cree etiquetas para cada biberón de leche materna o fórmula. Anote la hora de extracción o preparación, los cambios de lugar y la entrega.' },
+  },
+  {
+    path: '/stage-3-postpartum/tools/postpartum-follow-up-planner/',
+    guideSlugs: [
+      'gestational-diabetes-postpartum-glucose-test',
+      'postpartum-preeclampsia-and-blood-pressure',
+      'postpartum-thyroiditis-and-fatigue',
+    ],
+    en: { title: 'Postpartum Follow-up Planner', blurb: 'Organize visits and lab tests after birth using dates from your care team. Track what is done, print a list or download a private calendar reminder.' },
+    es: { title: 'Agenda de controles y análisis posparto', blurb: 'Anote las fechas de citas y análisis que le dio su equipo después del parto. Marque lo que ya hizo, imprima la lista o descargue un recordatorio.' },
   },
   {
     path: '/stage-4-baby-0-to-3/tools/well-child-tracker/',
@@ -165,6 +185,15 @@ export const toolRoutes: readonly ToolRoute[] = [
     ],
     en: { title: 'Car Seat Stage Finder', blurb: 'Match your child’s age, weight, and height to rear-facing, forward-facing, and harness safety guidelines.' },
     es: { title: 'Selector de asiento para el auto', blurb: 'Consulte las recomendaciones de la AAP y los CDC para elegir entre un asiento orientado hacia atrás o hacia adelante con arnés de 5 puntos.' },
+  },
+  {
+    path: '/stage-4-baby-0-to-3/tools/diaper-skin-diary/',
+    guideSlugs: [
+      'constipation-in-babies-and-toddlers',
+      'diaper-rash-cradle-cap-and-baby-eczema',
+    ],
+    en: { title: 'Diaper & Skin Diary', blurb: 'Log diaper changes, bowel movements and changes you notice on the skin under the diaper. Print one day of notes for your child’s visit.' },
+    es: { title: 'Diario de cambios de pañal y de la piel', blurb: 'Anote los cambios de pañal, las deposiciones y lo que observa en la piel debajo del pañal. Imprima las notas de un día para la consulta de su bebé.' },
   },
 ];
 

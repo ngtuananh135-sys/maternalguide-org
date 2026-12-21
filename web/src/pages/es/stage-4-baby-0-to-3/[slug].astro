@@ -8,6 +8,8 @@ import RedFlags from '../../../components/RedFlags.astro';
 import Callout from '../../../components/Callout.astro';
 import ProviderQuestions from '../../../components/ProviderQuestions.astro';
 
+import DiaperGuideHeading from '../../../components/tools/planners/DiaperGuideHeading.astro';
+
 export async function getStaticPaths() {
   const guides = await getCollection('guidesEs', (e) => e.data.stage === 'stage-4');
   if (guides.length === 0) return [];
@@ -19,7 +21,8 @@ export async function getStaticPaths() {
 }
 const { entry, hasAlternate } = Astro.props;
 const { Content } = await render(entry);
+const headings = entry.data.slug === 'diaper-rash-cradle-cap-and-baby-eczema' ? { h2: DiaperGuideHeading } : {};
 ---
 <ArticleLayout entry={entry} locale="es" hasAlternate={hasAlternate}>
-  <Content components={{ AtAGlance, RedFlags, Callout, ProviderQuestions }} />
+  <Content components={{ AtAGlance, RedFlags, Callout, ProviderQuestions, ...headings }} />
 </ArticleLayout>
