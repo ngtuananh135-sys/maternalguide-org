@@ -1,5 +1,6 @@
+import { legacyPlanPrefixes, totals } from './library-counts';
 import { plans, type Plan, type Group } from './care-plans';
-type Mode = 'care' | 'lookup';
+type Mode = 'care' | 'plan' | 'lookup';
 type Row = [string,string,string,number,number,number,number[],string,string,string];
 type Chunk = {rows:Row[];areas:string[];periods:string[];topics:string[];sources:string[]};
 type Item = ReturnType<typeof unpack> & {plan?:Plan};
@@ -39,8 +40,6 @@ export function startLibrary() {
   const next=byId<HTMLButtonElement>('next'),back=byId<HTMLButtonElement>('back');
   const stages=Array.from(root.querySelectorAll<HTMLButtonElement>('button[data-stage]'));
   const tabs=Array.from(root.querySelectorAll<HTMLButtonElement>('button[data-mode]'));
-  const types=Array.from(root.querySelectorAll<HTMLButtonElement>('button[data-type]'));
-  let subset='all';
   const selected=new Set<string>();
   const fmt=(v:number)=>v.toLocaleString(es?'es-US':'en-US');
   const node=<K extends keyof HTMLElementTagNameMap>(tag:K,txt='',style='')=>{
@@ -61,17 +60,28 @@ export function startLibrary() {
   const pageSize=10;
   const cache=new Map<string,Promise<Item[]>>();
   function get(group:Mode,n:number) {
-    const key=lang+'-'+group+'-'+n;
+    const key=lang+'-'+(group==='plan'?'plans':group)+'-'+n;
     if(!cache.has(key)){
       const read=async<T>(name:string)=>{
         const r=await fetch('/library/20261221/'+name+'.json',{credentials:'omit'});
         if(!r.ok)throw Error('data');
         return r.json() as Promise<T>;
       };
-      const job=Promise.all([read<Chunk>(key), group==='care'?read<Group[]>(lang+'-plans-'+n):[]])
-        .then(([data,groups])=>{
-          const plain:Item[]=data.rows.map(r=>unpack(data,n,r));
-          if(!groups.length)return plain;
+      const job=(async():Promise<Item[]>=>{
+          if(group!=='plan'){
+            const data=await read<Chunk>(key);
+            const base=data.rows.map(r=>unpack(data,n,r));
+            if(group==='lookup')return base;
+            const more=await read<Chunk>(lang+'-single-'+n);
+            const recent=more.rows.map(r=>unpack(more,n,r));
+            const feed:Item[]=[];
+            for(let i=0;i<Math.max(base.length,recent.length);i++){
+              if(base[i])feed.push(base[i]);
+              if(recent[i])feed.push(recent[i]);
+            }
+            return feed;
+          }
+          const groups=await read<Group[]>(key);
           const bundles=groups.map(g=>{
             const topic=normal(g.title);
             return Array.from(plans(g,es),item=>{
@@ -85,15 +95,8 @@ export function startLibrary() {
           for(let i=0;i<Math.max(...bundles.map(b=>b.length));i++){
             for(const b of bundles)if(i<b.length)out.push(b[(i*(b.length%101===0?1:101))%b.length]);
           }
-          // Introduce the plan picker without burying short answers in the feed.
-          const feed:Item[]=[];
-          let j=0;
-          for(const [i,x] of plain.entries()){
-            feed.push(x);
-            if(i%2===1 && j<out.length)feed.push(out[j++]);
-          }
-          return feed.concat(out.slice(j));
-        })
+          return out;
+        })()
         .catch(e=>{cache.delete(key);throw e});
       cache.set(key,job);
     }
@@ -112,12 +115,12 @@ export function startLibrary() {
     field.replaceChildren(new Option(label,''));
     for(const s of values) field.add(new Option(s,s));
   };
-  const accepts=(x:Item)=>subset==='all'||(subset==='plan')===!!x.plan;
+
   function builder(){
     const box=byId('needs');
     box.replaceChildren();
     const group=pool.find(x=>x.plan&&x.topic===topic.value)?.plan?.group;
-    byId('builder').hidden=mode!=='care'||(!group&&subset!=='plan');
+    byId('builder').hidden=mode!=='plan';
     const hint=byId('hint');
     if(!group){
       hint.textContent=es?'Elija un tema para combinar cuatro necesidades.':'Choose a topic to build a plan for four needs.';
@@ -141,20 +144,15 @@ export function startLibrary() {
   }
   function filters(slot=0){
     selected.clear();
-    byId('types').hidden=mode!=='care';
-    types.forEach(b=>{b.disabled=busy;b.setAttribute('aria-pressed',String(b.dataset.type===subset))});
-    const n=pool.reduce((s,x)=>s+Number(!!x.plan),0);
-    byId('singles').textContent=busy?'':fmt(pool.length-n);
-    byId('plans').textContent=busy?'':fmt(n);
     const values=(arr:Item[],key:'topic'|'area'|'period')=>Array.from(new Set(arr.map(v=>v[key]).filter(Boolean))).sort((a,b)=>a.localeCompare(b,lang));
-    if(slot===0)options(topic,values(pool.filter(accepts),'topic'),es?'Todos los temas':'All topics');
+    if(slot===0)options(topic,values(pool,'topic'),es?'Todos los temas':'All topics');
     builder();
     const tt=pool.filter(x=>!topic.value||topic.value===x.topic);
     if(slot<2)options(area,values(tt,'area'),es?'Todos los lugares':'All locations');
     const pp=tt.filter(x=>!area.value||area.value===x.area);
     options(period,values(pp,'period').reverse(),es?'Todos los períodos':'All periods');
-    byId('location').hidden=mode==='care'||area.length<2;
-    byId('date').hidden=mode==='care'||period.length<3;
+    byId('location').hidden=mode!=='lookup'||area.length<2;
+    byId('date').hidden=mode!=='lookup'||period.length<3;
   }
   function search(reveal='',scroll=true){
     if(busy)return;
@@ -164,9 +162,9 @@ export function startLibrary() {
     const key=words.filter(s=>!stop.has(s));
     if(key.length)words=key;
     const score=(x:Item)=>x.headline.includes(text)?0:words.every(w=>x.headline.includes(w))?1:2;
-    matches=pool.filter(x=>accepts(x)&&(!selected.size||x.plan&&[...selected].every(code=>x.plan!.steps.some(s=>s.code===code)))&&(!area.value||area.value===x.area)&&(!period.value||period.value===x.period)
+    matches=pool.filter(x=>(!selected.size||x.plan&&[...selected].every(code=>x.plan!.steps.some(s=>s.code===code)))&&(!area.value||area.value===x.area)&&(!period.value||period.value===x.period)
       &&(!topic.value||topic.value===x.topic)&&words.every(w=>x.index.includes(w)));
-    if(text)matches.sort((a,b)=>score(a)-score(b)||Number(!!a.plan)-Number(!!b.plan));
+    if(text)matches.sort((a,b)=>score(a)-score(b));
     const pos=reveal?matches.findIndex(r=>r.id===reveal):-1;
     page=pos<0?0:Math.floor(pos/pageSize);
     opened=pos<0?'':reveal;
@@ -253,14 +251,15 @@ export function startLibrary() {
     address();
   }
   function examples(){
-    const care=mode==='care';
+    const care=mode!=='lookup';
     const ideas=care
       ? (es?[['Leche sobrante','Ácido fólico','Consultas prenatales','Boca abajo'],['Ácido fólico','Fertilidad','Varicela'],['Consultas prenatales','Diabetes','Ecografía'],['Leche sobrante','Refrigerador','Mastitis'],['Boca abajo','Vacunas','Sueño']]:
         [['Leftover milk','Folic acid','Prenatal visits','Tummy time'],['Folic acid','Fertility','Chickenpox'],['Prenatal visits','Diabetes','Ultrasound'],['Leftover milk','Fridge','Mastitis'],['Tummy time','Vaccines','Sleep']])
       : (es?[['California','Cesáreas','Peso','2025'],['Óvulos','Embriones','Florida'],['Cesáreas','Texas','2025'],['Lactancia','New York','2024'],['Perímetro','Peso','Vacunas']]:
         [['California','C-section','Weight','2025'],['Egg freezing','Embryos','Florida'],['C-section','Texas','2025'],['Breastfeeding','New York','2024'],['Head circumference','Weight','Vaccination']]);
     const box=byId('examples');
-    box.hidden=subset==='plan';
+    box.hidden=mode==='plan';
+    if(box.hidden){box.replaceChildren();return}
     box.replaceChildren(document.createTextNode(es?'Pruebe':'Try'));
     for(const t of ideas[stage]){
       const btn=node('button',t);
@@ -273,10 +272,14 @@ export function startLibrary() {
     const seq=++serial;
     busy=true;
     pool=[];opened='';query.value='';
-    const care=mode==='care';
-    tabs.forEach(s=>s.setAttribute('aria-pressed',String(s.dataset.mode===mode)));
+    const care=mode!=='lookup';
+    tabs.forEach(s=>{
+      const group=s.dataset.mode as Mode;
+      s.setAttribute('aria-pressed',String(group===mode));
+      s.querySelector('b')!.textContent=fmt(totals[group][stage]);
+    });
     stages.forEach(s=>s.setAttribute('aria-pressed',String(Number(s.dataset.stage)===stage)));
-    query.placeholder=care?(es?'Busque una pregunta o un tema':'Search a question or topic'):(es?'Busque un lugar, un centro o una medida':'Search a place, facility or measure');
+    query.placeholder=mode==='plan'?(es?'Buscar necesidades de cuidado':'Search care needs'):care?(es?'Busque una pregunta o un tema':'Search a question or topic'):(es?'Busque un lugar, un centro o una medida':'Search a place, facility or measure');
     byId('note').textContent=care
       ? (es?'Información educativa. En una emergencia en EE. UU., llame al 911.':'For education only. In a US emergency, call 911.')
       : (es?'Consulte el período de cada dato. Confirme los servicios actuales con el centro. Las tasas y los percentiles no son metas personales.':'Check the period on each record. Confirm current services with the facility. Rates and percentiles are not individual targets.');
@@ -301,12 +304,7 @@ export function startLibrary() {
       results.replaceChildren(retry);
     }
   }
-  for(const btn of types)btn.onclick=()=>{
-    subset=btn.dataset.type!;
-    query.value='';
-    filters();examples();search();
-  };
-  for(const btn of tabs)btn.onclick=()=>{subset='all';mode=btn.dataset.mode as Mode;load()};
+  for(const btn of tabs)btn.onclick=()=>{mode=btn.dataset.mode as Mode;load()};
   for(const btn of stages)btn.onclick=()=>{stage=Number(btn.dataset.stage);load()};
   query.oninput=()=>{
     if(selected.size){selected.clear();builder()}
@@ -318,7 +316,7 @@ export function startLibrary() {
       count.scrollIntoView({block:'start'});
     }
   });
-  topic.onchange=()=>{if(subset==='plan')query.value='';filters(1);search()};
+  topic.onchange=()=>{if(mode==='plan')query.value='';filters(1);search()};
   area.onchange=()=>{filters(2);search()};
   period.onchange=()=>search();
   byId('reset').onclick=()=>{query.value='';filters();search();query.focus()};
@@ -326,10 +324,11 @@ export function startLibrary() {
   next.onclick=()=>go(1);
   back.onclick=()=>go(-1);
   const fromURL=()=>{
-    const m=location.hash.match(/^#(care|lookup)-([0-4])(?:-(MG[1-4]-[a-f0-9]{14}))?$/);
+    const m=location.hash.match(/^#(care|plan|lookup)-([0-4])(?:-(MG[1-4]-[a-f0-9]{14}))?$/);
     if(location.hash==='#main' && (busy||pool.length))return;
-    subset='all';
-    mode=m?.[1]==='lookup'?'lookup':'care';
+    mode=(m?.[1]||'care') as Mode;
+    // Previously shared checklists used the care fragment. Keep those links working.
+    if(mode==='care'&&m?.[3]&&legacyPlanPrefixes.some(p=>m[3].startsWith(p)))mode='plan';
     stage=Number(m?.[2]||0);
     load(m?.[3]||'');
   };

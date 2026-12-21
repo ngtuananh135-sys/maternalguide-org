@@ -14,9 +14,9 @@
 .ql button,.ql select,.ql summary{cursor:pointer}
 .ql button:disabled{cursor:default;opacity:.5}
 .ql :is(button,input,select,a,summary):focus-visible{outline:3px solid var(--teal);outline-offset:3px}
-.ql-tabs{display:grid;grid-template-columns:1fr 1fr;padding:5px;gap:4px;border-bottom:1px solid var(--line)}
+.ql-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:5px;gap:4px;border-bottom:1px solid var(--line)}
 .ql-tabs button,.ql-stages button,.ql-pages button{color:var(--teal);font-weight:700}
-.ql-tabs button{border-radius:.85rem;display:flex;gap:.7rem;align-items:center;justify-content:center;min-height:3.45rem;padding:.55rem;line-height:1.2;font-size:1.08rem}
+.ql-tabs button{border-radius:.85rem;display:flex;gap:.7rem;align-items:center;justify-content:center;min-height:3.45rem;padding:.55rem;line-height:1.2;font-size:1.03rem;flex-wrap:wrap;min-width:0}
 .ql-tabs b{background:var(--mist);padding:.18rem .5rem;border-radius:1rem;font-size:.83rem;font-weight:700}
 .ql-tabs [aria-pressed="true"]{background:#095954;color:#fff}
 .ql-tabs [aria-pressed="true"] b{background:#ffffff26;color:#fff}
@@ -65,7 +65,10 @@
   .ql{margin-top:1.25rem}
   .ql-intro>p:last-child,.ql-search input{font-size:1rem}
   .ql-body{padding:.9rem}
-  .ql-tabs button{font-size:.98rem;flex-direction:column;gap:.3rem}
+  .ql-tabs button{font-size:.9rem;flex-direction:column;gap:.38rem;justify-content:space-between;padding:.55rem .1rem;overflow-wrap:anywhere}
+  .ql-tabs button span{display:flex;align-items:center;flex:1}
+  .ql-tabs b{font-size:.8rem}
+  .ql-tabs{gap:.18rem;padding:.22rem}
   .ql-stages{gap:.4rem}
   .ql-stages button,.ql-pages button{font-size:.88rem;padding:.25rem .65rem;min-height:2.4rem}
   .ql-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
@@ -79,11 +82,9 @@
   .ql-pages{gap:.5rem;font-size:.85rem}
   #ql-note{margin-bottom:1.3rem}
 }
-#ql-types,#ql-needs{display:flex;flex-wrap:wrap;gap:.45rem}
-#ql-types{margin-top:1rem;border-top:1px solid var(--line);padding-top:.85rem}
-#ql-types button,#ql-needs button{font-weight:600;font-size:.91rem;line-height:1.4;min-height:2.45rem;color:var(--teal);padding:.35rem .7rem;border:1px solid var(--line);border-radius:.6rem;text-align:left}
-#ql-types button b{font-variant-numeric:tabular-nums;margin-left:.18rem}
-#ql-types button[aria-pressed=true],#ql-needs button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:var(--paper)}
+#ql-needs{display:flex;flex-wrap:wrap;gap:.45rem}
+#ql-needs button{font-weight:600;font-size:.91rem;line-height:1.4;min-height:2.45rem;color:var(--teal);padding:.35rem .7rem;border:1px solid var(--line);border-radius:.6rem;text-align:left}
+#ql-needs button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:var(--paper)}
 #ql-hint{font-weight:600;font-size:.96rem;margin:.85rem 0 .55rem;line-height:1.45}
 #ql-needs button[aria-pressed=true]:before{content:'✓ ';font-weight:bold}
 .ql-plan{padding:0;list-style:none;counter-reset:step;margin:0}
@@ -93,10 +94,9 @@
 .ql-plan strong:first-letter{text-transform:uppercase}
 .ql-plan a{font-size:.87rem;margin-right:.9rem;display:inline-block;min-height:1.6rem;line-height:1.55}
 .ql-plan p{margin:.12rem 0}
+.ql-answer>p:first-child{overflow-wrap:anywhere}
 .ql-plan+small{display:block;padding-top:.6rem;border-top:1px solid var(--line)}
 @media(max-width:680px){
-  #ql-types{gap:.3rem}
-  #ql-types button,#ql-needs button{font-size:.84rem;padding:.36rem .55rem}
-  #ql-types button{flex-grow:1;text-align:center}
+  #ql-needs button{font-size:.84rem;padding:.36rem .55rem}
   .ql-plan li{padding-left:2.05rem}
 }

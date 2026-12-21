@@ -1,4 +1,5 @@
 ---
+import { totals } from '../lib/library-counts';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
 import Disclaimer from './Disclaimer.astro';
@@ -23,7 +24,8 @@ const jsonLd = [{
   itemListElement:crumbs.map(({name,href},i)=>({'@type':'ListItem',position:i+1,name,item:new URL(href,SITE.url).href})),
 }];
 const stageLabels = es ? ['Todas las etapas','Antes del embarazo','Embarazo','Posparto','De 0 a 3 años'] : ['All stages','Before pregnancy','Pregnancy','Postpartum','Ages 0–3'];
-const labels = es ? ['Preguntas de cuidado','Consultar datos'] : ['Care questions','Data lookup'];
+const labels = es ? ['Preguntas individuales','Planes combinados','Consultar datos'] : ['Single questions','Combined plans','Data lookup'];
+const sections = ['care','plan','lookup'] as const;
 const format = new Intl.NumberFormat(es?'es-US':'en-US');
 ---
 <BaseLayout {title} description={intro} {locale} {jsonLd}>
@@ -43,18 +45,13 @@ const format = new Intl.NumberFormat(es?'es-US':'en-US');
     <div id="ql-app" hidden data-pagefind-ignore>
       <section class="ql-panel" aria-label={es ? 'Buscar en la biblioteca' : 'Search the library'}>
         <div class="ql-tabs" role="group" aria-label={es?'Sección':'Section'}>
-          {labels.map((name,i)=><button type="button" data-mode={i?'lookup':'care'} aria-pressed={i===0}>
-            <span>{name}</span><b>{format.format(i?18679:20000)}</b>
+          {labels.map((name,i)=><button type="button" data-mode={sections[i]} aria-pressed={i===0}>
+            <span>{name}</span><b>{format.format(totals[sections[i]][0])}</b>
           </button>)}
         </div>
         <div class="ql-body">
           <div class="ql-stages" role="group" aria-label={es?'Etapa':'Stage'}>
             {stageLabels.map((s,i)=><button type="button" id={'care-'+i} data-stage={i} aria-pressed={i===0}>{i>0&&<span>{i}</span>}{s}</button>)}
-          </div>
-          <div id="ql-types" role="group" aria-label={es?'Tipo de respuesta':'Answer type'}>
-            <button type="button" data-type="all" aria-pressed="true">{es?'Todo':'All care'}</button>
-            <button type="button" data-type="single" aria-pressed="false">{es?'Preguntas individuales':'Single questions'} <b id="ql-singles"></b></button>
-            <button type="button" data-type="plan" aria-pressed="false">{es?'Planes combinados':'Combined plans'} <b id="ql-plans"></b></button>
           </div>
           <div class="ql-search">
             <svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
@@ -88,7 +85,7 @@ const format = new Intl.NumberFormat(es?'es-US':'en-US');
     </div>
     <section class="ql-info">
       <h2>{es?'Cómo usar la biblioteca':'Using the library'}</h2>
-      <p>{es?'Las preguntas de cuidado incluyen extractos de nuestras guías, resúmenes de MedlinePlus y orientación de los CDC. Cada respuesta enlaza a sus fuentes. Las búsquedas se procesan en su dispositivo.':'Care questions draw on our guides, MedlinePlus health topic summaries and CDC guidance. Each answer links to its sources. Searches run on your device.'}</p>
+      <p>{es?'Las preguntas de cuidado incluyen extractos de nuestras guías, resúmenes de MedlinePlus y orientación de los CDC y de la Oficina para la Salud de la Mujer. Cada respuesta enlaza a sus fuentes. Las búsquedas se procesan en su dispositivo.':'Care questions draw on our guides, MedlinePlus health topic summaries and guidance from CDC and the Office on Women’s Health. Each answer links to its sources. Searches run on your device.'}</p>
       <p>{es?'Cada plan reúne cuatro necesidades de un mismo tema. Combinamos 263 pasos en 20 temas para crear 18,679 listas distintas. Cada paso lleva su propia fuente. El orden de selección no cambia el plan. Estas listas son orientativas y no cubren todos los cuidados.':'Each plan covers four needs within one topic. We combine 263 steps across 20 topics into 18,679 distinct checklists. Each step includes its own source. The order of your selections does not change the plan. These focused lists do not cover every aspect of care.'}</p>
       <p>{es?'Los datos corresponden al período indicado y cubren una selección de registros de EE. UU. Una misma pregunta puede tener distintos resultados según el lugar, el año o la medida.':'Data reflect the periods shown and cover a selection of US records. The same question can have different results by location, year or measurement.'}</p>
       <p><a href={localizePath('/hubs/how/',locale)}>{es?'Ver guías prácticas':'Browse how-to guides'}</a> · <a href={localizePath('/sources/',locale)}>{tr('nav.sources')}</a></p>

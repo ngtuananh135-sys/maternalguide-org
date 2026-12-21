@@ -64,3 +64,5 @@ The [pack](../evidence/stage-1/01-vaccines-before-pregnancy.json) and [draft](..
 - `2026-12-21 UTC+7` — [Family library](seo/LIBRARY-2026-12-21.md) for all four stages in English and Spanish. 1,321 care answers and 18,679 lookups per language. Resolved 19 article reference gaps and reviewed 15 storage answers. Corrected the linked mastitis guidance and evidence separately in b3e9283. Headless coverage includes language switching, deep links, filters, reference domains and 292 guide pages. No private search exports included.
 
 - `2026-12-21 UTC+7` — Expanded the [family library](seo/LIBRARY-2026-12-21.md) across four stages to 20,000 bilingual care entries (1,321 individual answers and 18,679 four-need checklists). The 18,679 lookup records remain separate. Six review batches covered 263 steps and 20 topics. All 42 headless site tests passed.
+
+- `2026-12-21 UTC+7` — Separated [single care questions](seo/LIBRARY-2026-12-21.md), combined plans and data lookup. Added 282 source-linked EN/ES pairs across the four stages and preserved old deep links. Single questions now total 1,603 of 20,000.

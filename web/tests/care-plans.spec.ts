@@ -1,3 +1,4 @@
+import { totals } from '../src/lib/library-counts';
 import { expect, test } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { plans, type Group } from '../src/lib/care-plans';
@@ -14,7 +15,7 @@ test('Each four-need plan is distinct, bilingual and cited step by step',()=>{
   const sizes=[2710,4075,4600,7294];
   for(const [i,count] of sizes.entries()){
     const n=i+1;
-    for(const group of ['care','lookup'])for(const row of read('en',group,n).rows)ids.add(row[0]);
+    for(const group of ['care','single','lookup'])for(const row of read('en',group,n).rows)ids.add(row[0]);
     const data:Group[][]=['en','es'].map((lang,k)=>{
       for(const row of read(lang,'care',n).rows)questions[k].add(norm(row[1]));
       return read(lang,'plans',n);
@@ -66,5 +67,5 @@ test('Each four-need plan is distinct, bilingual and cited step by step',()=>{
     expect(found).toBe(count);
   }
   expect(errors.slice(0,5)).toEqual([]);
-  expect([topics,steps,ids.size,actions[0].size,actions[1].size]).toEqual([20,263,38679,18679,18679]);
+  expect([topics,steps,ids.size,actions[0].size,actions[1].size]).toEqual([20,263,totals.care[0]+totals.plan[0]+totals.lookup[0],18679,18679]);
 });

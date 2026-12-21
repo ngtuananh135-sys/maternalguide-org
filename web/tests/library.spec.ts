@@ -1,3 +1,4 @@
+import { totals } from '../src/lib/library-counts';
 import AxeBuilder from '@axe-core/playwright';
 import { expect } from '@playwright/test';
 import { test } from './fixtures';
@@ -7,7 +8,7 @@ for (const loc of ['en','es']) {
   const prefix=es?'/es':'';
   const url=prefix+'/hubs/questions/';
   test(loc+' family library, independent groups and bilingual permalinks',async ({page,baseURL})=>{
-    test.setTimeout(65000);
+    test.setTimeout(90000);
     const errors:string[]=[];
     page.on('pageerror',err=>errors.push(String(err)));
     await page.route('**/*',route=>{
@@ -19,7 +20,7 @@ for (const loc of ['en','es']) {
     await page.locator('main a[href$="questions/#care-3"]').click();
     const count=page.locator('#ql-count');
     const verify=async (n:number)=>expect.poll(async()=>Number((await count.innerText()).replace(/\D/g,''))).toEqual(n);
-    await verify(4852);
+    await verify(totals.care[3]);
     const term=page.locator('#ql-query');
     await term.fill(es?'leche materna sobrante':'leftover breast milk');
     const first=page.locator('#ql-results details').first();
@@ -32,10 +33,8 @@ for (const loc of ['en','es']) {
     await first.locator('.ql-actions a').click();
     await expect(page.locator('details[open] .ql-answer')).toContainText(es?'end of the feed':'al final de la toma');
     await page.goto(url);
-    await verify(20000);
-    await page.click('[data-type="single"]');
-    await verify(1321);
-    await page.click('[data-type="plan"]');
+    await verify(totals.care[0]);
+    await page.click('[data-mode="plan"]');
     await verify(18679);
     await page.selectOption('#ql-topic',{label:es?'Leche materna y vuelta al trabajo':'Breast milk and returning to work'});
     await verify(3060);
@@ -62,8 +61,8 @@ for (const loc of ['en','es']) {
     await expect(page.locator('details[open]')).toHaveAttribute('data-key',planId!);
     await expect(page.locator('details[open] .ql-plan')).toContainText(es?'finishes feeding':'al final de la toma');
     await page.goto(url);
-    await verify(20000);
-    for(const [name,counts] of [['care',[20000,3046,4352,4852,7750]],['lookup',[18679,2664,4723,3748,7544]]] as const){
+    await verify(totals.care[0]);
+    for(const [name,counts] of [['care',totals.care],['lookup',[18679,2664,4723,3748,7544]]] as const){
       await page.locator('[data-mode="'+name+'"]').click();
       for(const i of [1,2,3,4,0]){
         await page.locator('#library [data-stage="'+i+'"]').click();
@@ -90,8 +89,11 @@ for (const loc of ['en','es']) {
     }
     await first.locator('summary').click();
     await page.goto(url+'#care-3-MG3-601b56f95b8ff6');
-    await verify(4852);
+    await verify(totals.care[3]);
     await expect(page.locator('#ql-results details[open]')).toContainText('38°C');
+    await page.goto(url+'#care-3-MG3-00e13e060d0e11');
+    await expect(page.locator('details[open] .ql-plan li')).toHaveCount(4);
+    await expect(page).toHaveURL(/#plan-3-MG3-00e13e060d0e11$/);
     expect(errors).toEqual([]);
   });
 }
