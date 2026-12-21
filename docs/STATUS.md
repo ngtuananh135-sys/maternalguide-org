@@ -66,3 +66,5 @@ The [pack](../evidence/stage-1/01-vaccines-before-pregnancy.json) and [draft](..
 - `2026-12-21 UTC+7` — Expanded the [family library](seo/LIBRARY-2026-12-21.md) across four stages to 20,000 bilingual care entries (1,321 individual answers and 18,679 four-need checklists). The 18,679 lookup records remain separate. Six review batches covered 263 steps and 20 topics. All 42 headless site tests passed.
 
 - `2026-12-21 UTC+7` — Separated [single care questions](seo/LIBRARY-2026-12-21.md), combined plans and data lookup. Added 282 source-linked EN/ES pairs across the four stages and preserved old deep links. Single questions now total 1,603 of 20,000.
+
+- `2026-12-21 UTC+7` — Added another 26 individual answers across the four stages after source and language checks. The [library](seo/LIBRARY-2026-12-21.md) now has 1,629 individual bilingual questions. The updated target is at least 1,000 in each stage.
