@@ -159,6 +159,9 @@ test.describe('Static article discovery', () => {
         expect(dates).toEqual([...dates].sort().reverse());
       }
       expect(await page.locator('body').evaluate(body => body.scrollWidth)).toBeLessThanOrEqual(375);
+      // A wider fallback font can make the hero's implicit grid column grow on small screens.
+      await page.setViewportSize({ width: 320, height: 812 });
+      expect(await page.locator('body').evaluate(body => body.scrollWidth)).toBeLessThanOrEqual(320);
       await page.goto(guides[0]!);
       await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', 'https://maternalguide.org' + guides[0]);
     });
