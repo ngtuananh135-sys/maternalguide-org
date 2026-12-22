@@ -1,6 +1,6 @@
 // One record per bilingual pair. The first number is the total across all stages.
 export const totals = {
-  care: [1629, 420, 360, 315, 534],
+  care: [1749, 449, 392, 350, 558],
   plan: [18679, 2710, 4075, 4600, 7294],
   lookup: [18679, 2664, 4723, 3748, 7544],
 } as const;
