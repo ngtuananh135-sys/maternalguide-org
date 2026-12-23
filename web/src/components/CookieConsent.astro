@@ -141,13 +141,12 @@ const googleAdsId = ANALYTICS.googleAdsId;
     }
 
     window.mgTrackEvent = function (name, params) {
-      if (excluded || !name) return;
+      if (excluded || !name || getStoredConsent() !== 'accepted') return false;
       if (window.__mgGaLoaded && typeof window.gtag === 'function') {
         window.gtag('event', name, params || {});
-      } else if (getStoredConsent() === 'accepted') {
-        window.__mgPendingEvents = window.__mgPendingEvents || [];
-        window.__mgPendingEvents.push({ name: name, params: params || {} });
+        return true;
       }
+      return false;
     };
 
     function clearGaCookies() {
@@ -170,6 +169,9 @@ const googleAdsId = ANALYTICS.googleAdsId;
       setStoredConsent(choice);
       if (banner) banner.hidden = true;
       if (choice === 'accepted') {
+        if (window.__mgGaLoaded && !excluded && typeof window.gtag === 'function') {
+          window.gtag('consent', 'update', { analytics_storage: 'granted' });
+        }
         loadGA();
       } else {
         if (typeof window.gtag === 'function') {

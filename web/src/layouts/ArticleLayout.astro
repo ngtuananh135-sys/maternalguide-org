@@ -110,6 +110,16 @@ const jsonLd = [
       )}
       <nav aria-label={locale === 'es' ? 'En esta guía' : 'In this guide'} data-pagefind-ignore class="no-print mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold">
         <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-brand-700 dark:text-brand-200" href="#at-a-glance">{tr('article.atAGlance')}</a>
+        {fm.slug === 'prenatal-visit-schedule' && (
+          <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-brand-700 dark:text-brand-200" href={locale === 'es' ? '#con-qué-frecuencia-irá-a-consulta' : '#how-often-you-will-go'}>
+            {locale === 'es' ? 'Calendario de consultas' : 'Visit schedule'}
+          </a>
+        )}
+        {fm.slug === 'pumping-and-breast-milk-storage-cdc-rules' && (
+          <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-brand-700 dark:text-brand-200" href={locale === 'es' ? '#reglas-de-los-cdc-para-guardar-leche-fresca' : '#cdc-storage-rules-for-fresh-milk'}>
+            {locale === 'es' ? 'Tabla de conservación' : 'Storage chart'}
+          </a>
+        )}
         <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-red-800 dark:text-red-200" href="#red-flags">{locale === 'es' ? 'Señales de alerta' : 'Warning signs'}</a>
         <a class="inline-flex min-h-11 items-center underline underline-offset-4 text-brand-700 dark:text-brand-200" href="#official-sources">{tr('nav.sources')}</a>
       </nav>
