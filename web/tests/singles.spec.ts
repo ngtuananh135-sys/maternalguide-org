@@ -7,6 +7,15 @@ test('Count individual care questions once per bilingual ID, outside plans and l
     JSON.parse(readFileSync('dist/library/20261221/'+lang+'-'+section+'-'+n+'.json','utf8'));
   const normalize = (s:string) => s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   const refs = new Set(['medlineplus.gov','www.cdc.gov','womenshealth.gov']);
+  // Restrict the new NIH citations to the reviewed NIDDK pages.
+  const niddkPages = new Set([
+    'https://www.niddk.nih.gov/health-information/diabetes/diabetes-pregnancy',
+    'https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition',
+    'https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/treatment',
+    'https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/eating-diet-nutrition',
+    'https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/treatment',
+  ]);
+  const domains: string[] = JSON.parse(readFileSync('../data/allowlist.json','utf8')).domains.map((d:{domain:string})=>d.domain);
   const prefixes:string[] = [];
   const seen = new Set<string>();
   const totalsByStage = [0,0,0,0,0];
@@ -45,7 +54,9 @@ test('Count individual care questions once per bilingual ID, outside plans and l
         }
         for(const link of links){
           const url=new URL(data.sources[link]);
-          if(url.protocol!=='https:'||!refs.has(url.hostname))errors.push('source '+id);
+          const approved = domains.some(d=>url.hostname===d||url.hostname.endsWith('.'+d));
+          const reviewed = refs.has(url.hostname)||niddkPages.has(url.href);
+          if(url.protocol!=='https:'||url.username||url.password||url.port||!approved||!reviewed)errors.push('source '+id);
         }
       }
     }
