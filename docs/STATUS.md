@@ -80,3 +80,5 @@ The [pack](../evidence/stage-1/01-vaccines-before-pregnancy.json) and [draft](..
 - `2026-12-30 UTC+7` — Added 120 English and Spanish pairs to the [family library](seo/LIBRARY-2026-12-21.md). The four stages now contain 565, 520, 490 and 654 individual questions, respectively, for a total of 2,229.
 
 - `2026-12-31 UTC+7` — Added 120 English and Spanish pairs to the [family library](seo/LIBRARY-2026-12-21.md). The four stages now contain 594, 552, 525 and 678 individual questions, respectively, for a total of 2,349.
+
+- `2027-01-01 UTC+7` — Added 120 English and Spanish pairs to the [family library](seo/LIBRARY-2026-12-21.md). The four stages now contain 623, 584, 560 and 702 individual questions, respectively, for a total of 2,469.
